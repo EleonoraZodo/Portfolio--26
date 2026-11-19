@@ -11,7 +11,7 @@ export default function References() {
       </Typography>
       <Grid container spacing={3}>
         {references.map((r) => (
-          <Grid key={r.pdf} size={{ xs: 12, md: 4 }}>
+          <Grid key={r.pdf} size={{ xs: 12, sm: 6, lg: 3 }}>
             <ReferenceCard reference={r} />
           </Grid>
         ))}

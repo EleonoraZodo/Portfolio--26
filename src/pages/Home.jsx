@@ -3,19 +3,12 @@ import { Box, Button, Container, Grid2 as Grid, Stack, Typography } from '@mui/m
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import ProjectCard from '../components/ProjectCard';
 import ReferenceCard from '../components/ReferenceCard';
-import { profile, cv, projects, references } from '../data/content';
+import { profile, projects, references } from '../data/content';
 
 // How many projects to preview on the landing page (first entries = most recent).
 const RECENT_COUNT = 3;
 // Phrases in the tagline that must never break across lines
 const KEEP_TOGETHER = /(Human-Robot Collaboration|AI-powered)/;
-
-// Mirrors the old Wix landing page: photo + "Ciao! I'm Nora" + three circular CTAs.
-const circles = [
-  { label: 'My Story', to: '/story', color: 'secondary.main' },
-  { label: 'Projects', to: '/projects', color: 'primary.main' },
-  { label: 'CV', href: cv.pdf, color: 'grey.500', download: cv.pdfName },
-];
 
 export default function Home() {
   return (
@@ -53,28 +46,12 @@ export default function Home() {
             )}
           </Typography>
 
-          <Stack direction="row" spacing={{ xs: 2, sm: 3 }} sx={{ mt: 6 }}>
-            {circles.map((c) => (
-              <Button
-                key={c.label}
-                {...(c.to ? { component: RouterLink, to: c.to } : { href: c.href, download: c.download })}
-                sx={{
-                  width: { xs: 92, sm: 116 },
-                  height: { xs: 92, sm: 116 },
-                  borderRadius: '50%',
-                  border: '3px solid',
-                  borderColor: c.color,
-                  color: 'text.primary',
-                  fontWeight: 600,
-                  fontSize: { xs: '0.9rem', sm: '1rem' },
-                  transition: 'all .2s',
-                  '&:hover': { bgcolor: c.color, color: '#fff' },
-                }}
-              >
-                {c.label}
-              </Button>
-            ))}
-          </Stack>
+          <Box sx={{ mt: 5 }}>
+            <Typography variant="h6" component="h2" sx={{ mb: 2 }}>{profile.offer.title}</Typography>
+            <Box component="ul" sx={{ m: 0, pl: 3, '& li': { mb: 1.25, lineHeight: 1.6, typography: 'body1' }, '& li::marker': { color: 'primary.main' } }}>
+              {profile.offer.items.map((item) => <li key={item}>{item}</li>)}
+            </Box>
+          </Box>
         </Grid>
       </Grid>
 
@@ -108,7 +85,7 @@ export default function Home() {
         </Stack>
         <Grid container spacing={3}>
           {references.map((r) => (
-            <Grid key={r.pdf} size={{ xs: 12, sm: 6, md: 4 }}>
+            <Grid key={r.pdf} size={{ xs: 12, sm: 6, lg: 3 }}>
               <ReferenceCard reference={r} />
             </Grid>
           ))}

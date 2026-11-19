@@ -147,10 +147,9 @@ function FullCard({ project }) {
               <Typography variant="body2" sx={{ fontWeight: 600, mb: 1 }}>
                 {project.role}
                 {project.organisationUrl && (
-                  <>
-                    {' '}@{' '}
-                    <Link href={project.organisationUrl} target="_blank" rel="noopener">{project.organisation}</Link>
-                  </>
+                  <Link href={project.organisationUrl} target="_blank" rel="noopener" sx={{ display: 'block', fontWeight: 400, mt: 0.25 }}>
+                    {project.organisation}
+                  </Link>
                 )}
               </Typography>
               <Bullets items={project.roleDetail} />

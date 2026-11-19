@@ -11,6 +11,14 @@ export const profile = {
   landingPhoto: 'images/profile-landing.jpg',
   email: 'eleonora.zodo@gmail.com',
   linkedin: 'https://www.linkedin.com/in/eleonora-zodo/',
+  offer: {
+    title: 'What I offer to my employer',
+    items: [
+      'Ability to learn and intellectual honesty, with an inquisitive and reflective approach.',
+      'Lateral thinking for creative problem solving.',
+      'Experience working in diverse teams (in terms of age, expertise, nationality and walks of life) with an empathetic, collaborative and open-minded attitude.',
+    ],
+  },
 };
 
 export const cv = {
@@ -28,22 +36,97 @@ export const story = {
     authorUrl: 'https://unsplash.com/@prairiepilgrim?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
     sourceUrl: 'https://unsplash.com/photos/two-hands-holding-a-sand-glass-in-front-of-a-window-gZcYif_FEwU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
   },
-  intro:
-    'I am a researcher in Human-Robot Collaboration.\nI study how users experience AI-powered machines.',
-  chapters: [
+  intro: 'Vision developed along the way, knowledge built step by step.',
+  // Personal timeline, from the "I'm not a robot" poster. Oldest first.
+  path: [
     {
-      title: 'Where it started',
-      text: 'My path into HCI began with a curiosity for how people experience technology, and a feeling that good design starts with listening. User-centred and participatory methods quickly became my favourite tools.',
+      place: 'Milan, Italy',
+      when: 'On a breezy late summer day…',
+      text: 'Born and raised in Milan — but nobody taught me how to be a **fashion victim**.',
+      image: {
+        src: 'images/story-milan.jpg',
+        alt: 'The glass dome of the Galleria Vittorio Emanuele II in Milan, seen from below',
+        portrait: true,
+        author: 'Alessandro Rossi',
+        authorUrl: 'https://unsplash.com/@allered?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+        sourceUrl: 'https://unsplash.com/photos/the-ceiling-of-a-building-with-a-glass-dome-7DMhEQQqKsM?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+      },
     },
     {
-      title: 'Vienna & the Austrian Institute of Technology',
-      text: 'At the AIT Center for Technology Experience in Vienna I worked as a junior researcher in an interdisciplinary team, studying how workers and robots can collaborate on the shop floor. From contextual inquiry to VR-based user testing, I learnt to combine qualitative and quantitative methods to reach solid, triangulated insights.',
+      place: 'Düsseldorf, Germany',
+      when: 'At 21, time to leave the nest…',
+      text: 'Thanks to an **Erasmus scholarship**, I completed the last two semesters of my **BSc in Psychology and Cognitive Sciences** at Heinrich Heine University and learnt **Deutsch**.',
+      image: {
+        src: 'images/story-duesseldorf.jpg',
+        alt: 'Glass ball reflecting the Düsseldorf skyline and Rheinturm at sunset',
+        portrait: true,
+        author: 'Webster Mutisya',
+        authorUrl: 'https://unsplash.com/@endlesimagiation?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+        sourceUrl: 'https://unsplash.com/photos/a-ball-sitting-in-the-middle-of-a-body-of-water-q-JIcUKP04w?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+      },
     },
     {
-      title: 'What drives me',
-      text: 'I enjoy the whole loop: going into the field, sketching ideas, prototyping, testing with real users and turning findings into guidelines a team can act on.',
+      place: 'Trento, Italy',
+      when: 'Escaping Covid, hiding in remote valleys…',
+      text: 'At 23, I was accepted into the **Master’s program in Human-Computer Interaction** at the University of Trento: together with 25 other students, I studied how to integrate **human factors** into technology design and wandered in the **Dolomites**.',
+      image: {
+        src: 'images/story-trento.jpg',
+        alt: 'Jagged Dolomite peaks above a wooden mountain hut and green meadows',
+        author: 'Luca',
+        authorUrl: 'https://unsplash.com/@luca1898_?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+        sourceUrl: 'https://unsplash.com/photos/a-mountain-range-with-a-small-cabin-in-the-foreground-7pqniW5rLtg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+      },
+    },
+    {
+      place: 'Vienna, Austria',
+      when: 'A 2nd Erasmus at 24, right across the border…',
+      text: 'I won a scholarship to study at **TU Wien** for one semester, then – after a short break working as an **intern** for an Italian digital agency – I returned to this beautiful capital to write a **research thesis on Human-Robot Collaboration**.',
+      image: {
+        src: 'images/story-vienna.jpg',
+        alt: 'The colourful façade of the Hundertwasserhaus in Vienna',
+        portrait: true,
+        author: 'steffen wienberg',
+        authorUrl: 'https://unsplash.com/@wnbrg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+        sourceUrl: 'https://unsplash.com/photos/a-tall-building-with-many-windows-and-balconies-yvdozpQAKCU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+      },
+    },
+    {
+      place: 'Brisbane, Australia',
+      when: 'Bold enough to start a PhD at 26…',
+      text: 'With a master’s diploma in my pocket, I flew down under to continue my research at the **Australian Cobotics Centre**, in the **sunshine**.',
+      image: {
+        src: 'images/story-brisbane.jpg',
+        alt: 'Palm trees and the South Bank lagoon with the Brisbane skyline',
+        portrait: true,
+        author: 'ROMAIN TERPREAU',
+        authorUrl: 'https://unsplash.com/@romainterpreau?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+        sourceUrl: 'https://unsplash.com/photos/people-on-beach-during-daytime-fA7Xd3dwkaQ?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+      },
+    },
+    {
+      place: 'Eindhoven, The Netherlands',
+      when: 'Transferring to a more applied research track…',
+      text: 'Now I am in the final stretch of an **Engineering Doctorate** at TU/e Eindhoven, realizing that **learning is never-ending**.',
+      image: {
+        src: 'images/story-eindhoven.jpg',
+        alt: 'The saucer-shaped Evoluon building in Eindhoven, lit blue at night',
+        author: 'ruddy.media',
+        authorUrl: 'https://unsplash.com/@ruddymedia?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+        sourceUrl: 'https://unsplash.com/photos/space-building-sN8LGWF7A0I?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+      },
     },
   ],
+  facts: {
+    title: 'Random facts about me',
+    items: [
+      'I’m Italian, I enjoy cooking, but eating more.',
+      'I fall into creative flow from time to time.',
+      'I was (and will forever be) a scout.',
+      'I always try to observe things from non-conformative perspectives. For example from the crater of the volcanic island Stromboli.',
+      'I’ve recently volunteered in solidary agriculture projects and I try to live more sustainably.',
+    ],
+    closing: 'I read, run, sing, share and I stay curious.\nI don’t like heuristics, but mistakes make us human.',
+  },
   skills: [
     'User research',
     'Contextual inquiry',
@@ -466,6 +549,20 @@ export const references = [
         role: 'Associate Professor of Design Science',
         org: 'School of Design, Queensland University of Technology',
         linkedin: 'https://www.linkedin.com/in/nick-kelly-research/',
+      },
+    ],
+  },
+  {
+    pdf: 'references/reference-acc.pdf',
+    date: 'June 2023',
+    context: 'PhD scholarship, Australian Cobotics Centre',
+    quote: 'impressed with Ms Zodo’s experience and track record',
+    authors: [
+      {
+        name: 'Markus Rittenbruch',
+        role: 'Associate Professor, Academic Lead Research, School of Design',
+        org: 'Queensland University of Technology · Australian Cobotics Centre',
+        linkedin: 'https://www.linkedin.com/in/markus-rittenbruch/',
       },
     ],
   },

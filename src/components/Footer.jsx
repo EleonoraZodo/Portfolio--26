@@ -9,22 +9,22 @@ export default function Footer() {
       <Container maxWidth="lg">
         <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2} alignItems={{ sm: 'center' }} justifyContent="space-between">
           <Box>
-            <Typography variant="h6" sx={{ fontWeight: 600 }}>Let's connect!</Typography>
+            <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>Let's connect!</Typography>
+            <Stack direction="row" spacing={0.5} sx={{ ml: -1, my: 0.5 }}>
+              <IconButton href={`mailto:${profile.email}`} aria-label="Email">
+                <EmailOutlinedIcon />
+              </IconButton>
+              <IconButton href={profile.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn">
+                <LinkedInIcon />
+              </IconButton>
+            </Stack>
             <Link href={`mailto:${profile.email}`} color="text.secondary" underline="hover">
               {profile.email}
             </Link>
           </Box>
-          <Stack direction="row" spacing={1} alignItems="center">
-            <IconButton href={`mailto:${profile.email}`} aria-label="Email">
-              <EmailOutlinedIcon />
-            </IconButton>
-            <IconButton href={profile.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn">
-              <LinkedInIcon />
-            </IconButton>
-            <Typography variant="body2" color="text.secondary" sx={{ pl: 1 }}>
-              © {new Date().getFullYear()} {profile.name}
-            </Typography>
-          </Stack>
+          <Typography variant="body2" color="text.secondary">
+            © {new Date().getFullYear()} {profile.name}
+          </Typography>
         </Stack>
       </Container>
     </Box>

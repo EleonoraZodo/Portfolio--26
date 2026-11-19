@@ -9,21 +9,70 @@ import Projects from './pages/Projects';
 import ProjectDetail from './pages/ProjectDetail';
 import University from './pages/University';
 import References from './pages/References';
+import { profile, projects } from './data/content';
 
-function ScrollToTop() {
+// Unique, descriptive tab title per page (WCAG 2.4.2 Page Titled)
+function pageTitle(pathname) {
+  const base = `${profile.name} · Portfolio`;
+  if (pathname === '/story') return `About me · ${base}`;
+  if (pathname === '/projects') return `Work Projects · ${base}`;
+  if (pathname === '/university') return `Master in HCI · ${base}`;
+  if (pathname === '/references') return `Reference letters · ${base}`;
+  const slug = pathname.match(/^\/projects\/(.+)$/)?.[1];
+  const p = slug && projects.find((x) => x.slug === slug);
+  if (p) return `${p.title} · ${base}`;
+  return base;
+}
+
+function RouteEffects() {
   const { pathname } = useLocation();
   useEffect(() => {
     window.scrollTo(0, 0);
+    document.title = pageTitle(pathname);
   }, [pathname]);
   return null;
+}
+
+/** First focusable element: jumps keyboard users past the navbar (WCAG 2.4.1). */
+function SkipLink() {
+  return (
+    <Box
+      component="a"
+      href="#main"
+      onClick={(e) => {
+        // The site uses hash routing, so move focus instead of changing the URL hash
+        e.preventDefault();
+        const main = document.getElementById('main');
+        main?.focus();
+        main?.scrollIntoView();
+      }}
+      sx={{
+        position: 'absolute',
+        left: 16,
+        top: -100,
+        zIndex: 2000,
+        px: 2,
+        py: 1.5,
+        borderRadius: 2,
+        bgcolor: '#1d1d1f',
+        color: '#fff',
+        fontWeight: 600,
+        textDecoration: 'none',
+        '&:focus': { top: 12 },
+      }}
+    >
+      Skip to main content
+    </Box>
+  );
 }
 
 export default function App() {
   return (
     <Box sx={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
-      <ScrollToTop />
+      <SkipLink />
+      <RouteEffects />
       <NavBar />
-      <Box component="main" sx={{ flexGrow: 1 }}>
+      <Box component="main" id="main" tabIndex={-1} sx={{ flexGrow: 1, '&:focus': { outline: 'none' } }}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/story" element={<Story />} />

@@ -26,7 +26,7 @@ import RateReviewOutlinedIcon from '@mui/icons-material/RateReviewOutlined';
 import { profile, cv } from '../data/content';
 
 const links = [
-  { label: 'My Story', to: '/story' },
+  { label: 'About me', to: '/story' },
   { label: 'Work Projects', to: '/projects' },
 ];
 

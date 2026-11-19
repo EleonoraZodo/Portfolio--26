@@ -15,7 +15,8 @@ import { projects } from '../data/content';
 const phaseId = (i) => `phase-${i + 1}`;
 
 function scrollToPhase(i) {
-  document.getElementById(phaseId(i))?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById(phaseId(i))?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
 }
 
 function Figure({ src, alt }) {
@@ -68,7 +69,13 @@ export default function ProjectDetail() {
   return (
     <Box>
       {/* Header */}
-      <Box sx={{ bgcolor: 'primary.main', color: '#fff', pt: { xs: 5, md: 8 }, pb: { xs: 6, md: 8 } }}>
+      <Box
+        sx={{
+          bgcolor: 'primary.main', color: '#fff', pt: { xs: 5, md: 8 }, pb: { xs: 6, md: 8 },
+          // White focus ring on the teal header so it stays visible
+          '& .Mui-focusVisible, & :focus-visible': { outlineColor: '#fff' },
+        }}
+      >
         <Container maxWidth="lg">
           <Button component={RouterLink} to="/projects" startIcon={<ArrowBackIcon />} sx={{ color: 'inherit', mb: 3, ml: -1 }}>
             All projects
@@ -78,7 +85,6 @@ export default function ProjectDetail() {
           <Stack direction="row" spacing={1} alignItems="center" sx={{ mt: 3, opacity: 0.9 }}>
             <PlaceOutlinedIcon fontSize="small" />
             <Typography>
-              @{' '}
               {p.organisationUrl ? (
                 <Link href={p.organisationUrl} target="_blank" rel="noopener" color="inherit" sx={{ textDecorationColor: 'rgba(255,255,255,0.6)' }}>
                   {p.organisation}
