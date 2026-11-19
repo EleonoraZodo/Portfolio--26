@@ -65,14 +65,21 @@ export const projects = [
     slug: 'corob-welding-hrc',
     title: "Enhancing Welders' Autonomy and Competence",
     subtitle: 'Designing human-robot interfaces for AI-powered welding cells',
-    organisation: 'Eindhoven University of Technology (TU/e) — COROB, EU Horizon Europe project',
+    organisation: 'Eindhoven University of Technology (TU/e) — EngD Designing Human-System Interaction',
+    organisationUrl: 'https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/',
     location: 'Eindhoven, Netherlands',
     cover: 'images/corob-cell.jpg',
     summary:
       'A mixed-methods design case study on how AI-powered multi-robot welding cells will change operators’ work, and how interfaces can support their autonomy and competence instead of eroding them.',
-    role: 'Lead researcher (first author), EngD trainee at TU/e',
+    role: 'Lead researcher (first author), EngD trainee',
     methods: 'Design case study: documentation analysis, contextual inquiry, survey, scenario-based focus groups, METUX analysis',
     output: 'Design implications, interface concept, NordiCHI ’26 paper',
+    funding: {
+      before: 'COROB (Cooperative robotics powered by AI and data for flexible production cells) project is funded by the EU’s ',
+      linkText: 'Horizon Europe',
+      url: 'https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en',
+      after: ' program under Grant Agreement number 101120640.',
+    },
     publication: {
       label: 'NordiCHI ’26 Adjunct · Late-Breaking Work',
       url: 'https://doi.org/10.1145/3821402.3830154',
@@ -172,6 +179,7 @@ export const projects = [
     title: 'Polishing 5.0',
     subtitle: 'Human–robot collaboration for Industry 5.0',
     organisation: 'Austrian Institute of Technology — Center for Technology Experience',
+    organisationUrl: 'https://www.ait.ac.at/en/about-the-ait/center/center-for-technology-experience/',
     location: 'Vienna, Austria',
     cover: 'images/vr-simulation.jpg',
     summary:
@@ -441,7 +449,7 @@ export const references = [
   {
     pdf: 'references/reference-lortek.pdf',
     date: 'February 2026',
-    context: 'COROB · EU Horizon Europe project',
+    context: 'Doctoral researcher, COROB · EU Horizon Europe project',
     quote: 'remarkable ability to analyse and understand the functioning of complex sociotechnical systems',
     authors: [
       { name: 'Iñaki Sainz', role: 'Project Manager', org: 'Lortek', linkedin: 'https://www.linkedin.com/in/inakisainz/' },
@@ -449,7 +457,7 @@ export const references = [
   },
   {
     pdf: 'references/reference-qut.pdf',
-    date: '2024',
+    date: 'June 2024',
     context: 'Tutor, DXB110 Principles of Interaction and UX Design',
     quote: 'a combination of pedagogical sensitivity, technical competence, and a reflective mindset',
     authors: [

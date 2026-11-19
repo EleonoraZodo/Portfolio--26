@@ -8,6 +8,7 @@ import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import ArticleOutlinedIcon from '@mui/icons-material/ArticleOutlined';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import LockOutlinedIcon from '@mui/icons-material/LockOutlined';
+import AccountBalanceOutlinedIcon from '@mui/icons-material/AccountBalanceOutlined';
 import ProjectTimeline from '../components/ProjectTimeline';
 import { projects } from '../data/content';
 
@@ -147,6 +148,16 @@ export default function ProjectDetail() {
         <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap" sx={{ mt: 3 }}>
           {p.tags.map((t) => <Chip key={t} label={t} variant="outlined" />)}
         </Stack>
+        {p.funding && (
+          <Stack direction="row" spacing={1.25} alignItems="flex-start" sx={{ mt: 3, maxWidth: 820, color: 'text.secondary' }}>
+            <AccountBalanceOutlinedIcon fontSize="small" sx={{ mt: '2px' }} />
+            <Typography variant="body2" sx={{ lineHeight: 1.6 }}>
+              {p.funding.before}
+              <Link href={p.funding.url} target="_blank" rel="noopener">{p.funding.linkText}</Link>
+              {p.funding.after}
+            </Typography>
+          </Stack>
+        )}
 
         {/* Phases in detail */}
         <Typography variant="h4" component="h2" sx={{ mt: 10, mb: 2 }}>Phases in detail</Typography>

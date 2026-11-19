@@ -2,7 +2,8 @@ import { Link as RouterLink } from 'react-router-dom';
 import { Box, Button, Container, Grid2 as Grid, Stack, Typography } from '@mui/material';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import ProjectCard from '../components/ProjectCard';
-import { profile, cv, projects } from '../data/content';
+import ReferenceCard from '../components/ReferenceCard';
+import { profile, cv, projects, references } from '../data/content';
 
 // How many projects to preview on the landing page (first entries = most recent).
 const RECENT_COUNT = 3;
@@ -92,6 +93,23 @@ export default function Home() {
           {projects.slice(0, RECENT_COUNT).map((p) => (
             <Grid key={p.slug} size={{ xs: 12, sm: 6, md: 4 }}>
               <ProjectCard project={p} variant="compact" />
+            </Grid>
+          ))}
+        </Grid>
+      </Box>
+
+      {/* References preview */}
+      <Box component="section" sx={{ mt: { xs: 10, md: 14 } }}>
+        <Stack direction="row" alignItems="flex-end" justifyContent="space-between" spacing={2} sx={{ mb: 4 }}>
+          <Box>
+            <Typography variant="overline" color="primary">References</Typography>
+            <Typography variant="h3" component="h2">What my colleagues say</Typography>
+          </Box>
+        </Stack>
+        <Grid container spacing={3}>
+          {references.map((r) => (
+            <Grid key={r.pdf} size={{ xs: 12, sm: 6, md: 4 }}>
+              <ReferenceCard reference={r} />
             </Grid>
           ))}
         </Grid>
