@@ -23,7 +23,7 @@ export default function Footer() {
             </Link>
           </Box>
           <Typography variant="body2" color="text.secondary">
-            © {new Date().getFullYear()} {profile.name}
+            © {new Date().getFullYear()} {profile.name}. All rights reserved.
           </Typography>
         </Stack>
       </Container>
