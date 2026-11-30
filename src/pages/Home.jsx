@@ -3,14 +3,17 @@ import { Box, Button, Container, Grid2 as Grid, Stack, Typography } from '@mui/m
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import ProjectCard from '../components/ProjectCard';
 import ReferenceCard from '../components/ReferenceCard';
-import { profile, projects, references } from '../data/content';
+import { useLang } from '../i18n';
 
 // How many projects to preview on the landing page (first entries = most recent).
 const RECENT_COUNT = 3;
-// Phrases in the tagline that must never break across lines
-const KEEP_TOGETHER = /(Human-Robot Collaboration|AI-powered)/;
 
 export default function Home() {
+  const { t, c } = useLang();
+  const { profile, projects, references } = c;
+  // Phrases in the tagline that must never break across lines
+  const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const keep = new RegExp(`(${profile.keepTogether.map(escape).join('|')})`);
   return (
     <Container maxWidth="lg" sx={{ py: { xs: 6, md: 12 } }}>
       <Grid container spacing={{ xs: 5, md: 8 }} alignItems="center">
@@ -18,7 +21,7 @@ export default function Home() {
           <Box
             component="img"
             src={profile.landingPhoto}
-            alt={`${profile.name} next to a collaborative robot arm`}
+            alt={t('home.photoAlt', { name: profile.name })}
             sx={{
               width: '100%',
               maxWidth: 400,
@@ -34,10 +37,10 @@ export default function Home() {
         <Grid size={{ xs: 12, md: 7 }}>
           <Typography variant="h1" sx={{ fontSize: { xs: '3rem', md: '5rem' } }}>{profile.greeting}</Typography>
           <Typography variant="h3" component="p" sx={{ mt: 1 }}>
-            Here's {profile.nickname}.
+            {t('home.heres', { name: profile.nickname })}
           </Typography>
           <Typography variant="h5" component="p" color="text.secondary" sx={{ mt: 1.5, fontWeight: 400, lineHeight: 1.45, whiteSpace: 'pre-line' }}>
-            {profile.tagline.split(KEEP_TOGETHER).map((part, i) =>
+            {profile.tagline.split(keep).map((part, i) =>
               i % 2 === 1 ? (
                 <Box key={i} component="span" sx={{ whiteSpace: 'nowrap' }}>{part}</Box>
               ) : (
@@ -57,13 +60,11 @@ export default function Home() {
 
       {/* Recent projects preview */}
       <Box component="section" sx={{ mt: { xs: 10, md: 14 } }}>
-        <Stack direction="row" alignItems="flex-end" justifyContent="space-between" spacing={2} sx={{ mb: 4 }}>
-          <Box>
-            <Typography variant="overline" color="primary">Recent projects</Typography>
-            <Typography variant="h3" component="h2">Latest work</Typography>
-          </Box>
+        <Stack direction="row" alignItems="center" justifyContent="space-between" spacing={2} sx={{ mb: 3 }}>
+          {/* Small label styling, but still the section heading for screen readers */}
+          <Typography variant="overline" component="h2" color="primary">{t('home.recentOverline')}</Typography>
           <Button component={RouterLink} to="/projects" endIcon={<ArrowForwardIcon />} sx={{ flexShrink: 0 }}>
-            All projects
+            {t('home.allProjects')}
           </Button>
         </Stack>
         <Grid container spacing={3}>
@@ -77,15 +78,13 @@ export default function Home() {
 
       {/* References preview */}
       <Box component="section" sx={{ mt: { xs: 10, md: 14 } }}>
-        <Stack direction="row" alignItems="flex-end" justifyContent="space-between" spacing={2} sx={{ mb: 4 }}>
-          <Box>
-            <Typography variant="overline" color="primary">References</Typography>
-            <Typography variant="h3" component="h2">What my colleagues say</Typography>
-          </Box>
-        </Stack>
+        {/* Small label styling, but still the section heading for screen readers */}
+        <Typography variant="overline" component="h2" color="primary" sx={{ display: 'block', mb: 3 }}>
+          {t('home.refsOverline')}
+        </Typography>
         <Grid container spacing={3}>
           {references.map((r) => (
-            <Grid key={r.pdf} size={{ xs: 12, sm: 6, lg: 3 }}>
+            <Grid key={r.pdf} size={{ xs: 12, sm: 6, lg: 4 }}>
               <ReferenceCard reference={r} />
             </Grid>
           ))}

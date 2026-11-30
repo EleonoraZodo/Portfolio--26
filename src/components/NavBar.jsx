@@ -23,14 +23,11 @@ import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 import DownloadIcon from '@mui/icons-material/Download';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import RateReviewOutlinedIcon from '@mui/icons-material/RateReviewOutlined';
-import { profile, cv } from '../data/content';
+import CheckIcon from '@mui/icons-material/Check';
+import Flag from './Flag';
+import { LANGS, useLang } from '../i18n';
 
-const links = [
-  { label: 'About me', to: '/story' },
-  { label: 'Work Projects', to: '/projects' },
-];
-
-function Logo() {
+function Logo({ name }) {
   return (
     <Box
       component={RouterLink}
@@ -38,16 +35,69 @@ function Logo() {
       sx={{ display: 'flex', alignItems: 'center', gap: 1.25, color: 'text.primary', textDecoration: 'none' }}
     >
       <Box sx={{ width: 18, height: 18, borderRadius: '50%', bgcolor: 'primary.main' }} />
-      <Typography sx={{ fontWeight: 600, fontSize: '1.05rem' }}>{profile.name}</Typography>
+      <Typography sx={{ fontWeight: 600, fontSize: '1.05rem' }}>{name}</Typography>
     </Box>
+  );
+}
+
+/** Globe button + menu listing each language in its own language (WCAG 3.1.2: each item carries its `lang`). */
+function LanguageSwitcher() {
+  const { lang, setLang, t } = useLang();
+  const [anchor, setAnchor] = useState(null);
+  const current = LANGS.find((l) => l.code === lang);
+  return (
+    <>
+      <Button
+        color="inherit"
+        startIcon={<Flag code={current.code} width={20} />}
+        endIcon={<KeyboardArrowDownIcon />}
+        onClick={(e) => setAnchor(e.currentTarget)}
+        aria-label={t('nav.languageButton', { lang: current.label })}
+        aria-controls={anchor ? 'lang-menu' : undefined}
+        aria-haspopup="true"
+        aria-expanded={anchor ? 'true' : undefined}
+        sx={{ minWidth: 0 }}
+      >
+        {current.short}
+      </Button>
+      <Menu
+        id="lang-menu"
+        anchorEl={anchor}
+        open={Boolean(anchor)}
+        onClose={() => setAnchor(null)}
+        anchorOrigin={{ vertical: 'bottom', horizontal: 'right' }}
+        transformOrigin={{ vertical: 'top', horizontal: 'right' }}
+        slotProps={{ paper: { sx: { mt: 1, minWidth: 180, border: '1px solid rgba(0,0,0,0.08)' } } }}
+      >
+        {LANGS.map((l) => (
+          <MenuItem
+            key={l.code}
+            lang={l.code}
+            selected={l.code === lang}
+            aria-current={l.code === lang ? 'true' : undefined}
+            onClick={() => { setLang(l.code); setAnchor(null); }}
+          >
+            <ListItemIcon><Flag code={l.code} /></ListItemIcon>
+            <ListItemText primary={l.label} />
+            {l.code === lang && <CheckIcon fontSize="small" color="primary" sx={{ ml: 2 }} />}
+          </MenuItem>
+        ))}
+      </Menu>
+    </>
   );
 }
 
 export default function NavBar() {
   const { pathname } = useLocation();
+  const { lang, setLang, t, c } = useLang();
+  const { profile, cv } = c;
   const [cvAnchor, setCvAnchor] = useState(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const isActive = (to) => pathname === to || pathname.startsWith(to + '/');
+  const links = [
+    { label: t('nav.about'), to: '/story' },
+    { label: t('nav.projects'), to: '/projects' },
+  ];
 
   return (
     <AppBar
@@ -58,11 +108,11 @@ export default function NavBar() {
     >
       <Container maxWidth="lg">
         <Toolbar disableGutters sx={{ minHeight: { xs: 64, md: 72 } }}>
-          <Logo />
+          <Logo name={profile.name} />
           <Box sx={{ flexGrow: 1 }} />
 
           {/* Desktop */}
-          <Box sx={{ display: { xs: 'none', sm: 'flex' }, gap: 1 }}>
+          <Box sx={{ display: { xs: 'none', md: 'flex' }, gap: 1, alignItems: 'center' }}>
             {links.map((l) => (
               <Button
                 key={l.to}
@@ -82,7 +132,7 @@ export default function NavBar() {
               aria-haspopup="true"
               aria-expanded={cvAnchor ? 'true' : undefined}
             >
-              CV
+              {t('nav.cv')}
             </Button>
             <Menu
               id="cv-menu"
@@ -95,30 +145,31 @@ export default function NavBar() {
             >
               <MenuItem component="a" href={cv.pdf} download={cv.pdfName} onClick={() => setCvAnchor(null)}>
                 <ListItemIcon><DownloadIcon fontSize="small" /></ListItemIcon>
-                <ListItemText primary="Download CV" secondary="PDF" />
+                <ListItemText primary={t('nav.cvDownload')} secondary={t('nav.pdf')} />
               </MenuItem>
               <MenuItem component="a" href={cv.pdf} target="_blank" rel="noopener" onClick={() => setCvAnchor(null)}>
                 <ListItemIcon><OpenInNewIcon fontSize="small" /></ListItemIcon>
-                <ListItemText primary="Open in browser" />
+                <ListItemText primary={t('nav.openBrowser')} />
               </MenuItem>
               <Divider />
               <MenuItem component={RouterLink} to="/references" onClick={() => setCvAnchor(null)}>
                 <ListItemIcon><RateReviewOutlinedIcon fontSize="small" /></ListItemIcon>
-                <ListItemText primary="Reference letters" />
+                <ListItemText primary={t('nav.references')} />
               </MenuItem>
             </Menu>
+            <LanguageSwitcher />
           </Box>
 
-          {/* Mobile */}
+          {/* Mobile / tablet */}
           <IconButton
-            sx={{ display: { xs: 'inline-flex', sm: 'none' } }}
+            sx={{ display: { xs: 'inline-flex', md: 'none' } }}
             onClick={() => setDrawerOpen(true)}
-            aria-label="Open menu"
+            aria-label={t('nav.openMenu')}
           >
             <MenuIcon />
           </IconButton>
           <Drawer anchor="right" open={drawerOpen} onClose={() => setDrawerOpen(false)}>
-            <Box sx={{ width: 260 }} role="presentation" onClick={() => setDrawerOpen(false)}>
+            <Box sx={{ width: 270 }} role="presentation" onClick={() => setDrawerOpen(false)}>
               <List>
                 {links.map((l) => (
                   <ListItemButton key={l.to} component={RouterLink} to={l.to} selected={isActive(l.to)}>
@@ -127,19 +178,35 @@ export default function NavBar() {
                 ))}
               </List>
               <Divider />
-              <List subheader={<ListSubheader>CV</ListSubheader>}>
+              <List subheader={<ListSubheader>{t('nav.cv')}</ListSubheader>}>
                 <ListItemButton component="a" href={cv.pdf} download={cv.pdfName}>
                   <ListItemIcon><DownloadIcon fontSize="small" /></ListItemIcon>
-                  <ListItemText primary="Download CV (PDF)" />
+                  <ListItemText primary={t('nav.cvDownloadPdf')} />
                 </ListItemButton>
                 <ListItemButton component="a" href={cv.pdf} target="_blank" rel="noopener">
                   <ListItemIcon><OpenInNewIcon fontSize="small" /></ListItemIcon>
-                  <ListItemText primary="Open in browser" />
+                  <ListItemText primary={t('nav.openBrowser')} />
                 </ListItemButton>
                 <ListItemButton component={RouterLink} to="/references" selected={isActive('/references')}>
                   <ListItemIcon><RateReviewOutlinedIcon fontSize="small" /></ListItemIcon>
-                  <ListItemText primary="Reference letters" />
+                  <ListItemText primary={t('nav.references')} />
                 </ListItemButton>
+              </List>
+              <Divider />
+              <List subheader={<ListSubheader>{t('nav.language')}</ListSubheader>}>
+                {LANGS.map((l) => (
+                  <ListItemButton
+                    key={l.code}
+                    lang={l.code}
+                    selected={l.code === lang}
+                    aria-current={l.code === lang ? 'true' : undefined}
+                    onClick={() => setLang(l.code)}
+                  >
+                    <ListItemIcon><Flag code={l.code} /></ListItemIcon>
+                    <ListItemText primary={l.label} />
+                    {l.code === lang && <CheckIcon fontSize="small" color="primary" />}
+                  </ListItemButton>
+                ))}
               </List>
             </Box>
           </Drawer>

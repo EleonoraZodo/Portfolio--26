@@ -8,15 +8,18 @@ import '@fontsource/work-sans/600.css';
 import '@fontsource/work-sans/700.css';
 import theme from './theme';
 import App from './App';
+import { LanguageProvider } from './i18n';
 
 // HashRouter keeps deep links working on GitHub Pages (no server-side rewrites).
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <HashRouter>
-        <App />
-      </HashRouter>
+      <LanguageProvider>
+        <HashRouter>
+          <App />
+        </HashRouter>
+      </LanguageProvider>
     </ThemeProvider>
   </React.StrictMode>
 );

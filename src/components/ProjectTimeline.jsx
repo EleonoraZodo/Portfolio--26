@@ -1,4 +1,5 @@
 import { Box, ButtonBase, Typography } from '@mui/material';
+import { useLang } from '../i18n';
 
 /**
  * Overview timeline of a project's phases.
@@ -6,10 +7,11 @@ import { Box, ButtonBase, Typography } from '@mui/material';
  * `active` highlights the phase currently being read.
  */
 export default function ProjectTimeline({ steps, active, onSelect }) {
+  const { t } = useLang();
   return (
     <Box
       component="ol"
-      aria-label="Project timeline"
+      aria-label={t('detail.timelineAria')}
       sx={{
         listStyle: 'none',
         m: 0,

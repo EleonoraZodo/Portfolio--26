@@ -1,0 +1,394 @@
+// Deutsche Übersetzung. Hier stehen nur die Texte: Links, Bilder und Namen
+// kommen aus content.js. Listen folgen derselben Reihenfolge wie im Englischen.
+
+export default {
+  profile: {
+    tagline: 'Ich bin Forscherin im Bereich Mensch-Roboter-Kollaboration.\nIch untersuche, wie Menschen mit physischer KI interagieren.',
+    keepTogether: ['Mensch-Roboter-Kollaboration', 'physischer KI'],
+    offer: {
+      title: 'Was ich meinem Arbeitgeber biete',
+      items: [
+        'Lernfähigkeit und intellektuelle Ehrlichkeit, mit einer neugierigen und reflektierten Herangehensweise.',
+        'Laterales Denken für kreatives Problemlösen.',
+        'Erfahrung in vielfältigen Teams (in Bezug auf Alter, Fachwissen, Nationalität und Lebensweg), mit einer sensiblen, kooperativen und offenen Haltung.',
+      ],
+    },
+  },
+
+  story: {
+    intro: 'Eine Vision, die unterwegs gewachsen ist, Wissen, das Schritt für Schritt entstanden ist.',
+    path: [
+      {
+        place: 'Mailand, Italien',
+        when: 'An einem windigen Spätsommertag…',
+        text: 'Geboren und aufgewachsen in Mailand — aber niemand hat mir beigebracht, ein **Fashion Victim** zu sein.',
+        image: { alt: 'Die Glaskuppel der Galleria Vittorio Emanuele II in Mailand, von unten gesehen' },
+      },
+      {
+        place: 'Düsseldorf, Deutschland',
+        when: 'Mit 21 Zeit, das Nest zu verlassen…',
+        text: 'Dank eines **Erasmus-Stipendiums** habe ich die letzten zwei Semester meines **Bachelors in Psychologie und Kognitionswissenschaften** an der Heinrich-Heine-Universität absolviert und **Deutsch** gelernt.',
+        image: { alt: 'Eine Glaskugel, in der sich die Düsseldorfer Skyline und der Rheinturm bei Sonnenuntergang spiegeln' },
+      },
+      {
+        place: 'Trient, Italien',
+        when: 'Auf der Flucht vor Corona, versteckt in abgelegenen Tälern…',
+        text: 'Mit 23 wurde ich in den **Masterstudiengang Human-Computer Interaction** an der Universität Trient aufgenommen: Zusammen mit 25 anderen Studierenden lernte ich, **Human Factors** in die Technikgestaltung einzubeziehen, und wanderte durch die **Dolomiten**.',
+        image: { alt: 'Zerklüftete Dolomitengipfel über einer Holzhütte und grünen Wiesen' },
+      },
+      {
+        place: 'Wien, Österreich',
+        when: 'Ein 2. Erasmus mit 24, gleich über der Grenze…',
+        text: 'Ich erhielt ein Stipendium für ein Semester an der **TU Wien**. Nach einer kurzen Pause als **Praktikantin** bei einer italienischen Digitalagentur kehrte ich in diese schöne Hauptstadt zurück, um eine **Forschungsarbeit über Mensch-Roboter-Kollaboration** zu schreiben.',
+        image: { alt: 'Die bunte Fassade des Hundertwasserhauses in Wien' },
+      },
+      {
+        place: 'Brisbane, Australien',
+        when: 'Mutig genug, mit 26 eine Promotion zu beginnen…',
+        text: 'Mit dem Masterabschluss in der Tasche flog ich nach Australien, um meine Forschung am **Australian Cobotics Centre** fortzusetzen, im **Sonnenschein**.',
+        image: { alt: 'Palmen und die South-Bank-Lagune vor der Skyline von Brisbane' },
+      },
+      {
+        place: 'Eindhoven, Niederlande',
+        when: 'Wechsel zu einer anwendungsnäheren Forschung…',
+        text: 'Jetzt bin ich auf der Zielgeraden eines **Engineering Doctorate** an der TU/e in Eindhoven und merke, dass **Lernen nie aufhört**.',
+        image: { alt: 'Das untertassenförmige Evoluon in Eindhoven, nachts blau beleuchtet' },
+      },
+    ],
+    facts: {
+      title: 'Weitere Dinge über mich',
+      gallery: [
+        {
+          alt: 'Eine große Gruppe Pfadfinder sitzt zusammen auf einem gepflasterten Platz vor einer Kuppelkirche',
+          text: 'Mit 9 Jahren wurde ich Mitglied des [CNGEI](https://cngei.it/), der säkularen Pfadfinderbewegung in Italien. Als Erwachsene war ich ehrenamtlich Gruppenleiterin für Pfadfinder zwischen 8 und 16 Jahren. **Einmal Pfadfinder, immer Pfadfinder.**',
+        },
+        {
+          alt: 'Lächelnde Freunde an einem für ein italienisches Abendessen gedeckten Tisch, darüber Wimpel in den italienischen Farben',
+          text: 'Ich bin Teil der [Donatues](https://donatues.com/)-Community: Ab und zu lade ich neurodivergente Studierende auf dem Campus der TU/e zu einem **italienischen Abendessen** ein.',
+        },
+        {
+          alt: 'Eine große Gruppe junger Menschen posiert gemeinsam in einem Treppenhaus bei einem Treffen des Club Alpbach',
+          text: 'Ich bin Vorstandsmitglied des [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (ehemals Club Alpbach Trentino), dem ich beigetreten bin, nachdem ich ein Stipendium für das **Europäische Forum Alpbach 2022** gewonnen hatte. In meiner aktuellen Rolle kümmere ich mich um das **Social-Media-Management**; zuvor war ich für **Fundraising und Öffentlichkeitsarbeit** verantwortlich.',
+        },
+      ],
+    },
+  },
+
+  projects: [
+    {
+      title: 'Autonomie und Kompetenz von Schweißern stärken',
+      subtitle: 'Mensch-Roboter-Schnittstellen für KI-gestützte Schweißzellen gestalten',
+      location: 'Eindhoven, Niederlande',
+      summary:
+        'Eine Design-Fallstudie mit gemischten Methoden darüber, wie KI-gestützte Mehrroboter-Schweißzellen die Arbeit von Bedienern verändern werden und wie Schnittstellen ihre Autonomie und Kompetenz stärken können, statt sie auszuhöhlen.',
+      role: 'Leitende Forscherin (Erstautorin), EngD-Trainee',
+      funding: {
+        before: 'Das Projekt COROB (Cooperative robotics powered by AI and data for flexible production cells) wird im Rahmen des EU-Programms ',
+        linkText: 'Horizon Europe',
+        after: ' unter der Finanzhilfevereinbarung Nr. 101120640 gefördert.',
+      },
+      problem:
+        'KI-gestützte Roboter werden erfahrene Schweißer zu Aufsichtspersonen einer teilautomatisierten Produktion machen. Mensch-Roboter-Kollaboration verspricht Sicherheit und Produktivität, doch ihre Auswirkungen auf das Gefühl von Autonomie, Kompetenz und Verbundenheit der Beschäftigten sind kaum erforscht. Wie kann die Schnittstelle Bedienern die Kontrolle lassen und ihnen helfen, sich weiterzuentwickeln?',
+      roleDetail: [
+        'Contextual Inquiry und Experteninterview im F&E-Zentrum durchgeführt',
+        'Umfrage erstellt und auf Englisch, Spanisch und Griechisch bereitgestellt',
+        'Szenariobasierte Fokusgruppen konzipiert (Personas und Workflow-Probes)',
+        'Alle Daten analysiert und die Ergebnisse in Gestaltungsimplikationen übersetzt',
+      ],
+      outcomes: [
+        'Reibungspunkte beim Wechsel vom manuellen zum robotergestützten Schweißen erfasst',
+        'Umfrage: hohe erwartete Zufriedenheit (5,67/7), aber nur mäßiges Vertrauen (4,38/7)',
+        '9 Gestaltungsimplikationen, z. B. Freigabepunkte, erklärbare Warnungen, schrittweises Onboarding',
+        'Low-Code-Schnittstellenkonzept zur Qualitätssicherung, um KI-Qualitätsmodelle zu trainieren',
+      ],
+      background: [
+        { label: 'Kontext', text: 'COROB, ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM).' },
+        { label: 'Projekt', text: 'Untersuchen, wie die Einführung der Roboter die Arbeitspraxis von Bedienern verändern werden und wie bewusst gestaltete Schnittstellen ihre psychologischen Grundbedürfnisse unterstützen können.' },
+        { label: 'Methode', text: 'Design-Fallstudie (Wulf) mit gemischten Methoden, induktiv und mithilfe des METUX-Modells (Motivation, Engagement and Thriving in UX) ausgewertet.' },
+      ],
+      process: [
+        {
+          title: 'Dokumentenanalyse',
+          short: 'Die beiden Roboterzellen und die Aufgaben des Bedieners erfasst',
+          paragraphs: [
+            'Ich habe die Projektdokumentation von COROB ausgewertet, um Funktionen und Einschränkungen der beiden Zellen zu erfassen. In der Schweißzelle greifen, platzieren und richten zwei Roboter die Werkstücke mithilfe von Computer Vision aus, ein Cobot schweißt, und eine KI passt die Bahn in Echtzeit fein an, während Sensoren die Naht prüfen.',
+            'Der Bediener lädt Teile, startet Aufträge, überwacht den Prozess und prüft das Ergebnis. Mensch und Roboter teilen sich Arbeitsraum und Ziel, handeln aber nacheinander: Mensch-Roboter-Kooperation mit geteilter Kontrolle.',
+          ],
+        },
+        {
+          title: 'Contextual Inquiry',
+          short: 'Vor-Ort-Besuch und Interview mit einem Techniker für Schweißautomatisierung',
+          paragraphs: [
+            'Im F&E-Zentrum des Hauptprojektpartners habe ich die vorrichtungsfreie Schweißzelle im Prototypenstadium beobachtet und einen Techniker für Schweißautomatisierung interviewt, der ursprünglich als Handschweißer gearbeitet hat.',
+            'Offenes Kodieren brachte Themen hervor wie den Wandel von implizitem Handwerkswissen zu datengestütztem Vorgehen, mehr Sicherheit gegenüber dem Verlust handwerklicher Herausforderung, lange Einrichtzeiten bei starrer Ausführung und Weiterqualifizierung durch Mentoring von Fachleuten.',
+          ],
+        },
+        {
+          title: 'Umfrage',
+          short: '12 Fachleute bewerteten Akzeptanz, Vertrauen und Kontrolle',
+          paragraphs: [
+            'Zur Triangulation habe ich über das COROB-Netzwerk eine Umfrage auf Englisch, Spanisch und Griechisch verteilt. 12 Fachleute aus der Fertigungsindustrie stellten sich vor, eine Mehrroboter-Schweißzelle zu bedienen, und füllten die Skalen Affinity for Technology (ATI), TAM-Reloaded und HUROX aus, dazu offene Fragen zu Interaktion und Datenvisualisierung.',
+            'Die Befragten erwarteten hohe Zufriedenheit (M = 5,67/7) und gute Erlernbarkeit (5,13), aber Steuerbarkeit (4,92) und besonders Vertrauen (4,38) fielen niedriger aus. Datenschutz war das deutlichste Bedenken.',
+          ],
+        },
+        {
+          title: 'Fokusgruppen',
+          short: 'Personas und Workflow-Probes mit 8 Fachleuten',
+          paragraphs: [
+            'Der direkte Zugang zu Schweißern in der Werkhalle war eingeschränkt. Deshalb versetzten zwei szenariobasierte Fokusgruppen Fachleute in realistische Zukunftsbilder: fünf COROB-Stakeholder und drei externe Fachleute, darunter ein ehemaliger Schweißer und zwei HRI-Spezialisten.',
+            'Die Teilnehmenden gingen Workflow-Probes beider Zellen und vier fiktive Personas durch, vom erfahrenen Schweißer mit 30 Jahren Berufspraxis bis zum jungen Robotikingenieur, und diskutierten, wo sich Bediener in Kontrolle fühlen würden und wo nicht.',
+          ],
+        },
+        {
+          title: 'Synthese',
+          short: 'Ergebnisse durch die METUX-Brille trianguliert',
+          paragraphs: [
+            'Die Ergebnisse der drei Quellen wurden trianguliert und auf Autonomie, Kompetenz und Verbundenheit bezogen. Drei Themen stachen hervor: Onboarding und Einrichtung sind große Hürden für die Einführung; implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar; und Bediener wünschen sich Transparenz und das letzte Wort bei Qualitätsentscheidungen.',
+            'Daraus entstanden 9 Gestaltungsimplikationen, von schrittweisem Onboarding und Mentoring bis zu erklärbaren Fehlermeldungen, Eingriffsmöglichkeiten, Freigabepunkten und Aktivitätsprotokollen, die Expertenwissen bewahren.',
+          ],
+        },
+        {
+          title: 'Schnittstellenkonzept',
+          short: 'Low-Code-Modul zur KI-gestützten Qualitätssicherung',
+          paragraphs: [
+            'In Abstimmung mit den COROB-Partnern wurde das Qualitätssicherungsmodul als Low-Code-Werkzeug gestaltet, mit dem Schweißfachleute die KI-Modelle trainieren, die die Nahtqualität bewerten. Bediener annotieren die während des Prozesses erfassten Sensordaten, bestätigen erkannte Fehler und ergänzen neue, sodass ihr Fachwissen im Mittelpunkt bleibt.',
+            'Die Mock-ups wurden in heuristischen Evaluationen mit COROB-Stakeholdern besprochen und anhand von Richtlinien für HRI-Schnittstellen geprüft.',
+          ],
+        },
+      ],
+      nextSteps: [
+        'Das Mock-up in einen interaktiven Web-Prototyp überführen',
+        'Ihn in Wizard-of-Oz-Studien mit Schweißern, Bedienern und Instandhaltungspersonal testen',
+        'Prüfen, ob Onboarding-Assistenten und ein KI-Chatbot die wahrgenommene Kompetenz verbessern',
+        'Prüfen, ob Erklärungen, Freigabepunkte und Eingriffsmöglichkeiten Vertrauen und Autonomie verbessern',
+      ],
+    },
+    {
+      subtitle: 'Mensch-Roboter-Kollaboration für Industrie 5.0',
+      location: 'Wien, Österreich',
+      summary:
+        'Eine Human-in-the-Loop-Lösung zur Teilautomatisierung von Qualitätsprüfung und Polieren keramischer Waschbecken, mit und für Beschäftigte in der Fertigung gestaltet und in einer VR-Simulation evaluiert.',
+      role: 'Nachwuchsforscherin in einem interdisziplinären Team',
+      problem:
+        'Das Polieren und Prüfen keramischer Waschbecken ist manuelle Arbeit, die auf handwerklichem Können beruht. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei die Beschäftigten einbinden — dafür braucht es eine Aufgabenteilung zwischen Mensch und Roboter, die sich intuitiv, sicher und vertrauenswürdig anfühlt.',
+      roleDetail: [
+        'An der Contextual Inquiry mit Endnutzern mitgewirkt',
+        'Beim Modellieren des neuen Mensch-Roboter-Aufgabenszenarios mitgearbeitet',
+        'Die digitalen Skizzen der vier Interaktionskonzepte gezeichnet',
+        'An der VR-Nutzerstudie und der Datenauswertung mitgearbeitet',
+      ],
+      outcomes: [
+        'Ein beschäftigtenzentriertes Aufgabenmodell auf Basis von Beobachtungen in der Fertigung',
+        'Vier Mixed-Reality-Interaktionskonzepte direkt miteinander verglichen',
+        'VR-Studie mit 30 Teilnehmenden, darunter 5 echte Endnutzer',
+        'Triangulierte Gestaltungsrichtlinien für die nächste Entwicklungsphase',
+      ],
+      background: [
+        { label: 'Kontext', text: 'Leuchtturmprojekt zu KI-gestützter Automatisierung für eine Industrie 5.0, in Kooperation mit österreichischen KMU.' },
+        { label: 'Projekt', text: 'Entwicklung einer Human-in-the-Loop-Lösung zur Teilautomatisierung von Fertigungsprozessen.' },
+        { label: 'Methode', text: 'Ansatz mit gemischten Methoden, beschäftigtenzentrierte Gestaltung.' },
+      ],
+      process: [
+        {
+          title: 'Contextual Inquiry',
+          short: 'Polierer vor Ort beobachtet und befragt',
+          paragraphs: [
+            'Im Rahmen eines Workshops mit Endnutzern wurde eine Contextual Inquiry durchgeführt: Wir beobachteten die Beschäftigten beim manuellen Polieren von Waschbecken und sprachen mit ihnen.',
+          ],
+        },
+        {
+          title: 'Aufgabenmodell',
+          short: 'Ein zaunloses Mensch-Roboter-Szenario modelliert',
+          paragraphs: [
+            'Die in der Fertigung gesammelten Informationen dienten dazu, ein neues Nutzungsszenario zu modellieren: eine gemeinsame, zaunlose Zusammenarbeit von Roboter und menschlichem Bediener bei Qualitätsprüfung und Polieren keramischer Becken.',
+          ],
+        },
+        {
+          title: 'Iteratives Prototyping',
+          short: '4 Mixed-Reality-Interaktionsvarianten skizziert',
+          paragraphs: [
+            'Ausgehend von diesem Szenario entwickelten wir ein Mensch-Roboter-Interaktionssystem zur Teilautomatisierung der Arbeit, aufgebaut um eine projektionsbasierte Mixed-Reality-Schnittstelle.',
+            'Vier Varianten wurden entworfen, die sich in den Geräten und Kanälen für Nutzereingaben und Roboterausgaben unterschieden, um die beste in Bezug auf objektive und subjektive User Experience zu ermitteln.',
+            'Ich zeichnete digitale Skizzen der vier Konfigurationen in Procreate auf dem iPad Pro. Die Wireframes wurden in eigenständigen Kritikrunden iterativ überarbeitet, bis eine finale Version stand.',
+          ],
+        },
+        {
+          title: 'Nutzertests',
+          short: 'VR-Studie mit 30 Teilnehmenden, lautes Denken',
+          paragraphs: [
+            'Ein Nachwuchsingenieur im Team entwickelte eine Virtual-Reality-Simulation, die die skizzierten Konfigurationen realistisch und immersiv nachbildete — vier Bedingungen in zufälliger Reihenfolge, im Within-Subject-Design.',
+            '30 Teilnehmende führten die Prüf- und Polieraufgabe in VR aus, interagierten über die vier Modalitäten mit dem Roboter und dachten dabei laut: 25 Personen mit technischem Hintergrund (aus dem Teilnehmerpool des AIT und Studierende der TU Wien) und 5 Endnutzer aus der Qualitätskontrolle.',
+            'Die Teilnehmenden füllten einen Vorab-Fragebogen, nach jeder Bedingung einen Fragebogen und zum Schluss ein halbstrukturiertes Interview aus.',
+          ],
+        },
+        {
+          title: 'Ergebnisse',
+          short: 'Daten zu Gestaltungsrichtlinien trianguliert',
+          paragraphs: [
+            'Um die Bedingungen zu vergleichen, kombinierten wir die Aufgabenleistung in der VR-Simulation mit Selbstauskünften aus den Fragebögen und einer thematischen Analyse von Interviewtranskripten und Beobachtungsnotizen.',
+            'Keine der Konfigurationen erwies sich als signifikant besser. Die ursprüngliche Forschungsfrage blieb offen, doch die Studie lieferte zentrale Gestaltungsrichtlinien für die Weiterentwicklung der Lösung.',
+            'Meine Idee wurde schließlich von Profactor umgesetzt.',
+          ],
+          link: { label: 'Zur Lösung bei Profactor' },
+        },
+      ],
+      learnings: [
+        'Meine Fähigkeiten in digitalem Design und Skizzieren geschärft.',
+        'Mehrere Forschungswerkzeuge und Analysemethoden eingesetzt, um eine Triangulation zu erreichen.',
+        'Berichten und Präsentieren auf Englisch und Deutsch verbessert.',
+        'Teamarbeit in einem multikulturellen, interdisziplinären Umfeld.',
+      ],
+    },
+    {
+      subtitle: 'UX-Design-Praktikantin in einer IT-Beratung',
+      summary:
+        'Ein sechsmonatiges Pflichtpraktikum in einer IT-Beratung: Ideenfindung, Gestaltung und Test von Webplattformen für das Konsortium für technologische Innovation der italienischen Handelskammern, mit einem agilen Ansatz.',
+      role: 'UX-Design-Praktikantin',
+      problem:
+        'Zwei Webplattformen im Auftrag des Konsortiums für technologische Innovation der italienischen Handelskammern sollten rund um ihre Nutzer gestaltet und in einem agilen Umfeld ausgeliefert werden.',
+      roleDetail: [
+        'Personas auf Basis von Webanalysen und früheren Studien entwickelt',
+        'Eine Customer Journey skizziert, um die User Experience abzubilden',
+        'Wireframes für Webseiten mit dem Junior Visual Designer erstellt',
+        'Die Tabelle für die internen User Acceptance Tests (UAT) entworfen',
+      ],
+      outcomes: [
+        'Wireframes anhand des Kundenfeedbacks überprüft und angepasst',
+        'Mehrere Alpha-Testzyklen, um Fehler und Usability-Probleme vor dem Launch zu finden',
+        'Webplattformen Ende 2022 in ihrer vollständigen Version gestartet',
+      ],
+      background: [
+        { label: 'Kontext', text: 'Sechsmonatiges Pflichtpraktikum in einer IT-Beratung.' },
+        { label: 'Projekte', text: 'Zwei Hauptprojekte im Auftrag des Konsortiums für technologische Innovation der italienischen Handelskammern.' },
+        { label: 'Methode', text: 'Design Thinking, nutzerzentrierte Gestaltung und agiles Prototyping.' },
+      ],
+      process: [
+        {
+          title: 'Ideenfindung',
+          short: 'Kundengespräch, Personas, Customer Journey',
+          paragraphs: [
+            'Die Projekte begannen mit einem ersten Gespräch mit den Kunden, um die wichtigsten Gestaltungsanforderungen zu klären.',
+            'Personas wurden auf Basis von Webanalysen und früheren Studien entwickelt, um mehr über die Zielnutzer zu erfahren. Eine Customer Journey wurde skizziert, um den interaktiven Ablauf zu visualisieren und die User Experience abzubilden.',
+          ],
+        },
+        {
+          title: 'Iterative Gestaltung',
+          short: 'Wireframes in Miro, mit dem Kunden abgestimmt',
+          paragraphs: [
+            'Gemeinsam mit dem Junior Visual Designer habe ich Wireframes für Webseiten in Miro erstellt. Die Prototypen wurden schrittweise überprüft und nach dem Feedback des Kunden angepasst.',
+          ],
+        },
+        {
+          title: 'Debugging',
+          short: 'UAT-Tabelle und Alpha-Testzyklen',
+          paragraphs: [
+            'Ich habe die Tabelle für die internen User Acceptance Tests (UAT) entworfen und mit dem Entwicklungsteam vor dem Launch mehrere Alpha-Testzyklen durchgeführt, um Fehler und Usability-Probleme zu finden.',
+            'Die Projekte liefen nach dem Ende meines Praktikums im Juli 2022 weiter, und die Webplattformen gingen Ende 2022 in ihrer vollständigen Version online.',
+          ],
+        },
+      ],
+      learnings: [
+        'Agile Entwicklung im sich ständig wandelnden Umfeld der IT-Beratung.',
+        'Kreative Fähigkeiten und Problemlösen in Ideenfindung und Gestaltung.',
+        'Teamarbeit mit Designern und Entwicklern an UX-Deliverables.',
+        'Berichten und Präsentieren gegenüber Stakeholdern.',
+      ],
+    },
+  ],
+
+  masterHci: {
+    title: 'Master in HCI',
+    intro: 'Projekte, an denen ich während meines Masters in Human-Computer Interaction zwischen Trient und Wien mitgewirkt habe.',
+    diversity: {
+      title: 'Verschiedene Länder, vielfältige Teams',
+      text: 'Ich habe in verschiedenen Ländern gearbeitet, in Teams, die in Bezug auf Alter, Fachwissen, Nationalität und persönliche Geschichten vielfältig waren.',
+      places: ['Trient, Italien', 'Wien, Österreich'],
+      dimensions: ['Alter', 'Fachwissen', 'Nationalität', 'Persönliche Geschichten'],
+    },
+  },
+
+  uniProjects: [
+    {
+      subtitle: 'Eine AR-Installation in Wien entwickeln',
+      university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
+      course: 'Design Thinking — Ideenfindung',
+      role: 'Forscherin und Kreative in einem gleichberechtigten Team',
+      method: 'Design Thinking, qualitative Forschung, Design-Workshop und -Spiele',
+      output: 'Forschungsergebnisse, Designkonzept',
+      brief:
+        'Gruppenprojekt: eine AR-Anwendung, die umweltfreundliches Handeln und die Nutzung des öffentlichen Raums in der Seestadt Aspern in Wien fördert.',
+      steps: [
+        { title: 'Die Seestadt erkunden', text: 'Bei einer Führung beobachteten wir einen Mangel an Grün und eine geringe Nutzung der öffentlichen Räume.' },
+        { title: 'Ideen entwickeln', text: 'Ein AR-System, das Bäume und virtuelle Objekte projiziert, um die graue Fläche vor der U-Bahn-Station zu beleben.' },
+        { title: 'Literatur und Fachleute', text: 'Ich habe Literatur ausgewertet und 3 Fachleute für nutzerzentrierte VR/AR-Anwendungen zu den relevanten Human Factors befragt.' },
+        { title: 'Cultural Probes', text: 'Zwei wöchentliche Challenges zu nachhaltiger Mobilität und zu den Einrichtungen, die sich die Menschen in ihrer Nähe wünschen.' },
+        { title: 'Personas und Szenarien', text: 'User Journeys, um Schwachstellen und Gestaltungsrichtungen zu finden.' },
+        { title: 'Design-Workshop', text: 'Das Mobiliar der Installation festgelegt und Kriterien gegen visuelle Überladung bestimmt.' },
+        { title: 'Design-Spiel', text: 'Ein Brettspiel darüber, wie es sich anfühlt, einen virtuellen Raum zu teilen und gemeinsam zu verändern.' },
+        { title: 'Provokatives Objekt', text: 'Ein Plakat, das für mehr Autos warb, getestet in der Seestadt und an der TU Wien.' },
+      ],
+      result:
+        'Ein modulares, barrierefreies Möbelstück mit Sensoren und QR-Code sowie eine AR-Umgebung, in der Pflanzen wachsen, je mehr U-Bahn-Fahrgäste gezählt werden.',
+      learnings: [
+        'Eine Design-Thinking-Haltung angenommen',
+        'Einsatz vieler Forschungs- und Kreativwerkzeuge',
+        'Problemlösen und Teamkoordination trotz Lockdown-Einschränkungen',
+      ],
+    },
+    {
+      subtitle: 'Wie Studierende den Fernunterricht erleben',
+      university: 'Universität Trient — MSc Human-Computer Interaction',
+      course: 'Qualitative Forschung und partizipatives Design',
+      role: 'UX-Forscherin in einem gleichberechtigten Team',
+      method: 'Qualitative Forschung, partizipativer Design-Workshop',
+      output: 'Forschungsergebnisse, Personas, Workshop-Artefakte',
+      brief:
+        'Gruppenprojekt: Untersuchung der Erfahrungen von Studierenden mit Vorlesungen über Zoom und von Mitteln gegen Zoom-Fatigue.',
+      steps: [
+        { title: 'Die Frage definieren', text: 'Zoom-Fatigue: Unbehagen und Erschöpfung durch die lange Nutzung von Videokonferenz-Plattformen (Nadler, 2020).' },
+        { title: 'Multimethodische Forschung', text: 'Virtuelle Ethnografie an 5 Orten, 2 Interviews pro Teammitglied, 1 Online-Fokusgruppe mit 5 Studierenden.' },
+        { title: 'Analysieren', text: 'Thematische Analyse und Affinitätsdiagramme: schlechtes Wohlbefinden, geringere Produktivität, fehlende soziale Kontakte.' },
+        { title: 'Partizipativer Workshop', text: 'Nach einem Pilotdurchgang verwandelten zwei Gruppen von Studierenden negative Szenarien in bessere.' },
+      ],
+      result:
+        'Gestaltungsrichtungen aus den Workshop-Artefakten, zusammengefasst in einem Dokument für Studierende, die zum ersten Mal Online-Lehrveranstaltungen besuchen.',
+      learnings: [
+        'Eine Reihe qualitativer Forschungsmethoden ausprobiert',
+        'Prozess und Ergebnis kritisch auf Verzerrungen geprüft, allein und mit meinem Team',
+        'Die Fokusgruppe moderiert und den Workshop mitmoderiert',
+      ],
+    },
+    {
+      title: 'E-Learning-Plattform',
+      subtitle: 'Für Schüler:innen mit sonderpädagogischem Förderbedarf',
+      university: 'Universität Trient — MSc Human-Computer Interaction',
+      course: 'Bildungstechnologie',
+      role: 'UX-Designerin in einem gleichberechtigten Team, Kommunikation mit Stakeholdern',
+      method: 'Nutzerzentrierte Gestaltung, iterativer Ansatz',
+      output: 'High-Fidelity-Wireframes der Plattformoberfläche',
+      brief:
+        'Gruppenprojekt: Gestaltung einer E-Learning-Plattform für Schüler:innen mit Lernschwierigkeiten, betreut von Kognitionspsycholog:innen und Webentwickler:innen.',
+      steps: [
+        { title: 'Richtlinien festlegen', text: 'WCAG-Prinzipien und Literaturrecherche. Ich habe mich auf Legasthenie und den Unterricht für legasthene Schüler:innen konzentriert.' },
+        { title: 'Planung mit den Auftraggebern', text: 'Fragerunde mit dem Expertengremium zu Endnutzern, Nutzungskontext und Kernfunktionen. Wir haben an der Oberfläche für Lehrkräfte gearbeitet.' },
+        { title: 'Informationsarchitektur', text: 'Entity-Relationship-Diagramme und Aufgabenmodelle für Szenarien wie synchronen und asynchronen Unterricht.' },
+        { title: 'Denken > Gestalten > Bewerten', text: 'Papierskizzen, dann Wireframes in InVision und Miro, nach regelmäßigen Reviews mit den Fachleuten überarbeitet.' },
+      ],
+      result:
+        'Ein Mock-up, das von Fachleuten und Lehrenden mit der Bestnote bewertet wurde und in die vollständige Plattform für Schulen in Trentino-Südtirol, Italien, einfließen soll.',
+      learnings: [
+        'Teamarbeit zwischen Informatik, Medieninformatik und Psychologie',
+        'Diagramme, um Nutzerabläufe nachzuvollziehen und Kernfunktionen zu bestimmen',
+        'Präsentations- und Vermittlungsfähigkeiten gegenüber dem Expertengremium',
+      ],
+    },
+  ],
+
+  references: [
+    { date: 'November 2026', context: 'EngD-Trainee, Technische Universität Eindhoven' },
+    { date: 'Februar 2026', context: 'Doktorandin, COROB · EU-Projekt Horizon Europe' },
+    { date: 'Juni 2024', context: 'Tutorin, DXB110 Principles of Interaction and UX Design' },
+    { date: 'Juni 2023', context: 'Promotionsstipendium, Australian Cobotics Centre' },
+    { date: 'April 2023', context: 'Graduierte Forscherin, AIT Center for Technology Experience' },
+  ],
+};

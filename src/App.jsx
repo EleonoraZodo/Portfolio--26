@@ -9,32 +9,36 @@ import Projects from './pages/Projects';
 import ProjectDetail from './pages/ProjectDetail';
 import University from './pages/University';
 import References from './pages/References';
-import { profile, projects } from './data/content';
+import { useLang } from './i18n';
 
 // Unique, descriptive tab title per page (WCAG 2.4.2 Page Titled)
-function pageTitle(pathname) {
-  const base = `${profile.name} · Portfolio`;
-  if (pathname === '/story') return `About me · ${base}`;
-  if (pathname === '/projects') return `Work Projects · ${base}`;
-  if (pathname === '/university') return `Master in HCI · ${base}`;
-  if (pathname === '/references') return `Reference letters · ${base}`;
+function pageTitle(pathname, t, c) {
+  const base = `${c.profile.name} · ${t('title.portfolio')}`;
+  if (pathname === '/story') return `${t('nav.about')} · ${base}`;
+  if (pathname === '/projects') return `${t('nav.projects')} · ${base}`;
+  if (pathname === '/university') return `${c.masterHci.title} · ${base}`;
+  if (pathname === '/references') return `${t('nav.references')} · ${base}`;
   const slug = pathname.match(/^\/projects\/(.+)$/)?.[1];
-  const p = slug && projects.find((x) => x.slug === slug);
+  const p = slug && c.projects.find((x) => x.slug === slug);
   if (p) return `${p.title} · ${base}`;
   return base;
 }
 
 function RouteEffects() {
   const { pathname } = useLocation();
+  const { t, c } = useLang();
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = pageTitle(pathname);
   }, [pathname]);
+  useEffect(() => {
+    document.title = pageTitle(pathname, t, c);
+  }, [pathname, t, c]);
   return null;
 }
 
 /** First focusable element: jumps keyboard users past the navbar (WCAG 2.4.1). */
 function SkipLink() {
+  const { t } = useLang();
   return (
     <Box
       component="a"
@@ -61,7 +65,7 @@ function SkipLink() {
         '&:focus': { top: 12 },
       }}
     >
-      Skip to main content
+      {t('a11y.skip')}
     </Box>
   );
 }

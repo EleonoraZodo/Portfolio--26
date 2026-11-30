@@ -1,23 +1,62 @@
 import { Link as RouterLink } from 'react-router-dom';
-import { Box, Button, Chip, Container, Grid2 as Grid, Link, Paper, Stack, Typography } from '@mui/material';
+import { Box, Button, Container, Grid2 as Grid, Link, Stack, Typography } from '@mui/material';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
-import { story } from '../data/content';
+import { visuallyHidden } from '@mui/utils';
+import { useLang } from '../i18n';
 
 function Credit({ image }) {
+  const { t } = useLang();
+  // "Photo by {author} on {source}" with both names as links, in any word order
+  const parts = t('story.photoBy').split(/(\{author\}|\{source\})/);
   return (
     <Typography component="figcaption" variant="caption" color="text.secondary" sx={{ display: 'block', mt: 1 }}>
-      Photo by{' '}
-      <Link href={image.authorUrl} target="_blank" rel="noopener" color="inherit">{image.author}</Link>
-      {' '}on{' '}
-      <Link href={image.sourceUrl} target="_blank" rel="noopener" color="inherit">Unsplash</Link>
+      {parts.map((p, i) => {
+        if (p === '{author}') return <Link key={i} href={image.authorUrl} target="_blank" rel="noopener" color="inherit">{image.author}</Link>;
+        if (p === '{source}') return <Link key={i} href={image.sourceUrl} target="_blank" rel="noopener" color="inherit">Unsplash</Link>;
+        return p;
+      })}
     </Typography>
   );
 }
 
-/** Renders **double-asterisk** spans as bold key words. */
+/** Renders **bold** key words and [link text](url) inside plain text. */
 function Rich({ text }) {
-  return text.split(/\*\*(.+?)\*\*/).map((part, i) =>
-    i % 2 === 1 ? <Box key={i} component="strong" sx={{ color: 'text.primary', fontWeight: 600 }}>{part}</Box> : part
+  const { t } = useLang();
+  return text.split(/(\*\*.+?\*\*|\[[^\]]+\]\([^)]+\))/).map((part, i) => {
+    const bold = part.match(/^\*\*(.+)\*\*$/);
+    if (bold) return <Box key={i} component="strong" sx={{ color: 'text.primary', fontWeight: 600 }}>{bold[1]}</Box>;
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link) {
+      return (
+        <Link key={i} href={link[2]} target="_blank" rel="noopener" sx={{ fontWeight: 600 }}>
+          {link[1]}
+          <Box component="span" sx={visuallyHidden}> {t('a11y.newTab')}</Box>
+        </Link>
+      );
+    }
+    return part;
+  });
+}
+
+function GalleryCard({ item }) {
+  const frame = { m: 0, display: 'flex', flexDirection: 'column', bgcolor: '#fff', border: '1px solid rgba(0,0,0,0.12)', borderRadius: 4, overflow: 'hidden' };
+  // Text-only card (no photo): a plain box with a teal accent instead of a figure
+  if (!item.image) {
+    return (
+      <Box sx={{ ...frame, borderTop: '4px solid', borderTopColor: 'primary.main' }}>
+        <Typography color="text.secondary" sx={{ p: 2.5, lineHeight: 1.65 }}>
+          <Rich text={item.text} />
+        </Typography>
+      </Box>
+    );
+  }
+  return (
+    <Box component="figure" sx={frame}>
+      <Box component="img" src={item.image} alt={item.alt} loading="lazy" sx={{ width: '100%', height: 'auto', display: 'block' }} />
+      <Typography component="figcaption" color="text.secondary" sx={{ p: 2.5, lineHeight: 1.65 }}>
+        <Rich text={item.text} />
+      </Typography>
+    </Box>
   );
 }
 
@@ -27,6 +66,7 @@ function Rich({ text }) {
  * nested scrolling is awkward on touch screens.
  */
 function TimelineScroller({ children }) {
+  const { t } = useLang();
   return (
     // Outer frame holds the border; the scrollbar lives inside it, inset from the edge
     <Box
@@ -42,7 +82,7 @@ function TimelineScroller({ children }) {
       <Box
         tabIndex={0}
         role="region"
-        aria-label="My journey timeline (scrollable)"
+        aria-label={t('story.timelineAria')}
         sx={{
           maxHeight: { sm: '58vh' },
           overflowY: { sm: 'auto' },
@@ -124,36 +164,20 @@ function PathTimeline({ steps }) {
   );
 }
 
-function FactCard({ text }) {
-  return (
-    <Paper elevation={0} sx={{ height: '100%', p: 3, borderRadius: 4, bgcolor: '#f6f3ea' }}>
-      <Typography sx={{ lineHeight: 1.6 }}>{text}</Typography>
-    </Paper>
-  );
-}
 
 export default function Story() {
-  const { image, facts } = story;
+  const { t, c } = useLang();
+  const { story } = c;
+  const { facts } = story;
   return (
-    <Container maxWidth="lg" sx={{ py: { xs: 6, md: 10 } }}>
-      <Grid container spacing={{ xs: 4, md: 8 }}>
-        <Grid size={{ xs: 12, md: 4 }}>
-          <Box component="figure" sx={{ m: 0, maxWidth: 320, position: { md: 'sticky' }, top: { md: 104 } }}>
-            <Box
-              component="img"
-              src={image.src}
-              alt={image.alt}
-              sx={{ width: '100%', aspectRatio: '4 / 5', objectFit: 'cover', borderRadius: 4, display: 'block' }}
-            />
-            <Credit image={image} />
-          </Box>
-        </Grid>
-        <Grid size={{ xs: 12, md: 8 }}>
+    // Single column, kept to a comfortable reading width
+    <Container maxWidth="md" sx={{ py: { xs: 6, md: 10 } }}>
+      <Box>
           <Typography variant="h2" component="h1" sx={{ mb: 1.5 }}>
-            My Journey
+            {t('story.title')}
           </Typography>
           <Typography variant="h5" component="p" color="primary" sx={{ mb: 3 }}>
-            Designing technologies for collective well-being, moved by the ambition to improve our human condition.
+            {t('story.vision')}
           </Typography>
           <Typography variant="h6" component="p" color="text.secondary" sx={{ fontWeight: 400, mb: 6, whiteSpace: 'pre-line' }}>
             {story.intro}
@@ -163,37 +187,21 @@ export default function Story() {
             <PathTimeline steps={story.path} />
           </TimelineScroller>
 
+          <Button component={RouterLink} to="/projects" variant="contained" size="large" endIcon={<ArrowForwardIcon />} sx={{ mt: 5 }}>
+            {t('story.seeProjects')}
+          </Button>
+
           {/* Random facts */}
           <Typography variant="h4" component="h2" sx={{ mt: 10, mb: 3 }}>{facts.title}</Typography>
-          <Grid container spacing={2.5}>
-            {facts.items.map((f) => (
-              <Grid key={f} size={{ xs: 12, sm: 6 }}>
-                <FactCard text={f} />
+          {/* Photo gallery of facts */}
+          <Grid container spacing={2.5} alignItems="flex-start">
+            {facts.gallery.map((g) => (
+              <Grid key={g.image || g.text} size={{ xs: 12, sm: 6, md: 4 }}>
+                <GalleryCard item={g} />
               </Grid>
             ))}
           </Grid>
-
-          <Paper
-            elevation={0}
-            sx={{
-              mt: 2.5, p: { xs: 3, md: 4 }, borderRadius: 4, bgcolor: 'primary.main', color: '#fff',
-            }}
-          >
-            <Typography sx={{ fontSize: { xs: '1.1rem', md: '1.3rem' }, fontWeight: 500, letterSpacing: '0.04em', lineHeight: 1.6, whiteSpace: 'pre-line' }}>
-              {facts.closing}
-            </Typography>
-          </Paper>
-
-          <Typography variant="h5" component="h2" sx={{ mt: 8, mb: 2 }}>Toolbox</Typography>
-          <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap">
-            {story.skills.map((s) => <Chip key={s} label={s} />)}
-          </Stack>
-
-          <Button component={RouterLink} to="/projects" variant="contained" size="large" endIcon={<ArrowForwardIcon />} sx={{ mt: 8 }}>
-            See my work
-          </Button>
-        </Grid>
-      </Grid>
+      </Box>
     </Container>
   );
 }

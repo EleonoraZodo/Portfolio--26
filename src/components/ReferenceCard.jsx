@@ -3,10 +3,12 @@ import FormatQuoteIcon from '@mui/icons-material/FormatQuote';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import DownloadIcon from '@mui/icons-material/Download';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
+import { useLang } from '../i18n';
 
 const initials = (name) => name.split(' ').map((w) => w[0]).slice(0, 2).join('');
 
 function Author({ a }) {
+  const { t } = useLang();
   return (
     <Stack direction="row" spacing={1.5} alignItems="flex-start">
       <Avatar sx={{ bgcolor: 'primary.main', width: 40, height: 40, fontSize: '0.95rem' }}>{initials(a.name)}</Avatar>
@@ -14,8 +16,8 @@ function Author({ a }) {
         <Stack direction="row" spacing={0.5} alignItems="center">
           <Typography sx={{ fontWeight: 600 }}>{a.name}</Typography>
           {a.linkedin && (
-            <Tooltip title={`${a.name} on LinkedIn`}>
-              <IconButton size="small" href={a.linkedin} target="_blank" rel="noopener" aria-label={`${a.name} on LinkedIn`} sx={{ color: '#0a66c2' }}>
+            <Tooltip title={t('refs.onLinkedIn', { name: a.name })}>
+              <IconButton size="small" href={a.linkedin} target="_blank" rel="noopener" aria-label={t('refs.onLinkedIn', { name: a.name })} sx={{ color: '#0a66c2' }}>
                 <LinkedInIcon fontSize="small" />
               </IconButton>
             </Tooltip>
@@ -29,6 +31,7 @@ function Author({ a }) {
 }
 
 export default function ReferenceCard({ reference: r }) {
+  const { t, lang } = useLang();
   return (
     <Card sx={{ height: '100%', display: 'flex', flexDirection: 'column', transition: 'box-shadow .25s, transform .25s', '&:hover': { boxShadow: 6, transform: 'translateY(-3px)' } }}>
       <CardContent sx={{ p: 3, flex: 1, display: 'flex', flexDirection: 'column', gap: 2.5 }}>
@@ -38,7 +41,11 @@ export default function ReferenceCard({ reference: r }) {
         </Box>
         <Box sx={{ position: 'relative', pl: 4 }}>
           <FormatQuoteIcon color="primary" sx={{ position: 'absolute', left: 0, top: -2, opacity: 0.5 }} />
-          <Typography sx={{ fontStyle: 'italic', lineHeight: 1.6 }}>“…{r.quote}…”</Typography>
+          {/* Quotes stay in the letters' original English */}
+          <Typography lang="en" sx={{ fontStyle: 'italic', lineHeight: 1.6 }}>“…{r.quote}…”</Typography>
+          {lang !== 'en' && (
+            <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 0.5 }}>{t('refs.quoteNote')}</Typography>
+          )}
         </Box>
         <Stack spacing={2} sx={{ mt: 'auto', pt: 2, borderTop: '1px solid', borderColor: 'divider' }}>
           {r.authors.map((a) => <Author key={a.name} a={a} />)}
@@ -46,9 +53,9 @@ export default function ReferenceCard({ reference: r }) {
       </CardContent>
       <CardActions sx={{ px: 3, pb: 3, pt: 0, gap: 1 }}>
         <Button href={r.pdf} target="_blank" rel="noopener" variant="contained" size="small" endIcon={<OpenInNewIcon />}>
-          Read letter
+          {t('refs.read')}
         </Button>
-        <Button href={r.pdf} download size="small" startIcon={<DownloadIcon />}>PDF</Button>
+        <Button href={r.pdf} download size="small" startIcon={<DownloadIcon />}>{t('refs.pdf')}</Button>
       </CardActions>
     </Card>
   );

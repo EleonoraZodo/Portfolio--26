@@ -6,17 +6,20 @@ export const profile = {
   name: 'Eleonora Zodo',
   nickname: 'Nora',
   greeting: 'Ciao!',
-  tagline: 'I am a researcher in Human-Robot Collaboration.\nI study how users experience AI-powered machines.',
+  tagline: 'I am a researcher in Human-Robot Collaboration.\nI investigate how humans interact with Physical AI.',
+  // Phrases in the tagline that must never break across lines
+  keepTogether: ['Human-Robot Collaboration', 'Physical AI'],
   photo: 'images/profile.jpg',
   landingPhoto: 'images/profile-landing.jpg',
   email: 'eleonora.zodo@gmail.com',
   linkedin: 'https://www.linkedin.com/in/eleonora-zodo/',
+  flickr: 'https://www.flickr.com/photos/148332799@N02/',
   offer: {
     title: 'What I offer to my employer',
     items: [
       'Ability to learn and intellectual honesty, with an inquisitive and reflective approach.',
       'Lateral thinking for creative problem solving.',
-      'Experience working in diverse teams (in terms of age, expertise, nationality and walks of life) with an empathetic, collaborative and open-minded attitude.',
+      'Experience working in diverse teams (in terms of age, expertise, nationality and walks of life) with a sensitive, collaborative and open-minded attitude.',
     ],
   },
 };
@@ -29,13 +32,6 @@ export const cv = {
 
 // "My Story" — DRAFT: rewrite these paragraphs in your own words.
 export const story = {
-  image: {
-    src: 'images/story-hourglass-hands.jpg',
-    alt: 'Two hands holding an hourglass',
-    author: 'Melody Zimmerman',
-    authorUrl: 'https://unsplash.com/@prairiepilgrim?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
-    sourceUrl: 'https://unsplash.com/photos/two-hands-holding-a-sand-glass-in-front-of-a-window-gZcYif_FEwU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
-  },
   intro: 'Vision developed along the way, knowledge built step by step.',
   // Personal timeline, from the "I'm not a robot" poster. Oldest first.
   path: [
@@ -117,13 +113,24 @@ export const story = {
     },
   ],
   facts: {
-    title: 'Random facts about me',
-    items: [
-      'I’m Italian, I enjoy cooking, but eating more.',
-      'I fall into creative flow from time to time.',
-      'I was (and will forever be) a scout.',
-      'I always try to observe things from non-conformative perspectives. For example from the crater of the volcanic island Stromboli.',
-      'I’ve recently volunteered in solidary agriculture projects and I try to live more sustainably.',
+    title: 'Other facts about me',
+    // Photo gallery. Text supports **bold** and [links](url).
+    gallery: [
+      {
+        image: 'images/fact-scouts.jpg',
+        alt: 'A large group of scouts sitting together on a cobbled square in front of a domed church',
+        text: 'When I was 9 years old, I joined the [CNGEI](https://cngei.it/) secular scout movement in Italy. Once an adult, I volunteered as a scout leader for scouts aged 8–16. **Once a scout, always a scout.**',
+      },
+      {
+        image: 'images/fact-donatues.jpg',
+        alt: 'Friends smiling around a table set for an Italian dinner, with Italian flag bunting overhead',
+        text: 'I am part of the [Donatues](https://donatues.com/) community: from time to time I like to host an **Italian dinner** for neurodivergent students on TU/e campus.',
+      },
+      {
+        image: 'images/fact-alpbach.jpg',
+        alt: 'A large group of young people posing together on a staircase at a Club Alpbach gathering',
+        text: 'I am a board member of [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (formerly Club Alpbach Trentino), which I joined after winning a scholarship to attend the **European Forum Alpbach 2022**. In my current role I take care of **social media management**; previously, I was responsible for **fundraising and PR**.',
+      },
     ],
     closing: 'I read, run, sing, share and I stay curious.\nI don’t like heuristics, but mistakes make us human.',
   },
@@ -189,7 +196,7 @@ export const projects = [
       },
       {
         label: 'Project',
-        text: 'Explore how these cells will reshape operators’ work practices, and how intentionally designed interfaces can support their basic psychological needs.',
+        text: 'Explore how the adoption of the robots will reshape operators’ work practices, and how intentionally designed interfaces can support their basic psychological needs.',
       },
       {
         label: 'Method',
@@ -529,6 +536,20 @@ export const uniProjects = [
 
 // Reference letters. PDFs in public/references have role-specific lines blurred.
 export const references = [
+  {
+    pdf: 'references/reference-tue.pdf',
+    date: 'November 2026',
+    context: 'EngD trainee, Eindhoven University of Technology',
+    quote: 'critical, focused, and highly motivated to achieve her goals',
+    authors: [
+      {
+        name: 'Emilia I. Barakova',
+        role: 'Associate Professor, Faculty of Industrial Design · Head of the TU/e Social Robotics Lab',
+        org: 'Eindhoven University of Technology',
+        linkedin: 'https://www.linkedin.com/in/emilia-barakova-695ba213/',
+      },
+    ],
+  },
   {
     pdf: 'references/reference-lortek.pdf',
     date: 'February 2026',

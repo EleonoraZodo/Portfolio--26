@@ -1,0 +1,395 @@
+// Traduction française. Seuls les textes sont ici : liens, images et noms
+// viennent de content.js. Les tableaux suivent le même ordre que l’anglais ;
+// `null` = garder la version anglaise.
+
+export default {
+  profile: {
+    tagline: 'Je suis chercheuse en collaboration humain-robot.\nJ’étudie comment les humains interagissent avec l’IA physique.',
+    keepTogether: ['collaboration humain-robot', 'l’IA physique'],
+    offer: {
+      title: 'Ce que j’apporte à mon employeur',
+      items: [
+        'Capacité d’apprentissage et honnêteté intellectuelle, avec une approche curieuse et réflexive.',
+        'Pensée latérale pour résoudre les problèmes de façon créative.',
+        'Expérience au sein d’équipes diverses (en âge, expertise, nationalité et parcours de vie), avec une attitude sensible, collaborative et ouverte d’esprit.',
+      ],
+    },
+  },
+
+  story: {
+    intro: 'Une vision développée en chemin, des connaissances construites pas à pas.',
+    path: [
+      {
+        place: 'Milan, Italie',
+        when: 'Par une fin d’été venteuse…',
+        text: 'Née et élevée à Milan — mais personne ne m’a appris à être une **fashion victim**.',
+        image: { alt: 'La coupole de verre de la Galleria Vittorio Emanuele II à Milan, vue d’en bas' },
+      },
+      {
+        place: 'Düsseldorf, Allemagne',
+        when: 'À 21 ans, l’heure de quitter le nid…',
+        text: 'Grâce à une **bourse Erasmus**, j’ai suivi les deux derniers semestres de ma **licence en psychologie et sciences cognitives** à l’Université Heinrich Heine et j’ai appris l’**allemand**.',
+        image: { alt: 'Une boule de verre reflétant les toits de Düsseldorf et la Rheinturm au coucher du soleil' },
+      },
+      {
+        place: 'Trente, Italie',
+        when: 'Fuyant le Covid, cachée dans des vallées reculées…',
+        text: 'À 23 ans, j’ai été admise au **master en interaction humain-machine** de l’Université de Trente : avec 25 autres étudiants, j’ai appris à intégrer les **facteurs humains** dans la conception technologique et j’ai arpenté les **Dolomites**.',
+        image: { alt: 'Les sommets découpés des Dolomites au-dessus d’un refuge en bois et de prairies verdoyantes' },
+      },
+      {
+        place: 'Vienne, Autriche',
+        when: 'Un 2e Erasmus à 24 ans, juste de l’autre côté de la frontière…',
+        text: 'J’ai obtenu une bourse pour étudier un semestre à la **TU Wien**, puis – après une courte pause comme **stagiaire** dans une agence digitale italienne – je suis revenue dans cette belle capitale pour écrire un **mémoire de recherche sur la collaboration humain-robot**.',
+        image: { alt: 'La façade colorée de la Hundertwasserhaus à Vienne' },
+      },
+      {
+        place: 'Brisbane, Australie',
+        when: 'Assez audacieuse pour commencer un doctorat à 26 ans…',
+        text: 'Mon diplôme de master en poche, je me suis envolée pour l’autre bout du monde afin de poursuivre mes recherches à l’**Australian Cobotics Centre**, sous le **soleil**.',
+        image: { alt: 'Des palmiers et le lagon de South Bank avec les gratte-ciel de Brisbane' },
+      },
+      {
+        place: 'Eindhoven, Pays-Bas',
+        when: 'Cap sur une recherche plus appliquée…',
+        text: 'Je suis maintenant dans la dernière ligne droite d’un **doctorat en ingénierie (EngD)** à la TU/e d’Eindhoven, et je réalise qu’**on n’a jamais fini d’apprendre**.',
+        image: { alt: 'Le bâtiment de l’Evoluon à Eindhoven, en forme de soucoupe, éclairé en bleu la nuit' },
+      },
+    ],
+    facts: {
+      title: 'Autres choses à savoir sur moi',
+      gallery: [
+        {
+          alt: 'Un grand groupe de scouts assis ensemble sur une place pavée devant une église à coupole',
+          text: 'À 9 ans, j’ai rejoint le [CNGEI](https://cngei.it/), le mouvement scout laïque en Italie. Une fois adulte, j’ai été cheffe scoute bénévole pour des jeunes de 8 à 16 ans. **Scout un jour, scout toujours.**',
+        },
+        {
+          alt: 'Des amis souriants autour d’une table dressée pour un dîner italien, sous des fanions aux couleurs de l’Italie',
+          text: 'Je fais partie de la communauté [Donatues](https://donatues.com/) : de temps en temps, j’aime organiser un **dîner italien** pour des étudiants neurodivergents sur le campus de la TU/e.',
+        },
+        {
+          alt: 'Un grand groupe de jeunes posant ensemble dans un escalier lors d’une rencontre du Club Alpbach',
+          text: 'Je suis membre du conseil d’administration du [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (anciennement Club Alpbach Trentino), que j’ai rejoint après avoir obtenu une bourse pour participer au **Forum européen d’Alpbach 2022**. Dans mon rôle actuel, je m’occupe de la **gestion des réseaux sociaux** ; auparavant, j’étais responsable de la **recherche de fonds et des relations publiques**.',
+        },
+      ],
+    },
+  },
+
+  projects: [
+    {
+      title: 'Renforcer l’autonomie et la compétence des soudeurs',
+      subtitle: 'Concevoir des interfaces humain-robot pour des cellules de soudage pilotées par l’IA',
+      location: 'Eindhoven, Pays-Bas',
+      summary:
+        'Une étude de cas de conception à méthodes mixtes sur la façon dont des cellules de soudage multi-robots pilotées par l’IA vont transformer le travail des opérateurs, et sur la manière dont les interfaces peuvent soutenir leur autonomie et leur compétence au lieu de les éroder.',
+      role: 'Chercheuse principale (première autrice), doctorante EngD',
+      funding: {
+        before: 'Le projet COROB (Cooperative robotics powered by AI and data for flexible production cells) est financé par le programme ',
+        linkText: 'Horizon Europe',
+        after: ' de l’UE dans le cadre de la convention de subvention n° 101120640.',
+      },
+      problem:
+        'Les robots dotés d’IA vont transformer des soudeurs qualifiés en superviseurs d’une production semi-automatisée. La collaboration humain-robot promet sécurité et productivité, mais son impact sur le sentiment d’autonomie, de compétence et d’appartenance des travailleurs reste peu étudié. Comment l’interface peut-elle garder les opérateurs aux commandes et les aider à progresser ?',
+      roleDetail: [
+        'J’ai mené l’enquête contextuelle et l’entretien d’expert au centre de R&D',
+        'J’ai conçu le questionnaire et l’ai rendu disponible en anglais, espagnol et grec',
+        'J’ai conçu les focus groups basés sur des scénarios (personas et sondes de flux de travail)',
+        'J’ai analysé toutes les données et traduit les résultats en implications de conception',
+      ],
+      outcomes: [
+        'Cartographie des points de friction du passage du soudage manuel au soudage robotisé',
+        'Questionnaire : satisfaction attendue élevée (5,67/7) mais confiance seulement modérée (4,38/7)',
+        '9 implications de conception, p. ex. points de validation, alertes explicables, intégration progressive',
+        'Concept d’interface low-code d’assurance qualité pour entraîner les modèles d’IA de qualité',
+      ],
+      background: [
+        { label: 'Contexte', text: 'COROB, un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM).' },
+        { label: 'Projet', text: 'Explorer comment l’adoption des robots va transformer les pratiques de travail des opérateurs, et comment des interfaces conçues avec intention peuvent soutenir leurs besoins psychologiques fondamentaux.' },
+        { label: 'Méthode', text: 'Étude de cas de conception (Wulf) à méthodes mixtes, analysée de manière inductive et à travers le cadre METUX (Motivation, Engagement and Thriving in UX).' },
+      ],
+      process: [
+        {
+          title: 'Analyse documentaire',
+          short: 'Cartographie des deux cellules robotisées et des tâches de l’opérateur',
+          paragraphs: [
+            'J’ai étudié la documentation du projet COROB pour cartographier les fonctionnalités et les contraintes des deux cellules. Dans la cellule de soudage, deux robots saisissent, placent et alignent les pièces guidés par la vision par ordinateur, un cobot soude et l’IA ajuste finement la trajectoire en temps réel pendant que des capteurs contrôlent la soudure.',
+            'L’opérateur charge les pièces, lance les tâches, surveille le processus et inspecte le résultat. Humains et robots partagent un espace et un objectif mais agissent de manière séquentielle : une coopération humain-robot avec contrôle partagé.',
+          ],
+        },
+        {
+          title: 'Enquête contextuelle',
+          short: 'Visite sur site et entretien avec un technicien en automatisation du soudage',
+          paragraphs: [
+            'Au centre de R&D du principal partenaire du projet, j’ai observé la cellule de soudage sans gabarit au stade de prototype et interrogé un technicien en automatisation du soudage, ancien soudeur manuel.',
+            'Le codage ouvert a fait émerger des thèmes comme le passage d’un savoir-faire tacite à une démarche fondée sur les données, le gain de sécurité face à la perte du défi artisanal, de longues mises en place pour une exécution rigide, et la montée en compétences par le mentorat d’experts.',
+          ],
+        },
+        {
+          title: 'Questionnaire',
+          short: '12 professionnels ont évalué acceptation, confiance et contrôle',
+          paragraphs: [
+            'Pour trianguler, j’ai diffusé un questionnaire via le réseau COROB, en anglais, espagnol et grec. 12 professionnels du secteur manufacturier se sont imaginés aux commandes d’une cellule de soudage multi-robots et ont rempli les échelles Affinity for Technology (ATI), TAM-Reloaded et HUROX, ainsi que des questions ouvertes sur l’interaction et la visualisation des données.',
+            'Les répondants s’attendaient à une satisfaction élevée (M = 5,67/7) et à une bonne facilité d’apprentissage (5,13), mais la contrôlabilité (4,92) et surtout la confiance (4,38) étaient plus faibles. La protection des données était la préoccupation la plus nette.',
+          ],
+        },
+        {
+          title: 'Focus groups',
+          short: 'Personas et sondes de flux de travail avec 8 experts',
+          paragraphs: [
+            'L’accès direct aux soudeurs en atelier étant limité, deux focus groups basés sur des scénarios ont projeté des experts du domaine dans des futurs réalistes : cinq parties prenantes de COROB et trois experts externes, dont un ancien soudeur et deux spécialistes de l’IHR.',
+            'Les participants ont parcouru des sondes de flux de travail de chaque cellule et quatre personas fictifs, d’un soudeur senior avec 30 ans d’expérience à un jeune ingénieur en robotique, et ont discuté des moments où les opérateurs se sentiraient maîtres ou dépossédés du contrôle.',
+          ],
+        },
+        {
+          title: 'Synthèse',
+          short: 'Résultats triangulés à travers le prisme METUX',
+          paragraphs: [
+            'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance. Trois thèmes se sont dégagés : l’intégration et la mise en place sont des freins majeurs à l’adoption ; l’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables ; et les opérateurs veulent de la transparence et le dernier mot sur les décisions de qualité.',
+            'Ils ont donné lieu à 9 implications de conception, de l’intégration progressive et du mentorat aux fenêtres d’erreur explicables, commandes de reprise en main, points de validation et journaux d’activité qui préservent le savoir des experts.',
+          ],
+        },
+        {
+          title: 'Concept d’interface',
+          short: 'Module low-code d’assurance qualité assistée par IA',
+          paragraphs: [
+            'En coordination avec les partenaires de COROB, le module d’assurance qualité a été conçu comme un outil low-code qui permet aux experts du soudage d’entraîner les modèles d’IA évaluant la qualité des soudures. Les opérateurs annotent les données des capteurs recueillies pendant le processus, en validant les défauts détectés et en en ajoutant de nouveaux, pour que leur expertise reste centrale.',
+            'Les maquettes ont été examinées lors d’évaluations heuristiques avec les parties prenantes de COROB et vérifiées au regard des recommandations d’interface en IHR.',
+          ],
+        },
+      ],
+      nextSteps: [
+        'Transformer la maquette en prototype web interactif',
+        'Le tester lors d’études en Magicien d’Oz avec des soudeurs, des opérateurs et du personnel de maintenance',
+        'Vérifier si des assistants d’intégration et un chatbot IA améliorent la compétence perçue',
+        'Vérifier si les explications, les points de validation et la reprise en main améliorent la confiance et l’autonomie',
+      ],
+    },
+    {
+      subtitle: 'Collaboration humain-robot pour l’Industrie 5.0',
+      location: 'Vienne, Autriche',
+      summary:
+        'Une solution Human-in-the-Loop pour semi-automatiser l’inspection qualité et le polissage de lavabos en céramique, conçue avec et pour les ouvriers d’atelier et évaluée dans une simulation en réalité virtuelle.',
+      role: 'Jeune chercheuse au sein d’une équipe interdisciplinaire',
+      problem:
+        'Le polissage et l’inspection de lavabos en céramique sont des tâches manuelles qui reposent sur le savoir-faire. Des PME autrichiennes voulaient les semi-automatiser avec un robot tout en gardant l’ouvrier dans la boucle — ce qui exige une manière de partager la tâche entre ouvriers et robots qui soit intuitive, sûre et digne de confiance.',
+      roleDetail: [
+        'J’ai participé à l’enquête contextuelle avec les utilisateurs finaux',
+        'J’ai contribué à modéliser le nouveau scénario de tâche humain-robot',
+        'J’ai dessiné les esquisses numériques des quatre concepts d’interaction',
+        'J’ai contribué à l’étude utilisateur en RV et à l’analyse des données',
+      ],
+      outcomes: [
+        'Un modèle de tâche centré sur l’ouvrier, ancré dans l’observation en atelier',
+        'Quatre concepts d’interaction en réalité mixte comparés directement',
+        'Étude en RV avec 30 participants, dont 5 véritables utilisateurs finaux',
+        'Recommandations de conception triangulées pour la phase de développement suivante',
+      ],
+      background: [
+        { label: 'Contexte', text: 'Projet phare sur l’automatisation fondée sur l’IA pour une Industrie 5.0, en coopération avec des PME autrichiennes.' },
+        { label: 'Projet', text: 'Développement d’une solution Human-in-the-Loop pour la semi-automatisation de processus de fabrication.' },
+        { label: 'Méthode', text: 'Approche à méthodes mixtes, conception centrée sur l’ouvrier.' },
+      ],
+      process: [
+        {
+          title: 'Enquête contextuelle',
+          short: 'Observation et entretiens avec les polisseurs sur site',
+          paragraphs: [
+            'Une enquête contextuelle a été menée lors d’un atelier avec les utilisateurs finaux : nous avons observé les ouvriers chargés du polissage manuel des lavabos et échangé avec eux.',
+          ],
+        },
+        {
+          title: 'Modèle de tâche',
+          short: 'Modélisation d’un scénario humain-robot sans barrière',
+          paragraphs: [
+            'Les informations recueillies en atelier ont servi à modéliser un nouveau scénario d’usage : une collaboration conjointe et sans barrière entre un robot et un opérateur humain pour l’inspection qualité et le polissage de vasques en céramique.',
+          ],
+        },
+        {
+          title: 'Prototypage itératif',
+          short: 'Esquisse de 4 variantes d’interaction en réalité mixte',
+          paragraphs: [
+            'À partir de ce scénario, nous avons imaginé un système d’interaction humain-robot pour semi-automatiser le travail des ouvriers, construit autour d’une interface de réalité mixte par projection.',
+            'Quatre variantes ont été esquissées, différant par les appareils et les canaux utilisés pour les entrées de l’utilisateur et les retours du robot, afin d’identifier la meilleure en termes d’expérience utilisateur objective et subjective.',
+            'J’ai dessiné les esquisses numériques des quatre configurations dans Procreate sur iPad Pro. Les wireframes ont été revus de façon itérative lors de critiques successives jusqu’à une version finale.',
+          ],
+        },
+        {
+          title: 'Tests utilisateurs',
+          short: 'Étude en RV avec 30 participants, pensée à voix haute',
+          paragraphs: [
+            'Un jeune ingénieur de l’équipe a développé une simulation en réalité virtuelle reproduisant les configurations esquissées de façon réaliste et immersive — quatre conditions, présentées dans un ordre aléatoire, selon un plan intra-sujets.',
+            '30 participants ont réalisé la tâche d’inspection et de polissage en RV, en interagissant avec le robot selon les quatre modalités tout en pensant à voix haute : 25 personnes au profil technique (issues du panel de participants de l’AIT et étudiants de la TU Wien) et 5 utilisateurs finaux du service contrôle qualité.',
+            'Les participants ont rempli un questionnaire préalable, un questionnaire après chaque condition et un entretien semi-directif final.',
+          ],
+        },
+        {
+          title: 'Résultats',
+          short: 'Données triangulées en recommandations de conception',
+          paragraphs: [
+            'Nous avons combiné la performance dans la simulation en RV, les auto-évaluations des questionnaires et une analyse thématique des transcriptions d’entretiens et des notes d’observation pour comparer les conditions.',
+            'Aucune configuration ne s’est révélée significativement meilleure. La question de recherche initiale est restée ouverte, mais l’étude a produit des recommandations de conception clés pour le développement futur de la solution.',
+            'Mon idée a finalement été mise en œuvre par Profactor.',
+          ],
+          link: { label: 'Voir la solution chez Profactor' },
+        },
+      ],
+      learnings: [
+        'J’ai affiné mes compétences en design numérique et en esquisse.',
+        'J’ai utilisé plusieurs outils de recherche et méthodes d’analyse pour parvenir à une triangulation.',
+        'J’ai amélioré mes compétences de rédaction et de présentation en anglais et en allemand.',
+        'Travail d’équipe dans un environnement multiculturel et interdisciplinaire.',
+      ],
+    },
+    {
+      subtitle: 'Stagiaire UX designer en conseil informatique',
+      summary:
+        'Un stage curriculaire de 6 mois dans le conseil informatique : idéation, conception et tests de plateformes web pour le Consortium pour l’innovation technologique des Chambres de commerce italiennes, avec une approche Agile.',
+      role: 'Stagiaire UX Design',
+      problem:
+        'Deux plateformes web commandées par le Consortium pour l’innovation technologique des Chambres de commerce italiennes devaient être conçues autour de leurs utilisateurs et livrées dans un cadre Agile.',
+      roleDetail: [
+        'J’ai créé des personas à partir d’analyses web et de recherches antérieures',
+        'J’ai esquissé un parcours client pour cartographier l’expérience utilisateur',
+        'J’ai créé des wireframes de pages web avec le jeune designer graphique',
+        'J’ai préparé le tableur des tests d’acceptation utilisateur (UAT) internes',
+      ],
+      outcomes: [
+        'Wireframes revus et ajustés selon les retours du client',
+        'Plusieurs cycles de tests Alpha pour repérer bugs et problèmes d’utilisabilité avant la mise en ligne',
+        'Plateformes web lancées dans leur version complète fin 2022',
+      ],
+      background: [
+        { label: 'Contexte', text: 'Stage curriculaire de 6 mois dans le conseil informatique.' },
+        { label: 'Projets', text: 'Deux projets principaux commandés par le Consortium pour l’innovation technologique des Chambres de commerce italiennes.' },
+        { label: 'Méthode', text: 'Design Thinking, conception centrée utilisateur et prototypage Agile.' },
+      ],
+      process: [
+        {
+          title: 'Idéation',
+          short: 'Consultation client, personas, parcours client',
+          paragraphs: [
+            'Les projets ont commencé par une consultation avec les clients pour identifier les principales exigences de conception.',
+            'Des personas ont été élaborés à partir d’analyses web et de recherches antérieures pour mieux connaître les utilisateurs cibles. Un parcours client a été esquissé pour visualiser le processus interactif et cartographier l’expérience utilisateur.',
+          ],
+        },
+        {
+          title: 'Conception itérative',
+          short: 'Wireframes dans Miro, revus avec le client',
+          paragraphs: [
+            'Avec le jeune designer graphique, j’ai créé des wireframes de pages web dans Miro. Les prototypes ont été progressivement revus et ajustés selon les retours du client.',
+          ],
+        },
+        {
+          title: 'Débogage',
+          short: 'Tableur UAT et cycles de tests Alpha',
+          paragraphs: [
+            'J’ai préparé le tableur des tests d’acceptation utilisateur (UAT) internes et travaillé avec l’équipe de développement sur plusieurs cycles de tests Alpha avant la mise en ligne, pour identifier bugs et problèmes d’utilisabilité.',
+            'Les projets se sont poursuivis après la fin de mon stage en juillet 2022, et les plateformes web ont été lancées dans leur version complète fin 2022.',
+          ],
+        },
+      ],
+      learnings: [
+        'Le développement Agile dans l’environnement en constante évolution du conseil informatique.',
+        'Compétences créatives et de résolution de problèmes en idéation et en conception.',
+        'Travail d’équipe avec des designers et des développeurs sur les livrables UX.',
+        'Rédaction de rapports et présentations aux parties prenantes.',
+      ],
+    },
+  ],
+
+  masterHci: {
+    title: 'Master en IHM',
+    intro: 'Projets auxquels j’ai contribué pendant mon master en interaction humain-machine, entre Trente et Vienne.',
+    diversity: {
+      title: 'Différents pays, des équipes diverses',
+      text: 'J’ai travaillé dans différents pays, au sein d’équipes diverses en âge, expertise, nationalité et histoire personnelle.',
+      places: ['Trente, Italie', 'Vienne, Autriche'],
+      dimensions: ['Âge', 'Expertise', 'Nationalité', 'Histoire personnelle'],
+    },
+  },
+
+  uniProjects: [
+    {
+      subtitle: 'Imaginer une installation en réalité augmentée à Vienne',
+      university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
+      course: 'Design Thinking — Idéation',
+      role: 'Chercheuse et créative dans une équipe horizontale',
+      method: 'Design thinking, recherche qualitative, atelier et jeux de conception',
+      output: 'Résultats de recherche, concept de design',
+      brief:
+        'Projet de groupe : une application de réalité augmentée pour encourager les gestes écologiques et l’usage de l’espace public dans le quartier de Seestadt Aspern, à Vienne.',
+      steps: [
+        { title: 'Explorer Seestadt', text: 'Lors d’une visite guidée, nous avons constaté un manque de verdure et une faible utilisation des espaces publics.' },
+        { title: 'Idéer', text: 'Un système de RA projetant des arbres et des objets virtuels pour animer l’espace gris devant la station de métro.' },
+        { title: 'Littérature et experts', text: 'J’ai étudié la littérature et interrogé 3 experts d’applications VR/RA centrées utilisateur sur les facteurs humains à prendre en compte.' },
+        { title: 'Sondes culturelles', text: 'Deux défis hebdomadaires sur la mobilité durable et sur les équipements que les habitants aimeraient avoir près de chez eux.' },
+        { title: 'Personas et scénarios', text: 'Des parcours utilisateurs pour identifier les points de friction et les pistes de conception.' },
+        { title: 'Atelier de conception', text: 'Définition du mobilier de l’installation et de critères pour éviter la surcharge visuelle.' },
+        { title: 'Jeu de conception', text: 'Un jeu de plateau sur ce que l’on ressent en partageant un espace virtuel et en le modifiant collectivement.' },
+        { title: 'Objet provocateur', text: 'Une affiche plaidant pour plus de voitures, testée à Seestadt et à la TU Wien.' },
+      ],
+      result:
+        'Un mobilier modulaire et accessible, équipé de capteurs et d’un QR code, et un environnement en RA où des plantes poussent à mesure que le nombre d’usagers du métro augmente.',
+      learnings: [
+        'Adoption d’un état d’esprit design thinking',
+        'Utilisation de multiples outils de recherche et de création',
+        'Résolution de problèmes et coordination d’équipe malgré les contraintes du confinement',
+      ],
+    },
+    {
+      subtitle: 'Étudier l’expérience d’étudiants suivant les cours à distance',
+      university: 'Université de Trente — MSc Human-Computer Interaction',
+      course: 'Recherche qualitative et conception participative',
+      role: 'Chercheuse UX dans une équipe horizontale',
+      method: 'Recherche qualitative, atelier de conception participative',
+      output: 'Résultats de recherche, personas, productions d’atelier',
+      brief:
+        'Projet de groupe : étude de l’expérience des étudiants suivant leurs cours sur Zoom, et des remèdes contre la « Zoom fatigue ».',
+      steps: [
+        { title: 'Définir la question', text: 'Zoom fatigue : inconfort et épuisement liés à l’usage prolongé des plateformes de visioconférence (Nadler, 2020).' },
+        { title: 'Recherche multiméthode', text: 'Ethnographie virtuelle de 5 lieux, 2 entretiens par membre de l’équipe, 1 focus group en ligne avec 5 étudiants.' },
+        { title: 'Analyser', text: 'Analyse thématique et diagrammes d’affinités : bien-être dégradé, productivité en baisse, manque d’interactions sociales.' },
+        { title: 'Atelier participatif', text: 'Après un pilote, deux groupes d’étudiants ont transformé des scénarios négatifs en scénarios meilleurs.' },
+      ],
+      result:
+        'Des pistes de conception issues des productions de l’atelier, rassemblées dans un document destiné aux étudiants qui commencent des cours en ligne.',
+      learnings: [
+        'J’ai expérimenté un ensemble de techniques de recherche qualitative',
+        'J’ai examiné de manière critique le processus et les résultats pour repérer les biais, seule et avec mon équipe',
+        'J’ai animé le focus group et co-animé l’atelier',
+      ],
+    },
+    {
+      title: 'Plateforme d’e-learning',
+      subtitle: 'Pour des élèves à besoins éducatifs particuliers',
+      university: 'Université de Trente — MSc Human-Computer Interaction',
+      course: 'Technologies éducatives',
+      role: 'UX designer dans une équipe horizontale, communication avec les parties prenantes',
+      method: 'Conception centrée utilisateur, approche itérative',
+      output: 'Wireframes haute fidélité de l’interface de la plateforme',
+      brief:
+        'Projet de groupe : conception d’une plateforme d’e-learning pour des élèves ayant des troubles de l’apprentissage, sous la supervision de psychologues cognitivistes et de développeurs web.',
+      steps: [
+        { title: 'Définir les lignes directrices', text: 'Principes WCAG et recherche bibliographique. Je me suis concentrée sur la dyslexie et l’enseignement aux élèves dyslexiques.' },
+        { title: 'Planifier avec les commanditaires', text: 'Questions-réponses avec le comité d’experts sur les utilisateurs finaux, le contexte d’usage et les fonctionnalités clés. Nous avons travaillé sur l’interface enseignant.' },
+        { title: 'Architecture de l’information', text: 'Diagrammes entité-relation et modèles de tâches pour des scénarios comme l’enseignement synchrone ou asynchrone.' },
+        { title: 'Penser > Concevoir > Évaluer', text: 'Croquis papier, puis wireframes dans InVision et Miro, révisés après des revues régulières avec les experts.' },
+      ],
+      result:
+        'Une maquette notée avec la note maximale par les experts et les professeurs, destinée à être intégrée à la plateforme complète pour les écoles du Trentin-Haut-Adige, en Italie.',
+      learnings: [
+        'Travail d’équipe entre informatique, informatique des médias et psychologie',
+        'Diagrammes pour retracer le parcours utilisateur et identifier les fonctionnalités clés',
+        'Compétences de présentation et de médiation avec le comité d’experts',
+      ],
+    },
+  ],
+
+  references: [
+    { date: 'Novembre 2026', context: 'Doctorante EngD, Université de technologie d’Eindhoven' },
+    { date: 'Février 2026', context: 'Chercheuse doctorante, COROB · projet européen Horizon Europe' },
+    { date: 'Juin 2024', context: 'Tutrice, DXB110 Principles of Interaction and UX Design' },
+    { date: 'Juin 2023', context: 'Bourse de doctorat, Australian Cobotics Centre' },
+    { date: 'Avril 2023', context: 'Chercheuse diplômée, AIT Center for Technology Experience' },
+  ],
+};

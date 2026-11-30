@@ -10,7 +10,7 @@ import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import LockOutlinedIcon from '@mui/icons-material/LockOutlined';
 import AccountBalanceOutlinedIcon from '@mui/icons-material/AccountBalanceOutlined';
 import ProjectTimeline from '../components/ProjectTimeline';
-import { projects } from '../data/content';
+import { useLang } from '../i18n';
 
 const phaseId = (i) => `phase-${i + 1}`;
 
@@ -53,6 +53,8 @@ function useActivePhase(count) {
 export default function ProjectDetail() {
   const { slug } = useParams();
   const [params] = useSearchParams();
+  const { t, c } = useLang();
+  const { projects } = c;
   const p = projects.find((x) => x.slug === slug);
   const active = useActivePhase(p ? p.process.length : 0);
 
@@ -78,7 +80,7 @@ export default function ProjectDetail() {
       >
         <Container maxWidth="lg">
           <Button component={RouterLink} to="/projects" startIcon={<ArrowBackIcon />} sx={{ color: 'inherit', mb: 3, ml: -1 }}>
-            All projects
+            {t('detail.back')}
           </Button>
           <Typography variant="h1" sx={{ fontSize: { xs: '2.5rem', md: '4rem' } }}>{p.title}</Typography>
           <Typography variant="h5" component="p" sx={{ mt: 1, fontWeight: 400, opacity: 0.9 }}>{p.subtitle}</Typography>
@@ -102,7 +104,7 @@ export default function ProjectDetail() {
               startIcon={<ArticleOutlinedIcon />}
               sx={{ mt: 3, color: '#fff', borderColor: 'rgba(255,255,255,0.6)', '&:hover': { borderColor: '#fff', bgcolor: 'rgba(255,255,255,0.1)' } }}
             >
-              Read the paper · {p.publication.label}
+              {t('detail.paper', { label: p.publication.label })}
             </Button>
           )}
           {p.implementation && (
@@ -114,7 +116,7 @@ export default function ProjectDetail() {
               endIcon={<OpenInNewIcon />}
               sx={{ mt: 3, color: '#fff', borderColor: 'rgba(255,255,255,0.6)', '&:hover': { borderColor: '#fff', bgcolor: 'rgba(255,255,255,0.1)' } }}
             >
-              Implemented by {p.implementation.label}
+              {t('card.implemented', { label: p.implementation.label })}
             </Button>
           )}
         </Container>
@@ -132,7 +134,7 @@ export default function ProjectDetail() {
           }}
         >
           <Typography variant="overline" color="primary" sx={{ display: 'block', mb: 2 }}>
-            Project timeline · {p.process.length} phases
+            {t('detail.timeline', { n: p.process.length })}
           </Typography>
           <ProjectTimeline steps={p.process} active={active} onSelect={scrollToPhase} />
         </Paper>
@@ -140,7 +142,7 @@ export default function ProjectDetail() {
 
       <Container maxWidth="lg" sx={{ py: { xs: 6, md: 10 } }}>
         {/* Background */}
-        <Typography variant="h4" component="h2" sx={{ mb: 3 }}>Background</Typography>
+        <Typography variant="h4" component="h2" sx={{ mb: 3 }}>{t('detail.background')}</Typography>
         <Grid container spacing={3}>
           {p.background.map((b) => (
             <Grid key={b.label} size={{ xs: 12, md: 4 }}>
@@ -166,11 +168,11 @@ export default function ProjectDetail() {
         )}
 
         {/* Phases in detail */}
-        <Typography variant="h4" component="h2" sx={{ mt: 10, mb: 2 }}>Phases in detail</Typography>
+        <Typography variant="h4" component="h2" sx={{ mt: 10, mb: 2 }}>{t('detail.phases')}</Typography>
         {p.confidential && (
           <Stack direction="row" spacing={1} alignItems="center" sx={{ color: 'text.secondary' }}>
             <LockOutlinedIcon fontSize="small" />
-            <Typography variant="body2">Images are blurred for confidentiality, at the request of my employer.</Typography>
+            <Typography variant="body2">{t('detail.confidential')}</Typography>
           </Stack>
         )}
         <Stack spacing={{ xs: 8, md: 10 }} sx={{ mt: 4 }}>
@@ -229,8 +231,8 @@ export default function ProjectDetail() {
 
         {/* Closing lists (each optional) */}
         {[
-          ['My learnings', p.learnings, CheckCircleOutlineIcon],
-          ['Next steps', p.nextSteps, ArrowForwardIcon],
+          [t('detail.learnings'), p.learnings, CheckCircleOutlineIcon],
+          [t('detail.nextSteps'), p.nextSteps, ArrowForwardIcon],
         ]
           .filter(([, items]) => items?.length)
           .map(([title, items, Icon]) => (

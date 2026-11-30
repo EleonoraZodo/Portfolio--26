@@ -19,6 +19,7 @@ import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import FlagOutlinedIcon from '@mui/icons-material/FlagOutlined';
 import PersonOutlineIcon from '@mui/icons-material/PersonOutline';
 import AutoAwesomeOutlinedIcon from '@mui/icons-material/AutoAwesomeOutlined';
+import { useLang } from '../i18n';
 
 const hoverSx = {
   transition: 'box-shadow .25s, transform .25s, border-color .25s',
@@ -29,6 +30,7 @@ const hoverSx = {
 };
 
 function Media({ project, height, minHeight }) {
+  const { t } = useLang();
   return (
     <Box className="pc-media" sx={{ position: 'relative', overflow: 'hidden', height, minHeight, bgcolor: 'grey.100' }}>
       <Box
@@ -52,7 +54,7 @@ function Media({ project, height, minHeight }) {
         }}
       >
         <Typography sx={{ fontWeight: 600, display: 'flex', alignItems: 'center', gap: 0.75 }}>
-          View case study <ArrowForwardIcon fontSize="small" />
+          {t('card.viewCase')} <ArrowForwardIcon fontSize="small" />
         </Typography>
       </Box>
     </Box>
@@ -81,6 +83,7 @@ function Bullets({ items }) {
 
 /** Compact preview used on the homepage. The whole card is one link. */
 function CompactCard({ project }) {
+  const { t } = useLang();
   return (
     <Card sx={{ height: '100%', ...hoverSx }}>
       <CardActionArea component={RouterLink} to={`/projects/${project.slug}`} sx={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'stretch' }}>
@@ -96,7 +99,7 @@ function CompactCard({ project }) {
             {project.tags.slice(0, 3).map((t) => <Chip key={t} label={t} size="small" variant="outlined" />)}
           </Stack>
           <Typography color="primary" sx={{ display: 'flex', alignItems: 'center', gap: 0.5, fontWeight: 600, mt: 'auto', pt: 2 }}>
-            Read case study <ArrowForwardIcon className="pc-arrow" fontSize="small" sx={{ transition: 'transform .2s' }} />
+            {t('card.readCase')} <ArrowForwardIcon className="pc-arrow" fontSize="small" sx={{ transition: 'transform .2s' }} />
           </Typography>
         </CardContent>
       </CardActionArea>
@@ -107,6 +110,7 @@ function CompactCard({ project }) {
 /** Full card used on the Work Projects page: header link + UX overview + expandable process. */
 function FullCard({ project }) {
   const [open, setOpen] = useState(false);
+  const { t } = useLang();
   const to = `/projects/${project.slug}`;
 
   return (
@@ -120,13 +124,13 @@ function FullCard({ project }) {
           <Typography variant="h4" component="h2">{project.title}</Typography>
           <Typography variant="subtitle1" color="text.secondary">{project.subtitle}</Typography>
           {project.publication && (
-            <Chip label={`Published · ${project.publication.label}`} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
+            <Chip label={t('card.published', { label: project.publication.label })} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
           )}
           {project.confidential && (
-            <Chip label="Confidential · images blurred" size="small" sx={{ alignSelf: 'flex-start' }} />
+            <Chip label={t('card.confidential')} size="small" sx={{ alignSelf: 'flex-start' }} />
           )}
           {project.implementation && (
-            <Chip label={`Implemented by ${project.implementation.label}`} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
+            <Chip label={t('card.implemented', { label: project.implementation.label })} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
           )}
           <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap" sx={{ mt: 1 }}>
             {project.tags.map((t) => <Chip key={t} label={t} size="small" variant="outlined" />)}
@@ -138,12 +142,12 @@ function FullCard({ project }) {
       <Box sx={{ px: { xs: 3, md: 5 }, py: 4, borderTop: '1px solid', borderColor: 'divider', bgcolor: 'rgba(42,140,130,0.04)' }}>
         <Grid container spacing={{ xs: 3, md: 5 }}>
           <Grid size={{ xs: 12, md: 4 }}>
-            <OverviewColumn icon={<FlagOutlinedIcon fontSize="small" />} label="The problem">
+            <OverviewColumn icon={<FlagOutlinedIcon fontSize="small" />} label={t('card.problem')}>
               <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.7 }}>{project.problem}</Typography>
             </OverviewColumn>
           </Grid>
           <Grid size={{ xs: 12, md: 4 }}>
-            <OverviewColumn icon={<PersonOutlineIcon fontSize="small" />} label="My role">
+            <OverviewColumn icon={<PersonOutlineIcon fontSize="small" />} label={t('card.role')}>
               <Typography variant="body2" sx={{ fontWeight: 600, mb: 1 }}>
                 {project.role}
                 {project.organisationUrl && (
@@ -156,7 +160,7 @@ function FullCard({ project }) {
             </OverviewColumn>
           </Grid>
           <Grid size={{ xs: 12, md: 4 }}>
-            <OverviewColumn icon={<AutoAwesomeOutlinedIcon fontSize="small" />} label="Key UX outcomes">
+            <OverviewColumn icon={<AutoAwesomeOutlinedIcon fontSize="small" />} label={t('card.outcomes')}>
               <Bullets items={project.outcomes} />
             </OverviewColumn>
           </Grid>
@@ -191,10 +195,10 @@ function FullCard({ project }) {
           endIcon={<ExpandMoreIcon sx={{ transition: 'transform .2s', transform: open ? 'rotate(180deg)' : 'none' }} />}
           color="inherit"
         >
-          {open ? 'Hide process' : 'Process at a glance'}
+          {open ? t('card.processHide') : t('card.processShow')}
         </Button>
         <Button component={RouterLink} to={to} variant="contained" endIcon={<ArrowForwardIcon />}>
-          Read case study
+          {t('card.readCase')}
         </Button>
       </CardActions>
     </Card>

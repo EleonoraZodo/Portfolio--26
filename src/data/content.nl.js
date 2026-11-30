@@ -1,0 +1,394 @@
+// Nederlandse vertaling. Alleen de teksten staan hier: links, afbeeldingen en
+// namen komen uit content.js. Lijsten volgen dezelfde volgorde als het Engels.
+
+export default {
+  profile: {
+    tagline: 'Ik ben onderzoeker in mens-robotsamenwerking.\nIk onderzoek hoe mensen interacteren met fysieke AI.',
+    keepTogether: ['mens-robotsamenwerking', 'fysieke AI'],
+    offer: {
+      title: 'Wat ik mijn werkgever te bieden heb',
+      items: [
+        'Leervermogen en intellectuele eerlijkheid, met een nieuwsgierige en reflectieve houding.',
+        'Lateraal denken voor creatieve probleemoplossing.',
+        'Ervaring in diverse teams (qua leeftijd, expertise, nationaliteit en levensloop), met een sensitieve, collaboratieve en open houding.',
+      ],
+    },
+  },
+
+  story: {
+    intro: 'Een visie die onderweg is gegroeid, kennis die stap voor stap is opgebouwd.',
+    path: [
+      {
+        place: 'Milaan, Italië',
+        when: 'Op een winderige nazomerdag…',
+        text: 'Geboren en getogen in Milaan — maar niemand heeft me geleerd een **fashion victim** te zijn.',
+        image: { alt: 'De glazen koepel van de Galleria Vittorio Emanuele II in Milaan, van onderaf gezien' },
+      },
+      {
+        place: 'Düsseldorf, Duitsland',
+        when: 'Op mijn 21e, tijd om uit te vliegen…',
+        text: 'Dankzij een **Erasmusbeurs** volgde ik de laatste twee semesters van mijn **bachelor Psychologie en Cognitieve Wetenschappen** aan de Heinrich-Heine-Universiteit en leerde ik **Duits**.',
+        image: { alt: 'Een glazen bol die de skyline van Düsseldorf en de Rheinturm bij zonsondergang weerspiegelt' },
+      },
+      {
+        place: 'Trento, Italië',
+        when: 'Op de vlucht voor covid, verstopt in afgelegen dalen…',
+        text: 'Op mijn 23e werd ik toegelaten tot de **master Human-Computer Interaction** aan de Universiteit van Trento: samen met 25 andere studenten leerde ik **menselijke factoren** te integreren in technologieontwerp en zwierf ik door de **Dolomieten**.',
+        image: { alt: 'Grillige Dolomietentoppen boven een houten berghut en groene weiden' },
+      },
+      {
+        place: 'Wenen, Oostenrijk',
+        when: 'Een 2e Erasmus op mijn 24e, net over de grens…',
+        text: 'Ik won een beurs om een semester aan de **TU Wien** te studeren, en daarna – na een korte pauze als **stagiair** bij een Italiaans digitaal bureau – keerde ik terug naar deze prachtige hoofdstad om een **onderzoeksscriptie over mens-robotsamenwerking** te schrijven.',
+        image: { alt: 'De kleurrijke gevel van het Hundertwasserhaus in Wenen' },
+      },
+      {
+        place: 'Brisbane, Australië',
+        when: 'Moedig genoeg om op mijn 26e aan een promotie te beginnen…',
+        text: 'Met mijn masterdiploma op zak vloog ik naar Australië om mijn onderzoek voort te zetten aan het **Australian Cobotics Centre**, in de **zon**.',
+        image: { alt: 'Palmbomen en de South Bank-lagune met de skyline van Brisbane' },
+      },
+      {
+        place: 'Eindhoven, Nederland',
+        when: 'Overstap naar een meer toegepast onderzoekstraject…',
+        text: 'Nu zit ik in de laatste fase van een **Engineering Doctorate** aan de TU/e in Eindhoven en besef ik dat **leren nooit ophoudt**.',
+        image: { alt: 'Het schotelvormige Evoluon in Eindhoven, ’s nachts blauw verlicht' },
+      },
+    ],
+    facts: {
+      title: 'Andere weetjes over mij',
+      gallery: [
+        {
+          alt: 'Een grote groep scouts die samen op een geplaveid plein voor een koepelkerk zit',
+          text: 'Toen ik 9 was, sloot ik me aan bij de [CNGEI](https://cngei.it/), de seculiere scoutingbeweging in Italië. Als volwassene was ik vrijwillig leiding voor scouts van 8 tot 16 jaar. **Eens een scout, altijd een scout.**',
+        },
+        {
+          alt: 'Lachende vrienden rond een tafel gedekt voor een Italiaans diner, onder vlaggetjes in de Italiaanse kleuren',
+          text: 'Ik maak deel uit van de [Donatues](https://donatues.com/)-community: af en toe organiseer ik graag een **Italiaans diner** voor neurodivergente studenten op de TU/e-campus.',
+        },
+        {
+          alt: 'Een grote groep jongeren die samen op een trap poseren tijdens een bijeenkomst van Club Alpbach',
+          text: 'Ik ben bestuurslid van [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (voorheen Club Alpbach Trentino), waar ik bij kwam nadat ik een beurs had gewonnen om het **European Forum Alpbach 2022** bij te wonen. In mijn huidige rol zorg ik voor het **socialemediabeheer**; daarvoor was ik verantwoordelijk voor **fondsenwerving en pr**.',
+        },
+      ],
+    },
+  },
+
+  projects: [
+    {
+      title: 'De autonomie en competentie van lassers versterken',
+      subtitle: 'Mens-robotinterfaces ontwerpen voor AI-gestuurde lascellen',
+      location: 'Eindhoven, Nederland',
+      summary:
+        'Een ontwerpgerichte casestudy met gemengde methoden over hoe AI-gestuurde lascellen met meerdere robots het werk van operators zullen veranderen, en hoe interfaces hun autonomie en competentie kunnen ondersteunen in plaats van uithollen.',
+      role: 'Hoofdonderzoeker (eerste auteur), EngD-trainee',
+      funding: {
+        before: 'Het project COROB (Cooperative robotics powered by AI and data for flexible production cells) wordt gefinancierd door het ',
+        linkText: 'Horizon Europe',
+        after: '-programma van de EU onder subsidieovereenkomst nr. 101120640.',
+      },
+      problem:
+        'AI-gestuurde robots gaan ervaren lassers veranderen in toezichthouders van semi-geautomatiseerde productie. Mens-robotsamenwerking belooft veiligheid en productiviteit, maar de impact op het gevoel van autonomie, competentie en verbondenheid van werknemers is nauwelijks onderzocht. Hoe kan de interface operators de controle laten houden en hen helpen groeien?',
+      roleDetail: [
+        'Voerde het contextueel onderzoek en het expertinterview uit bij het R&D-centrum',
+        'Stelde de enquête op en maakte die beschikbaar in het Engels, Spaans en Grieks',
+        'Ontwierp de scenariogebaseerde focusgroepen (persona’s en workflowprobes)',
+        'Analyseerde alle data en vertaalde de bevindingen naar ontwerpimplicaties',
+      ],
+      outcomes: [
+        'De knelpunten van de overstap van handmatig naar robotlassen in kaart gebracht',
+        'Enquête: hoge verwachte tevredenheid (5,67/7) maar slechts matig vertrouwen (4,38/7)',
+        '9 ontwerpimplicaties, zoals goedkeuringsmomenten, uitlegbare meldingen en stapsgewijze onboarding',
+        'Low-code interfaceconcept voor kwaliteitsborging om AI-kwaliteitsmodellen te trainen',
+      ],
+      background: [
+        { label: 'Context', text: 'COROB, een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM).' },
+        { label: 'Project', text: 'Onderzoeken hoe de invoering van de robots de werkpraktijk van operators zullen veranderen, en hoe bewust ontworpen interfaces hun psychologische basisbehoeften kunnen ondersteunen.' },
+        { label: 'Methode', text: 'Ontwerpgerichte casestudy (Wulf) met gemengde methoden, inductief geanalyseerd en via het METUX-raamwerk (Motivation, Engagement and Thriving in UX).' },
+      ],
+      process: [
+        {
+          title: 'Documentanalyse',
+          short: 'De twee robotcellen en de taken van de operator in kaart gebracht',
+          paragraphs: [
+            'Ik bestudeerde de projectdocumentatie van COROB om de functies en beperkingen van de twee cellen in kaart te brengen. In de lascel pakken, plaatsen en richten twee robots werkstukken uit met behulp van computervisie, last een cobot, en past AI het pad in realtime fijn aan terwijl sensoren de las controleren.',
+            'De operator laadt onderdelen, start taken, bewaakt het proces en inspecteert het resultaat. Mensen en robots delen een werkruimte en een doel, maar handelen na elkaar: mens-robotcoöperatie met gedeelde controle.',
+          ],
+        },
+        {
+          title: 'Contextueel onderzoek',
+          short: 'Locatiebezoek en interview met een technicus lasautomatisering',
+          paragraphs: [
+            'In het R&D-centrum van de belangrijkste projectpartner observeerde ik de mallenvrije lascel in de prototypefase en interviewde ik een technicus lasautomatisering met een achtergrond in handmatig lassen.',
+            'Open codering bracht thema’s aan het licht zoals de verschuiving van impliciet vakmanschap naar datagedreven onderzoek, meer veiligheid tegenover minder vakmatige uitdaging, lange voorbereiding met een starre uitvoering, en bijscholing via mentorschap door experts.',
+          ],
+        },
+        {
+          title: 'Enquête',
+          short: '12 professionals beoordeelden acceptatie, vertrouwen en controle',
+          paragraphs: [
+            'Om te trianguleren verspreidde ik een enquête via het COROB-netwerk, in het Engels, Spaans en Grieks. 12 professionals uit de maakindustrie stelden zich voor dat ze een lascel met meerdere robots bedienden en vulden de schalen Affinity for Technology (ATI), TAM-Reloaded en HUROX in, plus open vragen over interactie en datavisualisatie.',
+            'Respondenten verwachtten een hoge tevredenheid (M = 5,67/7) en goede leerbaarheid (5,13), maar bestuurbaarheid (4,92) en vooral vertrouwen (4,38) scoorden lager. Gegevensbescherming was de duidelijkste zorg.',
+          ],
+        },
+        {
+          title: 'Focusgroepen',
+          short: 'Persona’s en workflowprobes met 8 experts',
+          paragraphs: [
+            'Directe toegang tot lassers op de werkvloer was beperkt, dus plaatsten twee scenariogebaseerde focusgroepen domeinexperts in realistische toekomstbeelden: vijf COROB-stakeholders en drie externe experts, onder wie een voormalig lasser en twee HRI-specialisten.',
+            'Deelnemers doorliepen workflowprobes van elke cel en vier fictieve persona’s, van een senior lasser met 30 jaar ervaring tot een junior robotica-ingenieur, en bespraken wanneer operators zich wel of niet in controle zouden voelen.',
+          ],
+        },
+        {
+          title: 'Synthese',
+          short: 'Bevindingen getrianguleerd door de METUX-lens',
+          paragraphs: [
+            'De bevindingen uit de drie bronnen werden getrianguleerd en gekoppeld aan autonomie, competentie en verbondenheid. Drie thema’s sprongen eruit: onboarding en voorbereiding zijn grote drempels voor adoptie; impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar; en operators willen transparantie en het laatste woord over kwaliteitsbeslissingen.',
+            'Dit leverde 9 ontwerpimplicaties op, van stapsgewijze onboarding en mentorschap tot uitlegbare foutmeldingen, ingrijpmogelijkheden, goedkeuringsmomenten en activiteitenlogboeken die expertkennis bewaren.',
+          ],
+        },
+        {
+          title: 'Interfaceconcept',
+          short: 'Low-code kwaliteitsborgingsmodule voor AI-ondersteunde QA',
+          paragraphs: [
+            'In overleg met de COROB-partners werd de kwaliteitsborgingsmodule ontworpen als low-code tool waarmee lasexperts de AI-modellen trainen die de laskwaliteit beoordelen. Operators annoteren sensordata die tijdens het proces worden vastgelegd, valideren gedetecteerde defecten en voegen nieuwe toe, zodat hun expertise centraal blijft.',
+            'De mock-ups werden besproken in heuristische evaluaties met COROB-stakeholders en getoetst aan richtlijnen voor HRI-interfaces.',
+          ],
+        },
+      ],
+      nextSteps: [
+        'De mock-up omzetten in een interactief webprototype',
+        'Het testen in Wizard-of-Oz-studies met lassers, operators en onderhoudspersoneel',
+        'Nagaan of onboardingwizards en een AI-chatbot de ervaren competentie verbeteren',
+        'Nagaan of uitleg, goedkeuringsmomenten en ingrijpmogelijkheden vertrouwen en autonomie verbeteren',
+      ],
+    },
+    {
+      subtitle: 'Mens-robotsamenwerking voor Industrie 5.0',
+      location: 'Wenen, Oostenrijk',
+      summary:
+        'Een Human-in-the-Loop-oplossing om de kwaliteitsinspectie en het polijsten van keramische wastafels semi-automatisch te maken, ontworpen met en voor werknemers op de werkvloer en geëvalueerd in een VR-simulatie.',
+      role: 'Junior onderzoeker in een interdisciplinair team',
+      problem:
+        'Het polijsten en inspecteren van keramische wastafels is handwerk dat op vakmanschap leunt. Oostenrijkse mkb-bedrijven wilden dit met een robot semi-automatiseren en de werknemer daarbij betrokken houden — en daarvoor is een manier nodig om de taak tussen mens en robot te verdelen die intuïtief, veilig en betrouwbaar aanvoelt.',
+      roleDetail: [
+        'Nam deel aan het contextueel onderzoek met eindgebruikers',
+        'Hielp het nieuwe mens-robottaakscenario te modelleren',
+        'Tekende de digitale schetsen van de vier interactieconcepten',
+        'Droeg bij aan de VR-gebruikersstudie en de data-analyse',
+      ],
+      outcomes: [
+        'Een werknemergericht taakmodel, gebaseerd op observatie op de werkvloer',
+        'Vier Mixed Reality-interactieconcepten rechtstreeks met elkaar vergeleken',
+        'VR-studie met 30 deelnemers, onder wie 5 echte eindgebruikers',
+        'Getrianguleerde ontwerprichtlijnen voor de volgende ontwikkelfase',
+      ],
+      background: [
+        { label: 'Context', text: 'Vlaggenschipproject over AI-gestuurde automatisering voor Industrie 5.0, in samenwerking met Oostenrijkse mkb-bedrijven.' },
+        { label: 'Project', text: 'Ontwikkeling van een Human-in-the-Loop-oplossing voor de semi-automatisering van productieprocessen.' },
+        { label: 'Methode', text: 'Aanpak met gemengde methoden, werknemergericht ontwerp.' },
+      ],
+      process: [
+        {
+          title: 'Contextueel onderzoek',
+          short: 'Polijsters op locatie geobserveerd en geïnterviewd',
+          paragraphs: [
+            'Tijdens een workshop met eindgebruikers werd contextueel onderzoek gedaan: we observeerden en spraken met de werknemers die wastafels met de hand polijsten.',
+          ],
+        },
+        {
+          title: 'Taakmodel',
+          short: 'Een hekloos mens-robotscenario gemodelleerd',
+          paragraphs: [
+            'De informatie van de werkvloer werd gebruikt om een nieuw gebruiksscenario te modelleren: een gezamenlijke, hekloze samenwerking tussen een robot en een menselijke operator voor de kwaliteitsinspectie en het polijsten van keramische wastafels.',
+          ],
+        },
+        {
+          title: 'Iteratief prototypen',
+          short: '4 Mixed Reality-interactievarianten geschetst',
+          paragraphs: [
+            'Op basis van dat scenario bedachten we een mens-robotinteractiesysteem om het werk van de werknemers semi-automatisch te maken, opgebouwd rond een Mixed Reality-interface met projectie.',
+            'Er werden vier varianten uitgewerkt, die verschilden in de apparaten en kanalen voor gebruikersinvoer en robotuitvoer, met als doel de beste te vinden qua objectieve en subjectieve gebruikerservaring.',
+            'Ik tekende digitale schetsen van de vier configuraties in Procreate op een iPad Pro. De wireframes werden iteratief besproken in afzonderlijke kritieksessies tot er een definitieve versie lag.',
+          ],
+        },
+        {
+          title: 'Gebruikerstests',
+          short: 'VR-studie met 30 deelnemers, hardop denken',
+          paragraphs: [
+            'Een junior ingenieur uit het team ontwikkelde een virtualrealitysimulatie die de geschetste configuraties realistisch en meeslepend nabootste — vier condities, in willekeurige volgorde aangeboden, in een within-subjectsopzet.',
+            '30 deelnemers voerden de inspectie- en polijsttaak in VR uit, in interactie met de robot via de vier modaliteiten en terwijl ze hardop dachten: 25 mensen met een technische achtergrond (uit de deelnemerspool van AIT en studenten van de TU Wien) en 5 eindgebruikers van de afdeling kwaliteitscontrole.',
+            'Deelnemers vulden vooraf een vragenlijst in, na elke conditie een vragenlijst en tot slot een semigestructureerd interview.',
+          ],
+        },
+        {
+          title: 'Resultaten',
+          short: 'Data getrianguleerd tot ontwerprichtlijnen',
+          paragraphs: [
+            'We combineerden de taakprestaties in de VR-simulatie met zelfrapportages uit vragenlijsten en een thematische analyse van interviewtranscripten en observatienotities om de condities te vergelijken.',
+            'Geen van de configuraties bleek significant beter. De oorspronkelijke onderzoeksvraag bleef open, maar de studie leverde belangrijke ontwerprichtlijnen op voor de verdere ontwikkeling van de oplossing.',
+            'Mijn idee is uiteindelijk geïmplementeerd door Profactor.',
+          ],
+          link: { label: 'Bekijk de oplossing bij Profactor' },
+        },
+      ],
+      learnings: [
+        'Mijn vaardigheden in digitaal ontwerp en schetsen aangescherpt.',
+        'Meerdere onderzoekstools en analysemethoden gebruikt om tot triangulatie te komen.',
+        'Beter geworden in rapporteren en presenteren in het Engels en het Duits.',
+        'Teamwerk in een multiculturele, interdisciplinaire omgeving.',
+      ],
+    },
+    {
+      subtitle: 'Stagiair UX-designer bij een IT-consultancy',
+      summary:
+        'Een curriculaire stage van 6 maanden bij een IT-consultancy: ideevorming, ontwerp en tests van webplatforms voor het Consortium voor Technologische Innovatie van de Italiaanse Kamers van Koophandel, met een Agile aanpak.',
+      role: 'Stagiair UX-design',
+      problem:
+        'Twee webplatforms in opdracht van het Consortium voor Technologische Innovatie van de Italiaanse Kamers van Koophandel moesten rond hun gebruikers worden ontworpen en in een Agile omgeving worden opgeleverd.',
+      roleDetail: [
+        'Ontwikkelde persona’s op basis van webanalytics en eerder onderzoek',
+        'Schetste een customer journey om de gebruikerservaring in kaart te brengen',
+        'Maakte wireframes van webpagina’s met de junior visual designer',
+        'Stelde de spreadsheet op voor de interne User Acceptance Testing (UAT)',
+      ],
+      outcomes: [
+        'Wireframes besproken en aangepast op basis van feedback van de klant',
+        'Meerdere rondes alfatests om bugs en bruikbaarheidsproblemen vóór de lancering te vinden',
+        'Webplatforms eind 2022 in hun volledige versie gelanceerd',
+      ],
+      background: [
+        { label: 'Context', text: 'Curriculaire stage van 6 maanden bij een IT-consultancy.' },
+        { label: 'Projecten', text: 'Twee hoofdprojecten in opdracht van het Consortium voor Technologische Innovatie van de Italiaanse Kamers van Koophandel.' },
+        { label: 'Methode', text: 'Design Thinking, gebruikersgericht ontwerp en Agile prototyping.' },
+      ],
+      process: [
+        {
+          title: 'Ideevorming',
+          short: 'Klantgesprekken, persona’s, customer journey',
+          paragraphs: [
+            'De projecten begonnen met een eerste gesprek met de klanten om de belangrijkste ontwerpeisen vast te stellen.',
+            'Persona’s werden ontwikkeld op basis van webanalytics en eerder onderzoek om meer te weten te komen over de doelgebruikers. Een customer journey werd geschetst om het interactieve proces te visualiseren en de gebruikerservaring in kaart te brengen.',
+          ],
+        },
+        {
+          title: 'Iteratief ontwerp',
+          short: 'Wireframes in Miro, besproken met de klant',
+          paragraphs: [
+            'Samen met de junior visual designer maakte ik wireframes van webpagina’s in Miro. De prototypes werden stap voor stap besproken en aangepast op basis van de feedback van de klant.',
+          ],
+        },
+        {
+          title: 'Debuggen',
+          short: 'UAT-spreadsheet en rondes alfatests',
+          paragraphs: [
+            'Ik stelde de spreadsheet op voor de interne User Acceptance Testing (UAT) en werkte met het ontwikkelteam aan meerdere rondes alfatests vóór de lancering, om bugs en bruikbaarheidsproblemen op te sporen.',
+            'De projecten liepen door na het einde van mijn stage in juli 2022, en de webplatforms werden eind 2022 in hun volledige versie gelanceerd.',
+          ],
+        },
+      ],
+      learnings: [
+        'Agile ontwikkeling in de voortdurend veranderende wereld van IT-consultancy.',
+        'Creatieve en probleemoplossende vaardigheden bij ideevorming en ontwerp.',
+        'Teamwerk met designers en ontwikkelaars aan UX-deliverables.',
+        'Rapporteren en presenteren aan stakeholders.',
+      ],
+    },
+  ],
+
+  masterHci: {
+    title: 'Master in HCI',
+    intro: 'Projecten waaraan ik tijdens mijn master Human-Computer Interaction heb bijgedragen, tussen Trento en Wenen.',
+    diversity: {
+      title: 'Verschillende landen, diverse teams',
+      text: 'Ik heb in verschillende landen gewerkt, in teams die divers waren qua leeftijd, expertise, nationaliteit en persoonlijke verhalen.',
+      places: ['Trento, Italië', 'Wenen, Oostenrijk'],
+      dimensions: ['Leeftijd', 'Expertise', 'Nationaliteit', 'Persoonlijke verhalen'],
+    },
+  },
+
+  uniProjects: [
+    {
+      subtitle: 'Een AR-installatie bedenken in Wenen',
+      university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
+      course: 'Design Thinking — Ideevorming',
+      role: 'Onderzoeker en creatieveling in een horizontaal team',
+      method: 'Design thinking, kwalitatief onderzoek, ontwerpworkshop en -spellen',
+      output: 'Onderzoeksresultaten, ontwerpconcept',
+      brief:
+        'Groepsproject: een AR-applicatie om milieuvriendelijk gedrag en het gebruik van de openbare ruimte te stimuleren in de wijk Seestadt Aspern in Wenen.',
+      steps: [
+        { title: 'Seestadt verkennen', text: 'Tijdens een rondleiding zagen we weinig groen en een beperkt gebruik van de openbare ruimte.' },
+        { title: 'Ideeën bedenken', text: 'Een AR-systeem dat bomen en virtuele objecten projecteert om het grijze plein voor het metrostation tot leven te brengen.' },
+        { title: 'Literatuur en experts', text: 'Ik bestudeerde literatuur en interviewde 3 experts in gebruikersgerichte VR/AR-toepassingen over de menselijke factoren om rekening mee te houden.' },
+        { title: 'Culturele probes', text: 'Twee wekelijkse uitdagingen over duurzame mobiliteit en over de voorzieningen die bewoners graag in de buurt zouden hebben.' },
+        { title: 'Persona’s en scenario’s', text: 'User journeys om knelpunten en ontwerprichtingen te vinden.' },
+        { title: 'Ontwerpworkshop', text: 'Het meubilair voor de installatie bepaald en criteria opgesteld om visuele overvolheid te voorkomen.' },
+        { title: 'Ontwerpspel', text: 'Een bordspel over hoe het voelt om een virtuele ruimte te delen en samen aan te passen.' },
+        { title: 'Provocerend object', text: 'Een poster die pleitte voor meer auto’s, getest in Seestadt en aan de TU Wien.' },
+      ],
+      result:
+        'Een modulair, toegankelijk meubelstuk met sensoren en een QR-code, en een AR-omgeving waarin planten groeien naarmate er meer metroreizigers worden geteld.',
+      learnings: [
+        'Een design-thinking-mindset eigen gemaakt',
+        'Gebruik van meerdere onderzoeks- en creatieve tools',
+        'Problemen oplossen en het team coördineren ondanks de lockdownbeperkingen',
+      ],
+    },
+    {
+      subtitle: 'De ervaring van studenten die op afstand colleges volgen onderzocht',
+      university: 'Universiteit van Trento — MSc Human-Computer Interaction',
+      course: 'Kwalitatief onderzoek en participatief ontwerp',
+      role: 'UX-onderzoeker in een horizontaal team',
+      method: 'Kwalitatief onderzoek, participatieve ontwerpworkshop',
+      output: 'Onderzoeksresultaten, persona’s, workshopmateriaal',
+      brief:
+        'Groepsproject: onderzoek naar de ervaring van studenten met colleges via Zoom, en naar remedies tegen zoommoeheid.',
+      steps: [
+        { title: 'De vraag bepalen', text: 'Zoommoeheid: ongemak en uitputting door langdurig gebruik van videobelplatforms (Nadler, 2020).' },
+        { title: 'Onderzoek met meerdere methoden', text: 'Virtuele etnografie van 5 omgevingen, 2 interviews per teamlid, 1 online focusgroep met 5 studenten.' },
+        { title: 'Analyseren', text: 'Thematische analyse en affiniteitsdiagrammen: slecht welzijn, lagere productiviteit, gebrek aan sociale interactie.' },
+        { title: 'Participatieve workshop', text: 'Na een pilot zetten twee groepen studenten negatieve scenario’s om in betere.' },
+      ],
+      result:
+        'Ontwerprichtingen op basis van het workshopmateriaal, gebundeld in een document voor studenten die voor het eerst online colleges volgen.',
+      learnings: [
+        'Een reeks kwalitatieve onderzoekstechnieken uitgeprobeerd',
+        'Proces en resultaten kritisch op vooringenomenheid beoordeeld, alleen en met mijn team',
+        'De focusgroep begeleid en de workshop mee begeleid',
+      ],
+    },
+    {
+      title: 'E-learningplatform',
+      subtitle: 'Voor leerlingen met specifieke onderwijsbehoeften',
+      university: 'Universiteit van Trento — MSc Human-Computer Interaction',
+      course: 'Onderwijstechnologie',
+      role: 'UX-designer in een horizontaal team, communicatie met stakeholders',
+      method: 'Gebruikersgericht ontwerp, iteratieve aanpak',
+      output: 'High-fidelity wireframes van de platforminterface',
+      brief:
+        'Groepsproject: ontwerp van een e-learningplatform voor leerlingen met leerstoornissen, onder begeleiding van cognitief psychologen en webontwikkelaars.',
+      steps: [
+        { title: 'Richtlijnen bepalen', text: 'WCAG-principes en literatuuronderzoek. Ik richtte me op dyslexie en lesgeven aan leerlingen met dyslexie.' },
+        { title: 'Plannen met de opdrachtgevers', text: 'Vragenronde met het expertpanel over eindgebruikers, gebruikscontext en kernfuncties. Wij werkten aan de docenteninterface.' },
+        { title: 'Informatiearchitectuur', text: 'Entiteit-relatiediagrammen en taakmodellen voor scenario’s zoals synchroon versus asynchroon lesgeven.' },
+        { title: 'Denken > Ontwerpen > Beoordelen', text: 'Papieren schetsen, daarna wireframes in InVision en Miro, herzien na periodieke reviews met de experts.' },
+      ],
+      result:
+        'Een mock-up die van experts en docenten het hoogste cijfer kreeg, bedoeld om te worden opgenomen in het volledige platform voor scholen in Trentino-Zuid-Tirol, Italië.',
+      learnings: [
+        'Teamwerk tussen informatica, media-informatica en psychologie',
+        'Diagrammen om de workflow van gebruikers te volgen en kernfuncties te bepalen',
+        'Presentatie- en bemiddelingsvaardigheden richting het expertpanel',
+      ],
+    },
+  ],
+
+  references: [
+    { date: 'November 2026', context: 'EngD-trainee, Technische Universiteit Eindhoven' },
+    { date: 'Februari 2026', context: 'Promovendus, COROB · EU Horizon Europe-project' },
+    { date: 'Juni 2024', context: 'Tutor, DXB110 Principles of Interaction and UX Design' },
+    { date: 'Juni 2023', context: 'Promotiebeurs, Australian Cobotics Centre' },
+    { date: 'April 2023', context: 'Afgestudeerd onderzoeker, AIT Center for Technology Experience' },
+  ],
+};
