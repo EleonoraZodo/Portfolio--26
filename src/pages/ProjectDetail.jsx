@@ -286,8 +286,22 @@ export default function ProjectDetail() {
                   {images.length > 1 && (
                     <Grid container spacing={2} sx={{ mt: 3 }}>
                       {images.map((src, k) => (
-                        <Grid key={src} size={{ xs: 12, md: k === 0 ? 12 : 6 }}>
-                          <Figure src={src} alt={`${step.title} ${k + 1}`} />
+                        // Equal-size gallery; each screen opens full size in a new tab
+                        <Grid key={src} size={{ xs: 12, sm: 6, md: 12 / Math.min(images.length, 3) }}>
+                          <Link href={src} target="_blank" rel="noopener" sx={{ display: 'block' }}>
+                            {/* Same-size frames: each screen is fitted inside, whatever its shape */}
+                            <Box
+                              component="img"
+                              src={src}
+                              alt={`${step.title} ${k + 1}`}
+                              loading="lazy"
+                              sx={{
+                                width: '100%', aspectRatio: '4 / 3', objectFit: 'contain', display: 'block',
+                                bgcolor: '#f2f2f2', borderRadius: 0, border: '1px solid rgba(0,0,0,0.12)',
+                              }}
+                            />
+                            <Box component="span" sx={visuallyHidden}>{t('a11y.newTab')}</Box>
+                          </Link>
                         </Grid>
                       ))}
                     </Grid>

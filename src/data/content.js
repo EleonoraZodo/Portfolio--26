@@ -295,7 +295,7 @@ export const projects = [
         title: 'Data analysis and synthesis via the METUX framework',
         short: 'Triangulated findings through the METUX lens.',
         paragraphs: [
-          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes how technology satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over quality decisions.',
+          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes how technology satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over quality decisions.',
           'These became 9 design implications, from progressive onboarding and mentorship to explainable error pop-ups, override controls, approval checkpoints and activity logs that preserve expert knowledge.',
         ],
       },
@@ -303,11 +303,11 @@ export const projects = [
         title: 'Interface concept',
         short: 'Low-code Quality Assurance module for AI-assisted QA.',
         wide: true,
-        images: ['images/corob-qa-main.png', 'images/corob-qa-performance.png', 'images/corob-qa-dataset.png'],
+        images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png', 'images/corob-qa-performance.png'],
         paragraphs: [
           'The interface concept rests on two scientific bases. Four of the nine **HUROX** constructs ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) defined what operators should experience: learnability, controllability, trust and satisfaction. The survey’s lower scores for trust and controllability showed where the design had to work hardest: transparent process data, override controls and approval checkpoints. The **design guidelines for collaborative industrial robot interfaces** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) then served as heuristics to evaluate each iteration.',
           'In coordination with the COROB partners, the Quality Assurance module was designed as a low-code tool that lets welding experts train the AI models that assess weld quality. Operators annotate sensor data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
-          'The mock-up was iterated from V1.0 to V2.2 in heuristic evaluations with COROB partners. The concept and screens are documented in the public deliverable D3.3 “Human-centred UX Design and Evaluation”.',
+          'The mock-up was iterated from V1.0 to V2.2 in heuristic evaluations with COROB partners. The concept and screens are documented in the public deliverable [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf).',
         ],
       },
     ],
