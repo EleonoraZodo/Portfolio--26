@@ -76,7 +76,7 @@ export default {
 
   projects: [
     {
-      title: 'Autonomie und Kompetenz von Schweißern stärken',
+      title: 'Autonomie und Kompetenz von Schweißern angesichts der Automatisierung stärken',
       subtitle: 'Mensch-Maschine-Schnittstellen zur Steuerung von Multi-Roboter-Zellen für das kundenspezifische Lichtbogenschweißen gestalten',
       location: 'Eindhoven, Niederlande',
       summary:
@@ -88,28 +88,27 @@ export default {
         after: ' unter der Finanzhilfevereinbarung Nr. 101120640 gefördert. Die geäußerten Ansichten und Meinungen entsprechen jedoch ausschließlich denen des Autors bzw. der Autoren und spiegeln nicht zwingend die der Europäischen Union wider. Weder die Europäische Union noch die Bewilligungsbehörde können dafür verantwortlich gemacht werden.',
       },
       problem:
-        'KI-gestützte Roboter werden erfahrene Schweißer zu Aufsichtspersonen einer teilautomatisierten Produktion machen. Mensch-Roboter-Kollaboration verspricht Sicherheit und Produktivität, doch ihre Auswirkungen auf das Gefühl von Autonomie, Kompetenz und Verbundenheit der Beschäftigten sind kaum erforscht. Wie kann die Schnittstelle Bedienern die Kontrolle lassen und ihnen helfen, sich weiterzuentwickeln?',
+        'KI-gestützte Roboter werden erfahrene Schweißer zu Aufsichtspersonen einer teilautomatisierten Produktion machen. Mensch-Roboter-Kollaboration verspricht Sicherheit und Produktivität, doch ihre Auswirkungen auf die psychologischen Bedürfnisse der Beschäftigten sind kaum erforscht. Wie kann die Schnittstelle das Gefühl von Kontrolle und Kompetenz der Schweißer bei der Interaktion mit den Robotern unterstützen?',
       roleDetail: [
-        'Contextual Inquiry und Experteninterview im F&E-Zentrum durchgeführt',
-        'Umfrage erstellt und auf Englisch, Spanisch und Griechisch bereitgestellt',
-        'Szenariobasierte Fokusgruppen konzipiert (Personas und Workflow-Probes)',
-        'Alle Daten analysiert und die Ergebnisse in Gestaltungsimplikationen übersetzt',
+        'Contextual Inquiry und Experteninterview im F&E-Zentrum durchgeführt.',
+        'Umfrage erstellt und auf Englisch, Spanisch und Griechisch bereitgestellt.',
+        'Szenariobasierte Fokusgruppen konzipiert (Personas und Workflow-Probes).',
+        'Alle Daten analysiert und die Ergebnisse in Gestaltungsimplikationen übersetzt.',
       ],
       outcomes: [
-        'Reibungspunkte beim Wechsel vom manuellen zum robotergestützten Schweißen erfasst',
-        'Umfrage: hohe erwartete Zufriedenheit (5,67/7), aber nur mäßiges Vertrauen (4,38/7)',
-        '9 Gestaltungsimplikationen, z. B. Freigabepunkte, erklärbare Warnungen, schrittweises Onboarding',
-        'Low-Code-Schnittstellenkonzept zur Qualitätssicherung, um KI-Qualitätsmodelle zu trainieren',
+        'Reibungspunkte beim Wechsel vom manuellen zum robotergestützten Schweißen erfasst.',
+        'Umfrage: hohe erwartete Zufriedenheit (5,67/7), aber nur mäßiges Vertrauen (4,38/7).',
+        '9 Gestaltungsimplikationen, z. B. Freigabepunkte, erklärbare Warnungen, schrittweises Onboarding.',
+        'Low-Code-Schnittstellenkonzept zur Qualitätssicherung, um KI-Qualitätsmodelle zu trainieren.',
       ],
       background: [
-        { label: 'Kontext', text: '[COROB](https://corob-project.eu/), ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM).' },
+        { label: 'Kontext', text: '[COROB](https://corob-project.eu/), ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM). Im Konsortium leitet die [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) das menschzentrierte UX-Design und dessen Evaluation.' },
         { label: 'Projektumfang', text: 'Untersuchen, wie die Einführung der Roboter die Arbeitspraxis von Bedienern verändern werden und wie bewusst gestaltete Schnittstellen ihre psychologischen Grundbedürfnisse unterstützen können.' },
         { label: 'Methode', text: 'Design-Fallstudie ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) mit gemischten Methoden, induktiv und mithilfe des METUX-Modells (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) ausgewertet.' },
       ],
       process: [
         {
           title: 'Sichtung der Fachliteratur und der Prozessdokumentation',
-          period: 'Nov.–Jan. 2024',
           short: 'Die Aufgabenverteilung zwischen Bediener und Robotersystem erfasst, unter Berücksichtigung ihrer jeweiligen Fähigkeiten und Grenzen in Bezug auf die zu automatisierenden Prozesse (GMAW und WAAM).',
           paragraphs: [
             'Ich habe die Projektdokumentation von COROB ausgewertet, um Funktionen und Einschränkungen der beiden Zellen auf ihrem angestrebten Technologie-Reifegrad (TRL) zu erfassen. Ziel war es, die Rolle von Schweißern als künftige Early Adopter der Technologie zu umreißen und herauszufinden, welche Fähigkeiten nötig sind, um die automatisierten Prozesse zu konfigurieren, zu überwachen und ihre Endqualität zu prüfen, und welche Funktionen die Benutzeroberfläche integrieren sollte, um die Prozesssteuerung zu erleichtern.',
@@ -118,7 +117,6 @@ export default {
         },
         {
           title: 'Contextual Inquiry',
-          period: 'Feb. 2025',
           short: 'Besuch des [F&E-Zentrums von LORTEK](https://www.lortek.es/en): Rundgang durch die Lichtbogenschweißzellen und das Labor für zerstörende Prüfung sowie Interview mit einem ehemaligen Handschweißer.',
           paragraphs: [
             'Im [F&E-Zentrum von LORTEK](https://www.lortek.es/en), dem Hauptprojektpartner, habe ich die Lichtbogenschweißzellen und das Labor für zerstörende Prüfung besichtigt und dabei beobachtet, wie das Personal arbeitet und wie die Umgebung die Produktion beeinflusst. Ich habe ein halbstrukturiertes Interview mit einem ehemaligen Handschweißer geführt, der heute als Techniker für Roboterschweißen arbeitet; ein Junior-Forschungsingenieur half bei Bedarf beim Übersetzen zwischen Englisch und Spanisch/Euskera.',
@@ -177,7 +175,7 @@ export default {
         },
         {
           title: 'Fokusgruppen',
-          short: 'Personas und Workflow-Probes mit 8 Fachleuten.',
+          short: 'Zwei Online-Fokusgruppen mit 8 Fachleuten, mit Personas und Workflow-Probes.',
           paragraphs: [
             'Versuche, örtliche Schweißbetriebe und Schweißschulen persönlich zu besuchen, waren nicht erfolgreich, daher haben wir **zwei szenariobasierte Online-Fokusgruppen** organisiert:\n- **COROB-Stakeholder** (30 Min.): ein leitender Automatisierungsingenieur, zwei Forschende in Digitalisierung und Robotersteuerung, ein IIoT-Datenarchitekt und ein Softwareingenieur mit Expertise in Anthropologie.\n- **Externe Fachleute** (75 Min.), rekrutiert über mein berufliches Netzwerk: ein Berater für digitale Transformation in der Metallbearbeitung und ehemaliger Schweißer, ein UX/UI-Berater mit Promotion in HRI und ein leitender HRI-Wissenschaftler.',
             'Die Teilnehmenden gingen Workflow-Probes beider Zellen und vier fiktive Personas durch, vom erfahrenen Schweißer mit 30 Jahren Berufspraxis bis zum jungen Robotikingenieur, und diskutierten, wo sich Bediener in Kontrolle fühlen würden und wo nicht.',
@@ -185,27 +183,31 @@ export default {
         },
         {
           title: 'Datenanalyse und Synthese mit dem METUX-Modell',
-          short: 'Ergebnisse durch die METUX-Brille trianguliert.',
+          link: { label: 'Zum Konferenzposter' },
+          short: 'Ergebnisse auf Autonomie, Kompetenz und Verbundenheit bezogen; veröffentlicht auf der NordiCHI ’26.',
           paragraphs: [
-            'Die Ergebnisse der drei Quellen wurden trianguliert und mithilfe des **METUX-Modells** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) auf Autonomie, Kompetenz und Verbundenheit bezogen. METUX beschreibt, wie Technologie drei psychologische Grundbedürfnisse erfüllt oder frustriert: **Autonomie**, d. h. Handlungsfähigkeit und Selbstbestimmtheit (Self-Endorsement) erleben und das eigene Handeln unter Kontrolle haben; **Kompetenz**, d. h. sich fähig und wirksam fühlen und wachsen können; und **soziale Eingebundenheit**, d. h. sich verbunden und zugehörig fühlen. Von den sechs Sphären der Technologieerfahrung habe ich mich auf drei konzentriert: **Adoption**, **Interface** und **Aufgabe**. Drei Themen stachen hervor:\n- Onboarding und Einrichtung sind große Hürden für die Einführung.\n- Implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar.\n- Bediener wünschen sich Transparenz und das letzte Wort bei Qualitätsentscheidungen.',
+            'Die Ergebnisse der drei Quellen wurden trianguliert und mithilfe des **METUX-Modells** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) auf Autonomie, Kompetenz und Verbundenheit bezogen. METUX beschreibt, ob und wie eine Technologie – und ihr Design – drei psychologische Grundbedürfnisse erfüllt oder frustriert: **Autonomie**, d. h. Handlungsfähigkeit und Selbstbestimmtheit (Self-Endorsement) erleben und das eigene Handeln unter Kontrolle haben; **Kompetenz**, d. h. sich fähig und wirksam fühlen und wachsen können; und **soziale Eingebundenheit**, d. h. sich verbunden und zugehörig fühlen. Von den sechs Sphären der Technologieerfahrung habe ich mich auf drei konzentriert: **Adoption**, **Interface** und **Aufgabe**. Drei Themen stachen hervor:\n- Onboarding und Einrichtung sind große Hürden für die Einführung.\n- Implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar.\n- Bediener wünschen sich Transparenz und das letzte Wort bei Qualitätsentscheidungen.',
             'Daraus entstanden 9 Gestaltungsimplikationen, von schrittweisem Onboarding und Mentoring bis zu erklärbaren Fehlermeldungen, Eingriffsmöglichkeiten, Freigabepunkten und Aktivitätsprotokollen, die Expertenwissen bewahren.',
+            'Die Ergebnisse meiner Nutzerforschung mündeten in ein veröffentlichtes Late-Breaking-Work-Paper auf der [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },
         {
           title: 'Schnittstellenkonzept',
-          short: 'Low-Code-Modul zur KI-gestützten Qualitätssicherung.',
+          short: 'Mock-up der digitalen COROB-Plattform (HMI).',
           paragraphs: [
-            'Das Schnittstellenkonzept beruht auf zwei wissenschaftlichen Grundlagen. Vier der neun **HUROX**-Konstrukte ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) legten fest, was Bediener erleben sollen: Erlernbarkeit, Kontrollierbarkeit, Vertrauen und Zufriedenheit. Die niedrigeren Umfragewerte für Vertrauen und Kontrollierbarkeit zeigten, wo das Design am meisten leisten musste: transparente Prozessdaten, Eingriffsmöglichkeiten und Freigabepunkte. Die **Gestaltungsrichtlinien für Benutzeroberflächen kollaborativer Industrieroboter** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) dienten anschließend als Heuristiken, um jede Iteration zu bewerten.',
-            'In Abstimmung mit den COROB-Partnern wurde das Qualitätssicherungsmodul als Low-Code-Werkzeug gestaltet, mit dem Schweißfachleute die KI-Modelle trainieren, die die Nahtqualität bewerten. Bediener annotieren die während des Prozesses erfassten Sensordaten, bestätigen erkannte Fehler und ergänzen neue, sodass ihr Fachwissen im Mittelpunkt bleibt.',
-            'Das Mock-up wurde in heuristischen Evaluationen mit COROB-Partnern von V1.0 bis V2.2 weiterentwickelt. Konzept und Screens sind im öffentlichen Deliverable [D3.3 „Human-centred UX Design and Evaluation“](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf) dokumentiert.',
+            'Parallel zur Nutzerforschung, die die erwartete User Experience umriss, haben wir am **Mock-up der Benutzeroberfläche** gearbeitet. Dank an [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), die das Designsystem im Rahmen ihres Final Master Project am Fachbereich Industrial Design der TU/e entwickelt hat.',
+            'Als Teammitglied habe ich mich auf das Design des **Qualitätsprüfungsmoduls** konzentriert. Die Funktion ist als Low-Code-Werkzeug gedacht, mit dem Schweißexperten ML-Modelle zur Fehlererkennung trainieren können. Sie basiert auf der Active-Learning-Lösung, die COROB-Partner entwickelt haben. Nutzer annotieren während des Prozesses erfasste Daten, bestätigen erkannte Fehler und ergänzen neue, sodass ihre Expertise im Mittelpunkt bleibt.',
+          ],
+          after: [
+            'Das Mock-up wurde in heuristischen Evaluationen mit COROB-Partnern von V1.0 bis V2.2 weiterentwickelt und dabei an den Richtlinien von Frijns und Schmidbauer ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)) ausgerichtet. Konzept und Screens sind im öffentlichen Deliverable [D3.3 „Human-centred UX Design and Evaluation“](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf) dokumentiert. Das Mock-up diente als Vorlage für die eigentliche digitale Plattform, die von den [Begünstigten des COROB-Konsortiums](https://corob-project.eu/beneficiaries/) im Rahmen der Lösung CAN-IA entwickelt wurde. Die Videos unten zeigen eine Vorschau der umgesetzten Plattform.',
           ],
         },
       ],
       nextSteps: [
-        'Das Mock-up in einen interaktiven Web-Prototyp überführen',
-        'Ihn in Wizard-of-Oz-Studien mit Schweißern, Bedienern und Instandhaltungspersonal testen',
-        'Prüfen, ob Onboarding-Assistenten und ein KI-Chatbot die wahrgenommene Kompetenz verbessern',
-        'Prüfen, ob Erklärungen, Freigabepunkte und Eingriffsmöglichkeiten Vertrauen und Autonomie verbessern',
+        'An einem funktionalen Prototyp der Benutzeroberfläche arbeiten (mit modernen Frontend-Frameworks), der über industrielle IIoT-Netzwerkprotokolle mit dem digitalen Zwilling der Mehrroboterzellen verbunden werden kann. Neue Literatur zum Einsatz von ML bei der Automatisierung des kundenspezifischen Lichtbogenschweißens in das Prototypdesign einbeziehen und Lösungen der erklärbaren KI erkunden, um das Bewusstsein der Nutzer für KI-Vorhersagen zu stärken.',
+        'Ihn in einer Wizard-of-Oz-Laborstudie mit den Zielgruppen testen.',
+        'Zwei Konfigurationen vergleichen, die sich in der Art der Unterstützung für die Nutzer unterscheiden.',
+        'Die UX mit validierten Skalen zur Mensch-Roboter-Kollaboration und zur Mensch-KI-Interaktion bewerten.',
       ],
     },
     {
@@ -217,16 +219,16 @@ export default {
       problem:
         'Das Polieren und Prüfen keramischer Waschbecken ist manuelle Arbeit, die auf handwerklichem Können beruht. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei die Beschäftigten einbinden — dafür braucht es eine Aufgabenteilung zwischen Mensch und Roboter, die sich intuitiv, sicher und vertrauenswürdig anfühlt.',
       roleDetail: [
-        'An der Contextual Inquiry mit Endnutzern mitgewirkt',
-        'Beim Modellieren des neuen Mensch-Roboter-Aufgabenszenarios mitgearbeitet',
-        'Die digitalen Skizzen der vier Interaktionskonzepte gezeichnet',
-        'An der VR-Nutzerstudie und der Datenauswertung mitgearbeitet',
+        'An der Contextual Inquiry mit Endnutzern mitgewirkt.',
+        'Beim Modellieren des neuen Mensch-Roboter-Aufgabenszenarios mitgearbeitet.',
+        'Die digitalen Skizzen der vier Interaktionskonzepte gezeichnet.',
+        'An der VR-Nutzerstudie und der Datenauswertung mitgearbeitet.',
       ],
       outcomes: [
-        'Ein beschäftigtenzentriertes Aufgabenmodell auf Basis von Beobachtungen in der Fertigung',
-        'Vier Mixed-Reality-Interaktionskonzepte direkt miteinander verglichen',
-        'VR-Studie mit 30 Teilnehmenden, darunter 5 echte Endnutzer',
-        'Triangulierte Gestaltungsrichtlinien für die nächste Entwicklungsphase',
+        'Ein beschäftigtenzentriertes Aufgabenmodell auf Basis von Beobachtungen in der Fertigung.',
+        'Vier Mixed-Reality-Interaktionskonzepte direkt miteinander verglichen.',
+        'VR-Studie mit 30 Teilnehmenden, darunter 5 echte Endnutzer.',
+        'Triangulierte Gestaltungsrichtlinien für die nächste Entwicklungsphase.',
       ],
       background: [
         { label: 'Kontext', text: 'Leuchtturmprojekt zu KI-gestützter Automatisierung für eine Industrie 5.0, in Kooperation mit österreichischen KMU.' },
@@ -292,15 +294,15 @@ export default {
       problem:
         'Zwei Webplattformen im Auftrag des Konsortiums für technologische Innovation der italienischen Handelskammern sollten rund um ihre Nutzer gestaltet und in einem agilen Umfeld ausgeliefert werden.',
       roleDetail: [
-        'Personas auf Basis von Webanalysen und früheren Studien entwickelt',
-        'Eine Customer Journey skizziert, um die User Experience abzubilden',
-        'Wireframes für Webseiten mit dem Junior Visual Designer erstellt',
-        'Die Tabelle für die internen User Acceptance Tests (UAT) entworfen',
+        'Personas auf Basis von Webanalysen und früheren Studien entwickelt.',
+        'Eine Customer Journey skizziert, um die User Experience abzubilden.',
+        'Wireframes für Webseiten mit dem Junior Visual Designer erstellt.',
+        'Die Tabelle für die internen User Acceptance Tests (UAT) entworfen.',
       ],
       outcomes: [
-        'Wireframes anhand des Kundenfeedbacks überprüft und angepasst',
-        'Mehrere Alpha-Testzyklen, um Fehler und Usability-Probleme vor dem Launch zu finden',
-        'Webplattformen Ende 2022 in ihrer vollständigen Version gestartet',
+        'Wireframes anhand des Kundenfeedbacks überprüft und angepasst.',
+        'Mehrere Alpha-Testzyklen, um Fehler und Usability-Probleme vor dem Launch zu finden.',
+        'Webplattformen Ende 2022 in ihrer vollständigen Version gestartet.',
       ],
       background: [
         { label: 'Kontext', text: 'Sechsmonatiges Pflichtpraktikum in einer IT-Beratung.' },
@@ -375,9 +377,9 @@ export default {
       result:
         'Ein modulares, barrierefreies Möbelstück mit Sensoren und QR-Code sowie eine AR-Umgebung, in der Pflanzen wachsen, je mehr U-Bahn-Fahrgäste gezählt werden.',
       learnings: [
-        'Eine Design-Thinking-Haltung angenommen',
-        'Einsatz vieler Forschungs- und Kreativwerkzeuge',
-        'Problemlösen und Teamkoordination trotz Lockdown-Einschränkungen',
+        'Eine Design-Thinking-Haltung angenommen.',
+        'Einsatz vieler Forschungs- und Kreativwerkzeuge.',
+        'Problemlösen und Teamkoordination trotz Lockdown-Einschränkungen.',
       ],
     },
     {
@@ -398,9 +400,9 @@ export default {
       result:
         'Gestaltungsrichtungen aus den Workshop-Artefakten, zusammengefasst in einem Dokument für Studierende, die zum ersten Mal Online-Lehrveranstaltungen besuchen.',
       learnings: [
-        'Eine Reihe qualitativer Forschungsmethoden ausprobiert',
-        'Prozess und Ergebnis kritisch auf Verzerrungen geprüft, allein und mit meinem Team',
-        'Die Fokusgruppe moderiert und den Workshop mitmoderiert',
+        'Eine Reihe qualitativer Forschungsmethoden ausprobiert.',
+        'Prozess und Ergebnis kritisch auf Verzerrungen geprüft, allein und mit meinem Team.',
+        'Die Fokusgruppe moderiert und den Workshop mitmoderiert.',
       ],
     },
     {
@@ -422,9 +424,9 @@ export default {
       result:
         'Ein Mock-up, das von Fachleuten und Lehrenden mit der Bestnote bewertet wurde und in die vollständige Plattform für Schulen in Trentino-Südtirol, Italien, einfließen soll.',
       learnings: [
-        'Teamarbeit zwischen Informatik, Medieninformatik und Psychologie',
-        'Diagramme, um Nutzerabläufe nachzuvollziehen und Kernfunktionen zu bestimmen',
-        'Präsentations- und Vermittlungsfähigkeiten gegenüber dem Expertengremium',
+        'Teamarbeit zwischen Informatik, Medieninformatik und Psychologie.',
+        'Diagramme, um Nutzerabläufe nachzuvollziehen und Kernfunktionen zu bestimmen.',
+        'Präsentations- und Vermittlungsfähigkeiten gegenüber dem Expertengremium.',
       ],
     },
   ],

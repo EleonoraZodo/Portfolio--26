@@ -4,12 +4,9 @@ import { Box, Button, Chip, Container, Grid2 as Grid, Link, Paper, Stack, Typogr
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import PlaceOutlinedIcon from '@mui/icons-material/PlaceOutlined';
 import CheckCircleOutlineIcon from '@mui/icons-material/CheckCircleOutline';
-import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import LockOutlinedIcon from '@mui/icons-material/LockOutlined';
 import AccountBalanceOutlinedIcon from '@mui/icons-material/AccountBalanceOutlined';
-import PictureAsPdfOutlinedIcon from '@mui/icons-material/PictureAsPdfOutlined';
-import PlayCircleOutlineIcon from '@mui/icons-material/PlayCircleOutline';
 import { visuallyHidden } from '@mui/utils';
 import ProjectTimeline from '../components/ProjectTimeline';
 import RichText from '../components/RichText';
@@ -105,52 +102,6 @@ export default function ProjectDetail() {
               {p.location ? ` · ${p.location}` : ''}
             </Typography>
           </Stack>
-          {p.poster && (
-            // "Check the poster presented at NordiCHI '26": both parts are links
-            <Stack direction="row" spacing={1} alignItems="center" sx={{ mt: 2.5 }}>
-              <PictureAsPdfOutlinedIcon fontSize="small" />
-              <Typography>
-                {t('detail.posterLine').split(/(\{poster\}|\{conf\})/).map((part, i) => {
-                  const linkSx = { color: 'inherit', fontWeight: 600, textDecorationColor: 'rgba(255,255,255,0.6)' };
-                  if (part === '{poster}') {
-                    return (
-                      <Link key={i} href={p.poster.url} target="_blank" rel="noopener" sx={linkSx}>
-                        {t('detail.posterWord')}
-                        <Box component="span" sx={visuallyHidden}> (PDF) {t('a11y.newTab')}</Box>
-                      </Link>
-                    );
-                  }
-                  if (part === '{conf}') {
-                    return (
-                      <Link key={i} href={p.poster.conferenceUrl} target="_blank" rel="noopener" sx={linkSx}>
-                        {p.poster.conference}
-                        <Box component="span" sx={visuallyHidden}> {t('a11y.newTab')}</Box>
-                      </Link>
-                    );
-                  }
-                  return part;
-                })}
-              </Typography>
-            </Stack>
-          )}
-          {p.demos?.length > 0 && (
-            // "Watch the final use case demos: GMAW welding · WAAM repair"
-            <Stack direction="row" spacing={1} alignItems="center" sx={{ mt: 1.5 }}>
-              <PlayCircleOutlineIcon fontSize="small" />
-              <Typography>
-                {t('detail.demo')}{' '}
-                {p.demos.map((d, k) => (
-                  <Box component="span" key={d.url}>
-                    {k > 0 && ' · '}
-                    <Link href={d.url} target="_blank" rel="noopener" sx={{ color: 'inherit', fontWeight: 600, textDecorationColor: 'rgba(255,255,255,0.6)' }}>
-                      {d.label}
-                      <Box component="span" sx={visuallyHidden}> (YouTube) {t('a11y.newTab')}</Box>
-                    </Link>
-                  </Box>
-                ))}
-              </Typography>
-            </Stack>
-          )}
           {p.implementation && (
             <Button
               href={p.implementation.url}
@@ -306,6 +257,14 @@ export default function ProjectDetail() {
                       ))}
                     </Grid>
                   )}
+                  {/* Optional text that follows the figures */}
+                  {step.after?.length > 0 && (
+                    <Box sx={{ maxWidth: 760, mt: 3 }}>
+                      {step.after.map((a, k) => (
+                        <Typography key={k} color="text.secondary" sx={{ mb: 1.5, lineHeight: 1.75 }}><RichText text={a} /></Typography>
+                      ))}
+                    </Box>
+                  )}
                 </Box>
               );
             }
@@ -316,11 +275,11 @@ export default function ProjectDetail() {
                   <Grid size={{ xs: 12, md: 6 }}>{text}</Grid>
                   <Grid size={{ xs: 12, md: 6 }}>
                     <Box sx={{ maxWidth: step.imageMaxWidth || 'none', mx: 'auto' }}>
-                      <Figure src={images[0]} alt={step.title} />
+                      <Figure src={images[0]} alt={step.imageAlt || step.title} />
                       {step.nda && (
                         <Stack direction="row" spacing={0.75} alignItems="flex-start" sx={{ mt: 1, color: "text.secondary" }}>
                           <LockOutlinedIcon sx={{ fontSize: 16, mt: "2px" }} />
-                          <Typography variant="caption">{t("detail.nda")}</Typography>
+                          <Typography variant="caption">{t(step.nda === "privacy" ? "detail.privacy" : "detail.nda")}</Typography>
                         </Stack>
                       )}
                     </Box>
@@ -331,32 +290,9 @@ export default function ProjectDetail() {
           })}
         </Stack>
 
-        {/* Closing lists (each optional) */}
-        {[
-          [t('detail.learnings'), p.learnings, CheckCircleOutlineIcon],
-          [t('detail.nextSteps'), p.nextSteps, ArrowForwardIcon],
-        ]
-          .filter(([, items]) => items?.length)
-          .map(([title, items, Icon]) => (
-            <Paper key={title} sx={{ mt: 10, p: { xs: 3, md: 5 }, bgcolor: 'rgba(42,140,130,0.07)' }}>
-              <Typography variant="h4" component="h2" sx={{ mb: 3 }}>{title}</Typography>
-              <Grid container spacing={2}>
-                {items.map((l) => (
-                  <Grid key={l} size={{ xs: 12, sm: 6 }}>
-                    <Stack direction="row" spacing={1.5} alignItems="flex-start">
-                      <Icon color="primary" sx={{ mt: '2px' }} />
-                      <Typography>{l}</Typography>
-                    </Stack>
-                  </Grid>
-                ))}
-              </Grid>
-            </Paper>
-          ))}
-
         {/* Embedded demo videos (privacy-enhanced YouTube player) */}
         {p.demos?.some((d) => d.youtubeId) && (
-          <Box component="section" sx={{ mt: 10 }}>
-            <Typography variant="h4" component="h2" sx={{ mb: 3 }}>{t('detail.demosTitle')}</Typography>
+          <Box component="section" sx={{ mt: { xs: 6, md: 8 } }}>
             <Grid container spacing={3}>
               {p.demos.filter((d) => d.youtubeId).map((d) => (
                 <Grid key={d.youtubeId} size={{ xs: 12, md: 6 }}>
@@ -387,6 +323,49 @@ export default function ProjectDetail() {
             </Grid>
           </Box>
         )}
+
+        {/* Closing lists (each optional) */}
+        {[
+          [t('detail.learnings'), p.learnings, CheckCircleOutlineIcon, false],
+          [t('detail.nextSteps'), p.nextSteps, null, true],
+        ]
+          .filter(([, items]) => items?.length)
+          .map(([title, items, Icon, numbered]) => (
+            <Paper key={title} sx={{ mt: 10, p: { xs: 3, md: 5 }, bgcolor: 'rgba(42,140,130,0.07)' }}>
+              <Typography variant="h4" component="h2" sx={{ mb: 3 }}>{title}</Typography>
+              {/* Next steps are a numbered (ordered) list; learnings keep their check icons */}
+              <Stack component={numbered ? 'ol' : 'ul'} spacing={2} sx={{ listStyle: 'none', m: 0, p: 0 }}>
+                {items.map((l, k) => (
+                  <Stack component="li" key={l} direction="row" spacing={1.5} alignItems="flex-start">
+                    {numbered ? (
+                      <Box
+                        aria-hidden
+                        sx={{
+                          width: 26, height: 26, flexShrink: 0, borderRadius: '6px', display: 'grid', placeItems: 'center',
+                          bgcolor: 'primary.main', color: '#fff', fontWeight: 700, fontSize: '0.85rem',
+                        }}
+                      >
+                        {k + 1}
+                      </Box>
+                    ) : (
+                      <Icon color="primary" sx={{ mt: '2px' }} />
+                    )}
+                    <Typography sx={{ pt: numbered ? '1px' : 0 }}>
+                      {numbered && p.nextStepsInProgress?.includes(k) && (
+                        // Marks a step that is already under way
+                        <Box component="span" sx={{ display: 'inline-flex', alignItems: 'center', gap: 0.5, mr: 1, color: 'primary.main', fontWeight: 700, verticalAlign: 'top' }}>
+                          <CheckCircleOutlineIcon sx={{ fontSize: 20 }} aria-hidden />
+                          {t('detail.inProgress')}:
+                        </Box>
+                      )}
+                      {l}
+                    </Typography>
+                  </Stack>
+                ))}
+              </Stack>
+            </Paper>
+          ))}
+
       </Container>
     </Box>
   );

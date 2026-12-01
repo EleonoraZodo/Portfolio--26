@@ -153,7 +153,7 @@ export const story = {
 export const projects = [
   {
     slug: 'corob-welding-hrc',
-    title: "Enhancing Welders' Autonomy and Competence",
+    title: "Enhancing Welders' Autonomy and Competence in the Face of Automation",
     subtitle: 'Designing human-machine interfaces to control multi-robot cells for custom arc metal welding',
     organisation: 'Eindhoven University of Technology (TU/e) — EngD Designing Human-System Interaction',
     organisationUrl: 'https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/',
@@ -170,10 +170,6 @@ export const projects = [
       url: 'https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en',
       after: ' program under Grant Agreement number 101120640. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them.',
     },
-    publication: {
-      label: 'NordiCHI ’26 Adjunct · Late-Breaking Work',
-      url: 'https://doi.org/10.1145/3821402.3830154',
-    },
     demos: [
       { label: 'GMAW welding', title: 'COROB Cooperative Welding Use Case Demonstrator', youtubeId: 'Q8nTQ_RERUA', url: 'https://www.youtube.com/watch?v=Q8nTQ_RERUA' },
       { label: 'WAAM repair', title: 'COROB WAAM Use Case Demonstrator', youtubeId: 'da92h24TwRM', url: 'https://www.youtube.com/watch?v=da92h24TwRM' },
@@ -181,23 +177,23 @@ export const projects = [
     poster: { url: 'documents/poster-nordichi26.pdf', conference: 'NordiCHI ’26', conferenceUrl: 'https://sites.uwasa.fi/nordichi2026/' },
     tags: ['Human-robot collaboration', 'Human-centric manufacturing', 'HMI design', 'User research'],
     problem:
-      'AI-powered robots are set to turn skilled welders into supervisors of semi-automated production. Human-Robot Collaboration promises safety and productivity, but its impact on workers’ sense of autonomy, competence and relatedness is barely explored. How can the interface keep operators in control and help them grow?',
+      'AI-powered robots are set to turn skilled welders into supervisors of semi-automated production. Human-Robot Collaboration promises safety and productivity, but its impact on workers’ psychological needs is barely explored. How can the interface support welders’ sense of control and competence when interacting with the robots?',
     roleDetail: [
-      'Ran the contextual inquiry and expert interview at the R&D centre',
-      'Built the survey and made it available in English, Spanish and Greek',
-      'Designed the scenario-based focus groups (personas and workflow probes)',
-      'Analysed all data and translated findings into design implications',
+      'Ran the contextual inquiry and expert interview at the R&D centre.',
+      'Built the survey and made it available in English, Spanish and Greek.',
+      'Designed the scenario-based focus groups (personas and workflow probes).',
+      'Analysed all data and translated findings into design implications.',
     ],
     outcomes: [
-      'Mapped the friction points of moving from manual to robotic welding',
-      'Survey: high expected satisfaction (5.67/7) but only moderate trust (4.38/7)',
-      '9 design implications, e.g. approval checkpoints, explainable alerts, progressive onboarding',
-      'Low-code Quality Assurance interface concept for training AI quality models',
+      'Mapped the friction points of moving from manual to robotic welding.',
+      'Survey: high expected satisfaction (5.67/7) but only moderate trust (4.38/7).',
+      '9 design implications, e.g. approval checkpoints, explainable alerts, progressive onboarding.',
+      'Low-code Quality Assurance interface concept for training AI quality models.',
     ],
     background: [
       {
         label: 'Context',
-        text: '[COROB](https://corob-project.eu/), an EU Horizon Europe project developing two AI-powered multi-robot cells: jigless arc welding (GMAW) and tool repair via wire arc additive manufacturing (WAAM).',
+        text: '[COROB](https://corob-project.eu/), an EU Horizon Europe project developing two AI-powered multi-robot cells: jigless arc welding (GMAW) and tool repair via wire arc additive manufacturing (WAAM). Within the consortium, [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) leads the human-centred UX design and evaluation.',
       },
       {
         label: 'Project scope',
@@ -211,7 +207,6 @@ export const projects = [
     process: [
       {
         title: 'Review of academic literature and of process documentation',
-        period: 'Nov–Jan 2024',
         image: 'images/corob-workflow.jpg',
         nda: true,
         short: 'Mapped the task allocation between the human operator and the robotic system, taking into account their respective skills and limitations relative to the processes to automate (GMAW and WAAM).',
@@ -222,7 +217,6 @@ export const projects = [
       },
       {
         title: 'Contextual inquiry',
-        period: 'Feb 2025',
         short: 'Visited the [LORTEK R&D center](https://www.lortek.es/en), toured the arc welding cells and the destructive testing laboratory, and interviewed a former manual welder.',
         image: 'images/corob-cell.jpg',
         imageMaxWidth: 380,
@@ -284,8 +278,8 @@ export const projects = [
       {
         title: 'Focus groups',
         image: 'images/corob-focus-group.jpg',
-        nda: true,
-        short: 'Personas and workflow probes with 8 experts.',
+        nda: 'privacy',
+        short: 'Two online focus groups with 8 experts, using personas and workflow probes.',
         paragraphs: [
           'Attempts to physically visit local welding companies and schools were not successful, so we organized **two online, scenario-based focus groups**:\n- **COROB stakeholders** (30 min): a senior automation engineer, two researchers in digitalisation and robotic control, an IIoT data architect and a software engineer with expertise in anthropology.\n- **External experts** (75 min), recruited via my professional network: a digital transformation consultant in metalworking and former welder, a UX/UI consultant with a PhD in HRI, and a senior HRI scientist.',
           'Participants walked through workflow probes of each cell and four fictional personas, from a senior welder with 30 years of experience to a junior robotics engineer, and discussed where operators would feel in or out of control.',
@@ -293,29 +287,38 @@ export const projects = [
       },
       {
         title: 'Data analysis and synthesis via the METUX framework',
-        short: 'Triangulated findings through the METUX lens.',
+        image: 'images/corob-nordichi-poster.jpg',
+        imageMaxWidth: 300,
+        imageAlt: 'Eleonora Zodo next to her poster at NordiCHI ’26',
+        link: { label: 'See the conference poster', url: 'documents/poster-nordichi26.pdf' },
+        short: 'Mapped findings onto autonomy, competence and relatedness; published at NordiCHI ’26.',
         paragraphs: [
-          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes how technology satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over quality decisions.',
+          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes if and how a technology – and its design – satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over quality decisions.',
           'These became 9 design implications, from progressive onboarding and mentorship to explainable error pop-ups, override controls, approval checkpoints and activity logs that preserve expert knowledge.',
+          'The findings of my user research process resulted in a published Late-Breaking Work paper at [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
         ],
       },
       {
         title: 'Interface concept',
-        short: 'Low-code Quality Assurance module for AI-assisted QA.',
+        short: 'Mock-up of the COROB digital platform (HMI).',
         wide: true,
         images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png', 'images/corob-qa-performance.png'],
         paragraphs: [
-          'The interface concept rests on two scientific bases. Four of the nine **HUROX** constructs ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) defined what operators should experience: learnability, controllability, trust and satisfaction. The survey’s lower scores for trust and controllability showed where the design had to work hardest: transparent process data, override controls and approval checkpoints. The **design guidelines for collaborative industrial robot interfaces** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) then served as heuristics to evaluate each iteration.',
-          'In coordination with the COROB partners, the Quality Assurance module was designed as a low-code tool that lets welding experts train the AI models that assess weld quality. Operators annotate sensor data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
-          'The mock-up was iterated from V1.0 to V2.2 in heuristic evaluations with COROB partners. The concept and screens are documented in the public deliverable [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf).',
+          'In parallel with the user research that framed the anticipated user experience, we worked on the **mock-up of the interface**. Credits to [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), who developed the design system as part of her Final Master Project at TU/e Industrial Design.',
+          'As a team member, I focused on the design of the **Quality Inspection module**. The feature is conceived as a low-code tool that lets welding experts train ML models for defect detection. It is based on the Active Learning solution developed by COROB partners. Users annotate data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
+        ],
+        after: [
+          'The mock-up was iterated from V1.0 to V2.2 in heuristic evaluations with COROB partners, ensuring it adhered to the Frijns and Schmidbauer guidelines ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)). The concept and screens are documented in the public deliverable [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf). The mock-up served as a reference for the actual digital platform, developed by the [COROB consortium beneficiaries](https://corob-project.eu/beneficiaries/) as part of the CAN-IA solution. The videos below show a preview of the implemented platform.',
         ],
       },
     ],
+    // Indexes of next steps already under way (shown with a check)
+    nextStepsInProgress: [0],
     nextSteps: [
-      'Turn the mock-up into an interactive web prototype',
-      'Test it in Wizard-of-Oz studies with welders, operators and maintenance staff',
-      'Check whether onboarding wizards and an AI chatbot improve perceived competence',
-      'Check whether explanations, approval checkpoints and overrides improve trust and autonomy',
+      'Work on a functional prototype of the interface (using modern front-end development frameworks) that can be connected to the digital twin of the multi-robot cells via IIoT industrial networking protocols. Integrate new literature on the application of ML in the automation of custom arc metal welding into the prototype design, and explore explainable AI solutions to increase user awareness of AI predictions.',
+      'Test it in a Wizard-of-Oz lab study with target user groups.',
+      'Compare two configurations that differ in the type of assistance offered to the user.',
+      'Assess UX with validated scales on Human-Robot Collaboration and Human-AI interaction.',
     ],
   },
   {
@@ -339,16 +342,16 @@ export const projects = [
     problem:
       'Polishing and inspecting ceramic washbasins is manual, skill-based work. Austrian SMEs wanted to semi-automate it with a robot while keeping the worker in the loop — which needs a way for workers and robots to share the task that feels intuitive, safe and trustworthy.',
     roleDetail: [
-      'Took part in the contextual inquiry with end users',
-      'Helped model the new human–robot task scenario',
-      'Drew the digital sketches of the four interaction concepts',
-      'Contributed to the VR user study and data analysis',
+      'Took part in the contextual inquiry with end users.',
+      'Helped model the new human–robot task scenario.',
+      'Drew the digital sketches of the four interaction concepts.',
+      'Contributed to the VR user study and data analysis.',
     ],
     outcomes: [
-      'A worker-centred task model grounded in shop-floor observation',
-      'Four Mixed Reality interaction concepts compared head-to-head',
-      'VR study with 30 participants, including 5 real end users',
-      'Triangulated design guidelines for the next development phase',
+      'A worker-centred task model grounded in shop-floor observation.',
+      'Four Mixed Reality interaction concepts compared head-to-head.',
+      'VR study with 30 participants, including 5 real end users.',
+      'Triangulated design guidelines for the next development phase.',
     ],
     tags: ['HRI', 'Mixed Reality', 'VR testing', 'Industry 5.0', 'Mixed methods'],
     background: [
@@ -438,15 +441,15 @@ export const projects = [
     problem:
       'Two web platforms commissioned by the Consortium for Technological Innovation of the Italian Chamber of Commerce needed to be designed around their users and released in an Agile setting.',
     roleDetail: [
-      'Developed personas from web analytics and past research',
-      'Outlined a customer journey to map the user experience',
-      'Created webpage wireframes with the junior visual designer',
-      'Drafted the internal User Acceptance Testing (UAT) spreadsheet',
+      'Developed personas from web analytics and past research.',
+      'Outlined a customer journey to map the user experience.',
+      'Created webpage wireframes with the junior visual designer.',
+      'Drafted the internal User Acceptance Testing (UAT) spreadsheet.',
     ],
     outcomes: [
-      'Wireframes reviewed and adjusted with customer feedback',
-      'Multiple Alpha Testing cycles to catch bugs and usability issues before release',
-      'Web platforms launched in their full version at the end of 2022',
+      'Wireframes reviewed and adjusted with customer feedback.',
+      'Multiple Alpha Testing cycles to catch bugs and usability issues before release.',
+      'Web platforms launched in their full version at the end of 2022.',
     ],
     tags: ['CX design', 'Agile', 'Wireframing', 'UAT', 'Internship'],
     background: [
@@ -531,9 +534,9 @@ export const uniProjects = [
     result:
       'A modular, accessible piece of furniture with sensors and a QR code, and an AR environment where plants grow as more metro commuters are counted.',
     learnings: [
-      'Adoption of design thinking mindset',
-      'Use of multiple research and creative tools',
-      'Problem-solving and team coordination under lockdown limitations',
+      'Adoption of design thinking mindset.',
+      'Use of multiple research and creative tools.',
+      'Problem-solving and team coordination under lockdown limitations.',
     ],
   },
   {
@@ -556,9 +559,9 @@ export const uniProjects = [
     result:
       'Design directions from the workshop artefacts, collected in a document for students enrolling in online classes for the first time.',
     learnings: [
-      'Tried a set of qualitative research techniques',
-      'Critically reviewed process and output for biases, individually and with my team',
-      'Facilitated the focus group and co-facilitated the workshop',
+      'Tried a set of qualitative research techniques.',
+      'Critically reviewed process and output for biases, individually and with my team.',
+      'Facilitated the focus group and co-facilitated the workshop.',
     ],
   },
   {
@@ -581,9 +584,9 @@ export const uniProjects = [
     result:
       'A mock-up rated with the maximum grade by experts and professors, to be integrated into the full platform for schools in Trentino Alto Adige, Italy.',
     learnings: [
-      'Teamwork across computer science, media informatics and psychology',
-      'Diagrams to trace user workflow and identify key features',
-      'Presentation and mediation skills with the expert board',
+      'Teamwork across computer science, media informatics and psychology.',
+      'Diagrams to trace user workflow and identify key features.',
+      'Presentation and mediation skills with the expert board.',
     ],
   },
 ];

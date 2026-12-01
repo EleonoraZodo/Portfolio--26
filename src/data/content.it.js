@@ -76,7 +76,7 @@ export default {
 
   projects: [
     {
-      title: 'Rafforzare l’autonomia e la competenza dei saldatori',
+      title: 'Rafforzare l’autonomia e la competenza dei saldatori di fronte all’automazione',
       subtitle: 'Progettare interfacce umano-macchina per controllare celle multi-robot per la saldatura ad arco su misura',
       location: 'Eindhoven, Paesi Bassi',
       summary:
@@ -88,28 +88,27 @@ export default {
         after: ' dell’UE nell’ambito dell’accordo di sovvenzione n. 101120640. Le opinioni espresse sono tuttavia solo quelle dell’autore o degli autori e non riflettono necessariamente quelle dell’Unione europea. Né l’Unione europea né l’autorità concedente possono esserne ritenute responsabili.',
       },
       problem:
-        'I robot basati sull’IA trasformeranno saldatori esperti in supervisori di una produzione semi-automatizzata. La collaborazione umano-robot promette sicurezza e produttività, ma il suo impatto sul senso di autonomia, competenza e relazione dei lavoratori è ancora poco esplorato. Come può l’interfaccia mantenere gli operatori al comando e aiutarli a crescere?',
+        'I robot basati sull’IA trasformeranno saldatori esperti in supervisori di una produzione semi-automatizzata. La collaborazione umano-robot promette sicurezza e produttività, ma il suo impatto sui bisogni psicologici dei lavoratori è ancora poco esplorato. Come può l’interfaccia sostenere il senso di controllo e di competenza dei saldatori nell’interazione con i robot?',
       roleDetail: [
-        'Ho condotto la contextual inquiry e l’intervista all’esperto presso il centro di R&S',
-        'Ho creato il questionario e l’ho reso disponibile in inglese, spagnolo e greco',
-        'Ho progettato i focus group basati su scenari (personas e workflow probe)',
-        'Ho analizzato tutti i dati e tradotto i risultati in implicazioni di design',
+        'Ho condotto la contextual inquiry e l’intervista all’esperto presso il centro di R&S.',
+        'Ho creato il questionario e l’ho reso disponibile in inglese, spagnolo e greco.',
+        'Ho progettato i focus group basati su scenari (personas e workflow probe).',
+        'Ho analizzato tutti i dati e tradotto i risultati in implicazioni di design.',
       ],
       outcomes: [
-        'Mappati i punti critici del passaggio dalla saldatura manuale a quella robotizzata',
-        'Questionario: soddisfazione attesa alta (5,67/7) ma fiducia solo moderata (4,38/7)',
-        '9 implicazioni di design, ad es. punti di approvazione, avvisi spiegabili, onboarding progressivo',
-        'Concept di interfaccia low-code per il controllo qualità, per addestrare i modelli di IA',
+        'Mappati i punti critici del passaggio dalla saldatura manuale a quella robotizzata.',
+        'Questionario: soddisfazione attesa alta (5,67/7) ma fiducia solo moderata (4,38/7).',
+        '9 implicazioni di design, ad es. punti di approvazione, avvisi spiegabili, onboarding progressivo.',
+        'Concept di interfaccia low-code per il controllo qualità, per addestrare i modelli di IA.',
       ],
       background: [
-        { label: 'Contesto', text: '[COROB](https://corob-project.eu/), un progetto europeo Horizon Europe che sviluppa due celle multi-robot basate sull’IA: saldatura ad arco senza attrezzature di fissaggio (GMAW) e riparazione di utensili tramite produzione additiva ad arco e filo (WAAM).' },
+        { label: 'Contesto', text: '[COROB](https://corob-project.eu/), un progetto europeo Horizon Europe che sviluppa due celle multi-robot basate sull’IA: saldatura ad arco senza attrezzature di fissaggio (GMAW) e riparazione di utensili tramite produzione additiva ad arco e filo (WAAM). All’interno del consorzio, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) guida il design e la valutazione della UX centrati sulla persona.' },
         { label: 'Ambito del progetto', text: 'Esplorare come l’adozione dei robot trasformerà le pratiche di lavoro degli operatori, e come interfacce progettate con intenzione possano sostenerne i bisogni psicologici di base.' },
         { label: 'Metodo', text: 'Caso studio di design ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) a metodi misti, analizzato in modo induttivo e attraverso il framework METUX (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
       ],
       process: [
         {
           title: 'Revisione della letteratura accademica e della documentazione di processo',
-          period: 'nov–gen 2024',
           short: 'Mappata la distribuzione dei compiti tra l’operatore e il sistema robotico, tenendo conto delle rispettive capacità e limiti rispetto ai processi da automatizzare (GMAW e WAAM).',
           paragraphs: [
             'Ho analizzato la documentazione del progetto COROB per mappare funzionalità e vincoli delle due celle al loro livello di maturità tecnologica (TRL) previsto. L’obiettivo era inquadrare il ruolo dei saldatori come futuri early adopter della tecnologia e individuare quali competenze servono per configurare, monitorare e ispezionare la qualità finale dei processi automatizzati, e quali funzionalità l’interfaccia dovrebbe integrare per facilitare il controllo di processo.',
@@ -118,7 +117,6 @@ export default {
         },
         {
           title: 'Contextual inquiry',
-          period: 'feb 2025',
           short: 'Visita al [centro R&S di LORTEK](https://www.lortek.es/en): tour delle celle di saldatura ad arco e del laboratorio per prove distruttive, e intervista a un ex saldatore manuale.',
           paragraphs: [
             'Nel [centro di R&S di LORTEK](https://www.lortek.es/en), il principale partner del progetto, ho visitato le celle di saldatura ad arco e il laboratorio per prove distruttive, osservando il personale al lavoro e come l’ambiente influenza la produzione. Ho condotto un’intervista semi-strutturata a un ex saldatore manuale che oggi lavora come tecnico di saldatura robotizzata, con la mediazione di un giovane ingegnere ricercatore che ha aiutato a tradurre dall’inglese allo spagnolo/euskera (e viceversa) quando necessario.',
@@ -177,7 +175,7 @@ export default {
         },
         {
           title: 'Focus group',
-          short: 'Personas e workflow probe con 8 esperti.',
+          short: 'Due focus group online con 8 esperti, con personas e workflow probe.',
           paragraphs: [
             'I tentativi di visitare di persona aziende di saldatura e scuole locali non hanno avuto successo, quindi abbiamo organizzato **due focus group online basati su scenari**:\n- **Stakeholder di COROB** (30 min): un ingegnere senior dell’automazione, due ricercatori in digitalizzazione e controllo robotico, un architetto dei dati IIoT e un ingegnere del software con competenze in antropologia.\n- **Esperti esterni** (75 min), reclutati tramite la mia rete professionale: un consulente per la trasformazione digitale nel settore metalmeccanico ed ex saldatore, un consulente UX/UI con dottorato in HRI e un ricercatore senior in HRI.',
             'I partecipanti hanno ripercorso i workflow probe di ciascuna cella e quattro personas immaginarie, da un saldatore senior con 30 anni di esperienza a un giovane ingegnere robotico, discutendo di quando gli operatori si sentirebbero o meno al comando.',
@@ -185,27 +183,31 @@ export default {
         },
         {
           title: 'Analisi dei dati e sintesi con il framework METUX',
-          short: 'Risultati triangolati attraverso la lente METUX.',
+          link: { label: 'Guarda il poster della conferenza' },
+          short: 'Risultati ricondotti ad autonomia, competenza e relazione; pubblicati a NordiCHI ’26.',
           paragraphs: [
-            'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione attraverso il **framework METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX descrive come la tecnologia soddisfa o frustra tre bisogni psicologici di base: **autonomia**, cioè sentirsi agenti, riconoscersi nelle proprie azioni (self-endorsement) e averne il controllo; **competenza**, cioè sentirsi capaci, efficaci e in grado di crescere; e **relazione**, cioè sentirsi connessi agli altri e parte di un gruppo. Delle sue sei sfere dell’esperienza tecnologica, mi sono concentrata su tre: **adozione**, **interfaccia** e **compito**. Sono emersi tre temi:\n- Onboarding e preparazione sono grandi ostacoli all’adozione.\n- L’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili.\n- Gli operatori vogliono trasparenza e l’ultima parola sulle decisioni di qualità.',
+            'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione attraverso il **framework METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX descrive se e come una tecnologia – e il suo design – soddisfa o frustra tre bisogni psicologici di base: **autonomia**, cioè sentirsi agenti, riconoscersi nelle proprie azioni (self-endorsement) e averne il controllo; **competenza**, cioè sentirsi capaci, efficaci e in grado di crescere; e **relazione**, cioè sentirsi connessi agli altri e parte di un gruppo. Delle sue sei sfere dell’esperienza tecnologica, mi sono concentrata su tre: **adozione**, **interfaccia** e **compito**. Sono emersi tre temi:\n- Onboarding e preparazione sono grandi ostacoli all’adozione.\n- L’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili.\n- Gli operatori vogliono trasparenza e l’ultima parola sulle decisioni di qualità.',
             'Ne sono nate 9 implicazioni di design, dall’onboarding progressivo e il mentoring a finestre di errore spiegabili, comandi per intervenire, punti di approvazione e registri delle attività che preservano il sapere degli esperti.',
+            'I risultati del mio processo di ricerca con gli utenti hanno portato a un articolo Late-Breaking Work pubblicato a [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },
         {
           title: 'Concept di interfaccia',
-          short: 'Modulo low-code per il controllo qualità assistito dall’IA.',
+          short: 'Mock-up della piattaforma digitale COROB (HMI).',
           paragraphs: [
-            'Il concept di interfaccia poggia su due basi scientifiche. Quattro dei nove costrutti di **HUROX** ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) hanno definito ciò che gli operatori dovrebbero sperimentare: apprendibilità, controllabilità, fiducia e soddisfazione. I punteggi più bassi del questionario su fiducia e controllabilità hanno indicato dove il design doveva impegnarsi di più: dati di processo trasparenti, comandi di override e punti di approvazione. Le **linee guida per le interfacce dei robot industriali collaborativi** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) sono poi servite come euristiche per valutare ogni iterazione.',
-            'In coordinamento con i partner di COROB, il modulo di controllo qualità è stato progettato come strumento low-code che permette agli esperti di saldatura di addestrare i modelli di IA che valutano la qualità delle saldature. Gli operatori annotano i dati dei sensori raccolti durante il processo, convalidando i difetti rilevati e aggiungendone di nuovi, così che la loro esperienza resti centrale.',
-            'Il mock-up è stato iterato dalla V1.0 alla V2.2 tramite valutazioni euristiche con i partner di COROB. Concept e schermate sono documentati nel deliverable pubblico [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf).',
+            'In parallelo alla ricerca con gli utenti che ha definito l’esperienza utente attesa, abbiamo lavorato al **mock-up dell’interfaccia**. Crediti a [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), che ha sviluppato il design system nell’ambito del suo Final Master Project in Industrial Design alla TU/e.',
+            'Come membro del team, mi sono concentrata sul design del **modulo di ispezione della qualità**. La funzionalità è pensata come uno strumento low-code che permette agli esperti di saldatura di addestrare modelli di ML per il rilevamento dei difetti. Si basa sulla soluzione di Active Learning sviluppata da partner di COROB. Gli utenti annotano i dati raccolti durante il processo, convalidando i difetti rilevati e aggiungendone di nuovi, così che la loro competenza resti centrale.',
+          ],
+          after: [
+            'Il mock-up è stato iterato dalla V1.0 alla V2.2 tramite valutazioni euristiche con i partner di COROB, assicurando che rispettasse le linee guida di Frijns e Schmidbauer ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)). Concept e schermate sono documentati nel deliverable pubblico [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf). Il mock-up è servito da riferimento per la piattaforma digitale vera e propria, sviluppata dai [beneficiari del consorzio COROB](https://corob-project.eu/beneficiaries/) nell’ambito della soluzione CAN-IA. I video qui sotto mostrano un’anteprima della piattaforma realizzata.',
           ],
         },
       ],
       nextSteps: [
-        'Trasformare il mock-up in un prototipo web interattivo',
-        'Testarlo in studi Wizard-of-Oz con saldatori, operatori e personale di manutenzione',
-        'Verificare se procedure guidate di onboarding e un chatbot IA migliorano la competenza percepita',
-        'Verificare se spiegazioni, punti di approvazione e possibilità di intervento migliorano fiducia e autonomia',
+        'Lavorare a un prototipo funzionale dell’interfaccia (con framework moderni di sviluppo front-end) collegabile al digital twin delle celle multi-robot tramite protocolli di rete industriali IIoT. Integrare nel design del prototipo nuova letteratura sull’applicazione del ML all’automazione della saldatura ad arco su misura, ed esplorare soluzioni di AI spiegabile per aumentare la consapevolezza degli utenti sulle previsioni dell’AI.',
+        'Testarlo in uno studio di laboratorio Wizard-of-Oz con i gruppi di utenti target.',
+        'Confrontare due configurazioni che differiscono per il tipo di assistenza offerta all’utente.',
+        'Valutare la UX con scale validate sulla collaborazione umano-robot e sull’interazione umano-IA.',
       ],
     },
     {
@@ -217,16 +219,16 @@ export default {
       problem:
         'Lucidare e ispezionare lavabi in ceramica è un lavoro manuale che si basa sull’abilità artigianale. Alcune PMI austriache volevano semi-automatizzarlo con un robot mantenendo il lavoratore nel processo: serve quindi un modo di dividere il compito tra persone e robot che risulti intuitivo, sicuro e affidabile.',
       roleDetail: [
-        'Ho partecipato alla contextual inquiry con gli utenti finali',
-        'Ho contribuito a modellare il nuovo scenario di attività umano-robot',
-        'Ho disegnato gli schizzi digitali dei quattro concept di interazione',
-        'Ho contribuito allo studio con utenti in VR e all’analisi dei dati',
+        'Ho partecipato alla contextual inquiry con gli utenti finali.',
+        'Ho contribuito a modellare il nuovo scenario di attività umano-robot.',
+        'Ho disegnato gli schizzi digitali dei quattro concept di interazione.',
+        'Ho contribuito allo studio con utenti in VR e all’analisi dei dati.',
       ],
       outcomes: [
-        'Un modello di attività centrato sul lavoratore, basato sull’osservazione in reparto',
-        'Quattro concept di interazione in realtà mista messi a confronto diretto',
-        'Studio in VR con 30 partecipanti, tra cui 5 veri utenti finali',
-        'Linee guida di design triangolate per la fase di sviluppo successiva',
+        'Un modello di attività centrato sul lavoratore, basato sull’osservazione in reparto.',
+        'Quattro concept di interazione in realtà mista messi a confronto diretto.',
+        'Studio in VR con 30 partecipanti, tra cui 5 veri utenti finali.',
+        'Linee guida di design triangolate per la fase di sviluppo successiva.',
       ],
       background: [
         { label: 'Contesto', text: 'Progetto faro sull’automazione basata sull’IA per un’Industria 5.0, in collaborazione con PMI austriache.' },
@@ -292,15 +294,15 @@ export default {
       problem:
         'Due piattaforme web commissionate dal Consorzio per l’Innovazione Tecnologica delle Camere di Commercio italiane dovevano essere progettate attorno ai loro utenti e rilasciate in un contesto Agile.',
       roleDetail: [
-        'Ho creato personas a partire da web analytics e ricerche precedenti',
-        'Ho delineato una customer journey per mappare l’esperienza utente',
-        'Ho realizzato wireframe di pagine web con il visual designer junior',
-        'Ho preparato il foglio di calcolo per gli User Acceptance Test (UAT) interni',
+        'Ho creato personas a partire da web analytics e ricerche precedenti.',
+        'Ho delineato una customer journey per mappare l’esperienza utente.',
+        'Ho realizzato wireframe di pagine web con il visual designer junior.',
+        'Ho preparato il foglio di calcolo per gli User Acceptance Test (UAT) interni.',
       ],
       outcomes: [
-        'Wireframe rivisti e adattati in base al feedback del cliente',
-        'Diversi cicli di Alpha Testing per individuare bug e problemi di usabilità prima del rilascio',
-        'Piattaforme web lanciate nella versione completa a fine 2022',
+        'Wireframe rivisti e adattati in base al feedback del cliente.',
+        'Diversi cicli di Alpha Testing per individuare bug e problemi di usabilità prima del rilascio.',
+        'Piattaforme web lanciate nella versione completa a fine 2022.',
       ],
       background: [
         { label: 'Contesto', text: 'Tirocinio curriculare di 6 mesi in una società di consulenza IT.' },
@@ -375,9 +377,9 @@ export default {
       result:
         'Un arredo modulare e accessibile con sensori e un codice QR, e un ambiente in RA in cui le piante crescono man mano che aumentano i passeggeri della metro.',
       learnings: [
-        'Adozione di una mentalità design thinking',
-        'Uso di molteplici strumenti di ricerca e creativi',
-        'Problem solving e coordinamento del team nonostante le restrizioni del lockdown',
+        'Adozione di una mentalità design thinking.',
+        'Uso di molteplici strumenti di ricerca e creativi.',
+        'Problem solving e coordinamento del team nonostante le restrizioni del lockdown.',
       ],
     },
     {
@@ -398,9 +400,9 @@ export default {
       result:
         'Direzioni di design tratte dai materiali del workshop, raccolte in un documento per gli studenti che iniziano per la prima volta lezioni online.',
       learnings: [
-        'Ho sperimentato diverse tecniche di ricerca qualitativa',
-        'Ho riesaminato criticamente processo e risultati alla ricerca di bias, da sola e con il mio team',
-        'Ho moderato il focus group e co-moderato il workshop',
+        'Ho sperimentato diverse tecniche di ricerca qualitativa.',
+        'Ho riesaminato criticamente processo e risultati alla ricerca di bias, da sola e con il mio team.',
+        'Ho moderato il focus group e co-moderato il workshop.',
       ],
     },
     {
@@ -422,9 +424,9 @@ export default {
       result:
         'Un mock-up valutato con il voto massimo da esperti e docenti, destinato a essere integrato nella piattaforma completa per le scuole del Trentino-Alto Adige.',
       learnings: [
-        'Lavoro di squadra tra informatica, informatica dei media e psicologia',
-        'Diagrammi per tracciare il flusso di lavoro degli utenti e individuare le funzionalità chiave',
-        'Capacità di presentazione e mediazione con il comitato di esperti',
+        'Lavoro di squadra tra informatica, informatica dei media e psicologia.',
+        'Diagrammi per tracciare il flusso di lavoro degli utenti e individuare le funzionalità chiave.',
+        'Capacità di presentazione e mediazione con il comitato di esperti.',
       ],
     },
   ],

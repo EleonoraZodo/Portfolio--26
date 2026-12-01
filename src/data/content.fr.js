@@ -77,7 +77,7 @@ export default {
 
   projects: [
     {
-      title: 'Renforcer l’autonomie et la compétence des soudeurs',
+      title: 'Renforcer l’autonomie et la compétence des soudeurs face à l’automatisation',
       subtitle: 'Concevoir des interfaces homme-machine pour piloter des cellules multi-robots de soudage à l’arc sur mesure',
       location: 'Eindhoven, Pays-Bas',
       summary:
@@ -89,28 +89,27 @@ export default {
         after: ' de l’UE dans le cadre de la convention de subvention n° 101120640. Les points de vue et avis exprimés n’engagent toutefois que leur(s) auteur(s) et ne reflètent pas nécessairement ceux de l’Union européenne. Ni l’Union européenne ni l’autorité chargée de l’octroi ne sauraient en être tenues pour responsables.',
       },
       problem:
-        'Les robots dotés d’IA vont transformer des soudeurs qualifiés en superviseurs d’une production semi-automatisée. La collaboration humain-robot promet sécurité et productivité, mais son impact sur le sentiment d’autonomie, de compétence et d’appartenance des travailleurs reste peu étudié. Comment l’interface peut-elle garder les opérateurs aux commandes et les aider à progresser ?',
+        'Les robots dotés d’IA vont transformer des soudeurs qualifiés en superviseurs d’une production semi-automatisée. La collaboration humain-robot promet sécurité et productivité, mais son impact sur les besoins psychologiques des travailleurs reste peu étudié. Comment l’interface peut-elle soutenir le sentiment de contrôle et de compétence des soudeurs lorsqu’ils interagissent avec les robots ?',
       roleDetail: [
-        'J’ai mené l’enquête contextuelle et l’entretien d’expert au centre de R&D',
-        'J’ai conçu le questionnaire et l’ai rendu disponible en anglais, espagnol et grec',
-        'J’ai conçu les focus groups basés sur des scénarios (personas et sondes de flux de travail)',
-        'J’ai analysé toutes les données et traduit les résultats en implications de conception',
+        'J’ai mené l’enquête contextuelle et l’entretien d’expert au centre de R&D.',
+        'J’ai conçu le questionnaire et l’ai rendu disponible en anglais, espagnol et grec.',
+        'J’ai conçu les focus groups basés sur des scénarios (personas et sondes de flux de travail).',
+        'J’ai analysé toutes les données et traduit les résultats en implications de conception.',
       ],
       outcomes: [
-        'Cartographie des points de friction du passage du soudage manuel au soudage robotisé',
-        'Questionnaire : satisfaction attendue élevée (5,67/7) mais confiance seulement modérée (4,38/7)',
-        '9 implications de conception, p. ex. points de validation, alertes explicables, intégration progressive',
-        'Concept d’interface low-code d’assurance qualité pour entraîner les modèles d’IA de qualité',
+        'Cartographie des points de friction du passage du soudage manuel au soudage robotisé.',
+        'Questionnaire : satisfaction attendue élevée (5,67/7) mais confiance seulement modérée (4,38/7).',
+        '9 implications de conception, p. ex. points de validation, alertes explicables, intégration progressive.',
+        'Concept d’interface low-code d’assurance qualité pour entraîner les modèles d’IA de qualité.',
       ],
       background: [
-        { label: 'Contexte', text: '[COROB](https://corob-project.eu/), un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM).' },
+        { label: 'Contexte', text: '[COROB](https://corob-project.eu/), un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM). Au sein du consortium, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) pilote la conception et l’évaluation UX centrées sur l’humain.' },
         { label: 'Périmètre du projet', text: 'Explorer comment l’adoption des robots va transformer les pratiques de travail des opérateurs, et comment des interfaces conçues avec intention peuvent soutenir leurs besoins psychologiques fondamentaux.' },
         { label: 'Méthode', text: 'Étude de cas de conception ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) à méthodes mixtes, analysée de manière inductive et à travers le cadre METUX (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
       ],
       process: [
         {
           title: 'Revue de la littérature scientifique et de la documentation des procédés',
-          period: 'nov.–janv. 2024',
           short: 'Cartographie de la répartition des tâches entre l’opérateur et le système robotique, en tenant compte de leurs compétences et limites respectives au regard des procédés à automatiser (GMAW et WAAM).',
           paragraphs: [
             'J’ai étudié la documentation du projet COROB pour cartographier les fonctionnalités et les contraintes des deux cellules à leur niveau de maturité technologique (TRL) visé. L’objectif était de cerner le rôle des soudeurs en tant que futurs early adopters de la technologie et d’identifier les compétences nécessaires pour configurer, surveiller et contrôler la qualité finale des procédés automatisés, ainsi que les fonctionnalités que l’interface devrait intégrer pour faciliter le contrôle des procédés.',
@@ -119,7 +118,6 @@ export default {
         },
         {
           title: 'Enquête contextuelle',
-          period: 'févr. 2025',
           short: 'Visite du [centre R&D de LORTEK](https://www.lortek.es/en) : tour des cellules de soudage à l’arc et du laboratoire d’essais destructifs, et entretien avec un ancien soudeur manuel.',
           paragraphs: [
             'Au [centre de R&D de LORTEK](https://www.lortek.es/en), le principal partenaire du projet, j’ai visité les cellules de soudage à l’arc et le laboratoire d’essais destructifs, en observant le personnel au travail et la manière dont l’environnement influence la production. J’ai mené un entretien semi-directif avec un ancien soudeur manuel devenu technicien en soudage robotisé, avec la médiation d’un ingénieur de recherche junior qui a aidé à traduire de l’anglais vers l’espagnol/le basque (et inversement) si nécessaire.',
@@ -178,7 +176,7 @@ export default {
         },
         {
           title: 'Focus groups',
-          short: 'Personas et sondes de flux de travail avec 8 experts.',
+          short: 'Deux focus groups en ligne avec 8 experts, avec personas et sondes de flux de travail.',
           paragraphs: [
             'Les tentatives de visiter sur place des entreprises de soudage et des écoles locales n’ont pas abouti ; nous avons donc organisé **deux focus groups en ligne fondés sur des scénarios** :\n- **Parties prenantes de COROB** (30 min) : un ingénieur senior en automatisation, deux chercheurs en digitalisation et commande robotique, un architecte de données IIoT et un ingénieur logiciel spécialisé en anthropologie.\n- **Experts externes** (75 min), recrutés via mon réseau professionnel : un consultant en transformation numérique dans la métallurgie et ancien soudeur, un consultant UX/UI titulaire d’un doctorat en HRI et un chercheur senior en HRI.',
             'Les participants ont parcouru des sondes de flux de travail de chaque cellule et quatre personas fictifs, d’un soudeur senior avec 30 ans d’expérience à un jeune ingénieur en robotique, et ont discuté des moments où les opérateurs se sentiraient maîtres ou dépossédés du contrôle.',
@@ -186,27 +184,31 @@ export default {
         },
         {
           title: 'Analyse des données et synthèse avec le cadre METUX',
-          short: 'Résultats triangulés à travers le prisme METUX.',
+          link: { label: 'Voir le poster de conférence' },
+          short: 'Résultats rapportés à l’autonomie, la compétence et l’appartenance ; publiés à NordiCHI ’26.',
           paragraphs: [
-            'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance à l’aide du **cadre METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX décrit comment la technologie satisfait ou frustre trois besoins psychologiques fondamentaux : l’**autonomie**, c’est-à-dire se sentir acteur, adhérer pleinement à ses propres actions (auto-approbation) et en garder la maîtrise ; la **compétence**, c’est-à-dire se sentir capable, efficace et en mesure de progresser ; et l’**appartenance sociale**, c’est-à-dire se sentir lié aux autres et intégré. Parmi ses six sphères d’expérience technologique, je me suis concentrée sur trois : l’**adoption**, l’**interface** et la **tâche**. Trois thèmes se sont dégagés :\n- L’intégration et la mise en place sont des freins majeurs à l’adoption.\n- L’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables.\n- Les opérateurs veulent de la transparence et le dernier mot sur les décisions de qualité.',
+            'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance à l’aide du **cadre METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX décrit si et comment une technologie – et son design – satisfait ou frustre trois besoins psychologiques fondamentaux : l’**autonomie**, c’est-à-dire se sentir acteur, adhérer pleinement à ses propres actions (auto-approbation) et en garder la maîtrise ; la **compétence**, c’est-à-dire se sentir capable, efficace et en mesure de progresser ; et l’**appartenance sociale**, c’est-à-dire se sentir lié aux autres et intégré. Parmi ses six sphères d’expérience technologique, je me suis concentrée sur trois : l’**adoption**, l’**interface** et la **tâche**. Trois thèmes se sont dégagés :\n- L’intégration et la mise en place sont des freins majeurs à l’adoption.\n- L’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables.\n- Les opérateurs veulent de la transparence et le dernier mot sur les décisions de qualité.',
             'Ils ont donné lieu à 9 implications de conception, de l’intégration progressive et du mentorat aux fenêtres d’erreur explicables, commandes de reprise en main, points de validation et journaux d’activité qui préservent le savoir des experts.',
+            'Les résultats de ma recherche utilisateur ont donné lieu à un article Late-Breaking Work publié à [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },
         {
           title: 'Concept d’interface',
-          short: 'Module low-code d’assurance qualité assistée par IA.',
+          short: 'Maquette de la plateforme numérique COROB (IHM).',
           paragraphs: [
-            'Le concept d’interface repose sur deux bases scientifiques. Quatre des neuf construits de **HUROX** ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) ont défini ce que les opérateurs doivent vivre : apprenabilité, contrôlabilité, confiance et satisfaction. Les scores plus faibles de l’enquête en confiance et en contrôlabilité ont montré où la conception devait faire le plus d’efforts : données de procédé transparentes, commandes de reprise en main et points d’approbation. Les **lignes directrices pour les interfaces de robots industriels collaboratifs** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) ont ensuite servi d’heuristiques pour évaluer chaque itération.',
-            'En coordination avec les partenaires de COROB, le module d’assurance qualité a été conçu comme un outil low-code qui permet aux experts du soudage d’entraîner les modèles d’IA évaluant la qualité des soudures. Les opérateurs annotent les données des capteurs recueillies pendant le processus, en validant les défauts détectés et en en ajoutant de nouveaux, pour que leur expertise reste centrale.',
-            'La maquette a évolué de la V1.0 à la V2.2 au fil d’évaluations heuristiques avec les partenaires de COROB. Le concept et les écrans sont documentés dans le livrable public [D3.3 « Human-centred UX Design and Evaluation »](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf).',
+            'En parallèle de la recherche utilisateur qui a cadré l’expérience utilisateur anticipée, nous avons travaillé sur la **maquette de l’interface**. Crédits à [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), qui a développé le design system dans le cadre de son Final Master Project en Industrial Design à la TU/e.',
+            'En tant que membre de l’équipe, je me suis concentrée sur la conception du **module d’inspection qualité**. Cette fonctionnalité est conçue comme un outil low-code permettant aux experts du soudage d’entraîner des modèles de ML pour la détection de défauts. Elle s’appuie sur la solution d’Active Learning développée par des partenaires de COROB. Les utilisateurs annotent les données captées pendant le procédé, valident les défauts détectés et en ajoutent de nouveaux, de sorte que leur expertise reste centrale.',
+          ],
+          after: [
+            'La maquette a évolué de la V1.0 à la V2.2 au fil d’évaluations heuristiques avec les partenaires de COROB, en veillant à respecter les lignes directrices de Frijns et Schmidbauer ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)). Le concept et les écrans sont documentés dans le livrable public [D3.3 « Human-centred UX Design and Evaluation »](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf). La maquette a servi de référence pour la plateforme numérique réelle, développée par les [bénéficiaires du consortium COROB](https://corob-project.eu/beneficiaries/) dans le cadre de la solution CAN-IA. Les vidéos ci-dessous donnent un aperçu de la plateforme mise en œuvre.',
           ],
         },
       ],
       nextSteps: [
-        'Transformer la maquette en prototype web interactif',
-        'Le tester lors d’études en Magicien d’Oz avec des soudeurs, des opérateurs et du personnel de maintenance',
-        'Vérifier si des assistants d’intégration et un chatbot IA améliorent la compétence perçue',
-        'Vérifier si les explications, les points de validation et la reprise en main améliorent la confiance et l’autonomie',
+        'Travailler sur un prototype fonctionnel de l’interface (avec des frameworks front-end modernes) pouvant être connecté au jumeau numérique des cellules multi-robots via des protocoles réseau industriels IIoT. Intégrer dans la conception du prototype de nouveaux travaux sur l’application du ML à l’automatisation du soudage à l’arc sur mesure, et explorer des solutions d’IA explicable pour mieux faire comprendre aux utilisateurs les prédictions de l’IA.',
+        'Le tester lors d’une étude en laboratoire en Magicien d’Oz avec les groupes d’utilisateurs cibles.',
+        'Comparer deux configurations qui diffèrent par le type d’assistance offerte à l’utilisateur.',
+        'Évaluer l’UX avec des échelles validées sur la collaboration humain-robot et l’interaction humain-IA.',
       ],
     },
     {
@@ -218,16 +220,16 @@ export default {
       problem:
         'Le polissage et l’inspection de lavabos en céramique sont des tâches manuelles qui reposent sur le savoir-faire. Des PME autrichiennes voulaient les semi-automatiser avec un robot tout en gardant l’ouvrier dans la boucle — ce qui exige une manière de partager la tâche entre ouvriers et robots qui soit intuitive, sûre et digne de confiance.',
       roleDetail: [
-        'J’ai participé à l’enquête contextuelle avec les utilisateurs finaux',
-        'J’ai contribué à modéliser le nouveau scénario de tâche humain-robot',
-        'J’ai dessiné les esquisses numériques des quatre concepts d’interaction',
-        'J’ai contribué à l’étude utilisateur en RV et à l’analyse des données',
+        'J’ai participé à l’enquête contextuelle avec les utilisateurs finaux.',
+        'J’ai contribué à modéliser le nouveau scénario de tâche humain-robot.',
+        'J’ai dessiné les esquisses numériques des quatre concepts d’interaction.',
+        'J’ai contribué à l’étude utilisateur en RV et à l’analyse des données.',
       ],
       outcomes: [
-        'Un modèle de tâche centré sur l’ouvrier, ancré dans l’observation en atelier',
-        'Quatre concepts d’interaction en réalité mixte comparés directement',
-        'Étude en RV avec 30 participants, dont 5 véritables utilisateurs finaux',
-        'Recommandations de conception triangulées pour la phase de développement suivante',
+        'Un modèle de tâche centré sur l’ouvrier, ancré dans l’observation en atelier.',
+        'Quatre concepts d’interaction en réalité mixte comparés directement.',
+        'Étude en RV avec 30 participants, dont 5 véritables utilisateurs finaux.',
+        'Recommandations de conception triangulées pour la phase de développement suivante.',
       ],
       background: [
         { label: 'Contexte', text: 'Projet phare sur l’automatisation fondée sur l’IA pour une Industrie 5.0, en coopération avec des PME autrichiennes.' },
@@ -293,15 +295,15 @@ export default {
       problem:
         'Deux plateformes web commandées par le Consortium pour l’innovation technologique des Chambres de commerce italiennes devaient être conçues autour de leurs utilisateurs et livrées dans un cadre Agile.',
       roleDetail: [
-        'J’ai créé des personas à partir d’analyses web et de recherches antérieures',
-        'J’ai esquissé un parcours client pour cartographier l’expérience utilisateur',
-        'J’ai créé des wireframes de pages web avec le jeune designer graphique',
-        'J’ai préparé le tableur des tests d’acceptation utilisateur (UAT) internes',
+        'J’ai créé des personas à partir d’analyses web et de recherches antérieures.',
+        'J’ai esquissé un parcours client pour cartographier l’expérience utilisateur.',
+        'J’ai créé des wireframes de pages web avec le jeune designer graphique.',
+        'J’ai préparé le tableur des tests d’acceptation utilisateur (UAT) internes.',
       ],
       outcomes: [
-        'Wireframes revus et ajustés selon les retours du client',
-        'Plusieurs cycles de tests Alpha pour repérer bugs et problèmes d’utilisabilité avant la mise en ligne',
-        'Plateformes web lancées dans leur version complète fin 2022',
+        'Wireframes revus et ajustés selon les retours du client.',
+        'Plusieurs cycles de tests Alpha pour repérer bugs et problèmes d’utilisabilité avant la mise en ligne.',
+        'Plateformes web lancées dans leur version complète fin 2022.',
       ],
       background: [
         { label: 'Contexte', text: 'Stage curriculaire de 6 mois dans le conseil informatique.' },
@@ -376,9 +378,9 @@ export default {
       result:
         'Un mobilier modulaire et accessible, équipé de capteurs et d’un QR code, et un environnement en RA où des plantes poussent à mesure que le nombre d’usagers du métro augmente.',
       learnings: [
-        'Adoption d’un état d’esprit design thinking',
-        'Utilisation de multiples outils de recherche et de création',
-        'Résolution de problèmes et coordination d’équipe malgré les contraintes du confinement',
+        'Adoption d’un état d’esprit design thinking.',
+        'Utilisation de multiples outils de recherche et de création.',
+        'Résolution de problèmes et coordination d’équipe malgré les contraintes du confinement.',
       ],
     },
     {
@@ -399,9 +401,9 @@ export default {
       result:
         'Des pistes de conception issues des productions de l’atelier, rassemblées dans un document destiné aux étudiants qui commencent des cours en ligne.',
       learnings: [
-        'J’ai expérimenté un ensemble de techniques de recherche qualitative',
-        'J’ai examiné de manière critique le processus et les résultats pour repérer les biais, seule et avec mon équipe',
-        'J’ai animé le focus group et co-animé l’atelier',
+        'J’ai expérimenté un ensemble de techniques de recherche qualitative.',
+        'J’ai examiné de manière critique le processus et les résultats pour repérer les biais, seule et avec mon équipe.',
+        'J’ai animé le focus group et co-animé l’atelier.',
       ],
     },
     {
@@ -423,9 +425,9 @@ export default {
       result:
         'Une maquette notée avec la note maximale par les experts et les professeurs, destinée à être intégrée à la plateforme complète pour les écoles du Trentin-Haut-Adige, en Italie.',
       learnings: [
-        'Travail d’équipe entre informatique, informatique des médias et psychologie',
-        'Diagrammes pour retracer le parcours utilisateur et identifier les fonctionnalités clés',
-        'Compétences de présentation et de médiation avec le comité d’experts',
+        'Travail d’équipe entre informatique, informatique des médias et psychologie.',
+        'Diagrammes pour retracer le parcours utilisateur et identifier les fonctionnalités clés.',
+        'Compétences de présentation et de médiation avec le comité d’experts.',
       ],
     },
   ],

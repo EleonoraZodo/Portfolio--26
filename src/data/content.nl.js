@@ -76,7 +76,7 @@ export default {
 
   projects: [
     {
-      title: 'De autonomie en competentie van lassers versterken',
+      title: 'De autonomie en competentie van lassers versterken in het licht van automatisering',
       subtitle: 'Mens-machine-interfaces ontwerpen om multi-robotcellen voor booglassen op maat aan te sturen',
       location: 'Eindhoven, Nederland',
       summary:
@@ -88,28 +88,27 @@ export default {
         after: '-programma van de EU onder subsidieovereenkomst nr. 101120640. De geuite standpunten en meningen zijn echter uitsluitend die van de auteur(s) en weerspiegelen niet noodzakelijk die van de Europese Unie. Noch de Europese Unie, noch de subsidieverlenende autoriteit kan hiervoor aansprakelijk worden gesteld.',
       },
       problem:
-        'AI-gestuurde robots gaan ervaren lassers veranderen in toezichthouders van semi-geautomatiseerde productie. Mens-robotsamenwerking belooft veiligheid en productiviteit, maar de impact op het gevoel van autonomie, competentie en verbondenheid van werknemers is nauwelijks onderzocht. Hoe kan de interface operators de controle laten houden en hen helpen groeien?',
+        'AI-gestuurde robots gaan ervaren lassers veranderen in toezichthouders van semi-geautomatiseerde productie. Mens-robotsamenwerking belooft veiligheid en productiviteit, maar de impact op de psychologische behoeften van werknemers is nauwelijks onderzocht. Hoe kan de interface het gevoel van controle en competentie van lassers ondersteunen bij de interactie met de robots?',
       roleDetail: [
-        'Voerde het contextueel onderzoek en het expertinterview uit bij het R&D-centrum',
-        'Stelde de enquête op en maakte die beschikbaar in het Engels, Spaans en Grieks',
-        'Ontwierp de scenariogebaseerde focusgroepen (persona’s en workflowprobes)',
-        'Analyseerde alle data en vertaalde de bevindingen naar ontwerpimplicaties',
+        'Voerde het contextueel onderzoek en het expertinterview uit bij het R&D-centrum.',
+        'Stelde de enquête op en maakte die beschikbaar in het Engels, Spaans en Grieks.',
+        'Ontwierp de scenariogebaseerde focusgroepen (persona’s en workflowprobes).',
+        'Analyseerde alle data en vertaalde de bevindingen naar ontwerpimplicaties.',
       ],
       outcomes: [
-        'De knelpunten van de overstap van handmatig naar robotlassen in kaart gebracht',
-        'Enquête: hoge verwachte tevredenheid (5,67/7) maar slechts matig vertrouwen (4,38/7)',
-        '9 ontwerpimplicaties, zoals goedkeuringsmomenten, uitlegbare meldingen en stapsgewijze onboarding',
-        'Low-code interfaceconcept voor kwaliteitsborging om AI-kwaliteitsmodellen te trainen',
+        'De knelpunten van de overstap van handmatig naar robotlassen in kaart gebracht.',
+        'Enquête: hoge verwachte tevredenheid (5,67/7) maar slechts matig vertrouwen (4,38/7).',
+        '9 ontwerpimplicaties, zoals goedkeuringsmomenten, uitlegbare meldingen en stapsgewijze onboarding.',
+        'Low-code interfaceconcept voor kwaliteitsborging om AI-kwaliteitsmodellen te trainen.',
       ],
       background: [
-        { label: 'Context', text: '[COROB](https://corob-project.eu/), een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM).' },
+        { label: 'Context', text: '[COROB](https://corob-project.eu/), een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM). Binnen het consortium leidt de [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) het mensgerichte UX-ontwerp en de evaluatie ervan.' },
         { label: 'Projectscope', text: 'Onderzoeken hoe de invoering van de robots de werkpraktijk van operators zullen veranderen, en hoe bewust ontworpen interfaces hun psychologische basisbehoeften kunnen ondersteunen.' },
         { label: 'Methode', text: 'Ontwerpgerichte casestudy ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) met gemengde methoden, inductief geanalyseerd en via het METUX-raamwerk (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
       ],
       process: [
         {
           title: 'Review van de wetenschappelijke literatuur en van de procesdocumentatie',
-          period: 'nov–jan 2024',
           short: 'De taakverdeling tussen de operator en het robotsysteem in kaart gebracht, rekening houdend met hun respectieve vaardigheden en beperkingen ten opzichte van de te automatiseren processen (GMAW en WAAM).',
           paragraphs: [
             'Ik bestudeerde de projectdocumentatie van COROB om de functies en beperkingen van de twee cellen in kaart te brengen op hun beoogde Technology Readiness Level (TRL). Het doel was de rol van lassers als toekomstige early adopters van de technologie te schetsen en vast te stellen welke vaardigheden nodig zijn om de geautomatiseerde processen te configureren, te bewaken en de eindkwaliteit te inspecteren, en welke functies de interface moet bevatten om de procesbesturing te vergemakkelijken.',
@@ -118,7 +117,6 @@ export default {
         },
         {
           title: 'Contextueel onderzoek',
-          period: 'feb 2025',
           short: 'Bezoek aan het [R&D-centrum van LORTEK](https://www.lortek.es/en): rondleiding langs de booglascellen en het laboratorium voor destructief onderzoek, en interview met een voormalig handmatig lasser.',
           paragraphs: [
             'In het [R&D-centrum van LORTEK](https://www.lortek.es/en), de belangrijkste projectpartner, bezocht ik de booglascellen en het laboratorium voor destructief onderzoek en observeerde ik het personeel aan het werk en hoe de omgeving de productie beïnvloedt. Ik hield een semigestructureerd interview met een voormalig handmatig lasser die nu als technicus robotlassen werkt, bemiddeld door een junior research engineer die waar nodig hielp vertalen tussen Engels en Spaans/Baskisch.',
@@ -177,7 +175,7 @@ export default {
         },
         {
           title: 'Focusgroepen',
-          short: 'Persona’s en workflowprobes met 8 experts.',
+          short: 'Twee online focusgroepen met 8 experts, met persona’s en workflowprobes.',
           paragraphs: [
             'Pogingen om lokale lasbedrijven en lasopleidingen fysiek te bezoeken waren niet succesvol, dus organiseerden we **twee online, scenariogebaseerde focusgroepen**:\n- **COROB-stakeholders** (30 min): een senior automatiseringsingenieur, twee onderzoekers in digitalisering en robotbesturing, een IIoT-data-architect en een software-engineer met expertise in antropologie.\n- **Externe experts** (75 min), geworven via mijn professionele netwerk: een consultant digitale transformatie in de metaalsector en voormalig lasser, een UX/UI-consultant met een promotie in HRI en een senior HRI-wetenschapper.',
             'Deelnemers doorliepen workflowprobes van elke cel en vier fictieve persona’s, van een senior lasser met 30 jaar ervaring tot een junior robotica-ingenieur, en bespraken wanneer operators zich wel of niet in controle zouden voelen.',
@@ -185,27 +183,31 @@ export default {
         },
         {
           title: 'Data-analyse en synthese met het METUX-raamwerk',
-          short: 'Bevindingen getrianguleerd door de METUX-lens.',
+          link: { label: 'Bekijk de congresposter' },
+          short: 'Bevindingen gekoppeld aan autonomie, competentie en verbondenheid; gepubliceerd op NordiCHI ’26.',
           paragraphs: [
-            'De bevindingen uit de drie bronnen werden getrianguleerd en via het **METUX-raamwerk** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) gekoppeld aan autonomie, competentie en verbondenheid. METUX beschrijft hoe technologie drie psychologische basisbehoeften vervult of frustreert: **autonomie**, d.w.z. regie ervaren, achter je eigen handelen staan (self-endorsement) en er controle over hebben; **competentie**, d.w.z. je bekwaam en effectief voelen en kunnen groeien; en **verbondenheid**, d.w.z. je sociaal verbonden voelen en erbij horen. Van de zes sferen van technologie-ervaring richtte ik me op drie: **adoptie**, **interface** en **taak**. Drie thema’s sprongen eruit:\n- Onboarding en voorbereiding zijn grote drempels voor adoptie.\n- Impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar.\n- Operators willen transparantie en het laatste woord over kwaliteitsbeslissingen.',
+            'De bevindingen uit de drie bronnen werden getrianguleerd en via het **METUX-raamwerk** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) gekoppeld aan autonomie, competentie en verbondenheid. METUX beschrijft of en hoe een technologie – en het ontwerp ervan – drie psychologische basisbehoeften vervult of frustreert: **autonomie**, d.w.z. regie ervaren, achter je eigen handelen staan (self-endorsement) en er controle over hebben; **competentie**, d.w.z. je bekwaam en effectief voelen en kunnen groeien; en **verbondenheid**, d.w.z. je sociaal verbonden voelen en erbij horen. Van de zes sferen van technologie-ervaring richtte ik me op drie: **adoptie**, **interface** en **taak**. Drie thema’s sprongen eruit:\n- Onboarding en voorbereiding zijn grote drempels voor adoptie.\n- Impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar.\n- Operators willen transparantie en het laatste woord over kwaliteitsbeslissingen.',
             'Dit leverde 9 ontwerpimplicaties op, van stapsgewijze onboarding en mentorschap tot uitlegbare foutmeldingen, ingrijpmogelijkheden, goedkeuringsmomenten en activiteitenlogboeken die expertkennis bewaren.',
+            'De bevindingen van mijn gebruikersonderzoek resulteerden in een gepubliceerd Late-Breaking Work-paper op [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },
         {
           title: 'Interfaceconcept',
-          short: 'Low-code kwaliteitsborgingsmodule voor AI-ondersteunde QA.',
+          short: 'Mock-up van het digitale COROB-platform (HMI).',
           paragraphs: [
-            'Het interfaceconcept rust op twee wetenschappelijke fundamenten. Vier van de negen **HUROX**-constructen ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) bepaalden wat operators zouden moeten ervaren: leerbaarheid, bestuurbaarheid, vertrouwen en tevredenheid. De lagere enquêtescores voor vertrouwen en bestuurbaarheid lieten zien waar het ontwerp het meest moest leveren: transparante procesgegevens, ingrijpmogelijkheden en goedkeuringsmomenten. De **ontwerprichtlijnen voor interfaces van collaboratieve industriële robots** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) dienden vervolgens als heuristieken om elke iteratie te beoordelen.',
-            'In overleg met de COROB-partners werd de kwaliteitsborgingsmodule ontworpen als low-code tool waarmee lasexperts de AI-modellen trainen die de laskwaliteit beoordelen. Operators annoteren sensordata die tijdens het proces worden vastgelegd, valideren gedetecteerde defecten en voegen nieuwe toe, zodat hun expertise centraal blijft.',
-            'De mock-up werd van V1.0 tot V2.2 doorontwikkeld in heuristische evaluaties met COROB-partners. Het concept en de schermen zijn gedocumenteerd in het openbare deliverable [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf).',
+            'Parallel aan het gebruikersonderzoek dat de verwachte gebruikerservaring in kaart bracht, werkten we aan de **mock-up van de interface**. Credits aan [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), die het designsysteem ontwikkelde als onderdeel van haar Final Master Project bij Industrial Design aan de TU/e.',
+            'Als teamlid richtte ik me op het ontwerp van de **kwaliteitsinspectiemodule**. De functie is bedoeld als low-codetool waarmee lasexperts ML-modellen voor defectdetectie kunnen trainen. Ze is gebaseerd op de Active Learning-oplossing die door COROB-partners is ontwikkeld. Gebruikers annoteren tijdens het proces vastgelegde data, valideren gedetecteerde defecten en voegen nieuwe toe, zodat hun expertise centraal blijft.',
+          ],
+          after: [
+            'De mock-up werd van V1.0 tot V2.2 doorontwikkeld in heuristische evaluaties met COROB-partners, waarbij werd gezorgd dat hij voldeed aan de richtlijnen van Frijns en Schmidbauer ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)). Het concept en de schermen zijn gedocumenteerd in het openbare deliverable [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf). De mock-up diende als referentie voor het daadwerkelijke digitale platform, ontwikkeld door de [begunstigden van het COROB-consortium](https://corob-project.eu/beneficiaries/) als onderdeel van de oplossing CAN-IA. De video’s hieronder tonen een preview van het gerealiseerde platform.',
           ],
         },
       ],
       nextSteps: [
-        'De mock-up omzetten in een interactief webprototype',
-        'Het testen in Wizard-of-Oz-studies met lassers, operators en onderhoudspersoneel',
-        'Nagaan of onboardingwizards en een AI-chatbot de ervaren competentie verbeteren',
-        'Nagaan of uitleg, goedkeuringsmomenten en ingrijpmogelijkheden vertrouwen en autonomie verbeteren',
+        'Werken aan een functioneel prototype van de interface (met moderne front-end-frameworks) dat via industriële IIoT-netwerkprotocollen kan worden gekoppeld aan de digitale tweeling van de multi-robotcellen. Nieuwe literatuur over de toepassing van ML bij de automatisering van booglassen op maat in het prototypeontwerp verwerken, en oplossingen voor uitlegbare AI verkennen om gebruikers meer inzicht te geven in AI-voorspellingen.',
+        'Het testen in een Wizard-of-Oz-labstudie met de doelgroepen.',
+        'Twee configuraties vergelijken die verschillen in het type ondersteuning voor de gebruiker.',
+        'De UX beoordelen met gevalideerde schalen voor mens-robotsamenwerking en mens-AI-interactie.',
       ],
     },
     {
@@ -217,16 +219,16 @@ export default {
       problem:
         'Het polijsten en inspecteren van keramische wastafels is handwerk dat op vakmanschap leunt. Oostenrijkse mkb-bedrijven wilden dit met een robot semi-automatiseren en de werknemer daarbij betrokken houden — en daarvoor is een manier nodig om de taak tussen mens en robot te verdelen die intuïtief, veilig en betrouwbaar aanvoelt.',
       roleDetail: [
-        'Nam deel aan het contextueel onderzoek met eindgebruikers',
-        'Hielp het nieuwe mens-robottaakscenario te modelleren',
-        'Tekende de digitale schetsen van de vier interactieconcepten',
-        'Droeg bij aan de VR-gebruikersstudie en de data-analyse',
+        'Nam deel aan het contextueel onderzoek met eindgebruikers.',
+        'Hielp het nieuwe mens-robottaakscenario te modelleren.',
+        'Tekende de digitale schetsen van de vier interactieconcepten.',
+        'Droeg bij aan de VR-gebruikersstudie en de data-analyse.',
       ],
       outcomes: [
-        'Een werknemergericht taakmodel, gebaseerd op observatie op de werkvloer',
-        'Vier Mixed Reality-interactieconcepten rechtstreeks met elkaar vergeleken',
-        'VR-studie met 30 deelnemers, onder wie 5 echte eindgebruikers',
-        'Getrianguleerde ontwerprichtlijnen voor de volgende ontwikkelfase',
+        'Een werknemergericht taakmodel, gebaseerd op observatie op de werkvloer.',
+        'Vier Mixed Reality-interactieconcepten rechtstreeks met elkaar vergeleken.',
+        'VR-studie met 30 deelnemers, onder wie 5 echte eindgebruikers.',
+        'Getrianguleerde ontwerprichtlijnen voor de volgende ontwikkelfase.',
       ],
       background: [
         { label: 'Context', text: 'Vlaggenschipproject over AI-gestuurde automatisering voor Industrie 5.0, in samenwerking met Oostenrijkse mkb-bedrijven.' },
@@ -292,15 +294,15 @@ export default {
       problem:
         'Twee webplatforms in opdracht van het Consortium voor Technologische Innovatie van de Italiaanse Kamers van Koophandel moesten rond hun gebruikers worden ontworpen en in een Agile omgeving worden opgeleverd.',
       roleDetail: [
-        'Ontwikkelde persona’s op basis van webanalytics en eerder onderzoek',
-        'Schetste een customer journey om de gebruikerservaring in kaart te brengen',
-        'Maakte wireframes van webpagina’s met de junior visual designer',
-        'Stelde de spreadsheet op voor de interne User Acceptance Testing (UAT)',
+        'Ontwikkelde persona’s op basis van webanalytics en eerder onderzoek.',
+        'Schetste een customer journey om de gebruikerservaring in kaart te brengen.',
+        'Maakte wireframes van webpagina’s met de junior visual designer.',
+        'Stelde de spreadsheet op voor de interne User Acceptance Testing (UAT).',
       ],
       outcomes: [
-        'Wireframes besproken en aangepast op basis van feedback van de klant',
-        'Meerdere rondes alfatests om bugs en bruikbaarheidsproblemen vóór de lancering te vinden',
-        'Webplatforms eind 2022 in hun volledige versie gelanceerd',
+        'Wireframes besproken en aangepast op basis van feedback van de klant.',
+        'Meerdere rondes alfatests om bugs en bruikbaarheidsproblemen vóór de lancering te vinden.',
+        'Webplatforms eind 2022 in hun volledige versie gelanceerd.',
       ],
       background: [
         { label: 'Context', text: 'Curriculaire stage van 6 maanden bij een IT-consultancy.' },
@@ -375,9 +377,9 @@ export default {
       result:
         'Een modulair, toegankelijk meubelstuk met sensoren en een QR-code, en een AR-omgeving waarin planten groeien naarmate er meer metroreizigers worden geteld.',
       learnings: [
-        'Een design-thinking-mindset eigen gemaakt',
-        'Gebruik van meerdere onderzoeks- en creatieve tools',
-        'Problemen oplossen en het team coördineren ondanks de lockdownbeperkingen',
+        'Een design-thinking-mindset eigen gemaakt.',
+        'Gebruik van meerdere onderzoeks- en creatieve tools.',
+        'Problemen oplossen en het team coördineren ondanks de lockdownbeperkingen.',
       ],
     },
     {
@@ -398,9 +400,9 @@ export default {
       result:
         'Ontwerprichtingen op basis van het workshopmateriaal, gebundeld in een document voor studenten die voor het eerst online colleges volgen.',
       learnings: [
-        'Een reeks kwalitatieve onderzoekstechnieken uitgeprobeerd',
-        'Proces en resultaten kritisch op vooringenomenheid beoordeeld, alleen en met mijn team',
-        'De focusgroep begeleid en de workshop mee begeleid',
+        'Een reeks kwalitatieve onderzoekstechnieken uitgeprobeerd.',
+        'Proces en resultaten kritisch op vooringenomenheid beoordeeld, alleen en met mijn team.',
+        'De focusgroep begeleid en de workshop mee begeleid.',
       ],
     },
     {
@@ -422,9 +424,9 @@ export default {
       result:
         'Een mock-up die van experts en docenten het hoogste cijfer kreeg, bedoeld om te worden opgenomen in het volledige platform voor scholen in Trentino-Zuid-Tirol, Italië.',
       learnings: [
-        'Teamwerk tussen informatica, media-informatica en psychologie',
-        'Diagrammen om de workflow van gebruikers te volgen en kernfuncties te bepalen',
-        'Presentatie- en bemiddelingsvaardigheden richting het expertpanel',
+        'Teamwerk tussen informatica, media-informatica en psychologie.',
+        'Diagrammen om de workflow van gebruikers te volgen en kernfuncties te bepalen.',
+        'Presentatie- en bemiddelingsvaardigheden richting het expertpanel.',
       ],
     },
   ],
