@@ -113,9 +113,14 @@ export const story = {
     },
   ],
   facts: {
-    title: 'Other facts about me',
+    title: 'Civic engagement',
     // Photo gallery. Text supports **bold** and [links](url).
     gallery: [
+      {
+        image: 'images/fact-alpbach.jpg',
+        alt: 'Eleonora with seven other young people in front of the “Recharge Europe” wall at the European Forum Alpbach',
+        text: 'I am a board member of [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (formerly Club Alpbach Trentino), which I joined after winning a scholarship to participate in the [European Forum Alpbach 2022](https://www.alpbach.org/). In my current role I take care of **social media management**; previously, I was responsible for **Fundraising & Alumni Engagement**. I also act as a **buddy**, covering other functions when fellow board members don’t have the capacity.',
+      },
       {
         image: 'images/fact-scouts.jpg',
         alt: 'A large group of scouts sitting together on a cobbled square in front of a domed church',
@@ -125,11 +130,6 @@ export const story = {
         image: 'images/fact-donatues.jpg',
         alt: 'Friends smiling around a table set for an Italian dinner, with Italian flag bunting overhead',
         text: 'I am part of the [Donatues](https://donatues.com/) community: from time to time I like to host an **Italian dinner** for neurodivergent students on TU/e campus.',
-      },
-      {
-        image: 'images/fact-alpbach.jpg',
-        alt: 'A large group of young people posing together on a staircase at a Club Alpbach gathering',
-        text: 'I am a board member of [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (formerly Club Alpbach Trentino), which I joined after winning a scholarship to attend the **European Forum Alpbach 2022**. In my current role I take care of **social media management**; previously, I was responsible for **fundraising and PR**.',
       },
     ],
     closing: 'I read, run, sing, share and I stay curious.\nI don’t like heuristics, but mistakes make us human.',
@@ -192,7 +192,7 @@ export const projects = [
     background: [
       {
         label: 'Context',
-        text: 'COROB, an EU Horizon Europe project developing two AI-powered multi-robot cells: jigless arc welding (GMAW) and tool repair via wire arc additive manufacturing (WAAM).',
+        text: '[COROB](https://corob-project.eu/), an EU Horizon Europe project developing two AI-powered multi-robot cells: jigless arc welding (GMAW) and tool repair via wire arc additive manufacturing (WAAM).',
       },
       {
         label: 'Project',
@@ -536,6 +536,20 @@ export const uniProjects = [
 
 // Reference letters. PDFs in public/references have role-specific lines blurred.
 export const references = [
+  {
+    pdf: 'references/reference-netcompany.pdf',
+    date: 'December 2026',
+    context: 'Doctoral researcher, COROB · EU Horizon Europe project',
+    quote: 'ability to combine sound scientific research with a practical, user-focused approach',
+    authors: [
+      {
+        name: 'Raimund Bröchler',
+        role: 'Senior Delivery Manager / Program Manager',
+        org: 'Netcompany',
+        linkedin: 'https://www.linkedin.com/in/raimund-dr-br%C3%B6chler-0a2b22a/',
+      },
+    ],
+  },
   {
     pdf: 'references/reference-tue.pdf',
     date: 'November 2026',

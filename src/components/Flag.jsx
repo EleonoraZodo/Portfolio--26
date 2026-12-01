@@ -40,6 +40,15 @@ const FLAGS = {
       </>
     ),
   },
+  it: { // Italy: green, white, red (vertical)
+    body: (
+      <>
+        <rect width="1" height="2" x="0" fill="#009246" />
+        <rect width="1" height="2" x="1" fill="#ffffff" />
+        <rect width="1" height="2" x="2" fill="#ce2b37" />
+      </>
+    ),
+  },
   es: { // Spain: red, yellow (double height), red — simplified, without the coat of arms
     body: (
       <>

@@ -57,8 +57,12 @@ export default {
       },
     ],
     facts: {
-      title: 'Autres choses à savoir sur moi',
+      title: 'Engagement citoyen',
       gallery: [
+        {
+          alt: 'Eleonora avec sept autres jeunes devant le mur « Recharge Europe » du Forum européen d’Alpbach',
+          text: 'Je suis membre du conseil d’administration du [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (anciennement Club Alpbach Trentino), que j’ai rejoint après avoir obtenu une bourse pour prendre part au [Forum européen d’Alpbach 2022](https://www.alpbach.org/). Dans mon rôle actuel, je m’occupe de la **gestion des réseaux sociaux** ; auparavant, j’étais responsable de **Fundraising & Alumni Engagement**. Je joue aussi le rôle de **buddy** en prenant en charge d’autres fonctions lorsque d’autres membres du conseil n’en ont pas la capacité.',
+        },
         {
           alt: 'Un grand groupe de scouts assis ensemble sur une place pavée devant une église à coupole',
           text: 'À 9 ans, j’ai rejoint le [CNGEI](https://cngei.it/), le mouvement scout laïque en Italie. Une fois adulte, j’ai été cheffe scoute bénévole pour des jeunes de 8 à 16 ans. **Scout un jour, scout toujours.**',
@@ -66,10 +70,6 @@ export default {
         {
           alt: 'Des amis souriants autour d’une table dressée pour un dîner italien, sous des fanions aux couleurs de l’Italie',
           text: 'Je fais partie de la communauté [Donatues](https://donatues.com/) : de temps en temps, j’aime organiser un **dîner italien** pour des étudiants neurodivergents sur le campus de la TU/e.',
-        },
-        {
-          alt: 'Un grand groupe de jeunes posant ensemble dans un escalier lors d’une rencontre du Club Alpbach',
-          text: 'Je suis membre du conseil d’administration du [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (anciennement Club Alpbach Trentino), que j’ai rejoint après avoir obtenu une bourse pour participer au **Forum européen d’Alpbach 2022**. Dans mon rôle actuel, je m’occupe de la **gestion des réseaux sociaux** ; auparavant, j’étais responsable de la **recherche de fonds et des relations publiques**.',
         },
       ],
     },
@@ -103,7 +103,7 @@ export default {
         'Concept d’interface low-code d’assurance qualité pour entraîner les modèles d’IA de qualité',
       ],
       background: [
-        { label: 'Contexte', text: 'COROB, un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM).' },
+        { label: 'Contexte', text: '[COROB](https://corob-project.eu/), un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM).' },
         { label: 'Projet', text: 'Explorer comment l’adoption des robots va transformer les pratiques de travail des opérateurs, et comment des interfaces conçues avec intention peuvent soutenir leurs besoins psychologiques fondamentaux.' },
         { label: 'Méthode', text: 'Étude de cas de conception (Wulf) à méthodes mixtes, analysée de manière inductive et à travers le cadre METUX (Motivation, Engagement and Thriving in UX).' },
       ],
@@ -386,6 +386,7 @@ export default {
   ],
 
   references: [
+    { date: 'Décembre 2026', context: 'Chercheuse doctorante, COROB · projet européen Horizon Europe' },
     { date: 'Novembre 2026', context: 'Doctorante EngD, Université de technologie d’Eindhoven' },
     { date: 'Février 2026', context: 'Chercheuse doctorante, COROB · projet européen Horizon Europe' },
     { date: 'Juin 2024', context: 'Tutrice, DXB110 Principles of Interaction and UX Design' },

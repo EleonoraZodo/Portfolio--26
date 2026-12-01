@@ -1,7 +1,7 @@
 import { Link as RouterLink } from 'react-router-dom';
 import { Box, Button, Container, Grid2 as Grid, Link, Stack, Typography } from '@mui/material';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
-import { visuallyHidden } from '@mui/utils';
+import RichText from '../components/RichText';
 import { useLang } from '../i18n';
 
 function Credit({ image }) {
@@ -19,24 +19,7 @@ function Credit({ image }) {
   );
 }
 
-/** Renders **bold** key words and [link text](url) inside plain text. */
-function Rich({ text }) {
-  const { t } = useLang();
-  return text.split(/(\*\*.+?\*\*|\[[^\]]+\]\([^)]+\))/).map((part, i) => {
-    const bold = part.match(/^\*\*(.+)\*\*$/);
-    if (bold) return <Box key={i} component="strong" sx={{ color: 'text.primary', fontWeight: 600 }}>{bold[1]}</Box>;
-    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
-    if (link) {
-      return (
-        <Link key={i} href={link[2]} target="_blank" rel="noopener" sx={{ fontWeight: 600 }}>
-          {link[1]}
-          <Box component="span" sx={visuallyHidden}> {t('a11y.newTab')}</Box>
-        </Link>
-      );
-    }
-    return part;
-  });
-}
+const Rich = RichText;
 
 function GalleryCard({ item }) {
   const frame = { m: 0, display: 'flex', flexDirection: 'column', bgcolor: '#fff', border: '1px solid rgba(0,0,0,0.12)', borderRadius: 4, overflow: 'hidden' };

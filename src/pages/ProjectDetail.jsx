@@ -10,6 +10,7 @@ import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import LockOutlinedIcon from '@mui/icons-material/LockOutlined';
 import AccountBalanceOutlinedIcon from '@mui/icons-material/AccountBalanceOutlined';
 import ProjectTimeline from '../components/ProjectTimeline';
+import RichText from '../components/RichText';
 import { useLang } from '../i18n';
 
 const phaseId = (i) => `phase-${i + 1}`;
@@ -148,7 +149,7 @@ export default function ProjectDetail() {
             <Grid key={b.label} size={{ xs: 12, md: 4 }}>
               <Paper sx={{ p: 3, height: '100%', border: '1px solid rgba(0,0,0,0.08)' }}>
                 <Typography variant="overline" color="primary">{b.label}</Typography>
-                <Typography sx={{ mt: 1 }}>{b.text}</Typography>
+                <Typography sx={{ mt: 1 }}><RichText text={b.text} /></Typography>
               </Paper>
             </Grid>
           ))}

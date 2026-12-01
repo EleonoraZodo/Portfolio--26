@@ -56,8 +56,12 @@ export default {
       },
     ],
     facts: {
-      title: 'Andere weetjes over mij',
+      title: 'Maatschappelijk engagement',
       gallery: [
+        {
+          alt: 'Eleonora met zeven andere jongeren voor de wand “Recharge Europe” op het European Forum Alpbach',
+          text: 'Ik ben bestuurslid van [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (voorheen Club Alpbach Trentino), waar ik bij kwam nadat ik een beurs had gewonnen om deel te nemen aan het [European Forum Alpbach 2022](https://www.alpbach.org/). In mijn huidige rol zorg ik voor het **socialemediabeheer**; daarvoor was ik verantwoordelijk voor **Fundraising & Alumni Engagement**. Daarnaast ben ik **buddy** en neem ik andere taken over wanneer andere bestuursleden daar geen tijd voor hebben.',
+        },
         {
           alt: 'Een grote groep scouts die samen op een geplaveid plein voor een koepelkerk zit',
           text: 'Toen ik 9 was, sloot ik me aan bij de [CNGEI](https://cngei.it/), de seculiere scoutingbeweging in Italië. Als volwassene was ik vrijwillig leiding voor scouts van 8 tot 16 jaar. **Eens een scout, altijd een scout.**',
@@ -65,10 +69,6 @@ export default {
         {
           alt: 'Lachende vrienden rond een tafel gedekt voor een Italiaans diner, onder vlaggetjes in de Italiaanse kleuren',
           text: 'Ik maak deel uit van de [Donatues](https://donatues.com/)-community: af en toe organiseer ik graag een **Italiaans diner** voor neurodivergente studenten op de TU/e-campus.',
-        },
-        {
-          alt: 'Een grote groep jongeren die samen op een trap poseren tijdens een bijeenkomst van Club Alpbach',
-          text: 'Ik ben bestuurslid van [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (voorheen Club Alpbach Trentino), waar ik bij kwam nadat ik een beurs had gewonnen om het **European Forum Alpbach 2022** bij te wonen. In mijn huidige rol zorg ik voor het **socialemediabeheer**; daarvoor was ik verantwoordelijk voor **fondsenwerving en pr**.',
         },
       ],
     },
@@ -102,7 +102,7 @@ export default {
         'Low-code interfaceconcept voor kwaliteitsborging om AI-kwaliteitsmodellen te trainen',
       ],
       background: [
-        { label: 'Context', text: 'COROB, een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM).' },
+        { label: 'Context', text: '[COROB](https://corob-project.eu/), een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM).' },
         { label: 'Project', text: 'Onderzoeken hoe de invoering van de robots de werkpraktijk van operators zullen veranderen, en hoe bewust ontworpen interfaces hun psychologische basisbehoeften kunnen ondersteunen.' },
         { label: 'Methode', text: 'Ontwerpgerichte casestudy (Wulf) met gemengde methoden, inductief geanalyseerd en via het METUX-raamwerk (Motivation, Engagement and Thriving in UX).' },
       ],
@@ -385,6 +385,7 @@ export default {
   ],
 
   references: [
+    { date: 'December 2026', context: 'Promovendus, COROB · EU Horizon Europe-project' },
     { date: 'November 2026', context: 'EngD-trainee, Technische Universiteit Eindhoven' },
     { date: 'Februari 2026', context: 'Promovendus, COROB · EU Horizon Europe-project' },
     { date: 'Juni 2024', context: 'Tutor, DXB110 Principles of Interaction and UX Design' },

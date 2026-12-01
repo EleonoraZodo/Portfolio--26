@@ -56,8 +56,12 @@ export default {
       },
     ],
     facts: {
-      title: 'Weitere Dinge über mich',
+      title: 'Bürgerschaftliches Engagement',
       gallery: [
+        {
+          alt: 'Eleonora mit sieben anderen jungen Menschen vor der Wand „Recharge Europe“ beim Europäischen Forum Alpbach',
+          text: 'Ich bin Vorstandsmitglied des [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (ehemals Club Alpbach Trentino), dem ich beigetreten bin, nachdem ich ein Stipendium für die Teilnahme am [Europäischen Forum Alpbach 2022](https://www.alpbach.org/) gewonnen hatte. In meiner aktuellen Rolle kümmere ich mich um das **Social-Media-Management**; zuvor war ich für **Fundraising & Alumni Engagement** verantwortlich. Außerdem bin ich als **Buddy** im Einsatz und übernehme andere Aufgaben, wenn anderen Vorstandsmitgliedern die Kapazität fehlt.',
+        },
         {
           alt: 'Eine große Gruppe Pfadfinder sitzt zusammen auf einem gepflasterten Platz vor einer Kuppelkirche',
           text: 'Mit 9 Jahren wurde ich Mitglied des [CNGEI](https://cngei.it/), der säkularen Pfadfinderbewegung in Italien. Als Erwachsene war ich ehrenamtlich Gruppenleiterin für Pfadfinder zwischen 8 und 16 Jahren. **Einmal Pfadfinder, immer Pfadfinder.**',
@@ -65,10 +69,6 @@ export default {
         {
           alt: 'Lächelnde Freunde an einem für ein italienisches Abendessen gedeckten Tisch, darüber Wimpel in den italienischen Farben',
           text: 'Ich bin Teil der [Donatues](https://donatues.com/)-Community: Ab und zu lade ich neurodivergente Studierende auf dem Campus der TU/e zu einem **italienischen Abendessen** ein.',
-        },
-        {
-          alt: 'Eine große Gruppe junger Menschen posiert gemeinsam in einem Treppenhaus bei einem Treffen des Club Alpbach',
-          text: 'Ich bin Vorstandsmitglied des [Club Alpbach Italy](https://alpbach-italia.lovable.app/board) (ehemals Club Alpbach Trentino), dem ich beigetreten bin, nachdem ich ein Stipendium für das **Europäische Forum Alpbach 2022** gewonnen hatte. In meiner aktuellen Rolle kümmere ich mich um das **Social-Media-Management**; zuvor war ich für **Fundraising und Öffentlichkeitsarbeit** verantwortlich.',
         },
       ],
     },
@@ -102,7 +102,7 @@ export default {
         'Low-Code-Schnittstellenkonzept zur Qualitätssicherung, um KI-Qualitätsmodelle zu trainieren',
       ],
       background: [
-        { label: 'Kontext', text: 'COROB, ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM).' },
+        { label: 'Kontext', text: '[COROB](https://corob-project.eu/), ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM).' },
         { label: 'Projekt', text: 'Untersuchen, wie die Einführung der Roboter die Arbeitspraxis von Bedienern verändern werden und wie bewusst gestaltete Schnittstellen ihre psychologischen Grundbedürfnisse unterstützen können.' },
         { label: 'Methode', text: 'Design-Fallstudie (Wulf) mit gemischten Methoden, induktiv und mithilfe des METUX-Modells (Motivation, Engagement and Thriving in UX) ausgewertet.' },
       ],
@@ -385,6 +385,7 @@ export default {
   ],
 
   references: [
+    { date: 'Dezember 2026', context: 'Doktorandin, COROB · EU-Projekt Horizon Europe' },
     { date: 'November 2026', context: 'EngD-Trainee, Technische Universität Eindhoven' },
     { date: 'Februar 2026', context: 'Doktorandin, COROB · EU-Projekt Horizon Europe' },
     { date: 'Juni 2024', context: 'Tutorin, DXB110 Principles of Interaction and UX Design' },

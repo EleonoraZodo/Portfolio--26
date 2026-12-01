@@ -4,16 +4,18 @@ import fr from '../data/content.fr';
 import nl from '../data/content.nl';
 import de from '../data/content.de';
 import es from '../data/content.es';
+import it from '../data/content.it';
 import ui from './ui';
 
 export const LANGS = [
   { code: 'en', label: 'English', short: 'EN' },
+  { code: 'de', label: 'Deutsch', short: 'DE' },
+  { code: 'it', label: 'Italiano', short: 'IT' },
   { code: 'fr', label: 'Français', short: 'FR' },
   { code: 'nl', label: 'Nederlands', short: 'NL' },
-  { code: 'de', label: 'Deutsch', short: 'DE' },
   { code: 'es', label: 'Español', short: 'ES' },
 ];
-const OVERRIDES = { fr, nl, de, es };
+const OVERRIDES = { fr, nl, de, es, it };
 const STORAGE_KEY = 'lang';
 
 /**
