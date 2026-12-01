@@ -77,7 +77,7 @@ export default {
   projects: [
     {
       title: 'De autonomie en competentie van lassers versterken',
-      subtitle: 'Mens-robotinterfaces ontwerpen voor AI-gestuurde lascellen',
+      subtitle: 'Mens-machine-interfaces ontwerpen om multi-robotcellen voor booglassen op maat aan te sturen',
       location: 'Eindhoven, Nederland',
       summary:
         'Een ontwerpgerichte casestudy met gemengde methoden over hoe AI-gestuurde lascellen met meerdere robots het werk van operators zullen veranderen, en hoe interfaces hun autonomie en competentie kunnen ondersteunen in plaats van uithollen.',
@@ -103,8 +103,8 @@ export default {
       ],
       background: [
         { label: 'Context', text: '[COROB](https://corob-project.eu/), een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM).' },
-        { label: 'Project', text: 'Onderzoeken hoe de invoering van de robots de werkpraktijk van operators zullen veranderen, en hoe bewust ontworpen interfaces hun psychologische basisbehoeften kunnen ondersteunen.' },
-        { label: 'Methode', text: 'Ontwerpgerichte casestudy (Wulf) met gemengde methoden, inductief geanalyseerd en via het METUX-raamwerk (Motivation, Engagement and Thriving in UX).' },
+        { label: 'Projectscope', text: 'Onderzoeken hoe de invoering van de robots de werkpraktijk van operators zullen veranderen, en hoe bewust ontworpen interfaces hun psychologische basisbehoeften kunnen ondersteunen.' },
+        { label: 'Methode', text: 'Ontwerpgerichte casestudy ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) met gemengde methoden, inductief geanalyseerd en via het METUX-raamwerk (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
       ],
       process: [
         {
@@ -112,8 +112,8 @@ export default {
           period: 'nov–jan 2024',
           short: 'De taakverdeling tussen de operator en het robotsysteem in kaart gebracht, rekening houdend met hun respectieve vaardigheden en beperkingen ten opzichte van de te automatiseren processen (GMAW en WAAM).',
           paragraphs: [
-            'Ik bestudeerde de projectdocumentatie van COROB om de functies en beperkingen van de twee cellen in kaart te brengen. In de lascel pakken, plaatsen en richten twee robots werkstukken uit met behulp van computervisie, last een cobot, en past AI het pad in realtime fijn aan terwijl sensoren de las controleren.',
-            'De operator laadt onderdelen, start taken, bewaakt het proces en inspecteert het resultaat. Mensen en robots delen een werkruimte en een doel, maar handelen na elkaar: mens-robotcoöperatie met gedeelde controle.',
+            'Ik bestudeerde de projectdocumentatie van COROB om de functies en beperkingen van de twee cellen in kaart te brengen op hun beoogde Technology Readiness Level (TRL). Het doel was de rol van lassers als toekomstige early adopters van de technologie te schetsen en vast te stellen welke vaardigheden nodig zijn om de geautomatiseerde processen te configureren, te bewaken en de eindkwaliteit te inspecteren, en welke functies de interface moet bevatten om de procesbesturing te vergemakkelijken.',
+            'Om veiligheid en efficiëntie te maximaliseren, delen mens en robot werkruimte en doel, maar handelen na elkaar: de taakplanning valt te typeren als sequentiële samenwerking ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Een review van recente relevante publicaties liet zien dat er weinig studies zijn die bij de ontwikkeling van HMI’s rekening houden met **human factors** en de **psychologische dimensies van gebruikerservaring**.',
           ],
         },
         {
@@ -121,31 +121,73 @@ export default {
           period: 'feb 2025',
           short: 'Bezoek aan het [R&D-centrum van LORTEK](https://www.lortek.es/en): rondleiding langs de booglascellen en het laboratorium voor destructief onderzoek, en interview met een voormalig handmatig lasser.',
           paragraphs: [
-            'In het [R&D-centrum van LORTEK](https://www.lortek.es/en), de belangrijkste projectpartner, bezocht ik de booglascellen en het laboratorium voor destructief onderzoek en observeerde ik het personeel aan het werk. Ik hield een semigestructureerd interview met een voormalig handmatig lasser die nu als technicus robotlassen werkt, bemiddeld door een junior research engineer die waar nodig hielp vertalen tussen Engels en Spaans/Baskisch.',
+            'In het [R&D-centrum van LORTEK](https://www.lortek.es/en), de belangrijkste projectpartner, bezocht ik de booglascellen en het laboratorium voor destructief onderzoek en observeerde ik het personeel aan het werk en hoe de omgeving de productie beïnvloedt. Ik hield een semigestructureerd interview met een voormalig handmatig lasser die nu als technicus robotlassen werkt, bemiddeld door een junior research engineer die waar nodig hielp vertalen tussen Engels en Spaans/Baskisch.',
             'Open codering bracht thema’s aan het licht zoals de verschuiving van impliciet vakmanschap naar datagedreven onderzoek, meer veiligheid tegenover minder vakmatige uitdaging, lange voorbereiding met een starre uitvoering, en bijscholing via mentorschap door experts.',
           ],
         },
         {
           title: 'Enquête',
           short: '12 professionals uit de maakindustrie, geworven via het COROB-consortium, beoordeelden de acceptatie en UX van de technologie en gaven feedback op taakverdeling en interactiemodaliteiten.',
+          chart: {
+            title: 'Enquêteresultaten, gemiddelden op 7',
+            caption: 'N = 12. Hogere scores zijn gunstiger. Ethische en sociale implicaties (angst voor baanverlies en voor verlies van contact met collega’s) zijn omgecodeerd: een hoge score betekent weinig zorg.',
+            groups: [
+              {
+                title: 'Technologieaffiniteit (ATI)',
+                items: [
+                  { label: 'Affiniteit met technologie-interactie' },
+                ],
+              },
+              {
+                title: 'Technologieacceptatie (TAM-R)',
+                items: [
+                  { label: 'Subjectieve norm' },
+                  { label: 'Self-efficacy' },
+                  { label: 'Ethische implicatie (angst voor baanverlies)' },
+                  { label: 'Sociale implicatie (angst om contact met collega’s te verliezen)' },
+                  { label: 'Waargenomen veiligheid' },
+                  { label: 'Gedragsintentie' },
+                  { label: 'Aantoonbaarheid van resultaten' },
+                  { label: 'Werkrelevantie' },
+                  { label: 'Waargenomen plezier' },
+                  { label: 'Outputkwaliteit' },
+                  { label: 'Waargenomen nut' },
+                  { label: 'Arbeidsveiligheid' },
+                  { label: 'Gebruiksgedrag' },
+                  { label: 'Waargenomen gebruiksgemak', note: 'matig' },
+                  { label: 'Imago' },
+                  { label: 'Gegevensbescherming', note: 'duidelijke zorg' },
+                ],
+              },
+              {
+                title: 'Mens-robotervaring (HUROX)',
+                items: [
+                  { label: 'Tevredenheid' },
+                  { label: 'Leerbaarheid' },
+                  { label: 'Bestuurbaarheid' },
+                  { label: 'Vertrouwen' },
+                ],
+              },
+            ],
+          },
           paragraphs: [
-            'Om te trianguleren verspreidde ik een enquête via het COROB-netwerk, in het Engels, Spaans en Grieks. 12 professionals uit de maakindustrie stelden zich voor dat ze een lascel met meerdere robots bedienden en vulden de schalen Affinity for Technology (ATI), TAM-Reloaded en HUROX in, plus open vragen over interactie en datavisualisatie.',
-            'Respondenten verwachtten een hoge tevredenheid (M = 5,67/7) en goede leerbaarheid (5,13), maar bestuurbaarheid (4,92) en vooral vertrouwen (4,38) scoorden lager. Gegevensbescherming was de duidelijkste zorg.',
+            'Om te trianguleren verspreidde ik een online enquête via de partners van het COROB-consortium, in het Engels, Castiliaans Spaans en Grieks. De 12 respondenten waren ingenieurs, lassers en technici uit de maakindustrie, allemaal mannen van 21 tot 41 jaar met tot meer dan 10 jaar ervaring. Ze stelden zich voor dat ze een lascel met meerdere robots bedienden en vulden de schalen Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) en HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) in, plus open vragen over interactie en datavisualisatie. Ik combineerde de schalen om **UX-dimensies op hoger niveau** te meten, zonder overlappende constructen. Alle drie zijn gevalideerde **psychometrische schalen**.',
+            'Respondenten verwachtten een hoge **tevredenheid**, d.w.z. met plezier naast de robots werken (M = 5,67/7), en een goede **leerbaarheid**, d.w.z. het systeem vanaf het eerste gebruik kunnen bedienen en met oefening beheersen (5,13). Lager scoorden **bestuurbaarheid**, d.w.z. het gevoel de robots onder controle te hebben (4,92), en vooral **vertrouwen**, d.w.z. geloven dat de robots werken zoals bedoeld zonder iemand schade te doen (4,38). De duidelijkste zorg was **gegevensbescherming**, d.w.z. niet willen dat de robot persoonlijke informatie vastlegt (2,38).',
           ],
         },
         {
           title: 'Focusgroepen',
           short: 'Persona’s en workflowprobes met 8 experts.',
           paragraphs: [
-            'Directe toegang tot lassers op de werkvloer was beperkt, dus plaatsten twee scenariogebaseerde focusgroepen domeinexperts in realistische toekomstbeelden: vijf COROB-stakeholders en drie externe experts, onder wie een voormalig lasser en twee HRI-specialisten.',
+            'Pogingen om lokale lasbedrijven en lasopleidingen fysiek te bezoeken waren niet succesvol, dus organiseerden we **twee online, scenariogebaseerde focusgroepen**:\n- **COROB-stakeholders** (30 min): een senior automatiseringsingenieur, twee onderzoekers in digitalisering en robotbesturing, een IIoT-data-architect en een software-engineer met expertise in antropologie.\n- **Externe experts** (75 min), geworven via mijn professionele netwerk: een consultant digitale transformatie in de metaalsector en voormalig lasser, een UX/UI-consultant met een promotie in HRI en een senior HRI-wetenschapper.',
             'Deelnemers doorliepen workflowprobes van elke cel en vier fictieve persona’s, van een senior lasser met 30 jaar ervaring tot een junior robotica-ingenieur, en bespraken wanneer operators zich wel of niet in controle zouden voelen.',
           ],
         },
         {
-          title: 'Synthese',
+          title: 'Data-analyse en synthese met het METUX-raamwerk',
           short: 'Bevindingen getrianguleerd door de METUX-lens.',
           paragraphs: [
-            'De bevindingen uit de drie bronnen werden getrianguleerd en gekoppeld aan autonomie, competentie en verbondenheid. Drie thema’s sprongen eruit: onboarding en voorbereiding zijn grote drempels voor adoptie; impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar; en operators willen transparantie en het laatste woord over kwaliteitsbeslissingen.',
+            'De bevindingen uit de drie bronnen werden getrianguleerd en via het **METUX-raamwerk** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) gekoppeld aan autonomie, competentie en verbondenheid. METUX beschrijft hoe technologie drie psychologische basisbehoeften vervult of frustreert: **autonomie**, d.w.z. regie ervaren en controle hebben over je eigen handelen; **competentie**, d.w.z. je bekwaam en effectief voelen en kunnen groeien; en **verbondenheid**, d.w.z. je sociaal verbonden voelen en erbij horen. Van de zes sferen van technologie-ervaring richtte ik me op drie: **adoptie**, **interface** en **taak**. Drie thema’s sprongen eruit:\n- Onboarding en voorbereiding zijn grote drempels voor adoptie.\n- Impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar.\n- Operators willen transparantie en het laatste woord over kwaliteitsbeslissingen.',
             'Dit leverde 9 ontwerpimplicaties op, van stapsgewijze onboarding en mentorschap tot uitlegbare foutmeldingen, ingrijpmogelijkheden, goedkeuringsmomenten en activiteitenlogboeken die expertkennis bewaren.',
           ],
         },
@@ -153,8 +195,9 @@ export default {
           title: 'Interfaceconcept',
           short: 'Low-code kwaliteitsborgingsmodule voor AI-ondersteunde QA.',
           paragraphs: [
+            'Het interfaceconcept rust op twee wetenschappelijke fundamenten. Vier van de negen **HUROX**-constructen ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) bepaalden wat operators zouden moeten ervaren: leerbaarheid, bestuurbaarheid, vertrouwen en tevredenheid. De lagere enquêtescores voor vertrouwen en bestuurbaarheid lieten zien waar het ontwerp het meest moest leveren: transparante procesgegevens, ingrijpmogelijkheden en goedkeuringsmomenten. De **ontwerprichtlijnen voor interfaces van collaboratieve industriële robots** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) dienden vervolgens als heuristieken om elke iteratie te beoordelen.',
             'In overleg met de COROB-partners werd de kwaliteitsborgingsmodule ontworpen als low-code tool waarmee lasexperts de AI-modellen trainen die de laskwaliteit beoordelen. Operators annoteren sensordata die tijdens het proces worden vastgelegd, valideren gedetecteerde defecten en voegen nieuwe toe, zodat hun expertise centraal blijft.',
-            'De mock-ups werden besproken in heuristische evaluaties met COROB-stakeholders en getoetst aan richtlijnen voor HRI-interfaces.',
+            'De mock-up werd van V1.0 tot V2.2 doorontwikkeld in heuristische evaluaties met COROB-partners. Het concept en de schermen zijn gedocumenteerd in het openbare deliverable D3.3 “Human-centred UX Design and Evaluation”.',
           ],
         },
       ],
@@ -187,7 +230,7 @@ export default {
       ],
       background: [
         { label: 'Context', text: 'Vlaggenschipproject over AI-gestuurde automatisering voor Industrie 5.0, in samenwerking met Oostenrijkse mkb-bedrijven.' },
-        { label: 'Project', text: 'Ontwikkeling van een Human-in-the-Loop-oplossing voor de semi-automatisering van productieprocessen.' },
+        { label: 'Projectscope', text: 'Ontwikkeling van een Human-in-the-Loop-oplossing voor de semi-automatisering van productieprocessen.' },
         { label: 'Methode', text: 'Aanpak met gemengde methoden, werknemergericht ontwerp.' },
       ],
       process: [

@@ -13,6 +13,7 @@ import PlayCircleOutlineIcon from '@mui/icons-material/PlayCircleOutline';
 import { visuallyHidden } from '@mui/utils';
 import ProjectTimeline from '../components/ProjectTimeline';
 import RichText from '../components/RichText';
+import ScoreChart from '../components/ScoreChart';
 import { useLang } from '../i18n';
 
 const phaseId = (i) => `phase-${i + 1}`;
@@ -87,6 +88,12 @@ export default function ProjectDetail() {
           </Button>
           <Typography variant="h1" sx={{ fontSize: { xs: '2.5rem', md: '4rem' } }}>{p.title}</Typography>
           <Typography variant="h5" component="p" sx={{ mt: 1, fontWeight: 400, opacity: 0.9 }}>{p.subtitle}</Typography>
+          {/* Tags, white outline on the teal banner */}
+          <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap" sx={{ mt: 2.5 }}>
+            {p.tags.map((tag) => (
+              <Chip key={tag} label={tag} variant="outlined" sx={{ color: '#fff', borderColor: 'rgba(255,255,255,0.6)' }} />
+            ))}
+          </Stack>
           <Stack direction="row" spacing={1} alignItems="center" sx={{ mt: 3, opacity: 0.9 }}>
             <PlaceOutlinedIcon fontSize="small" />
             <Typography>
@@ -179,10 +186,7 @@ export default function ProjectDetail() {
 
       <Container maxWidth="lg" sx={{ py: { xs: 6, md: 10 } }}>
         {/* Background */}
-        <Typography variant="h4" component="h2" sx={{ mb: 2 }}>{t('detail.background')}</Typography>
-        <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap" sx={{ mb: 3 }}>
-          {p.tags.map((t) => <Chip key={t} label={t} variant="outlined" />)}
-        </Stack>
+        <Typography variant="h4" component="h2" sx={{ mb: 3 }}>{t('detail.background')}</Typography>
         <Grid container spacing={3}>
           {p.background.map((b) => (
             <Grid key={b.label} size={{ xs: 12, md: 4 }}>
@@ -236,9 +240,22 @@ export default function ProjectDetail() {
                     {step.title}
                   </Typography>
                 </Stack>
-                {step.paragraphs.map((t, k) => (
-                  <Typography key={k} color="text.secondary" sx={{ mb: 1.5, lineHeight: 1.75 }}><RichText text={t} /></Typography>
-                ))}
+                {step.paragraphs.map((t, k) => {
+                  // Lines starting with "- " after the first line render as a bullet list
+                  const [head, ...bullets] = t.split('\n- ');
+                  return (
+                    <Box key={k} sx={{ mb: 1.5 }}>
+                      <Typography color="text.secondary" sx={{ lineHeight: 1.75 }}><RichText text={head} /></Typography>
+                      {bullets.length > 0 && (
+                        <Box component="ul" sx={{ m: 0, mt: 0.75, pl: 3, color: 'text.secondary' }}>
+                          {bullets.map((b, j) => (
+                            <Typography key={j} component="li" sx={{ lineHeight: 1.75, mb: 0.5 }}><RichText text={b} /></Typography>
+                          ))}
+                        </Box>
+                      )}
+                    </Box>
+                  );
+                })}
                 {step.link && (
                   <Button href={step.link.url} target="_blank" rel="noopener" variant="outlined" endIcon={<OpenInNewIcon />} sx={{ mt: 1 }}>
                     {step.link.label}
@@ -248,6 +265,18 @@ export default function ProjectDetail() {
             );
             const sectionSx = { scrollMarginTop: { xs: 80, md: 96 } };
             const images = step.images || (step.image ? [step.image] : []);
+            // Phase with a chart: text on the left, chart on the right (stacked on phones)
+            if (step.chart && images.length === 0) {
+              return (
+                <Box key={step.title} id={phaseId(i)} data-index={i} component="section" sx={sectionSx}>
+                  <Grid container spacing={{ xs: 3, md: 6 }} alignItems="flex-start">
+                    {/* Text stays in view while the taller chart scrolls past */}
+                    <Grid size={{ xs: 12, md: 6 }} sx={{ position: { md: 'sticky' }, top: { md: 96 } }}>{text}</Grid>
+                    <Grid size={{ xs: 12, md: 6 }}><ScoreChart data={step.chart} compact /></Grid>
+                  </Grid>
+                </Box>
+              );
+            }
             // Text-only phase, or wide phase with figure(s) below the text
             if (step.wide || images.length !== 1) {
               return (
@@ -274,6 +303,12 @@ export default function ProjectDetail() {
                   <Grid size={{ xs: 12, md: 6 }}>
                     <Box sx={{ maxWidth: step.imageMaxWidth || 'none', mx: 'auto' }}>
                       <Figure src={images[0]} alt={step.title} />
+                      {step.nda && (
+                        <Stack direction="row" spacing={0.75} alignItems="flex-start" sx={{ mt: 1, color: "text.secondary" }}>
+                          <LockOutlinedIcon sx={{ fontSize: 16, mt: "2px" }} />
+                          <Typography variant="caption">{t("detail.nda")}</Typography>
+                        </Stack>
+                      )}
                     </Box>
                   </Grid>
                 </Grid>

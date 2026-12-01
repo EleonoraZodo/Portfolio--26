@@ -154,7 +154,7 @@ export const projects = [
   {
     slug: 'corob-welding-hrc',
     title: "Enhancing Welders' Autonomy and Competence",
-    subtitle: 'Designing human-robot interfaces for AI-powered welding cells',
+    subtitle: 'Designing human-machine interfaces to control multi-robot cells for custom arc metal welding',
     organisation: 'Eindhoven University of Technology (TU/e) — EngD Designing Human-System Interaction',
     organisationUrl: 'https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/',
     location: 'Eindhoven, Netherlands',
@@ -179,7 +179,7 @@ export const projects = [
       { label: 'WAAM repair', title: 'COROB WAAM Use Case Demonstrator', youtubeId: 'da92h24TwRM', url: 'https://www.youtube.com/watch?v=da92h24TwRM' },
     ],
     poster: { url: 'documents/poster-nordichi26.pdf', conference: 'NordiCHI ’26', conferenceUrl: 'https://sites.uwasa.fi/nordichi2026/' },
-    tags: ['HRC', 'METUX', 'Mixed methods', 'Explainable AI', 'Industry 5.0', 'HMI design'],
+    tags: ['Human-robot collaboration', 'Human-centric manufacturing', 'HMI design', 'User research'],
     problem:
       'AI-powered robots are set to turn skilled welders into supervisors of semi-automated production. Human-Robot Collaboration promises safety and productivity, but its impact on workers’ sense of autonomy, competence and relatedness is barely explored. How can the interface keep operators in control and help them grow?',
     roleDetail: [
@@ -200,22 +200,24 @@ export const projects = [
         text: '[COROB](https://corob-project.eu/), an EU Horizon Europe project developing two AI-powered multi-robot cells: jigless arc welding (GMAW) and tool repair via wire arc additive manufacturing (WAAM).',
       },
       {
-        label: 'Project',
+        label: 'Project scope',
         text: 'Explore how the adoption of the robots will reshape operators’ work practices, and how intentionally designed interfaces can support their basic psychological needs.',
       },
       {
         label: 'Method',
-        text: 'Design Case Study (Wulf) with mixed methods, analysed inductively and through the METUX framework (Motivation, Engagement and Thriving in UX).',
+        text: 'Design Case Study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) with mixed methods, analysed inductively and through the METUX framework (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).',
       },
     ],
     process: [
       {
         title: 'Review of academic literature and of process documentation',
         period: 'Nov–Jan 2024',
+        image: 'images/corob-workflow.jpg',
+        nda: true,
         short: 'Mapped the task allocation between the human operator and the robotic system, taking into account their respective skills and limitations relative to the processes to automate (GMAW and WAAM).',
         paragraphs: [
-          'I reviewed the COROB project documentation to map the functionalities and constraints of the two cells. In the welding cell, two robots pick, place and align workpieces guided by computer vision, a cobot welds, and AI micro-adjusts the path in real time while sensors check the weld.',
-          'The operator loads parts, starts jobs, monitors the process and inspects the result. Humans and robots share a workspace and goal but act sequentially: human-robot cooperation with shared control.',
+          'I reviewed the COROB project documentation to map the functionalities and constraints of the two cells at their projected Technology Readiness Level (TRL). The goal was to frame the role of welders as future early adopters of the technology and identify which skills are necessary to configure, monitor and inspect the final quality of the automated processes and which features the interface should integrate to facilitate process control.',
+          'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling can be inscribed as sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). A review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience** when developing HMIs.',
         ],
       },
       {
@@ -225,31 +227,75 @@ export const projects = [
         image: 'images/corob-cell.jpg',
         imageMaxWidth: 380,
         paragraphs: [
-          'At the [LORTEK R&D centre](https://www.lortek.es/en) (main project partner), I toured the arc welding cells and the laboratory for destructive testing, observing the personnel at work. I conducted a semi-structured interview with a former manual welder now working as a robotic welding technician, with the mediation of a junior research engineer who helped with translation from English to Spanish/Euskera (and back) when needed.',
+          'At the [LORTEK R&D centre](https://www.lortek.es/en) (main project partner), I toured the arc welding cells and the laboratory for destructive testing, observing the personnel at work and how the environment influences production. I conducted a semi-structured interview with a former manual welder now working as a robotic welding technician, with the mediation of a junior research engineer who helped with translation from English to Spanish/Euskera (and back) when needed.',
           'Open coding surfaced themes such as the shift from tacit craft to data-driven inquiry, gains in safety versus loss of craft challenge, long setups with rigid execution, and upskilling through expert mentorship.',
         ],
       },
       {
         title: 'Survey',
         short: '12 manufacturing professionals, recruited via the COROB consortium, rated the technology’s acceptance and UX and gave feedback on task allocation and interaction modalities.',
+        chart: {
+          title: 'Survey results, mean scores out of 7',
+          caption: 'N = 12. Higher scores are more favourable. Ethical and social implications (fear of job loss and of losing contact with colleagues) are reverse-coded, so a high score means little concern.',
+          groups: [
+            {
+              title: 'Affinity for technology (ATI)',
+              items: [
+                { label: 'Affinity for technology interaction', value: 5.25, level: 'high' },
+              ],
+            },
+            {
+              title: 'Technology acceptance (TAM-R)',
+              items: [
+                { label: 'Subjective norm', value: 6.25, level: 'high' },
+                { label: 'Self-efficacy', value: 5.88, level: 'high' },
+                { label: 'Ethical implication (fear of job loss)', value: 5.75, level: 'high' },
+                { label: 'Social implication (fear of losing contact with colleagues)', value: 5.75, level: 'high' },
+                { label: 'Perceived safety', value: 5.63, level: 'high' },
+                { label: 'Behavioural intention', value: 5.63, level: 'high' },
+                { label: 'Result demonstrability', value: 5.63, level: 'high' },
+                { label: 'Job relevance', value: 5.5, level: 'high' },
+                { label: 'Perceived enjoyment', value: 5.5, level: 'high' },
+                { label: 'Output quality', value: 5.5, level: 'high' },
+                { label: 'Perceived usefulness', value: 5.25, level: 'high' },
+                { label: 'Occupational safety', value: 5.13, level: 'high' },
+                { label: 'Use behaviour', value: 4.75, level: 'mid' },
+                { label: 'Perceived ease of use', value: 4.5, level: 'mid', note: 'moderate' },
+                { label: 'Image', value: 4.38, level: 'mid' },
+                { label: 'Data protection', value: 2.38, level: 'concern', note: 'clear concern' },
+              ],
+            },
+            {
+              title: 'Human-robot experience (HUROX)',
+              items: [
+                { label: 'Satisfaction', value: 5.67, level: 'high' },
+                { label: 'Learnability', value: 5.13, level: 'high' },
+                { label: 'Controllability', value: 4.92, level: 'mid' },
+                { label: 'Trust', value: 4.38, level: 'mid' },
+              ],
+            },
+          ],
+        },
         paragraphs: [
-          'To triangulate, I deployed a survey through the COROB network, in English, Spanish and Greek. 12 professionals across the manufacturing sector imagined operating a multi-robot welding cell and completed the Affinity for Technology (ATI), TAM-Reloaded and HUROX scales, plus open questions on interaction and data visualisation.',
-          'Respondents expected high satisfaction (M = 5.67/7) and good learnability (5.13), but controllability (4.92) and especially trust (4.38) were lower. Data protection was the clearest concern.',
+          'To triangulate, I distributed an online survey via COROB consortium partners, in English, Castilian Spanish and Greek. The 12 respondents were engineers, welders and technicians employed in manufacturing, all men aged 21–41 with up to over 10 years of experience. They imagined operating a multi-robot welding cell and completed the Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) and HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) scales, plus open questions on interaction and data visualisation. I combined the scales to measure **higher-level UX dimensions**, excluding overlapping constructs. All three are validated **psychometric scales**.',
+          'Respondents expected high **satisfaction**, i.e., being pleased with working alongside the robots (M = 5.67/7), and good **learnability**, i.e., being able to use the system from the first encounter and become proficient with practice (5.13). Lower scores went to **controllability**, i.e., feeling in control of the robots (4.92), and especially **trust**, i.e., believing the robots will work as intended without harming anyone (4.38). The clearest concern was **data protection**, i.e., not wanting the robot to record personal information (2.38).',
         ],
       },
       {
         title: 'Focus groups',
+        image: 'images/corob-focus-group.jpg',
+        nda: true,
         short: 'Personas and workflow probes with 8 experts.',
         paragraphs: [
-          'Direct access to shop-floor welders was restricted, so two scenario-based focus groups projected domain experts into realistic futures: five COROB stakeholders and three external experts, including a former welder and two HRI specialists.',
+          'Attempts to physically visit local welding companies and schools were not successful, so we organized **two online, scenario-based focus groups**:\n- **COROB stakeholders** (30 min): a senior automation engineer, two researchers in digitalisation and robotic control, an IIoT data architect and a software engineer with expertise in anthropology.\n- **External experts** (75 min), recruited via my professional network: a digital transformation consultant in metalworking and former welder, a UX/UI consultant with a PhD in HRI, and a senior HRI scientist.',
           'Participants walked through workflow probes of each cell and four fictional personas, from a senior welder with 30 years of experience to a junior robotics engineer, and discussed where operators would feel in or out of control.',
         ],
       },
       {
-        title: 'Synthesis',
+        title: 'Data analysis and synthesis via the METUX framework',
         short: 'Triangulated findings through the METUX lens.',
         paragraphs: [
-          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness. Three themes stood out: onboarding and setup are major adoption barriers; tacit welding expertise and robotics skills are complementary, not interchangeable; and operators want transparency and final authority over quality decisions.',
+          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes how technology satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over quality decisions.',
           'These became 9 design implications, from progressive onboarding and mentorship to explainable error pop-ups, override controls, approval checkpoints and activity logs that preserve expert knowledge.',
         ],
       },
@@ -259,8 +305,9 @@ export const projects = [
         wide: true,
         images: ['images/corob-qa-main.png', 'images/corob-qa-performance.png', 'images/corob-qa-dataset.png'],
         paragraphs: [
+          'The interface concept rests on two scientific bases. Four of the nine **HUROX** constructs ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) defined what operators should experience: learnability, controllability, trust and satisfaction. The survey’s lower scores for trust and controllability showed where the design had to work hardest: transparent process data, override controls and approval checkpoints. The **design guidelines for collaborative industrial robot interfaces** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) then served as heuristics to evaluate each iteration.',
           'In coordination with the COROB partners, the Quality Assurance module was designed as a low-code tool that lets welding experts train the AI models that assess weld quality. Operators annotate sensor data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
-          'The mock-ups were reviewed in heuristic evaluations with COROB stakeholders and checked against HRI interface guidelines.',
+          'The mock-up was iterated from V1.0 to V2.2 in heuristic evaluations with COROB partners. The concept and screens are documented in the public deliverable D3.3 “Human-centred UX Design and Evaluation”.',
         ],
       },
     ],
@@ -310,7 +357,7 @@ export const projects = [
         text: 'Lighthouse Project on AI-Enabled Automation for an Industry 5.0, in cooperation with Austrian SMEs.',
       },
       {
-        label: 'Project',
+        label: 'Project scope',
         text: 'Development of a Human-in-the-Loop solution for the semi-automation of manufacturing processes.',
       },
       { label: 'Method', text: 'Mixed-methods approach, worker-centred design.' },

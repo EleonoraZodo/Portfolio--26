@@ -1,16 +1,21 @@
+import { useId } from 'react';
 import { Box } from '@mui/material';
 
 // Simple, inline SVG flags (emoji flags don't render on Windows).
-// EU countries only: English is shown with Ireland, the EU's English-speaking member state.
 const FLAGS = {
-  en: { // Ireland: green, white, orange (vertical)
-    title: 'Ireland',
-    body: (
-      <>
-        <rect width="1" height="2" x="0" fill="#169b62" />
-        <rect width="1" height="2" x="1" fill="#ffffff" />
-        <rect width="1" height="2" x="2" fill="#ff883e" />
-      </>
+  en: { // United Kingdom: Union Jack. Built per instance because its clip paths need unique ids.
+    body: (id) => (
+      <svg x="0" y="0" width="3" height="2" viewBox="0 0 60 30" preserveAspectRatio="none">
+        <clipPath id={`${id}-s`}><path d="M0,0 v30 h60 v-30 z" /></clipPath>
+        <clipPath id={`${id}-t`}><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z" /></clipPath>
+        <g clipPath={`url(#${id}-s)`}>
+          <path d="M0,0 v30 h60 v-30 z" fill="#012169" />
+          <path d="M0,0 L60,30 M60,0 L0,30" stroke="#ffffff" strokeWidth="6" />
+          <path d="M0,0 L60,30 M60,0 L0,30" clipPath={`url(#${id}-t)`} stroke="#c8102e" strokeWidth="4" />
+          <path d="M30,0 v30 M0,15 h60" stroke="#ffffff" strokeWidth="10" />
+          <path d="M30,0 v30 M0,15 h60" stroke="#c8102e" strokeWidth="6" />
+        </g>
+      </svg>
     ),
   },
   fr: { // France: blue, white, red (vertical)
@@ -62,6 +67,7 @@ const FLAGS = {
 
 /** Decorative flag next to a language name (hidden from screen readers, the name says it all). */
 export default function Flag({ code, width = 22 }) {
+  const id = `flag${useId().replace(/:/g, '')}`;
   const flag = FLAGS[code];
   if (!flag) return null;
   return (
@@ -80,7 +86,7 @@ export default function Flag({ code, width = 22 }) {
         boxShadow: '0 0 0 1px rgba(0,0,0,0.18)',
       }}
     >
-      {flag.body}
+      {typeof flag.body === 'function' ? flag.body(id) : flag.body}
     </Box>
   );
 }

@@ -77,7 +77,7 @@ export default {
   projects: [
     {
       title: 'Reforzar la autonomía y la competencia de los soldadores',
-      subtitle: 'Diseñar interfaces humano-robot para células de soldadura impulsadas por IA',
+      subtitle: 'Diseñar interfaces hombre-máquina para controlar células multirrobot de soldadura por arco a medida',
       location: 'Eindhoven, Países Bajos',
       summary:
         'Un caso de estudio de diseño con métodos mixtos sobre cómo las células de soldadura multirrobot impulsadas por IA cambiarán el trabajo de los operarios, y cómo las interfaces pueden apoyar su autonomía y competencia en lugar de erosionarlas.',
@@ -103,8 +103,8 @@ export default {
       ],
       background: [
         { label: 'Contexto', text: '[COROB](https://corob-project.eu/), un proyecto europeo Horizon Europe que desarrolla dos células multirrobot impulsadas por IA: soldadura por arco sin utillaje (GMAW) y reparación de herramientas mediante fabricación aditiva por arco e hilo (WAAM).' },
-        { label: 'Proyecto', text: 'Explorar cómo la adopción de los robots transformará las prácticas de trabajo de los operarios y cómo unas interfaces diseñadas con intención pueden apoyar sus necesidades psicológicas básicas.' },
-        { label: 'Método', text: 'Caso de estudio de diseño (Wulf) con métodos mixtos, analizado de forma inductiva y a través del marco METUX (Motivation, Engagement and Thriving in UX).' },
+        { label: 'Alcance del proyecto', text: 'Explorar cómo la adopción de los robots transformará las prácticas de trabajo de los operarios y cómo unas interfaces diseñadas con intención pueden apoyar sus necesidades psicológicas básicas.' },
+        { label: 'Método', text: 'Caso de estudio de diseño ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) con métodos mixtos, analizado de forma inductiva y a través del marco METUX (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
       ],
       process: [
         {
@@ -112,8 +112,8 @@ export default {
           period: 'nov.–ene. 2024',
           short: 'Mapa del reparto de tareas entre el operario y el sistema robótico, teniendo en cuenta sus respectivas capacidades y limitaciones en relación con los procesos a automatizar (GMAW y WAAM).',
           paragraphs: [
-            'Revisé la documentación del proyecto COROB para mapear las funciones y limitaciones de las dos células. En la célula de soldadura, dos robots recogen, colocan y alinean las piezas guiados por visión artificial, un cobot suelda y la IA ajusta la trayectoria en tiempo real mientras unos sensores controlan la soldadura.',
-            'El operario carga las piezas, inicia los trabajos, supervisa el proceso e inspecciona el resultado. Personas y robots comparten espacio y objetivo, pero actúan de forma secuencial: cooperación humano-robot con control compartido.',
+            'Revisé la documentación del proyecto COROB para mapear las funciones y limitaciones de las dos células en su nivel de madurez tecnológica (TRL) previsto. El objetivo era definir el papel de los soldadores como futuros usuarios pioneros de la tecnología e identificar qué competencias son necesarias para configurar, supervisar e inspeccionar la calidad final de los procesos automatizados, y qué funciones debería integrar la interfaz para facilitar el control del proceso.',
+            'Para maximizar la seguridad y la eficiencia, humanos y robots comparten espacio de trabajo y objetivo, pero actúan de forma secuencial: la programación de tareas puede inscribirse como colaboración secuencial ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisión de publicaciones recientes relevantes reveló la falta de estudios que tengan en cuenta los **factores humanos** y las **dimensiones psicológicas de la experiencia de usuario** al desarrollar HMI.',
           ],
         },
         {
@@ -121,31 +121,73 @@ export default {
           period: 'feb. 2025',
           short: 'Visita al [centro de I+D de LORTEK](https://www.lortek.es/en): recorrido por las células de soldadura por arco y el laboratorio de ensayos destructivos, y entrevista a un antiguo soldador manual.',
           paragraphs: [
-            'En el [centro de I+D de LORTEK](https://www.lortek.es/en), el principal socio del proyecto, recorrí las células de soldadura por arco y el laboratorio de ensayos destructivos, observando al personal trabajando. Realicé una entrevista semiestructurada a un antiguo soldador manual que hoy trabaja como técnico de soldadura robotizada, con la mediación de un ingeniero de investigación júnior que ayudó a traducir del inglés al español/euskera (y viceversa) cuando hizo falta.',
+            'En el [centro de I+D de LORTEK](https://www.lortek.es/en), el principal socio del proyecto, recorrí las células de soldadura por arco y el laboratorio de ensayos destructivos, observando al personal trabajando y cómo el entorno influye en la producción. Realicé una entrevista semiestructurada a un antiguo soldador manual que hoy trabaja como técnico de soldadura robotizada, con la mediación de un ingeniero de investigación júnior que ayudó a traducir del inglés al español/euskera (y viceversa) cuando hizo falta.',
             'La codificación abierta reveló temas como el paso del oficio tácito a una indagación basada en datos, la ganancia en seguridad frente a la pérdida del reto artesanal, preparaciones largas con una ejecución rígida y la mejora de competencias mediante la mentoría de expertos.',
           ],
         },
         {
           title: 'Encuesta',
           short: '12 profesionales de la fabricación, reclutados a través del consorcio COROB, valoraron la aceptación y la UX de la tecnología y opinaron sobre el reparto de tareas y las modalidades de interacción.',
+          chart: {
+            title: 'Resultados de la encuesta, medias sobre 7',
+            caption: 'N = 12. Las puntuaciones más altas son más favorables. Las implicaciones éticas y sociales (miedo a perder el empleo y el contacto con compañeros) están invertidas: una puntuación alta indica poca preocupación.',
+            groups: [
+              {
+                title: 'Afinidad tecnológica (ATI)',
+                items: [
+                  { label: 'Afinidad por la interacción con la tecnología' },
+                ],
+              },
+              {
+                title: 'Aceptación tecnológica (TAM-R)',
+                items: [
+                  { label: 'Norma subjetiva' },
+                  { label: 'Autoeficacia' },
+                  { label: 'Implicación ética (miedo a perder el empleo)' },
+                  { label: 'Implicación social (miedo a perder el contacto con compañeros)' },
+                  { label: 'Seguridad percibida' },
+                  { label: 'Intención de uso' },
+                  { label: 'Demostrabilidad de resultados' },
+                  { label: 'Relevancia para el trabajo' },
+                  { label: 'Disfrute percibido' },
+                  { label: 'Calidad del resultado' },
+                  { label: 'Utilidad percibida' },
+                  { label: 'Seguridad laboral' },
+                  { label: 'Comportamiento de uso' },
+                  { label: 'Facilidad de uso percibida', note: 'moderada' },
+                  { label: 'Imagen' },
+                  { label: 'Protección de datos', note: 'clara preocupación' },
+                ],
+              },
+              {
+                title: 'Experiencia humano-robot (HUROX)',
+                items: [
+                  { label: 'Satisfacción' },
+                  { label: 'Facilidad de aprendizaje' },
+                  { label: 'Controlabilidad' },
+                  { label: 'Confianza' },
+                ],
+              },
+            ],
+          },
           paragraphs: [
-            'Para triangular, difundí una encuesta a través de la red de COROB, en inglés, español y griego. 12 profesionales del sector manufacturero se imaginaron manejando una célula de soldadura multirrobot y completaron las escalas Affinity for Technology (ATI), TAM-Reloaded y HUROX, además de preguntas abiertas sobre interacción y visualización de datos.',
-            'Los encuestados esperaban una satisfacción alta (M = 5,67/7) y una buena facilidad de aprendizaje (5,13), pero la controlabilidad (4,92) y sobre todo la confianza (4,38) fueron más bajas. La protección de datos fue la preocupación más clara.',
+            'Para triangular, distribuí una encuesta online a través de los socios del consorcio COROB, en inglés, castellano y griego. Los 12 encuestados eran ingenieros, soldadores y técnicos del sector de la fabricación, todos hombres de 21 a 41 años con hasta más de 10 años de experiencia. Se imaginaron manejando una célula de soldadura multirrobot y completaron las escalas Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) y HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)), además de preguntas abiertas sobre interacción y visualización de datos. Combiné las escalas para medir **dimensiones de UX de nivel superior**, excluyendo los constructos que se solapaban. Las tres son **escalas psicométricas** validadas.',
+            'Los encuestados esperaban una alta **satisfacción**, es decir, estar a gusto trabajando junto a los robots (M = 5,67/7), y una buena **facilidad de aprendizaje**, es decir, poder usar el sistema desde el primer contacto y dominarlo con la práctica (5,13). Puntuaron más bajo la **controlabilidad**, es decir, sentir que controlan los robots (4,92), y sobre todo la **confianza**, es decir, creer que los robots funcionarán como se espera sin dañar a nadie (4,38). La preocupación más clara fue la **protección de datos**, es decir, no querer que el robot registre información personal (2,38).',
           ],
         },
         {
           title: 'Grupos focales',
           short: 'Personas y sondas de flujo de trabajo con 8 expertos.',
           paragraphs: [
-            'El acceso directo a soldadores en planta era limitado, así que dos grupos focales basados en escenarios proyectaron a expertos del sector en futuros realistas: cinco partes interesadas de COROB y tres expertos externos, entre ellos un antiguo soldador y dos especialistas en HRI.',
+            'Los intentos de visitar en persona empresas de soldadura y escuelas locales no tuvieron éxito, así que organizamos **dos grupos focales online basados en escenarios**:\n- **Participantes de COROB** (30 min): un ingeniero sénior de automatización, dos investigadores en digitalización y control robótico, un arquitecto de datos IIoT y un ingeniero de software con experiencia en antropología.\n- **Expertos externos** (75 min), reclutados a través de mi red profesional: un consultor de transformación digital en el sector del metal y antiguo soldador, un consultor UX/UI con doctorado en HRI y un científico sénior en HRI.',
             'Los participantes recorrieron sondas del flujo de trabajo de cada célula y cuatro personas ficticias, desde un soldador sénior con 30 años de experiencia hasta un joven ingeniero de robótica, y debatieron en qué momentos los operarios sentirían o no que tienen el control.',
           ],
         },
         {
-          title: 'Síntesis',
+          title: 'Análisis de datos y síntesis con el marco METUX',
           short: 'Hallazgos triangulados a través del enfoque METUX.',
           paragraphs: [
-            'Los hallazgos de las tres fuentes se triangularon y se relacionaron con la autonomía, la competencia y el vínculo. Destacaron tres temas: la incorporación y la preparación son grandes barreras para la adopción; la experiencia tácita en soldadura y las competencias en robótica son complementarias, no intercambiables; y los operarios quieren transparencia y la última palabra en las decisiones de calidad.',
+            'Los hallazgos de las tres fuentes se triangularon y se relacionaron con la autonomía, la competencia y el vínculo mediante el **marco METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describe cómo la tecnología satisface o frustra tres necesidades psicológicas básicas: **autonomía**, es decir, sentir capacidad de acción y control sobre los propios actos; **competencia**, es decir, sentirse capaz, eficaz y con posibilidad de crecer; y **vínculo**, es decir, sentirse conectado socialmente y parte de un grupo. De sus seis esferas de experiencia tecnológica, me centré en tres: **adopción**, **interfaz** y **tarea**. Destacaron tres temas:\n- La incorporación y la preparación son grandes barreras para la adopción.\n- La experiencia tácita en soldadura y las competencias en robótica son complementarias, no intercambiables.\n- Los operarios quieren transparencia y la última palabra en las decisiones de calidad.',
             'De ahí surgieron 9 implicaciones de diseño, desde la incorporación progresiva y la mentoría hasta ventanas de error explicables, controles para intervenir, puntos de aprobación y registros de actividad que preservan el conocimiento experto.',
           ],
         },
@@ -153,8 +195,9 @@ export default {
           title: 'Concepto de interfaz',
           short: 'Módulo low-code de control de calidad asistido por IA.',
           paragraphs: [
+            'El concepto de interfaz se apoya en dos bases científicas. Cuatro de los nueve constructos de **HUROX** ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) definieron lo que deben experimentar los operarios: aprendibilidad, controlabilidad, confianza y satisfacción. Las puntuaciones más bajas de la encuesta en confianza y controlabilidad mostraron dónde el diseño debía esforzarse más: datos de proceso transparentes, controles de anulación y puntos de aprobación. Las **pautas de diseño para interfaces de robots industriales colaborativos** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) sirvieron después como heurísticas para evaluar cada iteración.',
             'En coordinación con los socios de COROB, el módulo de control de calidad se diseñó como una herramienta low-code que permite a los expertos en soldadura entrenar los modelos de IA que evalúan la calidad de la soldadura. Los operarios anotan los datos de los sensores registrados durante el proceso, validan los defectos detectados y añaden otros nuevos, para que su experiencia siga siendo central.',
-            'Los mock-ups se revisaron en evaluaciones heurísticas con las partes interesadas de COROB y se contrastaron con las directrices de interfaces HRI.',
+            'El mock-up se iteró de la V1.0 a la V2.2 en evaluaciones heurísticas con los socios de COROB. El concepto y las pantallas están documentados en el entregable público D3.3 “Human-centred UX Design and Evaluation”.',
           ],
         },
       ],
@@ -187,7 +230,7 @@ export default {
       ],
       background: [
         { label: 'Contexto', text: 'Proyecto insignia sobre automatización basada en IA para una Industria 5.0, en cooperación con pymes austriacas.' },
-        { label: 'Proyecto', text: 'Desarrollo de una solución Human-in-the-Loop para la semiautomatización de procesos de fabricación.' },
+        { label: 'Alcance del proyecto', text: 'Desarrollo de una solución Human-in-the-Loop para la semiautomatización de procesos de fabricación.' },
         { label: 'Método', text: 'Enfoque de métodos mixtos, diseño centrado en el trabajador.' },
       ],
       process: [

@@ -3,14 +3,14 @@
 
 export default {
   profile: {
-    tagline: 'Ricercatrice nella collaborazione uomo-robot:\nstudio come le persone interagiscono con la Physical AI',
-    keepTogether: ['collaborazione uomo-robot', 'Physical AI'],
+    tagline: 'Ricercatrice nella collaborazione umano-robot:\nstudio come le persone interagiscono con la Physical AI',
+    keepTogether: ['collaborazione umano-robot', 'Physical AI'],
     offer: {
       title: 'Cosa offro al mio datore di lavoro',
       items: [
         'Capacità di apprendimento e onestà intellettuale, con un approccio curioso e riflessivo.',
         'Pensiero laterale per risolvere i problemi in modo creativo.',
-        'Esperienza in team eterogenei (per età, competenze, nazionalità e percorsi di vita), con un atteggiamento sensibile, collaborativo e aperto.',
+        'Esperienza in team eterogenei (in termini di età, competenze, nazionalità e percorsi di vita), con un atteggiamento sensibile, collaborativo e aperto.',
       ],
     },
   },
@@ -39,7 +39,7 @@ export default {
       {
         place: 'Vienna, Austria',
         when: 'Un 2° Erasmus a 24 anni, appena oltre confine…',
-        text: 'Ho vinto una borsa per studiare un semestre alla **TU Wien**, poi – dopo una breve pausa come **stagista** in un’agenzia digitale italiana – sono tornata in questa splendida capitale per scrivere una **tesi di ricerca sulla collaborazione uomo-robot**.',
+        text: 'Ho vinto una borsa per studiare un semestre alla **TU Wien**, poi – dopo una breve pausa come **stagista** in un’agenzia digitale italiana – sono tornata in questa splendida capitale per scrivere una **tesi di ricerca sulla collaborazione umano-robot**.',
         image: { alt: 'La facciata colorata della Hundertwasserhaus a Vienna' },
       },
       {
@@ -77,7 +77,7 @@ export default {
   projects: [
     {
       title: 'Rafforzare l’autonomia e la competenza dei saldatori',
-      subtitle: 'Progettare interfacce uomo-robot per celle di saldatura basate sull’IA',
+      subtitle: 'Progettare interfacce umano-macchina per controllare celle multi-robot per la saldatura ad arco su misura',
       location: 'Eindhoven, Paesi Bassi',
       summary:
         'Un caso studio di design a metodi misti su come le celle di saldatura multi-robot basate sull’IA cambieranno il lavoro degli operatori, e su come le interfacce possano sostenerne l’autonomia e la competenza invece di eroderle.',
@@ -88,7 +88,7 @@ export default {
         after: ' dell’UE nell’ambito dell’accordo di sovvenzione n. 101120640. Le opinioni espresse sono tuttavia solo quelle dell’autore o degli autori e non riflettono necessariamente quelle dell’Unione europea. Né l’Unione europea né l’autorità concedente possono esserne ritenute responsabili.',
       },
       problem:
-        'I robot basati sull’IA trasformeranno saldatori esperti in supervisori di una produzione semi-automatizzata. La collaborazione uomo-robot promette sicurezza e produttività, ma il suo impatto sul senso di autonomia, competenza e relazione dei lavoratori è ancora poco esplorato. Come può l’interfaccia mantenere gli operatori al comando e aiutarli a crescere?',
+        'I robot basati sull’IA trasformeranno saldatori esperti in supervisori di una produzione semi-automatizzata. La collaborazione umano-robot promette sicurezza e produttività, ma il suo impatto sul senso di autonomia, competenza e relazione dei lavoratori è ancora poco esplorato. Come può l’interfaccia mantenere gli operatori al comando e aiutarli a crescere?',
       roleDetail: [
         'Ho condotto la contextual inquiry e l’intervista all’esperto presso il centro di R&S',
         'Ho creato il questionario e l’ho reso disponibile in inglese, spagnolo e greco',
@@ -103,8 +103,8 @@ export default {
       ],
       background: [
         { label: 'Contesto', text: '[COROB](https://corob-project.eu/), un progetto europeo Horizon Europe che sviluppa due celle multi-robot basate sull’IA: saldatura ad arco senza attrezzature di fissaggio (GMAW) e riparazione di utensili tramite produzione additiva ad arco e filo (WAAM).' },
-        { label: 'Progetto', text: 'Esplorare come l’adozione dei robot trasformerà le pratiche di lavoro degli operatori, e come interfacce progettate con intenzione possano sostenerne i bisogni psicologici di base.' },
-        { label: 'Metodo', text: 'Caso studio di design (Wulf) a metodi misti, analizzato in modo induttivo e attraverso il framework METUX (Motivation, Engagement and Thriving in UX).' },
+        { label: 'Ambito del progetto', text: 'Esplorare come l’adozione dei robot trasformerà le pratiche di lavoro degli operatori, e come interfacce progettate con intenzione possano sostenerne i bisogni psicologici di base.' },
+        { label: 'Metodo', text: 'Caso studio di design ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) a metodi misti, analizzato in modo induttivo e attraverso il framework METUX (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
       ],
       process: [
         {
@@ -112,8 +112,8 @@ export default {
           period: 'nov–gen 2024',
           short: 'Mappata la distribuzione dei compiti tra l’operatore e il sistema robotico, tenendo conto delle rispettive capacità e limiti rispetto ai processi da automatizzare (GMAW e WAAM).',
           paragraphs: [
-            'Ho analizzato la documentazione del progetto COROB per mappare funzionalità e vincoli delle due celle. Nella cella di saldatura, due robot prelevano, posizionano e allineano i pezzi guidati dalla visione artificiale, un cobot salda e l’IA corregge la traiettoria in tempo reale mentre i sensori controllano la saldatura.',
-            'L’operatore carica i pezzi, avvia i lavori, monitora il processo e ispeziona il risultato. Persone e robot condividono spazio e obiettivo, ma agiscono in sequenza: cooperazione uomo-robot con controllo condiviso.',
+            'Ho analizzato la documentazione del progetto COROB per mappare funzionalità e vincoli delle due celle al loro livello di maturità tecnologica (TRL) previsto. L’obiettivo era inquadrare il ruolo dei saldatori come futuri early adopter della tecnologia e individuare quali competenze servono per configurare, monitorare e ispezionare la qualità finale dei processi automatizzati, e quali funzionalità l’interfaccia dovrebbe integrare per facilitare il controllo di processo.',
+            'Per massimizzare sicurezza ed efficienza, umani e robot condividono spazio di lavoro e obiettivo ma agiscono in sequenza: la pianificazione delle attività può essere inquadrata come collaborazione sequenziale ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisione delle pubblicazioni recenti più rilevanti ha evidenziato la mancanza di studi che considerino i **fattori umani** e le **dimensioni psicologiche dell’esperienza utente** nello sviluppo delle HMI.',
           ],
         },
         {
@@ -121,31 +121,73 @@ export default {
           period: 'feb 2025',
           short: 'Visita al [centro R&S di LORTEK](https://www.lortek.es/en): tour delle celle di saldatura ad arco e del laboratorio per prove distruttive, e intervista a un ex saldatore manuale.',
           paragraphs: [
-            'Nel [centro di R&S di LORTEK](https://www.lortek.es/en), il principale partner del progetto, ho visitato le celle di saldatura ad arco e il laboratorio per prove distruttive, osservando il personale al lavoro. Ho condotto un’intervista semi-strutturata a un ex saldatore manuale che oggi lavora come tecnico di saldatura robotizzata, con la mediazione di un giovane ingegnere ricercatore che ha aiutato a tradurre dall’inglese allo spagnolo/euskera (e viceversa) quando necessario.',
+            'Nel [centro di R&S di LORTEK](https://www.lortek.es/en), il principale partner del progetto, ho visitato le celle di saldatura ad arco e il laboratorio per prove distruttive, osservando il personale al lavoro e come l’ambiente influenza la produzione. Ho condotto un’intervista semi-strutturata a un ex saldatore manuale che oggi lavora come tecnico di saldatura robotizzata, con la mediazione di un giovane ingegnere ricercatore che ha aiutato a tradurre dall’inglese allo spagnolo/euskera (e viceversa) quando necessario.',
             'La codifica aperta ha fatto emergere temi come il passaggio dal sapere artigiano tacito a un’indagine basata sui dati, il guadagno in sicurezza contro la perdita della sfida artigianale, lunghe preparazioni con un’esecuzione rigida e la crescita delle competenze grazie al mentoring degli esperti.',
           ],
         },
         {
           title: 'Questionario',
           short: '12 professionisti del manifatturiero, reclutati tramite il consorzio COROB, hanno valutato accettazione e UX della tecnologia e dato feedback su distribuzione dei compiti e modalità di interazione.',
+          chart: {
+            title: 'Risultati del questionario, medie su 7',
+            caption: 'N = 12. Punteggi più alti sono più favorevoli. Le implicazioni etiche e sociali (timore di perdere il lavoro e il contatto con i colleghi) sono invertite: un punteggio alto indica poca preoccupazione.',
+            groups: [
+              {
+                title: 'Affinità tecnologica (ATI)',
+                items: [
+                  { label: 'Affinità per l’interazione con la tecnologia' },
+                ],
+              },
+              {
+                title: 'Accettazione tecnologica (TAM-R)',
+                items: [
+                  { label: 'Norma soggettiva' },
+                  { label: 'Autoefficacia' },
+                  { label: 'Implicazione etica (timore di perdere il lavoro)' },
+                  { label: 'Implicazione sociale (timore di perdere il contatto con i colleghi)' },
+                  { label: 'Sicurezza percepita' },
+                  { label: 'Intenzione comportamentale' },
+                  { label: 'Dimostrabilità dei risultati' },
+                  { label: 'Rilevanza per il lavoro' },
+                  { label: 'Piacere percepito' },
+                  { label: 'Qualità del risultato' },
+                  { label: 'Utilità percepita' },
+                  { label: 'Sicurezza sul lavoro' },
+                  { label: 'Comportamento d’uso' },
+                  { label: 'Facilità d’uso percepita', note: 'moderata' },
+                  { label: 'Immagine' },
+                  { label: 'Protezione dei dati', note: 'preoccupazione netta' },
+                ],
+              },
+              {
+                title: 'Esperienza umano-robot (HUROX)',
+                items: [
+                  { label: 'Soddisfazione' },
+                  { label: 'Facilità di apprendimento' },
+                  { label: 'Controllabilità' },
+                  { label: 'Fiducia' },
+                ],
+              },
+            ],
+          },
           paragraphs: [
-            'Per triangolare, ho diffuso un questionario attraverso la rete COROB, in inglese, spagnolo e greco. 12 professionisti del settore manifatturiero si sono immaginati alla guida di una cella di saldatura multi-robot e hanno compilato le scale Affinity for Technology (ATI), TAM-Reloaded e HUROX, oltre a domande aperte su interazione e visualizzazione dei dati.',
-            'I partecipanti si aspettavano una soddisfazione alta (M = 5,67/7) e una buona facilità di apprendimento (5,13), ma controllabilità (4,92) e soprattutto fiducia (4,38) erano più basse. La protezione dei dati è stata la preoccupazione più evidente.',
+            'Per triangolare, ho distribuito un questionario online tramite i partner del consorzio COROB, in inglese, spagnolo castigliano e greco. I 12 rispondenti erano ingegneri, saldatori e tecnici del manifatturiero, tutti uomini tra i 21 e i 41 anni con fino a oltre 10 anni di esperienza. Si sono immaginati alla guida di una cella di saldatura multi-robot e hanno compilato le scale Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) e HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)), oltre a domande aperte su interazione e visualizzazione dei dati. Ho combinato le scale per misurare **dimensioni UX di livello superiore**, escludendo i costrutti sovrapposti. Sono tutte e tre **scale psicometriche** validate.',
+            'I partecipanti si aspettavano un’alta **soddisfazione**, cioè trovarsi bene a lavorare accanto ai robot (M = 5,67/7), e una buona **facilità di apprendimento**, cioè poter usare il sistema fin dal primo contatto e padroneggiarlo con la pratica (5,13). Punteggi più bassi per la **controllabilità**, cioè sentirsi in controllo dei robot (4,92), e soprattutto per la **fiducia**, cioè credere che i robot funzionino come previsto senza fare del male a nessuno (4,38). La preoccupazione più netta riguardava la **protezione dei dati**, cioè non volere che il robot registri informazioni personali (2,38).',
           ],
         },
         {
           title: 'Focus group',
           short: 'Personas e workflow probe con 8 esperti.',
           paragraphs: [
-            'L’accesso diretto ai saldatori in officina era limitato, quindi due focus group basati su scenari hanno proiettato esperti del settore in futuri realistici: cinque stakeholder di COROB e tre esperti esterni, tra cui un ex saldatore e due specialisti di HRI.',
+            'I tentativi di visitare di persona aziende di saldatura e scuole locali non hanno avuto successo, quindi abbiamo organizzato **due focus group online basati su scenari**:\n- **Stakeholder di COROB** (30 min): un ingegnere senior dell’automazione, due ricercatori in digitalizzazione e controllo robotico, un architetto dei dati IIoT e un ingegnere del software con competenze in antropologia.\n- **Esperti esterni** (75 min), reclutati tramite la mia rete professionale: un consulente per la trasformazione digitale nel settore metalmeccanico ed ex saldatore, un consulente UX/UI con dottorato in HRI e un ricercatore senior in HRI.',
             'I partecipanti hanno ripercorso i workflow probe di ciascuna cella e quattro personas immaginarie, da un saldatore senior con 30 anni di esperienza a un giovane ingegnere robotico, discutendo di quando gli operatori si sentirebbero o meno al comando.',
           ],
         },
         {
-          title: 'Sintesi',
+          title: 'Analisi dei dati e sintesi con il framework METUX',
           short: 'Risultati triangolati attraverso la lente METUX.',
           paragraphs: [
-            'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione. Sono emersi tre temi: onboarding e preparazione sono grandi ostacoli all’adozione; l’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili; e gli operatori vogliono trasparenza e l’ultima parola sulle decisioni di qualità.',
+            'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione attraverso il **framework METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX descrive come la tecnologia soddisfa o frustra tre bisogni psicologici di base: **autonomia**, cioè sentirsi agenti e in controllo delle proprie azioni; **competenza**, cioè sentirsi capaci, efficaci e in grado di crescere; e **relazione**, cioè sentirsi connessi agli altri e parte di un gruppo. Delle sue sei sfere dell’esperienza tecnologica, mi sono concentrata su tre: **adozione**, **interfaccia** e **compito**. Sono emersi tre temi:\n- Onboarding e preparazione sono grandi ostacoli all’adozione.\n- L’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili.\n- Gli operatori vogliono trasparenza e l’ultima parola sulle decisioni di qualità.',
             'Ne sono nate 9 implicazioni di design, dall’onboarding progressivo e il mentoring a finestre di errore spiegabili, comandi per intervenire, punti di approvazione e registri delle attività che preservano il sapere degli esperti.',
           ],
         },
@@ -153,8 +195,9 @@ export default {
           title: 'Concept di interfaccia',
           short: 'Modulo low-code per il controllo qualità assistito dall’IA.',
           paragraphs: [
+            'Il concept di interfaccia poggia su due basi scientifiche. Quattro dei nove costrutti di **HUROX** ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) hanno definito ciò che gli operatori dovrebbero sperimentare: apprendibilità, controllabilità, fiducia e soddisfazione. I punteggi più bassi del questionario su fiducia e controllabilità hanno indicato dove il design doveva impegnarsi di più: dati di processo trasparenti, comandi di override e punti di approvazione. Le **linee guida per le interfacce dei robot industriali collaborativi** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) sono poi servite come euristiche per valutare ogni iterazione.',
             'In coordinamento con i partner di COROB, il modulo di controllo qualità è stato progettato come strumento low-code che permette agli esperti di saldatura di addestrare i modelli di IA che valutano la qualità delle saldature. Gli operatori annotano i dati dei sensori raccolti durante il processo, convalidando i difetti rilevati e aggiungendone di nuovi, così che la loro esperienza resti centrale.',
-            'I mock-up sono stati rivisti in valutazioni euristiche con gli stakeholder di COROB e verificati rispetto alle linee guida per le interfacce HRI.',
+            'Il mock-up è stato iterato dalla V1.0 alla V2.2 tramite valutazioni euristiche con i partner di COROB. Concept e schermate sono documentati nel deliverable pubblico D3.3 “Human-centred UX Design and Evaluation”.',
           ],
         },
       ],
@@ -166,7 +209,7 @@ export default {
       ],
     },
     {
-      subtitle: 'Collaborazione uomo-robot per l’Industria 5.0',
+      subtitle: 'Collaborazione umano-robot per l’Industria 5.0',
       location: 'Vienna, Austria',
       summary:
         'Una soluzione Human-in-the-Loop per semi-automatizzare l’ispezione di qualità e la lucidatura di lavabi in ceramica, progettata con e per gli operai e valutata in una simulazione in realtà virtuale.',
@@ -175,7 +218,7 @@ export default {
         'Lucidare e ispezionare lavabi in ceramica è un lavoro manuale che si basa sull’abilità artigianale. Alcune PMI austriache volevano semi-automatizzarlo con un robot mantenendo il lavoratore nel processo: serve quindi un modo di dividere il compito tra persone e robot che risulti intuitivo, sicuro e affidabile.',
       roleDetail: [
         'Ho partecipato alla contextual inquiry con gli utenti finali',
-        'Ho contribuito a modellare il nuovo scenario di attività uomo-robot',
+        'Ho contribuito a modellare il nuovo scenario di attività umano-robot',
         'Ho disegnato gli schizzi digitali dei quattro concept di interazione',
         'Ho contribuito allo studio con utenti in VR e all’analisi dei dati',
       ],
@@ -187,7 +230,7 @@ export default {
       ],
       background: [
         { label: 'Contesto', text: 'Progetto faro sull’automazione basata sull’IA per un’Industria 5.0, in collaborazione con PMI austriache.' },
-        { label: 'Progetto', text: 'Sviluppo di una soluzione Human-in-the-Loop per la semi-automazione di processi produttivi.' },
+        { label: 'Ambito del progetto', text: 'Sviluppo di una soluzione Human-in-the-Loop per la semi-automazione di processi produttivi.' },
         { label: 'Metodo', text: 'Approccio a metodi misti, design centrato sul lavoratore.' },
       ],
       process: [
@@ -200,7 +243,7 @@ export default {
         },
         {
           title: 'Modello di attività',
-          short: 'Modellato uno scenario uomo-robot senza recinzioni.',
+          short: 'Modellato uno scenario umano-robot senza recinzioni.',
           paragraphs: [
             'Le informazioni raccolte in reparto sono servite a modellare un nuovo scenario d’uso: una collaborazione congiunta e senza recinzioni tra un robot e un operatore umano per l’ispezione di qualità e la lucidatura dei lavabi in ceramica.',
           ],
@@ -209,7 +252,7 @@ export default {
           title: 'Prototipazione iterativa',
           short: 'Schizzate 4 varianti di interazione in realtà mista.',
           paragraphs: [
-            'A partire da quello scenario, abbiamo ideato un sistema di interazione uomo-robot per semi-automatizzare il lavoro degli operai, costruito attorno a un’interfaccia in realtà mista a proiezione.',
+            'A partire da quello scenario, abbiamo ideato un sistema di interazione umano-robot per semi-automatizzare il lavoro degli operai, costruito attorno a un’interfaccia in realtà mista a proiezione.',
             'Sono state delineate quattro varianti, che differivano per dispositivi e canali usati per l’input dell’utente e l’output del robot, con l’obiettivo di individuare la migliore in termini di esperienza utente oggettiva e soggettiva.',
             'Ho disegnato gli schizzi digitali delle quattro configurazioni in Procreate su iPad Pro. I wireframe sono stati rivisti in modo iterativo in sessioni di critica separate fino alla versione finale.',
           ],
@@ -303,7 +346,7 @@ export default {
     intro: 'Progetti a cui ho contribuito durante la laurea magistrale in Human-Computer Interaction, tra Trento e Vienna.',
     diversity: {
       title: 'Paesi diversi, team eterogenei',
-      text: 'Ho lavorato in paesi diversi, in team eterogenei per età, competenze, nazionalità e storie personali.',
+      text: 'Ho lavorato in paesi diversi, in team eterogenei in termini di età, competenze, nazionalità e storie personali.',
       places: ['Trento, Italia', 'Vienna, Austria'],
       dimensions: ['Età', 'Competenze', 'Nazionalità', 'Storie personali'],
     },

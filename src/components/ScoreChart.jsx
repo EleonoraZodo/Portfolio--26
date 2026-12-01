@@ -1,0 +1,69 @@
+import { Box, Typography } from '@mui/material';
+import { useLang } from '../i18n';
+
+// Site palette: teal for favourable scores, light teal for moderate, amber for a clear concern
+const LEVELS = {
+  high: { bar: '#1f6f67', text: 'text.primary' },
+  mid: { bar: 'rgba(31,111,103,0.35)', text: 'text.primary' },
+  concern: { bar: '#c2410c', text: '#a3360a' },
+};
+
+function Rows({ items, max, lang, compact }) {
+  return (
+    <Box component="ul" sx={{ listStyle: 'none', m: 0, p: 0, display: 'grid', gap: 1 }}>
+      {items.map((it) => {
+        const lv = LEVELS[it.level] || LEVELS.high;
+        const value = it.value.toLocaleString(lang, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        return (
+          <Box
+            component="li"
+            key={it.label}
+            sx={{
+              display: 'grid', alignItems: 'center', columnGap: 2, rowGap: 0.5,
+              gridTemplateColumns: compact ? '1fr' : { xs: '1fr', sm: 'minmax(170px, 250px) 1fr' },
+            }}
+          >
+            <Typography variant="body2" sx={{ color: lv.text, fontWeight: it.level === 'concern' ? 700 : 400 }}>
+              {it.label}
+            </Typography>
+            <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.25, minWidth: 0 }}>
+              <Box aria-hidden sx={{ flex: `0 0 ${(it.value / max) * (compact ? 80 : 75)}%`, height: compact ? 14 : 20, borderRadius: '4px', bgcolor: lv.bar }} />
+              <Typography variant="body2" sx={{ fontWeight: 700, color: lv.text, whiteSpace: 'nowrap' }}>
+                {value}{it.note ? ` · ${it.note}` : ''}
+              </Typography>
+            </Box>
+          </Box>
+        );
+      })}
+    </Box>
+  );
+}
+
+/** Horizontal bar chart of mean scores on a fixed scale (e.g. 1–7), optionally grouped. */
+export default function ScoreChart({ data, compact = false }) {
+  const { lang } = useLang();
+  const max = data.max || 7;
+  const groups = data.groups || [{ items: data.items }];
+  return (
+    <Box component="figure" sx={{ m: 0, p: { xs: 2, md: 3 }, borderRadius: 4, border: '1px solid rgba(0,0,0,0.08)', bgcolor: '#fff' }}>
+      <Typography sx={{ fontWeight: 700, mb: 2 }}>{data.title}</Typography>
+      <Box sx={{ display: 'grid', gap: 3 }}>
+        {groups.map((g, k) => (
+          <Box key={g.title || k}>
+            {g.title && (
+              <Typography variant="overline" color="primary" component="h4" sx={{ display: 'block', lineHeight: 1.6, mb: 1 }}>
+                {g.title}
+              </Typography>
+            )}
+            <Rows items={g.items} max={max} lang={lang} compact={compact} />
+          </Box>
+        ))}
+      </Box>
+      {data.caption && (
+        <Typography component="figcaption" variant="caption" color="text.secondary" sx={{ display: 'block', mt: 2.5 }}>
+          {data.caption}
+        </Typography>
+      )}
+    </Box>
+  );
+}

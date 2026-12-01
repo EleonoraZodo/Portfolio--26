@@ -78,7 +78,7 @@ export default {
   projects: [
     {
       title: 'Renforcer l’autonomie et la compétence des soudeurs',
-      subtitle: 'Concevoir des interfaces humain-robot pour des cellules de soudage pilotées par l’IA',
+      subtitle: 'Concevoir des interfaces homme-machine pour piloter des cellules multi-robots de soudage à l’arc sur mesure',
       location: 'Eindhoven, Pays-Bas',
       summary:
         'Une étude de cas de conception à méthodes mixtes sur la façon dont des cellules de soudage multi-robots pilotées par l’IA vont transformer le travail des opérateurs, et sur la manière dont les interfaces peuvent soutenir leur autonomie et leur compétence au lieu de les éroder.',
@@ -104,8 +104,8 @@ export default {
       ],
       background: [
         { label: 'Contexte', text: '[COROB](https://corob-project.eu/), un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM).' },
-        { label: 'Projet', text: 'Explorer comment l’adoption des robots va transformer les pratiques de travail des opérateurs, et comment des interfaces conçues avec intention peuvent soutenir leurs besoins psychologiques fondamentaux.' },
-        { label: 'Méthode', text: 'Étude de cas de conception (Wulf) à méthodes mixtes, analysée de manière inductive et à travers le cadre METUX (Motivation, Engagement and Thriving in UX).' },
+        { label: 'Périmètre du projet', text: 'Explorer comment l’adoption des robots va transformer les pratiques de travail des opérateurs, et comment des interfaces conçues avec intention peuvent soutenir leurs besoins psychologiques fondamentaux.' },
+        { label: 'Méthode', text: 'Étude de cas de conception ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) à méthodes mixtes, analysée de manière inductive et à travers le cadre METUX (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
       ],
       process: [
         {
@@ -113,8 +113,8 @@ export default {
           period: 'nov.–janv. 2024',
           short: 'Cartographie de la répartition des tâches entre l’opérateur et le système robotique, en tenant compte de leurs compétences et limites respectives au regard des procédés à automatiser (GMAW et WAAM).',
           paragraphs: [
-            'J’ai étudié la documentation du projet COROB pour cartographier les fonctionnalités et les contraintes des deux cellules. Dans la cellule de soudage, deux robots saisissent, placent et alignent les pièces guidés par la vision par ordinateur, un cobot soude et l’IA ajuste finement la trajectoire en temps réel pendant que des capteurs contrôlent la soudure.',
-            'L’opérateur charge les pièces, lance les tâches, surveille le processus et inspecte le résultat. Humains et robots partagent un espace et un objectif mais agissent de manière séquentielle : une coopération humain-robot avec contrôle partagé.',
+            'J’ai étudié la documentation du projet COROB pour cartographier les fonctionnalités et les contraintes des deux cellules à leur niveau de maturité technologique (TRL) visé. L’objectif était de cerner le rôle des soudeurs en tant que futurs early adopters de la technologie et d’identifier les compétences nécessaires pour configurer, surveiller et contrôler la qualité finale des procédés automatisés, ainsi que les fonctionnalités que l’interface devrait intégrer pour faciliter le contrôle des procédés.',
+            'Pour maximiser la sécurité et l’efficacité, humains et robots partagent l’espace de travail et l’objectif mais agissent de manière séquentielle : l’ordonnancement relève de la collaboration séquentielle ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Une revue de publications récentes pertinentes a révélé un manque d’études prenant en compte les **facteurs humains** et les **dimensions psychologiques de l’expérience utilisateur** lors du développement des IHM.',
           ],
         },
         {
@@ -122,31 +122,73 @@ export default {
           period: 'févr. 2025',
           short: 'Visite du [centre R&D de LORTEK](https://www.lortek.es/en) : tour des cellules de soudage à l’arc et du laboratoire d’essais destructifs, et entretien avec un ancien soudeur manuel.',
           paragraphs: [
-            'Au [centre de R&D de LORTEK](https://www.lortek.es/en), le principal partenaire du projet, j’ai visité les cellules de soudage à l’arc et le laboratoire d’essais destructifs, en observant le personnel au travail. J’ai mené un entretien semi-directif avec un ancien soudeur manuel devenu technicien en soudage robotisé, avec la médiation d’un ingénieur de recherche junior qui a aidé à traduire de l’anglais vers l’espagnol/le basque (et inversement) si nécessaire.',
+            'Au [centre de R&D de LORTEK](https://www.lortek.es/en), le principal partenaire du projet, j’ai visité les cellules de soudage à l’arc et le laboratoire d’essais destructifs, en observant le personnel au travail et la manière dont l’environnement influence la production. J’ai mené un entretien semi-directif avec un ancien soudeur manuel devenu technicien en soudage robotisé, avec la médiation d’un ingénieur de recherche junior qui a aidé à traduire de l’anglais vers l’espagnol/le basque (et inversement) si nécessaire.',
             'Le codage ouvert a fait émerger des thèmes comme le passage d’un savoir-faire tacite à une démarche fondée sur les données, le gain de sécurité face à la perte du défi artisanal, de longues mises en place pour une exécution rigide, et la montée en compétences par le mentorat d’experts.',
           ],
         },
         {
           title: 'Questionnaire',
           short: '12 professionnels de l’industrie manufacturière, recrutés via le consortium COROB, ont évalué l’acceptation et l’UX de la technologie et donné leur avis sur la répartition des tâches et les modalités d’interaction.',
+          chart: {
+            title: 'Résultats du questionnaire, moyennes sur 7',
+            caption: 'N = 12. Les scores élevés sont plus favorables. Les implications éthiques et sociales (crainte de perdre son emploi et le contact avec les collègues) sont inversées : un score élevé signifie peu d’inquiétude.',
+            groups: [
+              {
+                title: 'Affinité technologique (ATI)',
+                items: [
+                  { label: 'Affinité pour l’interaction technologique' },
+                ],
+              },
+              {
+                title: 'Acceptation technologique (TAM-R)',
+                items: [
+                  { label: 'Norme subjective' },
+                  { label: 'Auto-efficacité' },
+                  { label: 'Implication éthique (crainte de perdre son emploi)' },
+                  { label: 'Implication sociale (crainte de perdre le contact avec les collègues)' },
+                  { label: 'Sécurité perçue' },
+                  { label: 'Intention comportementale' },
+                  { label: 'Démontrabilité des résultats' },
+                  { label: 'Pertinence pour le travail' },
+                  { label: 'Plaisir perçu' },
+                  { label: 'Qualité du résultat' },
+                  { label: 'Utilité perçue' },
+                  { label: 'Sécurité au travail' },
+                  { label: 'Comportement d’usage' },
+                  { label: 'Facilité d’utilisation perçue', note: 'modérée' },
+                  { label: 'Image' },
+                  { label: 'Protection des données', note: 'préoccupation nette' },
+                ],
+              },
+              {
+                title: 'Expérience humain-robot (HUROX)',
+                items: [
+                  { label: 'Satisfaction' },
+                  { label: 'Facilité d’apprentissage' },
+                  { label: 'Contrôlabilité' },
+                  { label: 'Confiance' },
+                ],
+              },
+            ],
+          },
           paragraphs: [
-            'Pour trianguler, j’ai diffusé un questionnaire via le réseau COROB, en anglais, espagnol et grec. 12 professionnels du secteur manufacturier se sont imaginés aux commandes d’une cellule de soudage multi-robots et ont rempli les échelles Affinity for Technology (ATI), TAM-Reloaded et HUROX, ainsi que des questions ouvertes sur l’interaction et la visualisation des données.',
-            'Les répondants s’attendaient à une satisfaction élevée (M = 5,67/7) et à une bonne facilité d’apprentissage (5,13), mais la contrôlabilité (4,92) et surtout la confiance (4,38) étaient plus faibles. La protection des données était la préoccupation la plus nette.',
+            'Pour trianguler, j’ai diffusé un questionnaire en ligne via les partenaires du consortium COROB, en anglais, espagnol castillan et grec. Les 12 répondants étaient des ingénieurs, soudeurs et techniciens de l’industrie manufacturière, tous des hommes de 21 à 41 ans avec jusqu’à plus de 10 ans d’expérience. Ils se sont imaginés aux commandes d’une cellule de soudage multi-robots et ont rempli les échelles Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) et HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)), ainsi que des questions ouvertes sur l’interaction et la visualisation des données. J’ai combiné les échelles pour mesurer des **dimensions UX de plus haut niveau**, en excluant les construits qui se recoupaient. Ce sont trois **échelles psychométriques** validées.',
+            'Les répondants s’attendaient à une forte **satisfaction**, c’est-à-dire être à l’aise en travaillant aux côtés des robots (M = 5,67/7), et à une bonne **facilité d’apprentissage**, c’est-à-dire pouvoir utiliser le système dès le premier contact et le maîtriser avec la pratique (5,13). La **contrôlabilité**, c’est-à-dire le sentiment de maîtriser les robots (4,92), et surtout la **confiance**, c’est-à-dire croire que les robots fonctionneront comme prévu sans blesser personne (4,38), ont obtenu des scores plus faibles. La préoccupation la plus nette concernait la **protection des données**, c’est-à-dire ne pas vouloir que le robot enregistre des informations personnelles (2,38).',
           ],
         },
         {
           title: 'Focus groups',
           short: 'Personas et sondes de flux de travail avec 8 experts.',
           paragraphs: [
-            'L’accès direct aux soudeurs en atelier étant limité, deux focus groups basés sur des scénarios ont projeté des experts du domaine dans des futurs réalistes : cinq parties prenantes de COROB et trois experts externes, dont un ancien soudeur et deux spécialistes de l’IHR.',
+            'Les tentatives de visiter sur place des entreprises de soudage et des écoles locales n’ont pas abouti ; nous avons donc organisé **deux focus groups en ligne fondés sur des scénarios** :\n- **Parties prenantes de COROB** (30 min) : un ingénieur senior en automatisation, deux chercheurs en digitalisation et commande robotique, un architecte de données IIoT et un ingénieur logiciel spécialisé en anthropologie.\n- **Experts externes** (75 min), recrutés via mon réseau professionnel : un consultant en transformation numérique dans la métallurgie et ancien soudeur, un consultant UX/UI titulaire d’un doctorat en HRI et un chercheur senior en HRI.',
             'Les participants ont parcouru des sondes de flux de travail de chaque cellule et quatre personas fictifs, d’un soudeur senior avec 30 ans d’expérience à un jeune ingénieur en robotique, et ont discuté des moments où les opérateurs se sentiraient maîtres ou dépossédés du contrôle.',
           ],
         },
         {
-          title: 'Synthèse',
+          title: 'Analyse des données et synthèse avec le cadre METUX',
           short: 'Résultats triangulés à travers le prisme METUX.',
           paragraphs: [
-            'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance. Trois thèmes se sont dégagés : l’intégration et la mise en place sont des freins majeurs à l’adoption ; l’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables ; et les opérateurs veulent de la transparence et le dernier mot sur les décisions de qualité.',
+            'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance à l’aide du **cadre METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX décrit comment la technologie satisfait ou frustre trois besoins psychologiques fondamentaux : l’**autonomie**, c’est-à-dire se sentir acteur et maître de ses actions ; la **compétence**, c’est-à-dire se sentir capable, efficace et en mesure de progresser ; et l’**appartenance sociale**, c’est-à-dire se sentir lié aux autres et intégré. Parmi ses six sphères d’expérience technologique, je me suis concentrée sur trois : l’**adoption**, l’**interface** et la **tâche**. Trois thèmes se sont dégagés :\n- L’intégration et la mise en place sont des freins majeurs à l’adoption.\n- L’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables.\n- Les opérateurs veulent de la transparence et le dernier mot sur les décisions de qualité.',
             'Ils ont donné lieu à 9 implications de conception, de l’intégration progressive et du mentorat aux fenêtres d’erreur explicables, commandes de reprise en main, points de validation et journaux d’activité qui préservent le savoir des experts.',
           ],
         },
@@ -154,8 +196,9 @@ export default {
           title: 'Concept d’interface',
           short: 'Module low-code d’assurance qualité assistée par IA.',
           paragraphs: [
+            'Le concept d’interface repose sur deux bases scientifiques. Quatre des neuf construits de **HUROX** ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) ont défini ce que les opérateurs doivent vivre : apprenabilité, contrôlabilité, confiance et satisfaction. Les scores plus faibles de l’enquête en confiance et en contrôlabilité ont montré où la conception devait faire le plus d’efforts : données de procédé transparentes, commandes de reprise en main et points d’approbation. Les **lignes directrices pour les interfaces de robots industriels collaboratifs** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) ont ensuite servi d’heuristiques pour évaluer chaque itération.',
             'En coordination avec les partenaires de COROB, le module d’assurance qualité a été conçu comme un outil low-code qui permet aux experts du soudage d’entraîner les modèles d’IA évaluant la qualité des soudures. Les opérateurs annotent les données des capteurs recueillies pendant le processus, en validant les défauts détectés et en en ajoutant de nouveaux, pour que leur expertise reste centrale.',
-            'Les maquettes ont été examinées lors d’évaluations heuristiques avec les parties prenantes de COROB et vérifiées au regard des recommandations d’interface en IHR.',
+            'La maquette a évolué de la V1.0 à la V2.2 au fil d’évaluations heuristiques avec les partenaires de COROB. Le concept et les écrans sont documentés dans le livrable public D3.3 « Human-centred UX Design and Evaluation ».',
           ],
         },
       ],
@@ -188,7 +231,7 @@ export default {
       ],
       background: [
         { label: 'Contexte', text: 'Projet phare sur l’automatisation fondée sur l’IA pour une Industrie 5.0, en coopération avec des PME autrichiennes.' },
-        { label: 'Projet', text: 'Développement d’une solution Human-in-the-Loop pour la semi-automatisation de processus de fabrication.' },
+        { label: 'Périmètre du projet', text: 'Développement d’une solution Human-in-the-Loop pour la semi-automatisation de processus de fabrication.' },
         { label: 'Méthode', text: 'Approche à méthodes mixtes, conception centrée sur l’ouvrier.' },
       ],
       process: [

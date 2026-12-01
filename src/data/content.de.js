@@ -77,7 +77,7 @@ export default {
   projects: [
     {
       title: 'Autonomie und Kompetenz von Schweißern stärken',
-      subtitle: 'Mensch-Roboter-Schnittstellen für KI-gestützte Schweißzellen gestalten',
+      subtitle: 'Mensch-Maschine-Schnittstellen zur Steuerung von Multi-Roboter-Zellen für das kundenspezifische Lichtbogenschweißen gestalten',
       location: 'Eindhoven, Niederlande',
       summary:
         'Eine Design-Fallstudie mit gemischten Methoden darüber, wie KI-gestützte Mehrroboter-Schweißzellen die Arbeit von Bedienern verändern werden und wie Schnittstellen ihre Autonomie und Kompetenz stärken können, statt sie auszuhöhlen.',
@@ -103,8 +103,8 @@ export default {
       ],
       background: [
         { label: 'Kontext', text: '[COROB](https://corob-project.eu/), ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM).' },
-        { label: 'Projekt', text: 'Untersuchen, wie die Einführung der Roboter die Arbeitspraxis von Bedienern verändern werden und wie bewusst gestaltete Schnittstellen ihre psychologischen Grundbedürfnisse unterstützen können.' },
-        { label: 'Methode', text: 'Design-Fallstudie (Wulf) mit gemischten Methoden, induktiv und mithilfe des METUX-Modells (Motivation, Engagement and Thriving in UX) ausgewertet.' },
+        { label: 'Projektumfang', text: 'Untersuchen, wie die Einführung der Roboter die Arbeitspraxis von Bedienern verändern werden und wie bewusst gestaltete Schnittstellen ihre psychologischen Grundbedürfnisse unterstützen können.' },
+        { label: 'Methode', text: 'Design-Fallstudie ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) mit gemischten Methoden, induktiv und mithilfe des METUX-Modells (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) ausgewertet.' },
       ],
       process: [
         {
@@ -112,8 +112,8 @@ export default {
           period: 'Nov.–Jan. 2024',
           short: 'Die Aufgabenverteilung zwischen Bediener und Robotersystem erfasst, unter Berücksichtigung ihrer jeweiligen Fähigkeiten und Grenzen in Bezug auf die zu automatisierenden Prozesse (GMAW und WAAM).',
           paragraphs: [
-            'Ich habe die Projektdokumentation von COROB ausgewertet, um Funktionen und Einschränkungen der beiden Zellen zu erfassen. In der Schweißzelle greifen, platzieren und richten zwei Roboter die Werkstücke mithilfe von Computer Vision aus, ein Cobot schweißt, und eine KI passt die Bahn in Echtzeit fein an, während Sensoren die Naht prüfen.',
-            'Der Bediener lädt Teile, startet Aufträge, überwacht den Prozess und prüft das Ergebnis. Mensch und Roboter teilen sich Arbeitsraum und Ziel, handeln aber nacheinander: Mensch-Roboter-Kooperation mit geteilter Kontrolle.',
+            'Ich habe die Projektdokumentation von COROB ausgewertet, um Funktionen und Einschränkungen der beiden Zellen auf ihrem angestrebten Technologie-Reifegrad (TRL) zu erfassen. Ziel war es, die Rolle von Schweißern als künftige Early Adopter der Technologie zu umreißen und herauszufinden, welche Fähigkeiten nötig sind, um die automatisierten Prozesse zu konfigurieren, zu überwachen und ihre Endqualität zu prüfen, und welche Funktionen die Benutzeroberfläche integrieren sollte, um die Prozesssteuerung zu erleichtern.',
+            'Um Sicherheit und Effizienz zu maximieren, teilen Mensch und Roboter Arbeitsraum und Ziel, handeln aber nacheinander: Die Ablaufplanung lässt sich als sequenzielle Kollaboration einordnen ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Eine Sichtung aktueller einschlägiger Publikationen zeigte, dass es kaum Studien gibt, die bei der Entwicklung von HMIs **Human Factors** und die **psychologischen Dimensionen der User Experience** berücksichtigen.',
           ],
         },
         {
@@ -121,31 +121,73 @@ export default {
           period: 'Feb. 2025',
           short: 'Besuch des [F&E-Zentrums von LORTEK](https://www.lortek.es/en): Rundgang durch die Lichtbogenschweißzellen und das Labor für zerstörende Prüfung sowie Interview mit einem ehemaligen Handschweißer.',
           paragraphs: [
-            'Im [F&E-Zentrum von LORTEK](https://www.lortek.es/en), dem Hauptprojektpartner, habe ich die Lichtbogenschweißzellen und das Labor für zerstörende Prüfung besichtigt und das Personal bei der Arbeit beobachtet. Ich habe ein halbstrukturiertes Interview mit einem ehemaligen Handschweißer geführt, der heute als Techniker für Roboterschweißen arbeitet; ein Junior-Forschungsingenieur half bei Bedarf beim Übersetzen zwischen Englisch und Spanisch/Euskera.',
+            'Im [F&E-Zentrum von LORTEK](https://www.lortek.es/en), dem Hauptprojektpartner, habe ich die Lichtbogenschweißzellen und das Labor für zerstörende Prüfung besichtigt und dabei beobachtet, wie das Personal arbeitet und wie die Umgebung die Produktion beeinflusst. Ich habe ein halbstrukturiertes Interview mit einem ehemaligen Handschweißer geführt, der heute als Techniker für Roboterschweißen arbeitet; ein Junior-Forschungsingenieur half bei Bedarf beim Übersetzen zwischen Englisch und Spanisch/Euskera.',
             'Offenes Kodieren brachte Themen hervor wie den Wandel von implizitem Handwerkswissen zu datengestütztem Vorgehen, mehr Sicherheit gegenüber dem Verlust handwerklicher Herausforderung, lange Einrichtzeiten bei starrer Ausführung und Weiterqualifizierung durch Mentoring von Fachleuten.',
           ],
         },
         {
           title: 'Umfrage',
           short: '12 Fachleute aus der Fertigung, rekrutiert über das COROB-Konsortium, bewerteten Akzeptanz und UX der Technologie und gaben Feedback zu Aufgabenverteilung und Interaktionsmodalitäten.',
+          chart: {
+            title: 'Umfrageergebnisse, Mittelwerte von 7',
+            caption: 'N = 12. Höhere Werte sind günstiger. Ethische und soziale Implikationen (Angst vor Jobverlust und vor dem Verlust des Kontakts zu Kollegen) sind umgepolt: Ein hoher Wert bedeutet wenig Sorge.',
+            groups: [
+              {
+                title: 'Technikaffinität (ATI)',
+                items: [
+                  { label: 'Affinität zur Technikinteraktion' },
+                ],
+              },
+              {
+                title: 'Technologieakzeptanz (TAM-R)',
+                items: [
+                  { label: 'Subjektive Norm' },
+                  { label: 'Selbstwirksamkeit' },
+                  { label: 'Ethische Implikation (Angst vor Jobverlust)' },
+                  { label: 'Soziale Implikation (Angst, den Kontakt zu Kollegen zu verlieren)' },
+                  { label: 'Wahrgenommene Sicherheit' },
+                  { label: 'Verhaltensabsicht' },
+                  { label: 'Nachweisbarkeit der Ergebnisse' },
+                  { label: 'Arbeitsrelevanz' },
+                  { label: 'Wahrgenommene Freude' },
+                  { label: 'Ergebnisqualität' },
+                  { label: 'Wahrgenommener Nutzen' },
+                  { label: 'Arbeitssicherheit' },
+                  { label: 'Nutzungsverhalten' },
+                  { label: 'Wahrgenommene Benutzerfreundlichkeit', note: 'mäßig' },
+                  { label: 'Image' },
+                  { label: 'Datenschutz', note: 'deutliche Sorge' },
+                ],
+              },
+              {
+                title: 'Mensch-Roboter-Erlebnis (HUROX)',
+                items: [
+                  { label: 'Zufriedenheit' },
+                  { label: 'Erlernbarkeit' },
+                  { label: 'Kontrollierbarkeit' },
+                  { label: 'Vertrauen' },
+                ],
+              },
+            ],
+          },
           paragraphs: [
-            'Zur Triangulation habe ich über das COROB-Netzwerk eine Umfrage auf Englisch, Spanisch und Griechisch verteilt. 12 Fachleute aus der Fertigungsindustrie stellten sich vor, eine Mehrroboter-Schweißzelle zu bedienen, und füllten die Skalen Affinity for Technology (ATI), TAM-Reloaded und HUROX aus, dazu offene Fragen zu Interaktion und Datenvisualisierung.',
-            'Die Befragten erwarteten hohe Zufriedenheit (M = 5,67/7) und gute Erlernbarkeit (5,13), aber Steuerbarkeit (4,92) und besonders Vertrauen (4,38) fielen niedriger aus. Datenschutz war das deutlichste Bedenken.',
+            'Zur Triangulation habe ich über die Partner des COROB-Konsortiums eine Online-Umfrage auf Englisch, kastilischem Spanisch und Griechisch verteilt. Die 12 Befragten waren Ingenieure, Schweißer und Techniker aus der Fertigung, alle Männer zwischen 21 und 41 Jahren mit bis zu über 10 Jahren Erfahrung. Sie stellten sich vor, eine Mehrroboter-Schweißzelle zu bedienen, und füllten die Skalen Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) und HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) aus, dazu offene Fragen zu Interaktion und Datenvisualisierung. Ich habe die Skalen kombiniert, um **übergeordnete UX-Dimensionen** zu messen, und sich überschneidende Konstrukte ausgeschlossen. Alle drei sind validierte **psychometrische Skalen**.',
+            'Die Befragten erwarteten hohe **Zufriedenheit**, d. h. Freude an der Arbeit neben den Robotern (M = 5,67/7), und gute **Erlernbarkeit**, d. h. das System gleich beim ersten Kontakt nutzen und mit Übung sicher beherrschen zu können (5,13). Niedriger fielen die **Kontrollierbarkeit** aus, d. h. das Gefühl, die Roboter im Griff zu haben (4,92), und besonders das **Vertrauen**, d. h. die Überzeugung, dass die Roboter wie vorgesehen arbeiten, ohne jemandem zu schaden (4,38). Die deutlichste Sorge betraf den **Datenschutz**, d. h. den Wunsch, dass der Roboter keine persönlichen Informationen aufzeichnet (2,38).',
           ],
         },
         {
           title: 'Fokusgruppen',
           short: 'Personas und Workflow-Probes mit 8 Fachleuten.',
           paragraphs: [
-            'Der direkte Zugang zu Schweißern in der Werkhalle war eingeschränkt. Deshalb versetzten zwei szenariobasierte Fokusgruppen Fachleute in realistische Zukunftsbilder: fünf COROB-Stakeholder und drei externe Fachleute, darunter ein ehemaliger Schweißer und zwei HRI-Spezialisten.',
+            'Versuche, örtliche Schweißbetriebe und Schweißschulen persönlich zu besuchen, waren nicht erfolgreich, daher haben wir **zwei szenariobasierte Online-Fokusgruppen** organisiert:\n- **COROB-Stakeholder** (30 Min.): ein leitender Automatisierungsingenieur, zwei Forschende in Digitalisierung und Robotersteuerung, ein IIoT-Datenarchitekt und ein Softwareingenieur mit Expertise in Anthropologie.\n- **Externe Fachleute** (75 Min.), rekrutiert über mein berufliches Netzwerk: ein Berater für digitale Transformation in der Metallbearbeitung und ehemaliger Schweißer, ein UX/UI-Berater mit Promotion in HRI und ein leitender HRI-Wissenschaftler.',
             'Die Teilnehmenden gingen Workflow-Probes beider Zellen und vier fiktive Personas durch, vom erfahrenen Schweißer mit 30 Jahren Berufspraxis bis zum jungen Robotikingenieur, und diskutierten, wo sich Bediener in Kontrolle fühlen würden und wo nicht.',
           ],
         },
         {
-          title: 'Synthese',
+          title: 'Datenanalyse und Synthese mit dem METUX-Modell',
           short: 'Ergebnisse durch die METUX-Brille trianguliert.',
           paragraphs: [
-            'Die Ergebnisse der drei Quellen wurden trianguliert und auf Autonomie, Kompetenz und Verbundenheit bezogen. Drei Themen stachen hervor: Onboarding und Einrichtung sind große Hürden für die Einführung; implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar; und Bediener wünschen sich Transparenz und das letzte Wort bei Qualitätsentscheidungen.',
+            'Die Ergebnisse der drei Quellen wurden trianguliert und mithilfe des **METUX-Modells** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) auf Autonomie, Kompetenz und Verbundenheit bezogen. METUX beschreibt, wie Technologie drei psychologische Grundbedürfnisse erfüllt oder frustriert: **Autonomie**, d. h. Handlungsfähigkeit erleben und das eigene Handeln unter Kontrolle haben; **Kompetenz**, d. h. sich fähig und wirksam fühlen und wachsen können; und **soziale Eingebundenheit**, d. h. sich verbunden und zugehörig fühlen. Von den sechs Sphären der Technologieerfahrung habe ich mich auf drei konzentriert: **Adoption**, **Interface** und **Aufgabe**. Drei Themen stachen hervor:\n- Onboarding und Einrichtung sind große Hürden für die Einführung.\n- Implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar.\n- Bediener wünschen sich Transparenz und das letzte Wort bei Qualitätsentscheidungen.',
             'Daraus entstanden 9 Gestaltungsimplikationen, von schrittweisem Onboarding und Mentoring bis zu erklärbaren Fehlermeldungen, Eingriffsmöglichkeiten, Freigabepunkten und Aktivitätsprotokollen, die Expertenwissen bewahren.',
           ],
         },
@@ -153,8 +195,9 @@ export default {
           title: 'Schnittstellenkonzept',
           short: 'Low-Code-Modul zur KI-gestützten Qualitätssicherung.',
           paragraphs: [
+            'Das Schnittstellenkonzept beruht auf zwei wissenschaftlichen Grundlagen. Vier der neun **HUROX**-Konstrukte ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) legten fest, was Bediener erleben sollen: Erlernbarkeit, Kontrollierbarkeit, Vertrauen und Zufriedenheit. Die niedrigeren Umfragewerte für Vertrauen und Kontrollierbarkeit zeigten, wo das Design am meisten leisten musste: transparente Prozessdaten, Eingriffsmöglichkeiten und Freigabepunkte. Die **Gestaltungsrichtlinien für Benutzeroberflächen kollaborativer Industrieroboter** ([Frijns & Schmidbauer, 2021](https://doi.org/10.1007/978-3-030-85613-7_28)) dienten anschließend als Heuristiken, um jede Iteration zu bewerten.',
             'In Abstimmung mit den COROB-Partnern wurde das Qualitätssicherungsmodul als Low-Code-Werkzeug gestaltet, mit dem Schweißfachleute die KI-Modelle trainieren, die die Nahtqualität bewerten. Bediener annotieren die während des Prozesses erfassten Sensordaten, bestätigen erkannte Fehler und ergänzen neue, sodass ihr Fachwissen im Mittelpunkt bleibt.',
-            'Die Mock-ups wurden in heuristischen Evaluationen mit COROB-Stakeholdern besprochen und anhand von Richtlinien für HRI-Schnittstellen geprüft.',
+            'Das Mock-up wurde in heuristischen Evaluationen mit COROB-Partnern von V1.0 bis V2.2 weiterentwickelt. Konzept und Screens sind im öffentlichen Deliverable D3.3 „Human-centred UX Design and Evaluation“ dokumentiert.',
           ],
         },
       ],
@@ -187,7 +230,7 @@ export default {
       ],
       background: [
         { label: 'Kontext', text: 'Leuchtturmprojekt zu KI-gestützter Automatisierung für eine Industrie 5.0, in Kooperation mit österreichischen KMU.' },
-        { label: 'Projekt', text: 'Entwicklung einer Human-in-the-Loop-Lösung zur Teilautomatisierung von Fertigungsprozessen.' },
+        { label: 'Projektumfang', text: 'Entwicklung einer Human-in-the-Loop-Lösung zur Teilautomatisierung von Fertigungsprozessen.' },
         { label: 'Methode', text: 'Ansatz mit gemischten Methoden, beschäftigtenzentrierte Gestaltung.' },
       ],
       process: [
