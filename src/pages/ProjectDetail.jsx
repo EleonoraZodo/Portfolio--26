@@ -5,10 +5,12 @@ import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import PlaceOutlinedIcon from '@mui/icons-material/PlaceOutlined';
 import CheckCircleOutlineIcon from '@mui/icons-material/CheckCircleOutline';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
-import ArticleOutlinedIcon from '@mui/icons-material/ArticleOutlined';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import LockOutlinedIcon from '@mui/icons-material/LockOutlined';
 import AccountBalanceOutlinedIcon from '@mui/icons-material/AccountBalanceOutlined';
+import PictureAsPdfOutlinedIcon from '@mui/icons-material/PictureAsPdfOutlined';
+import PlayCircleOutlineIcon from '@mui/icons-material/PlayCircleOutline';
+import { visuallyHidden } from '@mui/utils';
 import ProjectTimeline from '../components/ProjectTimeline';
 import RichText from '../components/RichText';
 import { useLang } from '../i18n';
@@ -96,17 +98,51 @@ export default function ProjectDetail() {
               {p.location ? ` · ${p.location}` : ''}
             </Typography>
           </Stack>
-          {p.publication && (
-            <Button
-              href={p.publication.url}
-              target="_blank"
-              rel="noopener"
-              variant="outlined"
-              startIcon={<ArticleOutlinedIcon />}
-              sx={{ mt: 3, color: '#fff', borderColor: 'rgba(255,255,255,0.6)', '&:hover': { borderColor: '#fff', bgcolor: 'rgba(255,255,255,0.1)' } }}
-            >
-              {t('detail.paper', { label: p.publication.label })}
-            </Button>
+          {p.poster && (
+            // "Check the poster presented at NordiCHI '26": both parts are links
+            <Stack direction="row" spacing={1} alignItems="center" sx={{ mt: 2.5 }}>
+              <PictureAsPdfOutlinedIcon fontSize="small" />
+              <Typography>
+                {t('detail.posterLine').split(/(\{poster\}|\{conf\})/).map((part, i) => {
+                  const linkSx = { color: 'inherit', fontWeight: 600, textDecorationColor: 'rgba(255,255,255,0.6)' };
+                  if (part === '{poster}') {
+                    return (
+                      <Link key={i} href={p.poster.url} target="_blank" rel="noopener" sx={linkSx}>
+                        {t('detail.posterWord')}
+                        <Box component="span" sx={visuallyHidden}> (PDF) {t('a11y.newTab')}</Box>
+                      </Link>
+                    );
+                  }
+                  if (part === '{conf}') {
+                    return (
+                      <Link key={i} href={p.poster.conferenceUrl} target="_blank" rel="noopener" sx={linkSx}>
+                        {p.poster.conference}
+                        <Box component="span" sx={visuallyHidden}> {t('a11y.newTab')}</Box>
+                      </Link>
+                    );
+                  }
+                  return part;
+                })}
+              </Typography>
+            </Stack>
+          )}
+          {p.demos?.length > 0 && (
+            // "Watch the final use case demos: GMAW welding · WAAM repair"
+            <Stack direction="row" spacing={1} alignItems="center" sx={{ mt: 1.5 }}>
+              <PlayCircleOutlineIcon fontSize="small" />
+              <Typography>
+                {t('detail.demo')}{' '}
+                {p.demos.map((d, k) => (
+                  <Box component="span" key={d.url}>
+                    {k > 0 && ' · '}
+                    <Link href={d.url} target="_blank" rel="noopener" sx={{ color: 'inherit', fontWeight: 600, textDecorationColor: 'rgba(255,255,255,0.6)' }}>
+                      {d.label}
+                      <Box component="span" sx={visuallyHidden}> (YouTube) {t('a11y.newTab')}</Box>
+                    </Link>
+                  </Box>
+                ))}
+              </Typography>
+            </Stack>
           )}
           {p.implementation && (
             <Button
@@ -143,7 +179,10 @@ export default function ProjectDetail() {
 
       <Container maxWidth="lg" sx={{ py: { xs: 6, md: 10 } }}>
         {/* Background */}
-        <Typography variant="h4" component="h2" sx={{ mb: 3 }}>{t('detail.background')}</Typography>
+        <Typography variant="h4" component="h2" sx={{ mb: 2 }}>{t('detail.background')}</Typography>
+        <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap" sx={{ mb: 3 }}>
+          {p.tags.map((t) => <Chip key={t} label={t} variant="outlined" />)}
+        </Stack>
         <Grid container spacing={3}>
           {p.background.map((b) => (
             <Grid key={b.label} size={{ xs: 12, md: 4 }}>
@@ -154,9 +193,6 @@ export default function ProjectDetail() {
             </Grid>
           ))}
         </Grid>
-        <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap" sx={{ mt: 3 }}>
-          {p.tags.map((t) => <Chip key={t} label={t} variant="outlined" />)}
-        </Stack>
         {p.funding && (
           <Stack direction="row" spacing={1.25} alignItems="flex-start" sx={{ mt: 3, maxWidth: 820, color: 'text.secondary' }}>
             <AccountBalanceOutlinedIcon fontSize="small" sx={{ mt: '2px' }} />
@@ -180,12 +216,28 @@ export default function ProjectDetail() {
           {p.process.map((step, i) => {
             const text = (
               <Box>
-                <Typography sx={{ color: 'primary.main', fontWeight: 700, fontSize: '2.5rem', lineHeight: 1 }}>
-                  {String(i + 1).padStart(2, '0')}
-                </Typography>
-                <Typography variant="h5" component="h3" sx={{ mt: 1.5, mb: 2 }}>{step.title}</Typography>
+                {step.period && (
+                  <Typography variant="overline" color="text.secondary" sx={{ display: 'block', lineHeight: 1.5, mb: 1 }}>{step.period}</Typography>
+                )}
+                {/* Phase number in a square badge, left of the heading */}
+                <Stack direction="row" spacing={2} alignItems="center" sx={{ mb: 2 }}>
+                  <Box
+                    aria-hidden
+                    sx={{
+                      width: 44, height: 44, flexShrink: 0, borderRadius: '8px',
+                      display: 'grid', placeItems: 'center',
+                      bgcolor: 'primary.main', color: '#fff', fontWeight: 700, fontSize: '1.4rem', lineHeight: 1,
+                    }}
+                  >
+                    {i + 1}
+                  </Box>
+                  <Typography variant="h5" component="h3">
+                    <Box component="span" sx={visuallyHidden}>{i + 1}. </Box>
+                    {step.title}
+                  </Typography>
+                </Stack>
                 {step.paragraphs.map((t, k) => (
-                  <Typography key={k} color="text.secondary" sx={{ mb: 1.5, lineHeight: 1.75 }}>{t}</Typography>
+                  <Typography key={k} color="text.secondary" sx={{ mb: 1.5, lineHeight: 1.75 }}><RichText text={t} /></Typography>
                 ))}
                 {step.link && (
                   <Button href={step.link.url} target="_blank" rel="noopener" variant="outlined" endIcon={<OpenInNewIcon />} sx={{ mt: 1 }}>
@@ -251,6 +303,41 @@ export default function ProjectDetail() {
               </Grid>
             </Paper>
           ))}
+
+        {/* Embedded demo videos (privacy-enhanced YouTube player) */}
+        {p.demos?.some((d) => d.youtubeId) && (
+          <Box component="section" sx={{ mt: 10 }}>
+            <Typography variant="h4" component="h2" sx={{ mb: 3 }}>{t('detail.demosTitle')}</Typography>
+            <Grid container spacing={3}>
+              {p.demos.filter((d) => d.youtubeId).map((d) => (
+                <Grid key={d.youtubeId} size={{ xs: 12, md: 6 }}>
+                  <Box component="figure" sx={{ m: 0 }}>
+                    <Box
+                      sx={{
+                        position: 'relative', aspectRatio: '16 / 9', borderRadius: 3, overflow: 'hidden',
+                        bgcolor: '#000', border: '1px solid rgba(0,0,0,0.08)',
+                      }}
+                    >
+                      <Box
+                        component="iframe"
+                        src={`https://www.youtube-nocookie.com/embed/${d.youtubeId}`}
+                        title={d.title}
+                        loading="lazy"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowFullScreen
+                        referrerPolicy="strict-origin-when-cross-origin"
+                        sx={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0 }}
+                      />
+                    </Box>
+                    <Typography component="figcaption" variant="body2" color="text.secondary" sx={{ mt: 1 }}>
+                      {d.title}
+                    </Typography>
+                  </Box>
+                </Grid>
+              ))}
+            </Grid>
+          </Box>
+        )}
       </Container>
     </Box>
   );

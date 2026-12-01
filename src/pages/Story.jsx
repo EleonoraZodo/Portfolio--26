@@ -43,61 +43,6 @@ function GalleryCard({ item }) {
   );
 }
 
-/**
- * Framed box that scrolls on its own (tablet/desktop), so the timeline
- * doesn't stretch the page. On phones it flows with the page, since
- * nested scrolling is awkward on touch screens.
- */
-function TimelineScroller({ children }) {
-  const { t } = useLang();
-  return (
-    // Outer frame holds the border; the scrollbar lives inside it, inset from the edge
-    <Box
-      sx={{
-        position: 'relative',
-        border: { sm: '1px solid' },
-        borderColor: { sm: 'divider' },
-        borderRadius: { sm: 4 },
-        py: { sm: 2 },
-        pr: { sm: 2.5 },
-      }}
-    >
-      <Box
-        tabIndex={0}
-        role="region"
-        aria-label={t('story.timelineAria')}
-        sx={{
-          maxHeight: { sm: '58vh' },
-          overflowY: { sm: 'auto' },
-          pl: { sm: 3 },
-          pr: { sm: 3 },
-          pt: { sm: 1 },
-          pb: { sm: 4 },
-          // Slim scrollbar: no arrow buttons, shorter track, rounded thumb
-          '&::-webkit-scrollbar': { width: 6 },
-          '&::-webkit-scrollbar-button': { display: 'none', height: 0 },
-          '&::-webkit-scrollbar-track': { background: 'transparent', marginBlock: '48px' },
-          // Thumb at 55% black → 4.7:1 on cream (non-text contrast 1.4.11)
-          '&::-webkit-scrollbar-thumb': { background: 'rgba(0,0,0,0.55)', borderRadius: 3 },
-          '&::-webkit-scrollbar-thumb:hover': { background: '#1f6f67' },
-          '@supports not selector(::-webkit-scrollbar)': { scrollbarWidth: 'thin', scrollbarColor: 'rgba(0,0,0,0.55) transparent' },
-          '&:focus-visible': { outline: '2px solid', outlineColor: 'primary.main', outlineOffset: 2 },
-        }}
-      >
-        {children}
-      </Box>
-      {/* Bottom fade hints there is more to scroll */}
-      <Box
-        sx={{
-          display: { xs: 'none', sm: 'block' },
-          position: 'absolute', left: 1, right: 40, bottom: 16, height: 40, pointerEvents: 'none',
-          background: 'linear-gradient(to bottom, rgba(251,250,248,0), rgba(251,250,248,1))',
-        }}
-      />
-    </Box>
-  );
-}
-
 /** Vertical, place-based personal timeline. */
 function PathTimeline({ steps }) {
   return (
@@ -166,9 +111,7 @@ export default function Story() {
             {story.intro}
           </Typography>
 
-          <TimelineScroller>
-            <PathTimeline steps={story.path} />
-          </TimelineScroller>
+          <PathTimeline steps={story.path} />
 
           <Button component={RouterLink} to="/projects" variant="contained" size="large" endIcon={<ArrowForwardIcon />} sx={{ mt: 5 }}>
             {t('story.seeProjects')}

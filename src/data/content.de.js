@@ -3,7 +3,7 @@
 
 export default {
   profile: {
-    tagline: 'Ich bin Forscherin im Bereich Mensch-Roboter-Kollaboration.\nIch untersuche, wie Menschen mit physischer KI interagieren.',
+    tagline: 'Forscherin im Bereich Mensch-Roboter-Kollaboration:\nIch untersuche, wie Menschen mit physischer KI interagieren',
     keepTogether: ['Mensch-Roboter-Kollaboration', 'physischer KI'],
     offer: {
       title: 'Was ich meinem Arbeitgeber biete',
@@ -20,7 +20,7 @@ export default {
     path: [
       {
         place: 'Mailand, Italien',
-        when: 'An einem windigen Spätsommertag…',
+        when: 'An einem windigen Spätsommerabend…',
         text: 'Geboren und aufgewachsen in Mailand — aber niemand hat mir beigebracht, ein **Fashion Victim** zu sein.',
         image: { alt: 'Die Glaskuppel der Galleria Vittorio Emanuele II in Mailand, von unten gesehen' },
       },
@@ -51,7 +51,7 @@ export default {
       {
         place: 'Eindhoven, Niederlande',
         when: 'Wechsel zu einer anwendungsnäheren Forschung…',
-        text: 'Jetzt bin ich auf der Zielgeraden eines **Engineering Doctorate** an der TU/e in Eindhoven und merke, dass **Lernen nie aufhört**.',
+        text: 'Jetzt bin ich auf der Zielgeraden eines [Engineering Doctorate in Designing Human-System Interaction](https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/) an der TU/e in Eindhoven und merke, dass **Lernen nie aufhört**.',
         image: { alt: 'Das untertassenförmige Evoluon in Eindhoven, nachts blau beleuchtet' },
       },
     ],
@@ -68,7 +68,7 @@ export default {
         },
         {
           alt: 'Lächelnde Freunde an einem für ein italienisches Abendessen gedeckten Tisch, darüber Wimpel in den italienischen Farben',
-          text: 'Ich bin Teil der [Donatues](https://donatues.com/)-Community: Ab und zu lade ich neurodivergente Studierende auf dem Campus der TU/e zu einem **italienischen Abendessen** ein.',
+          text: 'Ich bin Teil der [Donatues](https://donatues.com/)-Community: Ab und zu lade ich **neurodivergente** Studierende auf dem Campus der TU/e zu einem **italienischen Abendessen** ein.',
         },
       ],
     },
@@ -81,11 +81,11 @@ export default {
       location: 'Eindhoven, Niederlande',
       summary:
         'Eine Design-Fallstudie mit gemischten Methoden darüber, wie KI-gestützte Mehrroboter-Schweißzellen die Arbeit von Bedienern verändern werden und wie Schnittstellen ihre Autonomie und Kompetenz stärken können, statt sie auszuhöhlen.',
-      role: 'Leitende Forscherin (Erstautorin), EngD-Trainee',
+      role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Das Projekt COROB (Cooperative robotics powered by AI and data for flexible production cells) wird im Rahmen des EU-Programms ',
         linkText: 'Horizon Europe',
-        after: ' unter der Finanzhilfevereinbarung Nr. 101120640 gefördert.',
+        after: ' unter der Finanzhilfevereinbarung Nr. 101120640 gefördert. Die geäußerten Ansichten und Meinungen entsprechen jedoch ausschließlich denen des Autors bzw. der Autoren und spiegeln nicht zwingend die der Europäischen Union wider. Weder die Europäische Union noch die Bewilligungsbehörde können dafür verantwortlich gemacht werden.',
       },
       problem:
         'KI-gestützte Roboter werden erfahrene Schweißer zu Aufsichtspersonen einer teilautomatisierten Produktion machen. Mensch-Roboter-Kollaboration verspricht Sicherheit und Produktivität, doch ihre Auswirkungen auf das Gefühl von Autonomie, Kompetenz und Verbundenheit der Beschäftigten sind kaum erforscht. Wie kann die Schnittstelle Bedienern die Kontrolle lassen und ihnen helfen, sich weiterzuentwickeln?',
@@ -108,8 +108,9 @@ export default {
       ],
       process: [
         {
-          title: 'Dokumentenanalyse',
-          short: 'Die beiden Roboterzellen und die Aufgaben des Bedieners erfasst',
+          title: 'Sichtung der Fachliteratur und der Prozessdokumentation',
+          period: 'Nov.–Jan. 2024',
+          short: 'Die Aufgabenverteilung zwischen Bediener und Robotersystem erfasst, unter Berücksichtigung ihrer jeweiligen Fähigkeiten und Grenzen in Bezug auf die zu automatisierenden Prozesse (GMAW und WAAM).',
           paragraphs: [
             'Ich habe die Projektdokumentation von COROB ausgewertet, um Funktionen und Einschränkungen der beiden Zellen zu erfassen. In der Schweißzelle greifen, platzieren und richten zwei Roboter die Werkstücke mithilfe von Computer Vision aus, ein Cobot schweißt, und eine KI passt die Bahn in Echtzeit fein an, während Sensoren die Naht prüfen.',
             'Der Bediener lädt Teile, startet Aufträge, überwacht den Prozess und prüft das Ergebnis. Mensch und Roboter teilen sich Arbeitsraum und Ziel, handeln aber nacheinander: Mensch-Roboter-Kooperation mit geteilter Kontrolle.',
@@ -117,15 +118,16 @@ export default {
         },
         {
           title: 'Contextual Inquiry',
-          short: 'Vor-Ort-Besuch und Interview mit einem Techniker für Schweißautomatisierung',
+          period: 'Feb. 2025',
+          short: 'Besuch des [F&E-Zentrums von LORTEK](https://www.lortek.es/en): Rundgang durch die Lichtbogenschweißzellen und das Labor für zerstörende Prüfung sowie Interview mit einem ehemaligen Handschweißer.',
           paragraphs: [
-            'Im F&E-Zentrum des Hauptprojektpartners habe ich die vorrichtungsfreie Schweißzelle im Prototypenstadium beobachtet und einen Techniker für Schweißautomatisierung interviewt, der ursprünglich als Handschweißer gearbeitet hat.',
+            'Im [F&E-Zentrum von LORTEK](https://www.lortek.es/en), dem Hauptprojektpartner, habe ich die Lichtbogenschweißzellen und das Labor für zerstörende Prüfung besichtigt und das Personal bei der Arbeit beobachtet. Ich habe ein halbstrukturiertes Interview mit einem ehemaligen Handschweißer geführt, der heute als Techniker für Roboterschweißen arbeitet; ein Junior-Forschungsingenieur half bei Bedarf beim Übersetzen zwischen Englisch und Spanisch/Euskera.',
             'Offenes Kodieren brachte Themen hervor wie den Wandel von implizitem Handwerkswissen zu datengestütztem Vorgehen, mehr Sicherheit gegenüber dem Verlust handwerklicher Herausforderung, lange Einrichtzeiten bei starrer Ausführung und Weiterqualifizierung durch Mentoring von Fachleuten.',
           ],
         },
         {
           title: 'Umfrage',
-          short: '12 Fachleute bewerteten Akzeptanz, Vertrauen und Kontrolle',
+          short: '12 Fachleute aus der Fertigung, rekrutiert über das COROB-Konsortium, bewerteten Akzeptanz und UX der Technologie und gaben Feedback zu Aufgabenverteilung und Interaktionsmodalitäten.',
           paragraphs: [
             'Zur Triangulation habe ich über das COROB-Netzwerk eine Umfrage auf Englisch, Spanisch und Griechisch verteilt. 12 Fachleute aus der Fertigungsindustrie stellten sich vor, eine Mehrroboter-Schweißzelle zu bedienen, und füllten die Skalen Affinity for Technology (ATI), TAM-Reloaded und HUROX aus, dazu offene Fragen zu Interaktion und Datenvisualisierung.',
             'Die Befragten erwarteten hohe Zufriedenheit (M = 5,67/7) und gute Erlernbarkeit (5,13), aber Steuerbarkeit (4,92) und besonders Vertrauen (4,38) fielen niedriger aus. Datenschutz war das deutlichste Bedenken.',
@@ -133,7 +135,7 @@ export default {
         },
         {
           title: 'Fokusgruppen',
-          short: 'Personas und Workflow-Probes mit 8 Fachleuten',
+          short: 'Personas und Workflow-Probes mit 8 Fachleuten.',
           paragraphs: [
             'Der direkte Zugang zu Schweißern in der Werkhalle war eingeschränkt. Deshalb versetzten zwei szenariobasierte Fokusgruppen Fachleute in realistische Zukunftsbilder: fünf COROB-Stakeholder und drei externe Fachleute, darunter ein ehemaliger Schweißer und zwei HRI-Spezialisten.',
             'Die Teilnehmenden gingen Workflow-Probes beider Zellen und vier fiktive Personas durch, vom erfahrenen Schweißer mit 30 Jahren Berufspraxis bis zum jungen Robotikingenieur, und diskutierten, wo sich Bediener in Kontrolle fühlen würden und wo nicht.',
@@ -141,7 +143,7 @@ export default {
         },
         {
           title: 'Synthese',
-          short: 'Ergebnisse durch die METUX-Brille trianguliert',
+          short: 'Ergebnisse durch die METUX-Brille trianguliert.',
           paragraphs: [
             'Die Ergebnisse der drei Quellen wurden trianguliert und auf Autonomie, Kompetenz und Verbundenheit bezogen. Drei Themen stachen hervor: Onboarding und Einrichtung sind große Hürden für die Einführung; implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar; und Bediener wünschen sich Transparenz und das letzte Wort bei Qualitätsentscheidungen.',
             'Daraus entstanden 9 Gestaltungsimplikationen, von schrittweisem Onboarding und Mentoring bis zu erklärbaren Fehlermeldungen, Eingriffsmöglichkeiten, Freigabepunkten und Aktivitätsprotokollen, die Expertenwissen bewahren.',
@@ -149,7 +151,7 @@ export default {
         },
         {
           title: 'Schnittstellenkonzept',
-          short: 'Low-Code-Modul zur KI-gestützten Qualitätssicherung',
+          short: 'Low-Code-Modul zur KI-gestützten Qualitätssicherung.',
           paragraphs: [
             'In Abstimmung mit den COROB-Partnern wurde das Qualitätssicherungsmodul als Low-Code-Werkzeug gestaltet, mit dem Schweißfachleute die KI-Modelle trainieren, die die Nahtqualität bewerten. Bediener annotieren die während des Prozesses erfassten Sensordaten, bestätigen erkannte Fehler und ergänzen neue, sodass ihr Fachwissen im Mittelpunkt bleibt.',
             'Die Mock-ups wurden in heuristischen Evaluationen mit COROB-Stakeholdern besprochen und anhand von Richtlinien für HRI-Schnittstellen geprüft.',
@@ -191,21 +193,21 @@ export default {
       process: [
         {
           title: 'Contextual Inquiry',
-          short: 'Polierer vor Ort beobachtet und befragt',
+          short: 'Polierer vor Ort beobachtet und befragt.',
           paragraphs: [
             'Im Rahmen eines Workshops mit Endnutzern wurde eine Contextual Inquiry durchgeführt: Wir beobachteten die Beschäftigten beim manuellen Polieren von Waschbecken und sprachen mit ihnen.',
           ],
         },
         {
           title: 'Aufgabenmodell',
-          short: 'Ein zaunloses Mensch-Roboter-Szenario modelliert',
+          short: 'Ein zaunloses Mensch-Roboter-Szenario modelliert.',
           paragraphs: [
             'Die in der Fertigung gesammelten Informationen dienten dazu, ein neues Nutzungsszenario zu modellieren: eine gemeinsame, zaunlose Zusammenarbeit von Roboter und menschlichem Bediener bei Qualitätsprüfung und Polieren keramischer Becken.',
           ],
         },
         {
           title: 'Iteratives Prototyping',
-          short: '4 Mixed-Reality-Interaktionsvarianten skizziert',
+          short: '4 Mixed-Reality-Interaktionsvarianten skizziert.',
           paragraphs: [
             'Ausgehend von diesem Szenario entwickelten wir ein Mensch-Roboter-Interaktionssystem zur Teilautomatisierung der Arbeit, aufgebaut um eine projektionsbasierte Mixed-Reality-Schnittstelle.',
             'Vier Varianten wurden entworfen, die sich in den Geräten und Kanälen für Nutzereingaben und Roboterausgaben unterschieden, um die beste in Bezug auf objektive und subjektive User Experience zu ermitteln.',
@@ -214,7 +216,7 @@ export default {
         },
         {
           title: 'Nutzertests',
-          short: 'VR-Studie mit 30 Teilnehmenden, lautes Denken',
+          short: 'VR-Studie mit 30 Teilnehmenden, lautes Denken.',
           paragraphs: [
             'Ein Nachwuchsingenieur im Team entwickelte eine Virtual-Reality-Simulation, die die skizzierten Konfigurationen realistisch und immersiv nachbildete — vier Bedingungen in zufälliger Reihenfolge, im Within-Subject-Design.',
             '30 Teilnehmende führten die Prüf- und Polieraufgabe in VR aus, interagierten über die vier Modalitäten mit dem Roboter und dachten dabei laut: 25 Personen mit technischem Hintergrund (aus dem Teilnehmerpool des AIT und Studierende der TU Wien) und 5 Endnutzer aus der Qualitätskontrolle.',
@@ -223,7 +225,7 @@ export default {
         },
         {
           title: 'Ergebnisse',
-          short: 'Daten zu Gestaltungsrichtlinien trianguliert',
+          short: 'Daten zu Gestaltungsrichtlinien trianguliert.',
           paragraphs: [
             'Um die Bedingungen zu vergleichen, kombinierten wir die Aufgabenleistung in der VR-Simulation mit Selbstauskünften aus den Fragebögen und einer thematischen Analyse von Interviewtranskripten und Beobachtungsnotizen.',
             'Keine der Konfigurationen erwies sich als signifikant besser. Die ursprüngliche Forschungsfrage blieb offen, doch die Studie lieferte zentrale Gestaltungsrichtlinien für die Weiterentwicklung der Lösung.',
@@ -265,7 +267,7 @@ export default {
       process: [
         {
           title: 'Ideenfindung',
-          short: 'Kundengespräch, Personas, Customer Journey',
+          short: 'Kundengespräch, Personas, Customer Journey.',
           paragraphs: [
             'Die Projekte begannen mit einem ersten Gespräch mit den Kunden, um die wichtigsten Gestaltungsanforderungen zu klären.',
             'Personas wurden auf Basis von Webanalysen und früheren Studien entwickelt, um mehr über die Zielnutzer zu erfahren. Eine Customer Journey wurde skizziert, um den interaktiven Ablauf zu visualisieren und die User Experience abzubilden.',
@@ -273,14 +275,14 @@ export default {
         },
         {
           title: 'Iterative Gestaltung',
-          short: 'Wireframes in Miro, mit dem Kunden abgestimmt',
+          short: 'Wireframes in Miro, mit dem Kunden abgestimmt.',
           paragraphs: [
             'Gemeinsam mit dem Junior Visual Designer habe ich Wireframes für Webseiten in Miro erstellt. Die Prototypen wurden schrittweise überprüft und nach dem Feedback des Kunden angepasst.',
           ],
         },
         {
           title: 'Debugging',
-          short: 'UAT-Tabelle und Alpha-Testzyklen',
+          short: 'UAT-Tabelle und Alpha-Testzyklen.',
           paragraphs: [
             'Ich habe die Tabelle für die internen User Acceptance Tests (UAT) entworfen und mit dem Entwicklungsteam vor dem Launch mehrere Alpha-Testzyklen durchgeführt, um Fehler und Usability-Probleme zu finden.',
             'Die Projekte liefen nach dem Ende meines Praktikums im Juli 2022 weiter, und die Webplattformen gingen Ende 2022 in ihrer vollständigen Version online.',

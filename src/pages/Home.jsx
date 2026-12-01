@@ -62,7 +62,7 @@ export default function Home() {
       <Box component="section" sx={{ mt: { xs: 10, md: 14 } }}>
         <Stack direction="row" alignItems="center" justifyContent="space-between" spacing={2} sx={{ mb: 3 }}>
           {/* Small label styling, but still the section heading for screen readers */}
-          <Typography variant="overline" component="h2" color="primary">{t('home.recentOverline')}</Typography>
+          <Typography variant="overline" component="h2" color="primary" sx={{ fontSize: { xs: '1rem', md: '1.15rem' }, lineHeight: 1.6 }}>{t('home.recentOverline')}</Typography>
           <Button component={RouterLink} to="/projects" endIcon={<ArrowForwardIcon />} sx={{ flexShrink: 0 }}>
             {t('home.allProjects')}
           </Button>
@@ -79,7 +79,7 @@ export default function Home() {
       {/* References preview */}
       <Box component="section" sx={{ mt: { xs: 10, md: 14 } }}>
         {/* Small label styling, but still the section heading for screen readers */}
-        <Typography variant="overline" component="h2" color="primary" sx={{ display: 'block', mb: 3 }}>
+        <Typography variant="overline" component="h2" color="primary" sx={{ display: 'block', mb: 3, fontSize: { xs: '1rem', md: '1.15rem' }, lineHeight: 1.6 }}>
           {t('home.refsOverline')}
         </Typography>
         <Grid container spacing={3}>

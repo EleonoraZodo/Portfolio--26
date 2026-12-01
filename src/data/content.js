@@ -6,7 +6,7 @@ export const profile = {
   name: 'Eleonora Zodo',
   nickname: 'Nora',
   greeting: 'Ciao!',
-  tagline: 'I am a researcher in Human-Robot Collaboration.\nI investigate how humans interact with Physical AI.',
+  tagline: 'Researcher in Human-Robot Collaboration:\nI investigate how humans interact with Physical AI',
   // Phrases in the tagline that must never break across lines
   keepTogether: ['Human-Robot Collaboration', 'Physical AI'],
   photo: 'images/profile.jpg',
@@ -37,7 +37,7 @@ export const story = {
   path: [
     {
       place: 'Milan, Italy',
-      when: 'On a breezy late summer day…',
+      when: 'On a breezy late summer evening…',
       text: 'Born and raised in Milan — but nobody taught me how to be a **fashion victim**.',
       image: {
         src: 'images/story-milan.jpg',
@@ -102,7 +102,7 @@ export const story = {
     {
       place: 'Eindhoven, The Netherlands',
       when: 'Transferring to a more applied research track…',
-      text: 'Now I am in the final stretch of an **Engineering Doctorate** at TU/e Eindhoven, realizing that **learning is never-ending**.',
+      text: 'Now I am in the final stretch of an [Engineering Doctorate in Designing Human-System Interaction](https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/) at TU/e Eindhoven, realizing that **learning is never-ending**.',
       image: {
         src: 'images/story-eindhoven.jpg',
         alt: 'The saucer-shaped Evoluon building in Eindhoven, lit blue at night',
@@ -129,7 +129,7 @@ export const story = {
       {
         image: 'images/fact-donatues.jpg',
         alt: 'Friends smiling around a table set for an Italian dinner, with Italian flag bunting overhead',
-        text: 'I am part of the [Donatues](https://donatues.com/) community: from time to time I like to host an **Italian dinner** for neurodivergent students on TU/e campus.',
+        text: 'I am part of the [Donatues](https://donatues.com/) community: from time to time I like to host an **Italian dinner** for **neurodivergent** students on TU/e campus.',
       },
     ],
     closing: 'I read, run, sing, share and I stay curious.\nI don’t like heuristics, but mistakes make us human.',
@@ -161,20 +161,25 @@ export const projects = [
     cover: 'images/corob-cell.jpg',
     summary:
       'A mixed-methods design case study on how AI-powered multi-robot welding cells will change operators’ work, and how interfaces can support their autonomy and competence instead of eroding them.',
-    role: 'Lead researcher (first author), EngD trainee',
+    role: 'Engineering Doctorate (EngD) Trainee',
     methods: 'Design case study: documentation analysis, contextual inquiry, survey, scenario-based focus groups, METUX analysis',
     output: 'Design implications, interface concept, NordiCHI ’26 paper',
     funding: {
       before: 'COROB (Cooperative robotics powered by AI and data for flexible production cells) project is funded by the EU’s ',
       linkText: 'Horizon Europe',
       url: 'https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en',
-      after: ' program under Grant Agreement number 101120640.',
+      after: ' program under Grant Agreement number 101120640. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union. Neither the European Union nor the granting authority can be held responsible for them.',
     },
     publication: {
       label: 'NordiCHI ’26 Adjunct · Late-Breaking Work',
       url: 'https://doi.org/10.1145/3821402.3830154',
     },
-    tags: ['HRC', 'METUX', 'Mixed methods', 'Explainable AI', 'Industry 5.0', 'Interface design'],
+    demos: [
+      { label: 'GMAW welding', title: 'COROB Cooperative Welding Use Case Demonstrator', youtubeId: 'Q8nTQ_RERUA', url: 'https://www.youtube.com/watch?v=Q8nTQ_RERUA' },
+      { label: 'WAAM repair', title: 'COROB WAAM Use Case Demonstrator', youtubeId: 'da92h24TwRM', url: 'https://www.youtube.com/watch?v=da92h24TwRM' },
+    ],
+    poster: { url: 'documents/poster-nordichi26.pdf', conference: 'NordiCHI ’26', conferenceUrl: 'https://sites.uwasa.fi/nordichi2026/' },
+    tags: ['HRC', 'METUX', 'Mixed methods', 'Explainable AI', 'Industry 5.0', 'HMI design'],
     problem:
       'AI-powered robots are set to turn skilled welders into supervisors of semi-automated production. Human-Robot Collaboration promises safety and productivity, but its impact on workers’ sense of autonomy, competence and relatedness is barely explored. How can the interface keep operators in control and help them grow?',
     roleDetail: [
@@ -205,8 +210,9 @@ export const projects = [
     ],
     process: [
       {
-        title: 'Documentation analysis',
-        short: 'Mapped the two robot cells and the operator’s duties',
+        title: 'Review of academic literature and of process documentation',
+        period: 'Nov–Jan 2024',
+        short: 'Mapped the task allocation between the human operator and the robotic system, taking into account their respective skills and limitations relative to the processes to automate (GMAW and WAAM).',
         paragraphs: [
           'I reviewed the COROB project documentation to map the functionalities and constraints of the two cells. In the welding cell, two robots pick, place and align workpieces guided by computer vision, a cobot welds, and AI micro-adjusts the path in real time while sensors check the weld.',
           'The operator loads parts, starts jobs, monitors the process and inspects the result. Humans and robots share a workspace and goal but act sequentially: human-robot cooperation with shared control.',
@@ -214,17 +220,18 @@ export const projects = [
       },
       {
         title: 'Contextual inquiry',
-        short: 'Site visit and interview with a welding automation technician',
+        period: 'Feb 2025',
+        short: 'Visited the [LORTEK R&D center](https://www.lortek.es/en), toured the arc welding cells and the destructive testing laboratory, and interviewed a former manual welder.',
         image: 'images/corob-cell.jpg',
         imageMaxWidth: 380,
         paragraphs: [
-          'At the main project partner’s R&D centre I observed the jigless welding cell in its prototyping stage and interviewed a welding automation technician with a background in manual welding.',
+          'At the [LORTEK R&D centre](https://www.lortek.es/en) (main project partner), I toured the arc welding cells and the laboratory for destructive testing, observing the personnel at work. I conducted a semi-structured interview with a former manual welder now working as a robotic welding technician, with the mediation of a junior research engineer who helped with translation from English to Spanish/Euskera (and back) when needed.',
           'Open coding surfaced themes such as the shift from tacit craft to data-driven inquiry, gains in safety versus loss of craft challenge, long setups with rigid execution, and upskilling through expert mentorship.',
         ],
       },
       {
         title: 'Survey',
-        short: '12 professionals rated acceptance, trust and control',
+        short: '12 manufacturing professionals, recruited via the COROB consortium, rated the technology’s acceptance and UX and gave feedback on task allocation and interaction modalities.',
         paragraphs: [
           'To triangulate, I deployed a survey through the COROB network, in English, Spanish and Greek. 12 professionals across the manufacturing sector imagined operating a multi-robot welding cell and completed the Affinity for Technology (ATI), TAM-Reloaded and HUROX scales, plus open questions on interaction and data visualisation.',
           'Respondents expected high satisfaction (M = 5.67/7) and good learnability (5.13), but controllability (4.92) and especially trust (4.38) were lower. Data protection was the clearest concern.',
@@ -232,7 +239,7 @@ export const projects = [
       },
       {
         title: 'Focus groups',
-        short: 'Personas and workflow probes with 8 experts',
+        short: 'Personas and workflow probes with 8 experts.',
         paragraphs: [
           'Direct access to shop-floor welders was restricted, so two scenario-based focus groups projected domain experts into realistic futures: five COROB stakeholders and three external experts, including a former welder and two HRI specialists.',
           'Participants walked through workflow probes of each cell and four fictional personas, from a senior welder with 30 years of experience to a junior robotics engineer, and discussed where operators would feel in or out of control.',
@@ -240,7 +247,7 @@ export const projects = [
       },
       {
         title: 'Synthesis',
-        short: 'Triangulated findings through the METUX lens',
+        short: 'Triangulated findings through the METUX lens.',
         paragraphs: [
           'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness. Three themes stood out: onboarding and setup are major adoption barriers; tacit welding expertise and robotics skills are complementary, not interchangeable; and operators want transparency and final authority over quality decisions.',
           'These became 9 design implications, from progressive onboarding and mentorship to explainable error pop-ups, override controls, approval checkpoints and activity logs that preserve expert knowledge.',
@@ -248,7 +255,7 @@ export const projects = [
       },
       {
         title: 'Interface concept',
-        short: 'Low-code Quality Assurance module for AI-assisted QA',
+        short: 'Low-code Quality Assurance module for AI-assisted QA.',
         wide: true,
         images: ['images/corob-qa-main.png', 'images/corob-qa-performance.png', 'images/corob-qa-dataset.png'],
         paragraphs: [
@@ -311,7 +318,7 @@ export const projects = [
     process: [
       {
         title: 'Contextual inquiry',
-        short: 'Observed and interviewed polishing workers on site',
+        short: 'Observed and interviewed polishing workers on site.',
         image: 'images/inquiry.gif',
         paragraphs: [
           'A contextual inquiry was carried out during a workshop with end users: we observed and talked with the workers engaged in the manual polishing of washbasins.',
@@ -319,7 +326,7 @@ export const projects = [
       },
       {
         title: 'Task model',
-        short: 'Modelled a fenceless human–robot scenario',
+        short: 'Modelled a fenceless human–robot scenario.',
         image: 'images/task-model.png',
         imageMaxWidth: 360,
         paragraphs: [
@@ -328,7 +335,7 @@ export const projects = [
       },
       {
         title: 'Iterative prototyping',
-        short: 'Sketched 4 Mixed Reality interaction variants',
+        short: 'Sketched 4 Mixed Reality interaction variants.',
         image: 'images/digital-sketch.png',
         wide: true,
         paragraphs: [
@@ -339,7 +346,7 @@ export const projects = [
       },
       {
         title: 'User testing',
-        short: 'VR study with 30 participants, think-aloud',
+        short: 'VR study with 30 participants, think-aloud.',
         image: 'images/vr-simulation.jpg',
         paragraphs: [
           'A junior engineer on the team developed a Virtual Reality simulation that reproduced the sketched configurations realistically and immersively — four conditions, presented in randomised order, in a within-subject design.',
@@ -349,7 +356,7 @@ export const projects = [
       },
       {
         title: 'Results',
-        short: 'Triangulated data into design guidelines',
+        short: 'Triangulated data into design guidelines.',
         image: 'images/analysis-miro.png',
         wide: true,
         paragraphs: [
@@ -406,7 +413,7 @@ export const projects = [
     process: [
       {
         title: 'Ideation',
-        short: 'Customer consultation, personas, customer journey',
+        short: 'Customer consultation, personas, customer journey.',
         images: ['images/corelab-personas.jpg', 'images/corelab-journey.jpg'],
         paragraphs: [
           'The projects began with an initial consultation with customers to identify the key design requirements.',
@@ -415,7 +422,7 @@ export const projects = [
       },
       {
         title: 'Iterative design',
-        short: 'Wireframes in Miro, reviewed with the customer',
+        short: 'Wireframes in Miro, reviewed with the customer.',
         image: 'images/corelab-wireframes.jpg',
         paragraphs: [
           'Together with the junior visual designer, I created wireframes of webpages in Miro. The prototypes were progressively reviewed and adjusted according to the customer’s feedback.',
@@ -423,7 +430,7 @@ export const projects = [
       },
       {
         title: 'Debug',
-        short: 'UAT spreadsheet and Alpha Testing cycles',
+        short: 'UAT spreadsheet and Alpha Testing cycles.',
         image: 'images/corelab-uat.jpg',
         paragraphs: [
           'I drafted the spreadsheet for the internal User Acceptance Testing (UAT) and worked with the development team on multiple cycles of Alpha Testing before release, to identify bugs and usability issues.',
@@ -540,7 +547,7 @@ export const references = [
     pdf: 'references/reference-netcompany.pdf',
     date: 'December 2026',
     context: 'Doctoral researcher, COROB · EU Horizon Europe project',
-    quote: 'ability to combine sound scientific research with a practical, user-focused approach',
+    quote: 'ability to bring the often-overlooked perspective of shopfloor operators into a predominantly engineering-driven project [...] **ability to combine sound scientific research with a practical, user-focused approach** [...] demonstrated independence, reliability and the ability to deliver effectively under tight deadlines',
     authors: [
       {
         name: 'Raimund Bröchler',
@@ -554,7 +561,7 @@ export const references = [
     pdf: 'references/reference-tue.pdf',
     date: 'November 2026',
     context: 'EngD trainee, Eindhoven University of Technology',
-    quote: 'critical, focused, and highly motivated to achieve her goals',
+    quote: 'The NordiCHI reviewers singled out her empirical material for particular praise [...] Eleonora brings a **curious and inclusive approach** to her design practice [...] critical, focused, and highly motivated to achieve her goals. She actively works on her professional growth, for example by attending individual and group coaching sessions. She **communicates promptly and clearly with stakeholders** and colleagues from different professional and cultural backgrounds',
     authors: [
       {
         name: 'Emilia I. Barakova',
@@ -568,7 +575,7 @@ export const references = [
     pdf: 'references/reference-lortek.pdf',
     date: 'February 2026',
     context: 'Doctoral researcher, COROB · EU Horizon Europe project',
-    quote: 'remarkable ability to analyse and understand the functioning of complex sociotechnical systems',
+    quote: 'Eleonora conducted, with **rigor and professionalism**, in-depth contextual inquiries [...] The teamwork resulted in an intuitive, informative HMI adapted to the dynamic constraints of the operational context, helping to strengthen safety, situation awareness, and cognitive load management for operators facing failures, while enabling them to effectively solve unexpected problems [...] she stands out for her **remarkable ability to analyse and understand the functioning of complex sociotechnical systems**',
     authors: [
       { name: 'Iñaki Sainz', role: 'Project Manager', org: 'Lortek', linkedin: 'https://www.linkedin.com/in/inakisainz/' },
     ],
@@ -577,7 +584,7 @@ export const references = [
     pdf: 'references/reference-qut.pdf',
     date: 'June 2024',
     context: 'Tutor, DXB110 Principles of Interaction and UX Design',
-    quote: 'a combination of pedagogical sensitivity, technical competence, and a reflective mindset',
+    quote: 'She worked consistently to create an inclusive and stimulating learning environment, taking into account the diversity of the cohort [...] She was **well-organised and reliable, collaborating effectively with the teaching team** [...] a combination of pedagogical sensitivity, technical competence, and a reflective mindset',
     authors: [
       {
         name: 'Nick Kelly',
@@ -591,7 +598,7 @@ export const references = [
     pdf: 'references/reference-acc.pdf',
     date: 'June 2023',
     context: 'PhD scholarship, Australian Cobotics Centre',
-    quote: 'impressed with Ms Zodo’s experience and track record',
+    quote: 'impressed with Ms Zodo’s experience and track record [...] chosen her as our preferred candidate from a field of competitive applicants',
     authors: [
       {
         name: 'Markus Rittenbruch',
@@ -605,7 +612,7 @@ export const references = [
     pdf: 'references/reference-ait.pdf',
     date: 'April 2023',
     context: 'Graduate researcher, AIT Center for Technology Experience',
-    quote: 'a great sense of initiative, resilience and adaptability',
+    quote: 'She made **significant contributions by ideating novel Human-In-The-Loop systems** and adopting advanced methodologies to test them with end users [...] a great sense of initiative, resilience and adaptability, together with strong critical thinking and problem solving qualities [...] She proved to be **proficient in German and in English, communicating with colleagues and stakeholders in an international environment** and she was able to run complex experiments independently both in the laboratory and in the field',
     authors: [
       {
         name: 'Markus Murtinger',

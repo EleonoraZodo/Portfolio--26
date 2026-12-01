@@ -3,7 +3,7 @@
 
 export default {
   profile: {
-    tagline: 'Ik ben onderzoeker in mens-robotsamenwerking.\nIk onderzoek hoe mensen interacteren met fysieke AI.',
+    tagline: 'Onderzoeker in mens-robotsamenwerking:\nik onderzoek hoe mensen interacteren met fysieke AI',
     keepTogether: ['mens-robotsamenwerking', 'fysieke AI'],
     offer: {
       title: 'Wat ik mijn werkgever te bieden heb',
@@ -20,7 +20,7 @@ export default {
     path: [
       {
         place: 'Milaan, Italië',
-        when: 'Op een winderige nazomerdag…',
+        when: 'Op een winderige nazomeravond…',
         text: 'Geboren en getogen in Milaan — maar niemand heeft me geleerd een **fashion victim** te zijn.',
         image: { alt: 'De glazen koepel van de Galleria Vittorio Emanuele II in Milaan, van onderaf gezien' },
       },
@@ -51,7 +51,7 @@ export default {
       {
         place: 'Eindhoven, Nederland',
         when: 'Overstap naar een meer toegepast onderzoekstraject…',
-        text: 'Nu zit ik in de laatste fase van een **Engineering Doctorate** aan de TU/e in Eindhoven en besef ik dat **leren nooit ophoudt**.',
+        text: 'Nu zit ik in de laatste fase van een [Engineering Doctorate in Designing Human-System Interaction](https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/) aan de TU/e in Eindhoven en besef ik dat **leren nooit ophoudt**.',
         image: { alt: 'Het schotelvormige Evoluon in Eindhoven, ’s nachts blauw verlicht' },
       },
     ],
@@ -68,7 +68,7 @@ export default {
         },
         {
           alt: 'Lachende vrienden rond een tafel gedekt voor een Italiaans diner, onder vlaggetjes in de Italiaanse kleuren',
-          text: 'Ik maak deel uit van de [Donatues](https://donatues.com/)-community: af en toe organiseer ik graag een **Italiaans diner** voor neurodivergente studenten op de TU/e-campus.',
+          text: 'Ik maak deel uit van de [Donatues](https://donatues.com/)-community: af en toe organiseer ik graag een **Italiaans diner** voor **neurodivergente** studenten op de TU/e-campus.',
         },
       ],
     },
@@ -81,11 +81,11 @@ export default {
       location: 'Eindhoven, Nederland',
       summary:
         'Een ontwerpgerichte casestudy met gemengde methoden over hoe AI-gestuurde lascellen met meerdere robots het werk van operators zullen veranderen, en hoe interfaces hun autonomie en competentie kunnen ondersteunen in plaats van uithollen.',
-      role: 'Hoofdonderzoeker (eerste auteur), EngD-trainee',
+      role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Het project COROB (Cooperative robotics powered by AI and data for flexible production cells) wordt gefinancierd door het ',
         linkText: 'Horizon Europe',
-        after: '-programma van de EU onder subsidieovereenkomst nr. 101120640.',
+        after: '-programma van de EU onder subsidieovereenkomst nr. 101120640. De geuite standpunten en meningen zijn echter uitsluitend die van de auteur(s) en weerspiegelen niet noodzakelijk die van de Europese Unie. Noch de Europese Unie, noch de subsidieverlenende autoriteit kan hiervoor aansprakelijk worden gesteld.',
       },
       problem:
         'AI-gestuurde robots gaan ervaren lassers veranderen in toezichthouders van semi-geautomatiseerde productie. Mens-robotsamenwerking belooft veiligheid en productiviteit, maar de impact op het gevoel van autonomie, competentie en verbondenheid van werknemers is nauwelijks onderzocht. Hoe kan de interface operators de controle laten houden en hen helpen groeien?',
@@ -108,8 +108,9 @@ export default {
       ],
       process: [
         {
-          title: 'Documentanalyse',
-          short: 'De twee robotcellen en de taken van de operator in kaart gebracht',
+          title: 'Review van de wetenschappelijke literatuur en van de procesdocumentatie',
+          period: 'nov–jan 2024',
+          short: 'De taakverdeling tussen de operator en het robotsysteem in kaart gebracht, rekening houdend met hun respectieve vaardigheden en beperkingen ten opzichte van de te automatiseren processen (GMAW en WAAM).',
           paragraphs: [
             'Ik bestudeerde de projectdocumentatie van COROB om de functies en beperkingen van de twee cellen in kaart te brengen. In de lascel pakken, plaatsen en richten twee robots werkstukken uit met behulp van computervisie, last een cobot, en past AI het pad in realtime fijn aan terwijl sensoren de las controleren.',
             'De operator laadt onderdelen, start taken, bewaakt het proces en inspecteert het resultaat. Mensen en robots delen een werkruimte en een doel, maar handelen na elkaar: mens-robotcoöperatie met gedeelde controle.',
@@ -117,15 +118,16 @@ export default {
         },
         {
           title: 'Contextueel onderzoek',
-          short: 'Locatiebezoek en interview met een technicus lasautomatisering',
+          period: 'feb 2025',
+          short: 'Bezoek aan het [R&D-centrum van LORTEK](https://www.lortek.es/en): rondleiding langs de booglascellen en het laboratorium voor destructief onderzoek, en interview met een voormalig handmatig lasser.',
           paragraphs: [
-            'In het R&D-centrum van de belangrijkste projectpartner observeerde ik de mallenvrije lascel in de prototypefase en interviewde ik een technicus lasautomatisering met een achtergrond in handmatig lassen.',
+            'In het [R&D-centrum van LORTEK](https://www.lortek.es/en), de belangrijkste projectpartner, bezocht ik de booglascellen en het laboratorium voor destructief onderzoek en observeerde ik het personeel aan het werk. Ik hield een semigestructureerd interview met een voormalig handmatig lasser die nu als technicus robotlassen werkt, bemiddeld door een junior research engineer die waar nodig hielp vertalen tussen Engels en Spaans/Baskisch.',
             'Open codering bracht thema’s aan het licht zoals de verschuiving van impliciet vakmanschap naar datagedreven onderzoek, meer veiligheid tegenover minder vakmatige uitdaging, lange voorbereiding met een starre uitvoering, en bijscholing via mentorschap door experts.',
           ],
         },
         {
           title: 'Enquête',
-          short: '12 professionals beoordeelden acceptatie, vertrouwen en controle',
+          short: '12 professionals uit de maakindustrie, geworven via het COROB-consortium, beoordeelden de acceptatie en UX van de technologie en gaven feedback op taakverdeling en interactiemodaliteiten.',
           paragraphs: [
             'Om te trianguleren verspreidde ik een enquête via het COROB-netwerk, in het Engels, Spaans en Grieks. 12 professionals uit de maakindustrie stelden zich voor dat ze een lascel met meerdere robots bedienden en vulden de schalen Affinity for Technology (ATI), TAM-Reloaded en HUROX in, plus open vragen over interactie en datavisualisatie.',
             'Respondenten verwachtten een hoge tevredenheid (M = 5,67/7) en goede leerbaarheid (5,13), maar bestuurbaarheid (4,92) en vooral vertrouwen (4,38) scoorden lager. Gegevensbescherming was de duidelijkste zorg.',
@@ -133,7 +135,7 @@ export default {
         },
         {
           title: 'Focusgroepen',
-          short: 'Persona’s en workflowprobes met 8 experts',
+          short: 'Persona’s en workflowprobes met 8 experts.',
           paragraphs: [
             'Directe toegang tot lassers op de werkvloer was beperkt, dus plaatsten twee scenariogebaseerde focusgroepen domeinexperts in realistische toekomstbeelden: vijf COROB-stakeholders en drie externe experts, onder wie een voormalig lasser en twee HRI-specialisten.',
             'Deelnemers doorliepen workflowprobes van elke cel en vier fictieve persona’s, van een senior lasser met 30 jaar ervaring tot een junior robotica-ingenieur, en bespraken wanneer operators zich wel of niet in controle zouden voelen.',
@@ -141,7 +143,7 @@ export default {
         },
         {
           title: 'Synthese',
-          short: 'Bevindingen getrianguleerd door de METUX-lens',
+          short: 'Bevindingen getrianguleerd door de METUX-lens.',
           paragraphs: [
             'De bevindingen uit de drie bronnen werden getrianguleerd en gekoppeld aan autonomie, competentie en verbondenheid. Drie thema’s sprongen eruit: onboarding en voorbereiding zijn grote drempels voor adoptie; impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar; en operators willen transparantie en het laatste woord over kwaliteitsbeslissingen.',
             'Dit leverde 9 ontwerpimplicaties op, van stapsgewijze onboarding en mentorschap tot uitlegbare foutmeldingen, ingrijpmogelijkheden, goedkeuringsmomenten en activiteitenlogboeken die expertkennis bewaren.',
@@ -149,7 +151,7 @@ export default {
         },
         {
           title: 'Interfaceconcept',
-          short: 'Low-code kwaliteitsborgingsmodule voor AI-ondersteunde QA',
+          short: 'Low-code kwaliteitsborgingsmodule voor AI-ondersteunde QA.',
           paragraphs: [
             'In overleg met de COROB-partners werd de kwaliteitsborgingsmodule ontworpen als low-code tool waarmee lasexperts de AI-modellen trainen die de laskwaliteit beoordelen. Operators annoteren sensordata die tijdens het proces worden vastgelegd, valideren gedetecteerde defecten en voegen nieuwe toe, zodat hun expertise centraal blijft.',
             'De mock-ups werden besproken in heuristische evaluaties met COROB-stakeholders en getoetst aan richtlijnen voor HRI-interfaces.',
@@ -191,21 +193,21 @@ export default {
       process: [
         {
           title: 'Contextueel onderzoek',
-          short: 'Polijsters op locatie geobserveerd en geïnterviewd',
+          short: 'Polijsters op locatie geobserveerd en geïnterviewd.',
           paragraphs: [
             'Tijdens een workshop met eindgebruikers werd contextueel onderzoek gedaan: we observeerden en spraken met de werknemers die wastafels met de hand polijsten.',
           ],
         },
         {
           title: 'Taakmodel',
-          short: 'Een hekloos mens-robotscenario gemodelleerd',
+          short: 'Een hekloos mens-robotscenario gemodelleerd.',
           paragraphs: [
             'De informatie van de werkvloer werd gebruikt om een nieuw gebruiksscenario te modelleren: een gezamenlijke, hekloze samenwerking tussen een robot en een menselijke operator voor de kwaliteitsinspectie en het polijsten van keramische wastafels.',
           ],
         },
         {
           title: 'Iteratief prototypen',
-          short: '4 Mixed Reality-interactievarianten geschetst',
+          short: '4 Mixed Reality-interactievarianten geschetst.',
           paragraphs: [
             'Op basis van dat scenario bedachten we een mens-robotinteractiesysteem om het werk van de werknemers semi-automatisch te maken, opgebouwd rond een Mixed Reality-interface met projectie.',
             'Er werden vier varianten uitgewerkt, die verschilden in de apparaten en kanalen voor gebruikersinvoer en robotuitvoer, met als doel de beste te vinden qua objectieve en subjectieve gebruikerservaring.',
@@ -214,7 +216,7 @@ export default {
         },
         {
           title: 'Gebruikerstests',
-          short: 'VR-studie met 30 deelnemers, hardop denken',
+          short: 'VR-studie met 30 deelnemers, hardop denken.',
           paragraphs: [
             'Een junior ingenieur uit het team ontwikkelde een virtualrealitysimulatie die de geschetste configuraties realistisch en meeslepend nabootste — vier condities, in willekeurige volgorde aangeboden, in een within-subjectsopzet.',
             '30 deelnemers voerden de inspectie- en polijsttaak in VR uit, in interactie met de robot via de vier modaliteiten en terwijl ze hardop dachten: 25 mensen met een technische achtergrond (uit de deelnemerspool van AIT en studenten van de TU Wien) en 5 eindgebruikers van de afdeling kwaliteitscontrole.',
@@ -223,7 +225,7 @@ export default {
         },
         {
           title: 'Resultaten',
-          short: 'Data getrianguleerd tot ontwerprichtlijnen',
+          short: 'Data getrianguleerd tot ontwerprichtlijnen.',
           paragraphs: [
             'We combineerden de taakprestaties in de VR-simulatie met zelfrapportages uit vragenlijsten en een thematische analyse van interviewtranscripten en observatienotities om de condities te vergelijken.',
             'Geen van de configuraties bleek significant beter. De oorspronkelijke onderzoeksvraag bleef open, maar de studie leverde belangrijke ontwerprichtlijnen op voor de verdere ontwikkeling van de oplossing.',
@@ -265,7 +267,7 @@ export default {
       process: [
         {
           title: 'Ideevorming',
-          short: 'Klantgesprekken, persona’s, customer journey',
+          short: 'Klantgesprekken, persona’s, customer journey.',
           paragraphs: [
             'De projecten begonnen met een eerste gesprek met de klanten om de belangrijkste ontwerpeisen vast te stellen.',
             'Persona’s werden ontwikkeld op basis van webanalytics en eerder onderzoek om meer te weten te komen over de doelgebruikers. Een customer journey werd geschetst om het interactieve proces te visualiseren en de gebruikerservaring in kaart te brengen.',
@@ -273,14 +275,14 @@ export default {
         },
         {
           title: 'Iteratief ontwerp',
-          short: 'Wireframes in Miro, besproken met de klant',
+          short: 'Wireframes in Miro, besproken met de klant.',
           paragraphs: [
             'Samen met de junior visual designer maakte ik wireframes van webpagina’s in Miro. De prototypes werden stap voor stap besproken en aangepast op basis van de feedback van de klant.',
           ],
         },
         {
           title: 'Debuggen',
-          short: 'UAT-spreadsheet en rondes alfatests',
+          short: 'UAT-spreadsheet en rondes alfatests.',
           paragraphs: [
             'Ik stelde de spreadsheet op voor de interne User Acceptance Testing (UAT) en werkte met het ontwikkelteam aan meerdere rondes alfatests vóór de lancering, om bugs en bruikbaarheidsproblemen op te sporen.',
             'De projecten liepen door na het einde van mijn stage in juli 2022, en de webplatforms werden eind 2022 in hun volledige versie gelanceerd.',

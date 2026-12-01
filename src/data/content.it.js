@@ -3,7 +3,7 @@
 
 export default {
   profile: {
-    tagline: 'Sono una ricercatrice nella collaborazione uomo-robot.\nStudio come le persone interagiscono con la Physical AI.',
+    tagline: 'Ricercatrice nella collaborazione uomo-robot:\nstudio come le persone interagiscono con la Physical AI',
     keepTogether: ['collaborazione uomo-robot', 'Physical AI'],
     offer: {
       title: 'Cosa offro al mio datore di lavoro',
@@ -20,7 +20,7 @@ export default {
     path: [
       {
         place: 'Milano, Italia',
-        when: 'In una ventosa giornata di fine estate…',
+        when: 'In una ventosa sera di fine estate…',
         text: 'Nata e cresciuta a Milano — ma nessuno mi ha insegnato a essere una **fashion victim**.',
         image: { alt: 'La cupola di vetro della Galleria Vittorio Emanuele II a Milano, vista dal basso' },
       },
@@ -51,7 +51,7 @@ export default {
       {
         place: 'Eindhoven, Paesi Bassi',
         when: 'Passando a una ricerca più applicata…',
-        text: 'Ora sono nella fase finale di un **Engineering Doctorate** alla TU/e di Eindhoven, e mi rendo conto che **non si finisce mai di imparare**.',
+        text: 'Ora sono nella fase finale di un [Engineering Doctorate in Designing Human-System Interaction](https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/) alla TU/e di Eindhoven, e mi rendo conto che **non si finisce mai di imparare**.',
         image: { alt: 'L’Evoluon di Eindhoven, a forma di disco volante, illuminato di blu di notte' },
       },
     ],
@@ -68,7 +68,7 @@ export default {
         },
         {
           alt: 'Amici sorridenti attorno a una tavola apparecchiata per una cena italiana, sotto bandierine tricolori',
-          text: 'Faccio parte della community [Donatues](https://donatues.com/): ogni tanto mi piace organizzare una **cena italiana** per studenti neurodivergenti nel campus della TU/e.',
+          text: 'Faccio parte della community [Donatues](https://donatues.com/): ogni tanto mi piace organizzare una **cena italiana** per studenti **neurodivergenti** nel campus della TU/e.',
         },
       ],
     },
@@ -81,11 +81,11 @@ export default {
       location: 'Eindhoven, Paesi Bassi',
       summary:
         'Un caso studio di design a metodi misti su come le celle di saldatura multi-robot basate sull’IA cambieranno il lavoro degli operatori, e su come le interfacce possano sostenerne l’autonomia e la competenza invece di eroderle.',
-      role: 'Ricercatrice principale (prima autrice), EngD trainee',
+      role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'Il progetto COROB (Cooperative robotics powered by AI and data for flexible production cells) è finanziato dal programma ',
         linkText: 'Horizon Europe',
-        after: ' dell’UE nell’ambito dell’accordo di sovvenzione n. 101120640.',
+        after: ' dell’UE nell’ambito dell’accordo di sovvenzione n. 101120640. Le opinioni espresse sono tuttavia solo quelle dell’autore o degli autori e non riflettono necessariamente quelle dell’Unione europea. Né l’Unione europea né l’autorità concedente possono esserne ritenute responsabili.',
       },
       problem:
         'I robot basati sull’IA trasformeranno saldatori esperti in supervisori di una produzione semi-automatizzata. La collaborazione uomo-robot promette sicurezza e produttività, ma il suo impatto sul senso di autonomia, competenza e relazione dei lavoratori è ancora poco esplorato. Come può l’interfaccia mantenere gli operatori al comando e aiutarli a crescere?',
@@ -108,8 +108,9 @@ export default {
       ],
       process: [
         {
-          title: 'Analisi documentale',
-          short: 'Mappate le due celle robotiche e i compiti dell’operatore',
+          title: 'Revisione della letteratura accademica e della documentazione di processo',
+          period: 'nov–gen 2024',
+          short: 'Mappata la distribuzione dei compiti tra l’operatore e il sistema robotico, tenendo conto delle rispettive capacità e limiti rispetto ai processi da automatizzare (GMAW e WAAM).',
           paragraphs: [
             'Ho analizzato la documentazione del progetto COROB per mappare funzionalità e vincoli delle due celle. Nella cella di saldatura, due robot prelevano, posizionano e allineano i pezzi guidati dalla visione artificiale, un cobot salda e l’IA corregge la traiettoria in tempo reale mentre i sensori controllano la saldatura.',
             'L’operatore carica i pezzi, avvia i lavori, monitora il processo e ispeziona il risultato. Persone e robot condividono spazio e obiettivo, ma agiscono in sequenza: cooperazione uomo-robot con controllo condiviso.',
@@ -117,15 +118,16 @@ export default {
         },
         {
           title: 'Contextual inquiry',
-          short: 'Visita in loco e intervista a un tecnico di automazione della saldatura',
+          period: 'feb 2025',
+          short: 'Visita al [centro R&S di LORTEK](https://www.lortek.es/en): tour delle celle di saldatura ad arco e del laboratorio per prove distruttive, e intervista a un ex saldatore manuale.',
           paragraphs: [
-            'Nel centro di R&S del principale partner del progetto ho osservato la cella di saldatura in fase di prototipo e intervistato un tecnico di automazione della saldatura con un passato da saldatore manuale.',
+            'Nel [centro di R&S di LORTEK](https://www.lortek.es/en), il principale partner del progetto, ho visitato le celle di saldatura ad arco e il laboratorio per prove distruttive, osservando il personale al lavoro. Ho condotto un’intervista semi-strutturata a un ex saldatore manuale che oggi lavora come tecnico di saldatura robotizzata, con la mediazione di un giovane ingegnere ricercatore che ha aiutato a tradurre dall’inglese allo spagnolo/euskera (e viceversa) quando necessario.',
             'La codifica aperta ha fatto emergere temi come il passaggio dal sapere artigiano tacito a un’indagine basata sui dati, il guadagno in sicurezza contro la perdita della sfida artigianale, lunghe preparazioni con un’esecuzione rigida e la crescita delle competenze grazie al mentoring degli esperti.',
           ],
         },
         {
           title: 'Questionario',
-          short: '12 professionisti hanno valutato accettazione, fiducia e controllo',
+          short: '12 professionisti del manifatturiero, reclutati tramite il consorzio COROB, hanno valutato accettazione e UX della tecnologia e dato feedback su distribuzione dei compiti e modalità di interazione.',
           paragraphs: [
             'Per triangolare, ho diffuso un questionario attraverso la rete COROB, in inglese, spagnolo e greco. 12 professionisti del settore manifatturiero si sono immaginati alla guida di una cella di saldatura multi-robot e hanno compilato le scale Affinity for Technology (ATI), TAM-Reloaded e HUROX, oltre a domande aperte su interazione e visualizzazione dei dati.',
             'I partecipanti si aspettavano una soddisfazione alta (M = 5,67/7) e una buona facilità di apprendimento (5,13), ma controllabilità (4,92) e soprattutto fiducia (4,38) erano più basse. La protezione dei dati è stata la preoccupazione più evidente.',
@@ -133,7 +135,7 @@ export default {
         },
         {
           title: 'Focus group',
-          short: 'Personas e workflow probe con 8 esperti',
+          short: 'Personas e workflow probe con 8 esperti.',
           paragraphs: [
             'L’accesso diretto ai saldatori in officina era limitato, quindi due focus group basati su scenari hanno proiettato esperti del settore in futuri realistici: cinque stakeholder di COROB e tre esperti esterni, tra cui un ex saldatore e due specialisti di HRI.',
             'I partecipanti hanno ripercorso i workflow probe di ciascuna cella e quattro personas immaginarie, da un saldatore senior con 30 anni di esperienza a un giovane ingegnere robotico, discutendo di quando gli operatori si sentirebbero o meno al comando.',
@@ -141,7 +143,7 @@ export default {
         },
         {
           title: 'Sintesi',
-          short: 'Risultati triangolati attraverso la lente METUX',
+          short: 'Risultati triangolati attraverso la lente METUX.',
           paragraphs: [
             'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione. Sono emersi tre temi: onboarding e preparazione sono grandi ostacoli all’adozione; l’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili; e gli operatori vogliono trasparenza e l’ultima parola sulle decisioni di qualità.',
             'Ne sono nate 9 implicazioni di design, dall’onboarding progressivo e il mentoring a finestre di errore spiegabili, comandi per intervenire, punti di approvazione e registri delle attività che preservano il sapere degli esperti.',
@@ -149,7 +151,7 @@ export default {
         },
         {
           title: 'Concept di interfaccia',
-          short: 'Modulo low-code per il controllo qualità assistito dall’IA',
+          short: 'Modulo low-code per il controllo qualità assistito dall’IA.',
           paragraphs: [
             'In coordinamento con i partner di COROB, il modulo di controllo qualità è stato progettato come strumento low-code che permette agli esperti di saldatura di addestrare i modelli di IA che valutano la qualità delle saldature. Gli operatori annotano i dati dei sensori raccolti durante il processo, convalidando i difetti rilevati e aggiungendone di nuovi, così che la loro esperienza resti centrale.',
             'I mock-up sono stati rivisti in valutazioni euristiche con gli stakeholder di COROB e verificati rispetto alle linee guida per le interfacce HRI.',
@@ -191,21 +193,21 @@ export default {
       process: [
         {
           title: 'Contextual inquiry',
-          short: 'Osservati e intervistati i lucidatori sul posto',
+          short: 'Osservati e intervistati i lucidatori sul posto.',
           paragraphs: [
             'Durante un workshop con gli utenti finali è stata condotta una contextual inquiry: abbiamo osservato e parlato con gli operai addetti alla lucidatura manuale dei lavabi.',
           ],
         },
         {
           title: 'Modello di attività',
-          short: 'Modellato uno scenario uomo-robot senza recinzioni',
+          short: 'Modellato uno scenario uomo-robot senza recinzioni.',
           paragraphs: [
             'Le informazioni raccolte in reparto sono servite a modellare un nuovo scenario d’uso: una collaborazione congiunta e senza recinzioni tra un robot e un operatore umano per l’ispezione di qualità e la lucidatura dei lavabi in ceramica.',
           ],
         },
         {
           title: 'Prototipazione iterativa',
-          short: 'Schizzate 4 varianti di interazione in realtà mista',
+          short: 'Schizzate 4 varianti di interazione in realtà mista.',
           paragraphs: [
             'A partire da quello scenario, abbiamo ideato un sistema di interazione uomo-robot per semi-automatizzare il lavoro degli operai, costruito attorno a un’interfaccia in realtà mista a proiezione.',
             'Sono state delineate quattro varianti, che differivano per dispositivi e canali usati per l’input dell’utente e l’output del robot, con l’obiettivo di individuare la migliore in termini di esperienza utente oggettiva e soggettiva.',
@@ -214,7 +216,7 @@ export default {
         },
         {
           title: 'Test con gli utenti',
-          short: 'Studio in VR con 30 partecipanti, think-aloud',
+          short: 'Studio in VR con 30 partecipanti, think-aloud.',
           paragraphs: [
             'Un ingegnere junior del team ha sviluppato una simulazione in realtà virtuale che riproduceva le configurazioni in modo realistico e immersivo: quattro condizioni, presentate in ordine casuale, con un disegno within-subject.',
             '30 partecipanti hanno svolto il compito di ispezione e lucidatura in VR, interagendo con il robot attraverso le quattro modalità e pensando ad alta voce: 25 persone con un profilo tecnico (dal panel di partecipanti dell’AIT e studenti della TU Wien) e 5 utenti finali del reparto controllo qualità.',
@@ -223,7 +225,7 @@ export default {
         },
         {
           title: 'Risultati',
-          short: 'Dati triangolati in linee guida di design',
+          short: 'Dati triangolati in linee guida di design.',
           paragraphs: [
             'Per confrontare le condizioni abbiamo combinato le prestazioni nella simulazione in VR, le autovalutazioni dei questionari e un’analisi tematica delle trascrizioni delle interviste e delle note di osservazione.',
             'Nessuna configurazione è risultata significativamente migliore. La domanda di ricerca iniziale è rimasta aperta, ma lo studio ha prodotto linee guida di design chiave per lo sviluppo futuro della soluzione.',
@@ -265,7 +267,7 @@ export default {
       process: [
         {
           title: 'Ideazione',
-          short: 'Consulenza con il cliente, personas, customer journey',
+          short: 'Consulenza con il cliente, personas, customer journey.',
           paragraphs: [
             'I progetti sono iniziati con una consulenza iniziale con i clienti per individuare i requisiti di design principali.',
             'Le personas sono state sviluppate a partire da web analytics e ricerche precedenti per conoscere meglio gli utenti target. È stata delineata una customer journey per visualizzare il processo interattivo e mappare l’esperienza utente.',
@@ -273,14 +275,14 @@ export default {
         },
         {
           title: 'Design iterativo',
-          short: 'Wireframe in Miro, rivisti con il cliente',
+          short: 'Wireframe in Miro, rivisti con il cliente.',
           paragraphs: [
             'Insieme al visual designer junior ho realizzato i wireframe delle pagine web in Miro. I prototipi sono stati rivisti e adattati progressivamente in base al feedback del cliente.',
           ],
         },
         {
           title: 'Debug',
-          short: 'Foglio UAT e cicli di Alpha Testing',
+          short: 'Foglio UAT e cicli di Alpha Testing.',
           paragraphs: [
             'Ho preparato il foglio di calcolo per gli User Acceptance Test (UAT) interni e ho lavorato con il team di sviluppo su diversi cicli di Alpha Testing prima del rilascio, per individuare bug e problemi di usabilità.',
             'I progetti sono proseguiti dopo la fine del mio tirocinio a luglio 2022, e le piattaforme web sono state lanciate nella versione completa a fine 2022.',

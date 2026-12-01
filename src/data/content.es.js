@@ -3,7 +3,7 @@
 
 export default {
   profile: {
-    tagline: 'Soy investigadora en colaboración humano-robot.\nInvestigo cómo interactúan las personas con la IA física.',
+    tagline: 'Investigadora en colaboración humano-robot:\ninvestigo cómo interactúan las personas con la IA física',
     keepTogether: ['colaboración humano-robot', 'la IA física'],
     offer: {
       title: 'Lo que ofrezco a mi empleador',
@@ -20,7 +20,7 @@ export default {
     path: [
       {
         place: 'Milán, Italia',
-        when: 'Un ventoso día de finales de verano…',
+        when: 'Una ventosa tarde de finales de verano…',
         text: 'Nací y crecí en Milán — pero nadie me enseñó a ser una **fashion victim**.',
         image: { alt: 'La cúpula de cristal de la Galleria Vittorio Emanuele II de Milán, vista desde abajo' },
       },
@@ -51,7 +51,7 @@ export default {
       {
         place: 'Eindhoven, Países Bajos',
         when: 'Pasando a una investigación más aplicada…',
-        text: 'Ahora estoy en la recta final de un **doctorado en ingeniería (EngD)** en la TU/e de Eindhoven, y me doy cuenta de que **nunca se deja de aprender**.',
+        text: 'Ahora estoy en la recta final de un [doctorado en ingeniería (EngD) Designing Human-System Interaction](https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/) en la TU/e de Eindhoven, y me doy cuenta de que **nunca se deja de aprender**.',
         image: { alt: 'El Evoluon de Eindhoven, con forma de platillo volante, iluminado de azul por la noche' },
       },
     ],
@@ -68,7 +68,7 @@ export default {
         },
         {
           alt: 'Amigos sonriendo alrededor de una mesa preparada para una cena italiana, bajo banderines con los colores de Italia',
-          text: 'Formo parte de la comunidad [Donatues](https://donatues.com/): de vez en cuando me gusta organizar una **cena italiana** para estudiantes neurodivergentes en el campus de la TU/e.',
+          text: 'Formo parte de la comunidad [Donatues](https://donatues.com/): de vez en cuando me gusta organizar una **cena italiana** para estudiantes **neurodivergentes** en el campus de la TU/e.',
         },
       ],
     },
@@ -81,11 +81,11 @@ export default {
       location: 'Eindhoven, Países Bajos',
       summary:
         'Un caso de estudio de diseño con métodos mixtos sobre cómo las células de soldadura multirrobot impulsadas por IA cambiarán el trabajo de los operarios, y cómo las interfaces pueden apoyar su autonomía y competencia en lugar de erosionarlas.',
-      role: 'Investigadora principal (primera autora), doctoranda EngD',
+      role: 'Doctoranda en ingeniería (EngD)',
       funding: {
         before: 'El proyecto COROB (Cooperative robotics powered by AI and data for flexible production cells) está financiado por el programa ',
         linkText: 'Horizon Europe',
-        after: ' de la UE en virtud del acuerdo de subvención n.º 101120640.',
+        after: ' de la UE en virtud del acuerdo de subvención n.º 101120640. Sin embargo, los puntos de vista y opiniones expresados son únicamente los del autor o autores y no reflejan necesariamente los de la Unión Europea. Ni la Unión Europea ni la autoridad que concede la ayuda pueden ser considerados responsables de ellos.',
       },
       problem:
         'Los robots con IA van a convertir a soldadores cualificados en supervisores de una producción semiautomatizada. La colaboración humano-robot promete seguridad y productividad, pero su impacto en la sensación de autonomía, competencia y vínculo de los trabajadores apenas se ha estudiado. ¿Cómo puede la interfaz mantener a los operarios al mando y ayudarles a crecer?',
@@ -108,8 +108,9 @@ export default {
       ],
       process: [
         {
-          title: 'Análisis documental',
-          short: 'Mapa de las dos células robóticas y de las tareas del operario',
+          title: 'Revisión de la literatura académica y de la documentación del proceso',
+          period: 'nov.–ene. 2024',
+          short: 'Mapa del reparto de tareas entre el operario y el sistema robótico, teniendo en cuenta sus respectivas capacidades y limitaciones en relación con los procesos a automatizar (GMAW y WAAM).',
           paragraphs: [
             'Revisé la documentación del proyecto COROB para mapear las funciones y limitaciones de las dos células. En la célula de soldadura, dos robots recogen, colocan y alinean las piezas guiados por visión artificial, un cobot suelda y la IA ajusta la trayectoria en tiempo real mientras unos sensores controlan la soldadura.',
             'El operario carga las piezas, inicia los trabajos, supervisa el proceso e inspecciona el resultado. Personas y robots comparten espacio y objetivo, pero actúan de forma secuencial: cooperación humano-robot con control compartido.',
@@ -117,15 +118,16 @@ export default {
         },
         {
           title: 'Investigación contextual',
-          short: 'Visita in situ y entrevista con un técnico en automatización de soldadura',
+          period: 'feb. 2025',
+          short: 'Visita al [centro de I+D de LORTEK](https://www.lortek.es/en): recorrido por las células de soldadura por arco y el laboratorio de ensayos destructivos, y entrevista a un antiguo soldador manual.',
           paragraphs: [
-            'En el centro de I+D del principal socio del proyecto observé la célula de soldadura sin utillaje en fase de prototipo y entrevisté a un técnico en automatización de soldadura con experiencia previa como soldador manual.',
+            'En el [centro de I+D de LORTEK](https://www.lortek.es/en), el principal socio del proyecto, recorrí las células de soldadura por arco y el laboratorio de ensayos destructivos, observando al personal trabajando. Realicé una entrevista semiestructurada a un antiguo soldador manual que hoy trabaja como técnico de soldadura robotizada, con la mediación de un ingeniero de investigación júnior que ayudó a traducir del inglés al español/euskera (y viceversa) cuando hizo falta.',
             'La codificación abierta reveló temas como el paso del oficio tácito a una indagación basada en datos, la ganancia en seguridad frente a la pérdida del reto artesanal, preparaciones largas con una ejecución rígida y la mejora de competencias mediante la mentoría de expertos.',
           ],
         },
         {
           title: 'Encuesta',
-          short: '12 profesionales valoraron aceptación, confianza y control',
+          short: '12 profesionales de la fabricación, reclutados a través del consorcio COROB, valoraron la aceptación y la UX de la tecnología y opinaron sobre el reparto de tareas y las modalidades de interacción.',
           paragraphs: [
             'Para triangular, difundí una encuesta a través de la red de COROB, en inglés, español y griego. 12 profesionales del sector manufacturero se imaginaron manejando una célula de soldadura multirrobot y completaron las escalas Affinity for Technology (ATI), TAM-Reloaded y HUROX, además de preguntas abiertas sobre interacción y visualización de datos.',
             'Los encuestados esperaban una satisfacción alta (M = 5,67/7) y una buena facilidad de aprendizaje (5,13), pero la controlabilidad (4,92) y sobre todo la confianza (4,38) fueron más bajas. La protección de datos fue la preocupación más clara.',
@@ -133,7 +135,7 @@ export default {
         },
         {
           title: 'Grupos focales',
-          short: 'Personas y sondas de flujo de trabajo con 8 expertos',
+          short: 'Personas y sondas de flujo de trabajo con 8 expertos.',
           paragraphs: [
             'El acceso directo a soldadores en planta era limitado, así que dos grupos focales basados en escenarios proyectaron a expertos del sector en futuros realistas: cinco partes interesadas de COROB y tres expertos externos, entre ellos un antiguo soldador y dos especialistas en HRI.',
             'Los participantes recorrieron sondas del flujo de trabajo de cada célula y cuatro personas ficticias, desde un soldador sénior con 30 años de experiencia hasta un joven ingeniero de robótica, y debatieron en qué momentos los operarios sentirían o no que tienen el control.',
@@ -141,7 +143,7 @@ export default {
         },
         {
           title: 'Síntesis',
-          short: 'Hallazgos triangulados a través del enfoque METUX',
+          short: 'Hallazgos triangulados a través del enfoque METUX.',
           paragraphs: [
             'Los hallazgos de las tres fuentes se triangularon y se relacionaron con la autonomía, la competencia y el vínculo. Destacaron tres temas: la incorporación y la preparación son grandes barreras para la adopción; la experiencia tácita en soldadura y las competencias en robótica son complementarias, no intercambiables; y los operarios quieren transparencia y la última palabra en las decisiones de calidad.',
             'De ahí surgieron 9 implicaciones de diseño, desde la incorporación progresiva y la mentoría hasta ventanas de error explicables, controles para intervenir, puntos de aprobación y registros de actividad que preservan el conocimiento experto.',
@@ -149,7 +151,7 @@ export default {
         },
         {
           title: 'Concepto de interfaz',
-          short: 'Módulo low-code de control de calidad asistido por IA',
+          short: 'Módulo low-code de control de calidad asistido por IA.',
           paragraphs: [
             'En coordinación con los socios de COROB, el módulo de control de calidad se diseñó como una herramienta low-code que permite a los expertos en soldadura entrenar los modelos de IA que evalúan la calidad de la soldadura. Los operarios anotan los datos de los sensores registrados durante el proceso, validan los defectos detectados y añaden otros nuevos, para que su experiencia siga siendo central.',
             'Los mock-ups se revisaron en evaluaciones heurísticas con las partes interesadas de COROB y se contrastaron con las directrices de interfaces HRI.',
@@ -191,21 +193,21 @@ export default {
       process: [
         {
           title: 'Investigación contextual',
-          short: 'Observación y entrevistas a pulidores in situ',
+          short: 'Observación y entrevistas a pulidores in situ.',
           paragraphs: [
             'Durante un taller con usuarios finales se llevó a cabo una investigación contextual: observamos y hablamos con los trabajadores que pulen lavabos a mano.',
           ],
         },
         {
           title: 'Modelo de tarea',
-          short: 'Modelado de un escenario humano-robot sin vallas',
+          short: 'Modelado de un escenario humano-robot sin vallas.',
           paragraphs: [
             'La información recogida en planta sirvió para modelar un nuevo escenario de uso: una colaboración conjunta y sin vallas entre un robot y un operario humano para la inspección de calidad y el pulido de lavabos de cerámica.',
           ],
         },
         {
           title: 'Prototipado iterativo',
-          short: 'Bocetos de 4 variantes de interacción en realidad mixta',
+          short: 'Bocetos de 4 variantes de interacción en realidad mixta.',
           paragraphs: [
             'A partir de ese escenario, ideamos un sistema de interacción humano-robot para semiautomatizar el trabajo de los operarios, construido en torno a una interfaz de realidad mixta por proyección.',
             'Se plantearon cuatro variantes, que diferían en los dispositivos y canales usados para la entrada del usuario y la salida del robot, con el objetivo de identificar la mejor en términos de experiencia de usuario objetiva y subjetiva.',
@@ -214,7 +216,7 @@ export default {
         },
         {
           title: 'Pruebas con usuarios',
-          short: 'Estudio en RV con 30 participantes, pensamiento en voz alta',
+          short: 'Estudio en RV con 30 participantes, pensamiento en voz alta.',
           paragraphs: [
             'Un ingeniero júnior del equipo desarrolló una simulación de realidad virtual que reproducía las configuraciones bocetadas de forma realista e inmersiva: cuatro condiciones, presentadas en orden aleatorio, en un diseño intrasujeto.',
             '30 participantes realizaron la tarea de inspección y pulido en RV, interactuando con el robot mediante las cuatro modalidades mientras pensaban en voz alta: 25 personas con perfil técnico (del panel de participantes del AIT y estudiantes de la TU Wien) y 5 usuarios finales del departamento de control de calidad.',
@@ -223,7 +225,7 @@ export default {
         },
         {
           title: 'Resultados',
-          short: 'Datos triangulados en directrices de diseño',
+          short: 'Datos triangulados en directrices de diseño.',
           paragraphs: [
             'Combinamos el rendimiento en la simulación de RV con las respuestas de los cuestionarios y un análisis temático de las transcripciones de entrevistas y las notas de observación para comparar las condiciones.',
             'Ninguna configuración resultó significativamente mejor. La pregunta de investigación original quedó abierta, pero el estudio aportó directrices de diseño clave para el desarrollo futuro de la solución.',
@@ -265,7 +267,7 @@ export default {
       process: [
         {
           title: 'Ideación',
-          short: 'Consulta con el cliente, personas, customer journey',
+          short: 'Consulta con el cliente, personas, customer journey.',
           paragraphs: [
             'Los proyectos empezaron con una consulta inicial con los clientes para identificar los principales requisitos de diseño.',
             'Se elaboraron personas a partir de analítica web e investigaciones anteriores para conocer mejor a los usuarios objetivo. Se esbozó un customer journey para visualizar el proceso interactivo y mapear la experiencia de usuario.',
@@ -273,14 +275,14 @@ export default {
         },
         {
           title: 'Diseño iterativo',
-          short: 'Wireframes en Miro, revisados con el cliente',
+          short: 'Wireframes en Miro, revisados con el cliente.',
           paragraphs: [
             'Junto con el diseñador visual júnior, creé wireframes de páginas web en Miro. Los prototipos se fueron revisando y ajustando según el feedback del cliente.',
           ],
         },
         {
           title: 'Depuración',
-          short: 'Hoja de cálculo UAT y ciclos de pruebas alfa',
+          short: 'Hoja de cálculo UAT y ciclos de pruebas alfa.',
           paragraphs: [
             'Preparé la hoja de cálculo de las pruebas internas de aceptación de usuario (UAT) y trabajé con el equipo de desarrollo en varios ciclos de pruebas alfa antes del lanzamiento, para detectar errores y problemas de usabilidad.',
             'Los proyectos continuaron tras el final de mis prácticas en julio de 2022, y las plataformas web se lanzaron en su versión completa a finales de 2022.',

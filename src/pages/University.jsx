@@ -50,7 +50,7 @@ function UniProject({ p }) {
       >
         {p.steps.map((s, i) => (
           <Box component="li" key={s.title} sx={{ p: 2, borderRadius: 3, bgcolor: 'rgba(42,140,130,0.06)' }}>
-            <Typography variant="caption" color="primary" sx={{ fontWeight: 700 }}>{String(i + 1).padStart(2, '0')}</Typography>
+            <Typography variant="caption" color="primary" sx={{ fontWeight: 700 }}>{i + 1}</Typography>
             <Typography variant="body2" sx={{ fontWeight: 600, mb: 0.5 }}>{s.title}</Typography>
             <Typography variant="caption" color="text.secondary" sx={{ display: 'block', lineHeight: 1.5 }}>{s.text}</Typography>
           </Box>

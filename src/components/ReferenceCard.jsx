@@ -3,6 +3,7 @@ import FormatQuoteIcon from '@mui/icons-material/FormatQuote';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import DownloadIcon from '@mui/icons-material/Download';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
+import RichText from './RichText';
 import { useLang } from '../i18n';
 
 const initials = (name) => name.split(' ').map((w) => w[0]).slice(0, 2).join('');
@@ -42,7 +43,7 @@ export default function ReferenceCard({ reference: r }) {
         <Box sx={{ position: 'relative', pl: 4 }}>
           <FormatQuoteIcon color="primary" sx={{ position: 'absolute', left: 0, top: -2, opacity: 0.5 }} />
           {/* Quotes stay in the letters' original English */}
-          <Typography lang="en" sx={{ fontStyle: 'italic', lineHeight: 1.6 }}>“…{r.quote}…”</Typography>
+          <Typography lang="en" sx={{ fontStyle: 'italic', lineHeight: 1.6 }}>“…<RichText text={r.quote} />…”</Typography>
           {lang !== 'en' && (
             <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 0.5 }}>{t('refs.quoteNote')}</Typography>
           )}

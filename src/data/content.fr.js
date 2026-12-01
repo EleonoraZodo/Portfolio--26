@@ -4,7 +4,7 @@
 
 export default {
   profile: {
-    tagline: 'Je suis chercheuse en collaboration humain-robot.\nJ’étudie comment les humains interagissent avec l’IA physique.',
+    tagline: 'Chercheuse en collaboration humain-robot :\nj’étudie comment les humains interagissent avec l’IA physique',
     keepTogether: ['collaboration humain-robot', 'l’IA physique'],
     offer: {
       title: 'Ce que j’apporte à mon employeur',
@@ -21,7 +21,7 @@ export default {
     path: [
       {
         place: 'Milan, Italie',
-        when: 'Par une fin d’été venteuse…',
+        when: 'Par un soir venteux de fin d’été…',
         text: 'Née et élevée à Milan — mais personne ne m’a appris à être une **fashion victim**.',
         image: { alt: 'La coupole de verre de la Galleria Vittorio Emanuele II à Milan, vue d’en bas' },
       },
@@ -52,7 +52,7 @@ export default {
       {
         place: 'Eindhoven, Pays-Bas',
         when: 'Cap sur une recherche plus appliquée…',
-        text: 'Je suis maintenant dans la dernière ligne droite d’un **doctorat en ingénierie (EngD)** à la TU/e d’Eindhoven, et je réalise qu’**on n’a jamais fini d’apprendre**.',
+        text: 'Je suis maintenant dans la dernière ligne droite d’un [doctorat en ingénierie (EngD) Designing Human-System Interaction](https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/) à la TU/e d’Eindhoven, et je réalise qu’**on n’a jamais fini d’apprendre**.',
         image: { alt: 'Le bâtiment de l’Evoluon à Eindhoven, en forme de soucoupe, éclairé en bleu la nuit' },
       },
     ],
@@ -69,7 +69,7 @@ export default {
         },
         {
           alt: 'Des amis souriants autour d’une table dressée pour un dîner italien, sous des fanions aux couleurs de l’Italie',
-          text: 'Je fais partie de la communauté [Donatues](https://donatues.com/) : de temps en temps, j’aime organiser un **dîner italien** pour des étudiants neurodivergents sur le campus de la TU/e.',
+          text: 'Je fais partie de la communauté [Donatues](https://donatues.com/) : de temps en temps, j’aime organiser un **dîner italien** pour des étudiants **neurodivergents** sur le campus de la TU/e.',
         },
       ],
     },
@@ -82,11 +82,11 @@ export default {
       location: 'Eindhoven, Pays-Bas',
       summary:
         'Une étude de cas de conception à méthodes mixtes sur la façon dont des cellules de soudage multi-robots pilotées par l’IA vont transformer le travail des opérateurs, et sur la manière dont les interfaces peuvent soutenir leur autonomie et leur compétence au lieu de les éroder.',
-      role: 'Chercheuse principale (première autrice), doctorante EngD',
+      role: 'Doctorante en ingénierie (EngD)',
       funding: {
         before: 'Le projet COROB (Cooperative robotics powered by AI and data for flexible production cells) est financé par le programme ',
         linkText: 'Horizon Europe',
-        after: ' de l’UE dans le cadre de la convention de subvention n° 101120640.',
+        after: ' de l’UE dans le cadre de la convention de subvention n° 101120640. Les points de vue et avis exprimés n’engagent toutefois que leur(s) auteur(s) et ne reflètent pas nécessairement ceux de l’Union européenne. Ni l’Union européenne ni l’autorité chargée de l’octroi ne sauraient en être tenues pour responsables.',
       },
       problem:
         'Les robots dotés d’IA vont transformer des soudeurs qualifiés en superviseurs d’une production semi-automatisée. La collaboration humain-robot promet sécurité et productivité, mais son impact sur le sentiment d’autonomie, de compétence et d’appartenance des travailleurs reste peu étudié. Comment l’interface peut-elle garder les opérateurs aux commandes et les aider à progresser ?',
@@ -109,8 +109,9 @@ export default {
       ],
       process: [
         {
-          title: 'Analyse documentaire',
-          short: 'Cartographie des deux cellules robotisées et des tâches de l’opérateur',
+          title: 'Revue de la littérature scientifique et de la documentation des procédés',
+          period: 'nov.–janv. 2024',
+          short: 'Cartographie de la répartition des tâches entre l’opérateur et le système robotique, en tenant compte de leurs compétences et limites respectives au regard des procédés à automatiser (GMAW et WAAM).',
           paragraphs: [
             'J’ai étudié la documentation du projet COROB pour cartographier les fonctionnalités et les contraintes des deux cellules. Dans la cellule de soudage, deux robots saisissent, placent et alignent les pièces guidés par la vision par ordinateur, un cobot soude et l’IA ajuste finement la trajectoire en temps réel pendant que des capteurs contrôlent la soudure.',
             'L’opérateur charge les pièces, lance les tâches, surveille le processus et inspecte le résultat. Humains et robots partagent un espace et un objectif mais agissent de manière séquentielle : une coopération humain-robot avec contrôle partagé.',
@@ -118,15 +119,16 @@ export default {
         },
         {
           title: 'Enquête contextuelle',
-          short: 'Visite sur site et entretien avec un technicien en automatisation du soudage',
+          period: 'févr. 2025',
+          short: 'Visite du [centre R&D de LORTEK](https://www.lortek.es/en) : tour des cellules de soudage à l’arc et du laboratoire d’essais destructifs, et entretien avec un ancien soudeur manuel.',
           paragraphs: [
-            'Au centre de R&D du principal partenaire du projet, j’ai observé la cellule de soudage sans gabarit au stade de prototype et interrogé un technicien en automatisation du soudage, ancien soudeur manuel.',
+            'Au [centre de R&D de LORTEK](https://www.lortek.es/en), le principal partenaire du projet, j’ai visité les cellules de soudage à l’arc et le laboratoire d’essais destructifs, en observant le personnel au travail. J’ai mené un entretien semi-directif avec un ancien soudeur manuel devenu technicien en soudage robotisé, avec la médiation d’un ingénieur de recherche junior qui a aidé à traduire de l’anglais vers l’espagnol/le basque (et inversement) si nécessaire.',
             'Le codage ouvert a fait émerger des thèmes comme le passage d’un savoir-faire tacite à une démarche fondée sur les données, le gain de sécurité face à la perte du défi artisanal, de longues mises en place pour une exécution rigide, et la montée en compétences par le mentorat d’experts.',
           ],
         },
         {
           title: 'Questionnaire',
-          short: '12 professionnels ont évalué acceptation, confiance et contrôle',
+          short: '12 professionnels de l’industrie manufacturière, recrutés via le consortium COROB, ont évalué l’acceptation et l’UX de la technologie et donné leur avis sur la répartition des tâches et les modalités d’interaction.',
           paragraphs: [
             'Pour trianguler, j’ai diffusé un questionnaire via le réseau COROB, en anglais, espagnol et grec. 12 professionnels du secteur manufacturier se sont imaginés aux commandes d’une cellule de soudage multi-robots et ont rempli les échelles Affinity for Technology (ATI), TAM-Reloaded et HUROX, ainsi que des questions ouvertes sur l’interaction et la visualisation des données.',
             'Les répondants s’attendaient à une satisfaction élevée (M = 5,67/7) et à une bonne facilité d’apprentissage (5,13), mais la contrôlabilité (4,92) et surtout la confiance (4,38) étaient plus faibles. La protection des données était la préoccupation la plus nette.',
@@ -134,7 +136,7 @@ export default {
         },
         {
           title: 'Focus groups',
-          short: 'Personas et sondes de flux de travail avec 8 experts',
+          short: 'Personas et sondes de flux de travail avec 8 experts.',
           paragraphs: [
             'L’accès direct aux soudeurs en atelier étant limité, deux focus groups basés sur des scénarios ont projeté des experts du domaine dans des futurs réalistes : cinq parties prenantes de COROB et trois experts externes, dont un ancien soudeur et deux spécialistes de l’IHR.',
             'Les participants ont parcouru des sondes de flux de travail de chaque cellule et quatre personas fictifs, d’un soudeur senior avec 30 ans d’expérience à un jeune ingénieur en robotique, et ont discuté des moments où les opérateurs se sentiraient maîtres ou dépossédés du contrôle.',
@@ -142,7 +144,7 @@ export default {
         },
         {
           title: 'Synthèse',
-          short: 'Résultats triangulés à travers le prisme METUX',
+          short: 'Résultats triangulés à travers le prisme METUX.',
           paragraphs: [
             'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance. Trois thèmes se sont dégagés : l’intégration et la mise en place sont des freins majeurs à l’adoption ; l’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables ; et les opérateurs veulent de la transparence et le dernier mot sur les décisions de qualité.',
             'Ils ont donné lieu à 9 implications de conception, de l’intégration progressive et du mentorat aux fenêtres d’erreur explicables, commandes de reprise en main, points de validation et journaux d’activité qui préservent le savoir des experts.',
@@ -150,7 +152,7 @@ export default {
         },
         {
           title: 'Concept d’interface',
-          short: 'Module low-code d’assurance qualité assistée par IA',
+          short: 'Module low-code d’assurance qualité assistée par IA.',
           paragraphs: [
             'En coordination avec les partenaires de COROB, le module d’assurance qualité a été conçu comme un outil low-code qui permet aux experts du soudage d’entraîner les modèles d’IA évaluant la qualité des soudures. Les opérateurs annotent les données des capteurs recueillies pendant le processus, en validant les défauts détectés et en en ajoutant de nouveaux, pour que leur expertise reste centrale.',
             'Les maquettes ont été examinées lors d’évaluations heuristiques avec les parties prenantes de COROB et vérifiées au regard des recommandations d’interface en IHR.',
@@ -192,21 +194,21 @@ export default {
       process: [
         {
           title: 'Enquête contextuelle',
-          short: 'Observation et entretiens avec les polisseurs sur site',
+          short: 'Observation et entretiens avec les polisseurs sur site.',
           paragraphs: [
             'Une enquête contextuelle a été menée lors d’un atelier avec les utilisateurs finaux : nous avons observé les ouvriers chargés du polissage manuel des lavabos et échangé avec eux.',
           ],
         },
         {
           title: 'Modèle de tâche',
-          short: 'Modélisation d’un scénario humain-robot sans barrière',
+          short: 'Modélisation d’un scénario humain-robot sans barrière.',
           paragraphs: [
             'Les informations recueillies en atelier ont servi à modéliser un nouveau scénario d’usage : une collaboration conjointe et sans barrière entre un robot et un opérateur humain pour l’inspection qualité et le polissage de vasques en céramique.',
           ],
         },
         {
           title: 'Prototypage itératif',
-          short: 'Esquisse de 4 variantes d’interaction en réalité mixte',
+          short: 'Esquisse de 4 variantes d’interaction en réalité mixte.',
           paragraphs: [
             'À partir de ce scénario, nous avons imaginé un système d’interaction humain-robot pour semi-automatiser le travail des ouvriers, construit autour d’une interface de réalité mixte par projection.',
             'Quatre variantes ont été esquissées, différant par les appareils et les canaux utilisés pour les entrées de l’utilisateur et les retours du robot, afin d’identifier la meilleure en termes d’expérience utilisateur objective et subjective.',
@@ -215,7 +217,7 @@ export default {
         },
         {
           title: 'Tests utilisateurs',
-          short: 'Étude en RV avec 30 participants, pensée à voix haute',
+          short: 'Étude en RV avec 30 participants, pensée à voix haute.',
           paragraphs: [
             'Un jeune ingénieur de l’équipe a développé une simulation en réalité virtuelle reproduisant les configurations esquissées de façon réaliste et immersive — quatre conditions, présentées dans un ordre aléatoire, selon un plan intra-sujets.',
             '30 participants ont réalisé la tâche d’inspection et de polissage en RV, en interagissant avec le robot selon les quatre modalités tout en pensant à voix haute : 25 personnes au profil technique (issues du panel de participants de l’AIT et étudiants de la TU Wien) et 5 utilisateurs finaux du service contrôle qualité.',
@@ -224,7 +226,7 @@ export default {
         },
         {
           title: 'Résultats',
-          short: 'Données triangulées en recommandations de conception',
+          short: 'Données triangulées en recommandations de conception.',
           paragraphs: [
             'Nous avons combiné la performance dans la simulation en RV, les auto-évaluations des questionnaires et une analyse thématique des transcriptions d’entretiens et des notes d’observation pour comparer les conditions.',
             'Aucune configuration ne s’est révélée significativement meilleure. La question de recherche initiale est restée ouverte, mais l’étude a produit des recommandations de conception clés pour le développement futur de la solution.',
@@ -266,7 +268,7 @@ export default {
       process: [
         {
           title: 'Idéation',
-          short: 'Consultation client, personas, parcours client',
+          short: 'Consultation client, personas, parcours client.',
           paragraphs: [
             'Les projets ont commencé par une consultation avec les clients pour identifier les principales exigences de conception.',
             'Des personas ont été élaborés à partir d’analyses web et de recherches antérieures pour mieux connaître les utilisateurs cibles. Un parcours client a été esquissé pour visualiser le processus interactif et cartographier l’expérience utilisateur.',
@@ -274,14 +276,14 @@ export default {
         },
         {
           title: 'Conception itérative',
-          short: 'Wireframes dans Miro, revus avec le client',
+          short: 'Wireframes dans Miro, revus avec le client.',
           paragraphs: [
             'Avec le jeune designer graphique, j’ai créé des wireframes de pages web dans Miro. Les prototypes ont été progressivement revus et ajustés selon les retours du client.',
           ],
         },
         {
           title: 'Débogage',
-          short: 'Tableur UAT et cycles de tests Alpha',
+          short: 'Tableur UAT et cycles de tests Alpha.',
           paragraphs: [
             'J’ai préparé le tableur des tests d’acceptation utilisateur (UAT) internes et travaillé avec l’équipe de développement sur plusieurs cycles de tests Alpha avant la mise en ligne, pour identifier bugs et problèmes d’utilisabilité.',
             'Les projets se sont poursuivis après la fin de mon stage en juillet 2022, et les plateformes web ont été lancées dans leur version complète fin 2022.',

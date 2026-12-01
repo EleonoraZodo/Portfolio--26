@@ -179,9 +179,10 @@ function FullCard({ project }) {
                 variant="outlined"
                 sx={{ flex: 1, borderRadius: 3, justifyContent: 'flex-start', textAlign: 'left', alignItems: 'flex-start', flexDirection: 'column', py: 1.5, px: 2 }}
               >
-                <Typography variant="caption" color="primary" sx={{ fontWeight: 700 }}>{String(i + 1).padStart(2, '0')}</Typography>
+                <Typography variant="caption" color="primary" sx={{ fontWeight: 700 }}>{i + 1}</Typography>
                 <Typography variant="body2" sx={{ fontWeight: 600, color: 'text.primary' }}>{s.title}</Typography>
-                <Typography variant="caption" color="text.secondary">{s.short}</Typography>
+                {/* Plain text here: the whole tile is already a link */}
+                <Typography variant="caption" color="text.secondary">{s.short.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*/g, '')}</Typography>
               </Button>
             ))}
           </Stack>
