@@ -98,8 +98,8 @@ export default {
       outcomes: [
         'Mapa de los puntos de fricción al pasar de la soldadura manual a la robotizada.',
         'Encuesta: satisfacción esperada alta (5,67/7) pero confianza solo moderada (4,38/7).',
-        '9 implicaciones de diseño, p. ej. incorporación progresiva, puntos de aprobación de las decisiones basadas en IA, alertas con resolución guiada de errores.',
-        'Concepto de interfaz low-code de control de calidad para entrenar modelos de IA de calidad.',
+        '5 implicaciones de diseño (p. ej., incorporación progresiva, puntos de aprobación de las decisiones basadas en IA, alertas con resolución guiada de errores).',
+        'Módulo de interfaz low-code para entrenar modelos de ML para la detección de defectos (concepto).',
       ],
       background: [
         { label: 'Contexto', text: '[COROB](https://corob-project.eu/), un proyecto europeo Horizon Europe que desarrolla dos células multirrobot impulsadas por IA: soldadura por arco sin utillaje (GMAW) y reparación de herramientas mediante fabricación aditiva por arco e hilo (WAAM). Dentro del consorcio, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) lidera el diseño y la evaluación de la UX centrados en las personas.' },
@@ -187,7 +187,7 @@ export default {
           short: 'Hallazgos relacionados con autonomía, competencia y vínculo; publicados en NordiCHI ’26.',
           paragraphs: [
             'Los hallazgos de las tres fuentes se triangularon y se relacionaron con la autonomía, la competencia y el vínculo mediante el **marco METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describe si una tecnología – y su diseño – satisface o frustra, y cómo, tres necesidades psicológicas básicas: **autonomía**, es decir, sentir capacidad de acción y que uno respalda sus propios actos (autoaprobación), con control sobre ellos; **competencia**, es decir, sentirse capaz, eficaz y con posibilidad de crecer; y **vínculo**, es decir, sentirse conectado socialmente y parte de un grupo. De sus seis esferas de experiencia tecnológica, me centré en tres: **adopción**, **interfaz** y **tarea**. Destacaron tres temas:\n- La incorporación y la preparación son grandes barreras para la adopción.\n- La experiencia tácita en soldadura y las competencias en robótica son complementarias, no intercambiables.\n- Los operarios quieren transparencia y la última palabra en las decisiones de calidad.',
-            'De ahí surgieron 9 implicaciones de diseño, desde la incorporación progresiva y la mentoría hasta ventanas de error explicables, controles para intervenir, puntos de aprobación y registros de actividad que preservan el conocimiento experto.',
+            'De ahí surgieron 5 implicaciones de diseño:\n- Ofrecer incorporación a los nuevos operarios (tutorial y chatbot basado en LLM).\n- Permitir a los operarios configurar el ensamblaje y guiarlos en ello, en particular en el caso de nuevos lotes personalizados.\n- Mostrar los parámetros esenciales del proceso y mensajes de error explícitos con causas probables y pasos de resolución (mediante un asistente), basados en el registro de actividad de operarios expertos.\n- Mostrar claramente las opciones para anular la actividad de los robots y los puntos de control que requieren la intervención del operario en las decisiones críticas.\n- Involucrar a los operarios en el entrenamiento de los algoritmos de ML mediante soluciones low-code para la detección y clasificación de defectos.',
             'Los resultados de mi proceso de investigación con usuarios dieron lugar a un artículo Late-Breaking Work publicado en [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },

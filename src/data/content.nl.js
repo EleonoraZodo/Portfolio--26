@@ -98,8 +98,8 @@ export default {
       outcomes: [
         'De knelpunten van de overstap van handmatig naar robotlassen in kaart gebracht.',
         'Enquête: hoge verwachte tevredenheid (5,67/7) maar slechts matig vertrouwen (4,38/7).',
-        '9 ontwerpimplicaties, zoals stapsgewijze onboarding, goedkeuringsmomenten voor AI-gebaseerde beslissingen en meldingen met begeleide foutoplossing.',
-        'Low-code interfaceconcept voor kwaliteitsborging om AI-kwaliteitsmodellen te trainen.',
+        '5 ontwerpimplicaties (bijv. stapsgewijze onboarding, goedkeuringsmomenten voor AI-gebaseerde beslissingen, meldingen met begeleide foutoplossing).',
+        'Low-code-interfacemodule om ML-modellen voor defectdetectie te trainen (concept).',
       ],
       background: [
         { label: 'Context', text: '[COROB](https://corob-project.eu/), een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM). Binnen het consortium leidt de [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) het mensgerichte UX-ontwerp en de evaluatie ervan.' },
@@ -187,7 +187,7 @@ export default {
           short: 'Bevindingen gekoppeld aan autonomie, competentie en verbondenheid; gepubliceerd op NordiCHI ’26.',
           paragraphs: [
             'De bevindingen uit de drie bronnen werden getrianguleerd en via het **METUX-raamwerk** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) gekoppeld aan autonomie, competentie en verbondenheid. METUX beschrijft of en hoe een technologie – en het ontwerp ervan – drie psychologische basisbehoeften vervult of frustreert: **autonomie**, d.w.z. regie ervaren, achter je eigen handelen staan (self-endorsement) en er controle over hebben; **competentie**, d.w.z. je bekwaam en effectief voelen en kunnen groeien; en **verbondenheid**, d.w.z. je sociaal verbonden voelen en erbij horen. Van de zes sferen van technologie-ervaring richtte ik me op drie: **adoptie**, **interface** en **taak**. Drie thema’s sprongen eruit:\n- Onboarding en voorbereiding zijn grote drempels voor adoptie.\n- Impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar.\n- Operators willen transparantie en het laatste woord over kwaliteitsbeslissingen.',
-            'Dit leverde 9 ontwerpimplicaties op, van stapsgewijze onboarding en mentorschap tot uitlegbare foutmeldingen, ingrijpmogelijkheden, goedkeuringsmomenten en activiteitenlogboeken die expertkennis bewaren.',
+            'Dit leverde 5 ontwerpimplicaties op:\n- Bied onboarding voor nieuwe operators (tutorial en LLM-gestuurde chatbot).\n- Stel operators in staat de assemblage te configureren en begeleid hen daarbij, met name bij nieuwe series op maat.\n- Toon essentiële procesparameters en expliciete foutmeldingen met waarschijnlijke oorzaken en oplossingsstappen (via een wizard), op basis van het activiteitenlogboek van ervaren operators.\n- Toon duidelijk de mogelijkheden om de activiteit van de robots over te nemen en de controlepunten die bij kritieke beslissingen input van de operator vereisen.\n- Betrek operators bij het trainen van de ML-algoritmen via low-code-oplossingen voor defectdetectie en -classificatie.',
             'De bevindingen van mijn gebruikersonderzoek resulteerden in een gepubliceerd Late-Breaking Work-paper op [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },

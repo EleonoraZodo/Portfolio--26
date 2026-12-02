@@ -99,8 +99,8 @@ export default {
       outcomes: [
         'Cartographie des points de friction du passage du soudage manuel au soudage robotisé.',
         'Questionnaire : satisfaction attendue élevée (5,67/7) mais confiance seulement modérée (4,38/7).',
-        '9 implications de conception, p. ex. intégration progressive, points de validation des décisions basées sur l’IA, alertes avec résolution guidée des erreurs.',
-        'Concept d’interface low-code d’assurance qualité pour entraîner les modèles d’IA de qualité.',
+        '5 implications de conception (p. ex. intégration progressive, points de validation des décisions basées sur l’IA, alertes avec résolution guidée des erreurs).',
+        'Module d’interface low-code pour entraîner des modèles de ML à la détection de défauts (concept).',
       ],
       background: [
         { label: 'Contexte', text: '[COROB](https://corob-project.eu/), un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM). Au sein du consortium, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) pilote la conception et l’évaluation UX centrées sur l’humain.' },
@@ -188,7 +188,7 @@ export default {
           short: 'Résultats rapportés à l’autonomie, la compétence et l’appartenance ; publiés à NordiCHI ’26.',
           paragraphs: [
             'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance à l’aide du **cadre METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX décrit si et comment une technologie – et son design – satisfait ou frustre trois besoins psychologiques fondamentaux : l’**autonomie**, c’est-à-dire se sentir acteur, adhérer pleinement à ses propres actions (auto-approbation) et en garder la maîtrise ; la **compétence**, c’est-à-dire se sentir capable, efficace et en mesure de progresser ; et l’**appartenance sociale**, c’est-à-dire se sentir lié aux autres et intégré. Parmi ses six sphères d’expérience technologique, je me suis concentrée sur trois : l’**adoption**, l’**interface** et la **tâche**. Trois thèmes se sont dégagés :\n- L’intégration et la mise en place sont des freins majeurs à l’adoption.\n- L’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables.\n- Les opérateurs veulent de la transparence et le dernier mot sur les décisions de qualité.',
-            'Ils ont donné lieu à 9 implications de conception, de l’intégration progressive et du mentorat aux fenêtres d’erreur explicables, commandes de reprise en main, points de validation et journaux d’activité qui préservent le savoir des experts.',
+            'Ils ont donné lieu à 5 implications de conception :\n- Proposer un accueil aux nouveaux opérateurs (tutoriel et chatbot basé sur un LLM).\n- Permettre aux opérateurs de configurer l’assemblage et les guider, en particulier pour de nouveaux lots personnalisés.\n- Afficher les paramètres essentiels du procédé et des messages d’erreur explicites avec causes probables et étapes de résolution (via un assistant), fondés sur le journal d’activité d’opérateurs experts.\n- Afficher clairement les possibilités de reprendre la main sur l’activité des robots et les points de contrôle qui requièrent l’intervention de l’opérateur pour les décisions critiques.\n- Impliquer les opérateurs dans l’entraînement des algorithmes de ML via des solutions low-code de détection et de classification des défauts.',
             'Les résultats de ma recherche utilisateur ont donné lieu à un article Late-Breaking Work publié à [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },

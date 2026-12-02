@@ -188,8 +188,8 @@ export const projects = [
     outcomes: [
       'Mapped the friction points of moving from manual to robotic welding.',
       'Survey: high expected satisfaction (5.67/7) but only moderate trust (4.38/7).',
-      '9 design implications, e.g. progressive onboarding, approval checkpoints over AI-based decisions, alerts with guided error resolution.',
-      'Low-code Quality Assurance interface concept for training AI quality models.',
+      '5 design implications (e.g., progressive onboarding, approval checkpoints over AI-based decisions, alerts with guided error resolution).',
+      'Low-code interface module to train ML models for defect detection (concept).',
     ],
     background: [
       {
@@ -295,7 +295,7 @@ export const projects = [
         short: 'Mapped findings onto autonomy, competence and relatedness; published at NordiCHI ’26.',
         paragraphs: [
           'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes if and how a technology – and its design – satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over quality decisions.',
-          'These became 9 design implications, from progressive onboarding and mentorship to explainable error pop-ups, override controls, approval checkpoints and activity logs that preserve expert knowledge.',
+          'These became 5 design implications:\n- Provide onboarding for new operators (tutorial and LLM-powered chatbot).\n- Enable and guide operators to configure the assembly, in particular in case of new custom batches.\n- Display essential process parameters and explicit error messages with likely causes & resolution steps (via wizard) based on activity log of expert operators.\n- Clearly display affordances to override robots’ activity & checkpoints that require operator input over critical decisions.\n- Involve operators in the training of the ML algorithms via low-code solutions for defect detection and classification.',
           'The findings of my user research process resulted in a published Late-Breaking Work paper at [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
         ],
       },

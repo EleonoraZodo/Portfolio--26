@@ -98,8 +98,8 @@ export default {
       outcomes: [
         'Mappati i punti critici del passaggio dalla saldatura manuale a quella robotizzata.',
         'Questionario: soddisfazione attesa alta (5,67/7) ma fiducia solo moderata (4,38/7).',
-        '9 implicazioni di design, ad es. onboarding progressivo, punti di approvazione sulle decisioni basate sull’IA, avvisi con risoluzione guidata degli errori.',
-        'Concept di interfaccia low-code per il controllo qualità, per addestrare i modelli di IA.',
+        '5 implicazioni di design (ad es. onboarding progressivo, punti di approvazione sulle decisioni basate sull’IA, avvisi con risoluzione guidata degli errori).',
+        'Modulo di interfaccia low-code per addestrare modelli di ML per il rilevamento dei difetti (concept).',
       ],
       background: [
         { label: 'Contesto', text: '[COROB](https://corob-project.eu/), un progetto europeo Horizon Europe che sviluppa due celle multi-robot basate sull’IA: saldatura ad arco senza attrezzature di fissaggio (GMAW) e riparazione di utensili tramite produzione additiva ad arco e filo (WAAM). All’interno del consorzio, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) guida il design e la valutazione della UX centrati sulla persona.' },
@@ -187,7 +187,7 @@ export default {
           short: 'Risultati ricondotti ad autonomia, competenza e relazione; pubblicati a NordiCHI ’26.',
           paragraphs: [
             'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione attraverso il **framework METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX descrive se e come una tecnologia – e il suo design – soddisfa o frustra tre bisogni psicologici di base: **autonomia**, cioè sentirsi agenti, riconoscersi nelle proprie azioni (self-endorsement) e averne il controllo; **competenza**, cioè sentirsi capaci, efficaci e in grado di crescere; e **relazione**, cioè sentirsi connessi agli altri e parte di un gruppo. Delle sue sei sfere dell’esperienza tecnologica, mi sono concentrata su tre: **adozione**, **interfaccia** e **compito**. Sono emersi tre temi:\n- Onboarding e preparazione sono grandi ostacoli all’adozione.\n- L’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili.\n- Gli operatori vogliono trasparenza e l’ultima parola sulle decisioni di qualità.',
-            'Ne sono nate 9 implicazioni di design, dall’onboarding progressivo e il mentoring a finestre di errore spiegabili, comandi per intervenire, punti di approvazione e registri delle attività che preservano il sapere degli esperti.',
+            'Ne sono nate 5 implicazioni di design:\n- Offrire un onboarding ai nuovi operatori (tutorial e chatbot basato su LLM).\n- Consentire agli operatori di configurare l’assemblaggio e guidarli, in particolare nel caso di nuovi lotti personalizzati.\n- Mostrare i parametri essenziali del processo e messaggi di errore espliciti con cause probabili e passaggi di risoluzione (tramite wizard), basati sul registro delle attività di operatori esperti.\n- Mostrare chiaramente le affordance per intervenire sull’attività dei robot e i checkpoint che richiedono l’input dell’operatore sulle decisioni critiche.\n- Coinvolgere gli operatori nell’addestramento degli algoritmi di ML tramite soluzioni low-code per il rilevamento e la classificazione dei difetti.',
             'I risultati del mio processo di ricerca con gli utenti hanno portato a un articolo Late-Breaking Work pubblicato a [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },
