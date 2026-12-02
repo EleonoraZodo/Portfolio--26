@@ -241,7 +241,7 @@ export default {
           title: 'Enquête contextuelle',
           short: 'Observation et entretiens avec les polisseurs sur site.',
           paragraphs: [
-            'Une enquête contextuelle a été menée chez [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) lors d’un atelier avec les utilisateurs finaux : nous avons observé les ouvriers chargés du polissage manuel des lavabos et échangé avec eux. Nous avons visité leur atelier à Reichraming (Haute-Autriche).',
+            'Pour comprendre les pratiques manuelles concrètes et situées des ouvriers chargés du contrôle qualité et de la finition des lavabos en céramique, nous avons visité l’usine de [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). Nous avons observé et interrogé les ouvriers afin d’identifier les bonnes pratiques et les difficultés inhérentes à la tâche manuelle.',
           ],
         },
         {

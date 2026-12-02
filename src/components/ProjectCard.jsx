@@ -130,13 +130,10 @@ function FullCard({ project }) {
             <Chip label={t('card.confidential')} size="small" sx={{ alignSelf: 'flex-start' }} />
           )}
           {project.ongoing && (
-            <Chip label={t('card.ongoing')} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
+            <Chip label={t('card.ongoing')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
           )}
           {project.masterThesis && (
-            <Chip label={t('card.masterThesis')} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
-          )}
-          {project.implementation && (
-            <Chip label={t('card.implemented', { label: project.implementation.label })} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
+            <Chip label={t('card.masterThesis')} color="primary" size="small" sx={{ alignSelf: 'flex-start', height: 'auto', minHeight: 24, '& .MuiChip-label': { whiteSpace: 'normal' } }} />
           )}
           <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap" sx={{ mt: 1 }}>
             {project.tags.map((t) => <Chip key={t} label={t} size="small" variant="outlined" />)}
@@ -183,7 +180,7 @@ function FullCard({ project }) {
                 component={RouterLink}
                 to={`${to}?step=${i}`}
                 variant="outlined"
-                sx={{ flex: 1, borderRadius: 3, justifyContent: 'flex-start', textAlign: 'left', alignItems: 'flex-start', flexDirection: 'column', py: 1.5, px: 2 }}
+                sx={{ flex: 1, borderRadius: 1, justifyContent: 'flex-start', textAlign: 'left', alignItems: 'flex-start', flexDirection: 'column', py: 1.5, px: 2 }}
               >
                 <Typography variant="caption" color="primary" sx={{ fontWeight: 700 }}>{i + 1}</Typography>
                 <Typography variant="body2" sx={{ fontWeight: 600, color: 'text.primary' }}>{s.title}</Typography>

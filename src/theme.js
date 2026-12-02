@@ -29,7 +29,7 @@ let theme = createTheme({
     overline: { fontWeight: 600, letterSpacing: '0.1em', fontSize: '0.8125rem' },
     caption: { fontSize: '0.8125rem', lineHeight: 1.5 },
   },
-  shape: { borderRadius: 12 },
+  shape: { borderRadius: 6 },
   components: {
     // Subtitles are styling, not headings: keep the heading outline clean (1.3.1)
     MuiTypography: { defaultProps: { variantMapping: { subtitle1: 'p', subtitle2: 'p' } } },

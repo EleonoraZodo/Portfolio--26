@@ -49,7 +49,7 @@ function UniProject({ p }) {
         }}
       >
         {p.steps.map((s, i) => (
-          <Box component="li" key={s.title} sx={{ p: 2, borderRadius: 3, bgcolor: 'rgba(42,140,130,0.06)' }}>
+          <Box component="li" key={s.title} sx={{ p: 2, borderRadius: 1, bgcolor: 'rgba(42,140,130,0.06)' }}>
             <Typography variant="caption" color="primary" sx={{ fontWeight: 700 }}>{i + 1}</Typography>
             <Typography variant="body2" sx={{ fontWeight: 600, mb: 0.5 }}>{s.title}</Typography>
             <Typography variant="caption" color="text.secondary" sx={{ display: 'block', lineHeight: 1.5 }}>{s.text}</Typography>
@@ -127,7 +127,7 @@ export default function University() {
 
       <Paper
         elevation={0}
-        sx={{ p: { xs: 3, md: 4 }, mb: 8, borderRadius: 4, borderLeft: '4px solid', borderColor: 'primary.main', bgcolor: 'rgba(42,140,130,0.07)' }}
+        sx={{ p: { xs: 3, md: 4 }, mb: 8, borderRadius: 1, borderLeft: '4px solid', borderColor: 'primary.main', bgcolor: 'rgba(42,140,130,0.07)' }}
       >
         <Stack direction="row" spacing={1.25} alignItems="center" sx={{ mb: 1.5, color: 'primary.main' }}>
           <PublicOutlinedIcon />

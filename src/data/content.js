@@ -372,10 +372,11 @@ export const projects = [
         title: 'Contextual inquiry',
         short: 'Observed and interviewed polishing workers on site.',
         stack: true,
+        imagesUnderText: 1,
         images: ['images/inquiry.gif', 'images/ait-factory-visit.jpg'],
         imageAlts: ['A worker polishing a washbasin by hand', 'A worker showing the sanding tool next to a washbasin, face pixelated'],
         paragraphs: [
-          'A contextual inquiry was carried out at [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) during a workshop with end users: we observed and talked with the workers engaged in the manual polishing of washbasins. We visited their workshop in Reichraming (Upper Austria).',
+          'To understand the concrete and situated manual practices of workers responsible for the quality control and refinement of ceramic washbasins, we visited the [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) factory. We observed and interviewed the workers to identify best practices and inherent difficulties involved in the manual task.',
         ],
       },
       {

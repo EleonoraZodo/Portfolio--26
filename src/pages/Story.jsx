@@ -22,7 +22,7 @@ function Credit({ image }) {
 const Rich = RichText;
 
 function GalleryCard({ item }) {
-  const frame = { m: 0, display: 'flex', flexDirection: 'column', bgcolor: '#fff', border: '1px solid rgba(0,0,0,0.12)', borderRadius: 4, overflow: 'hidden' };
+  const frame = { m: 0, display: 'flex', flexDirection: 'column', bgcolor: '#fff', border: '1px solid rgba(0,0,0,0.12)', borderRadius: 1, overflow: 'hidden' };
   // Text-only card (no photo): a plain box with a teal accent instead of a figure
   if (!item.image) {
     return (
@@ -79,7 +79,7 @@ function PathTimeline({ steps }) {
                   src={s.image.src}
                   alt={s.image.alt}
                   loading="lazy"
-                  sx={{ width: '100%', height: 'auto', borderRadius: 3, display: 'block' }}
+                  sx={{ width: '100%', height: 'auto', borderRadius: 1, display: 'block' }}
                 />
                 <Credit image={s.image} />
               </Box>

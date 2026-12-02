@@ -27,7 +27,7 @@ function Figure({ src, alt }) {
       src={src}
       alt={alt}
       loading="lazy"
-      sx={{ width: '100%', height: 'auto', display: 'block', borderRadius: 3, border: '1px solid rgba(0,0,0,0.08)', bgcolor: '#fff' }}
+      sx={{ width: '100%', height: 'auto', display: 'block', borderRadius: 1, border: '1px solid rgba(0,0,0,0.08)', bgcolor: '#fff' }}
     />
   );
 }
@@ -230,24 +230,29 @@ export default function ProjectDetail() {
             }
             // Two columns: text on one side, images stacked on the other (text first on phones)
             if (step.stack && images.length > 1) {
+              const under = step.imagesUnderText || 0; // the first images can sit under the text instead
+              const stacked = images.map((src, k) => (
+                  <Link key={src} href={src} target="_blank" rel="noopener" sx={{ display: 'block' }}>
+                    <Box
+                      component="img"
+                      src={src}
+                      alt={step.imageAlts?.[k] || `${step.title} ${k + 1}`}
+                      loading="lazy"
+                      sx={{ width: '100%', height: 'auto', display: 'block', bgcolor: '#fff', border: '1px solid rgba(0,0,0,0.12)' }}
+                    />
+                    <Box component="span" sx={visuallyHidden}>{t('a11y.newTab')}</Box>
+                  </Link>
+              ));
               return (
                 <Box key={step.title} id={phaseId(i)} data-index={i} component="section" sx={sectionSx}>
                   <Grid container spacing={{ xs: 3, md: 6 }} alignItems="flex-start" direction={{ xs: 'column', md: i % 2 === 1 ? 'row-reverse' : 'row' }}>
-                    <Grid size={{ xs: 12, md: 6 }}>{text}</Grid>
+                    <Grid size={{ xs: 12, md: 6 }}>
+                      {text}
+                      {under > 0 && <Stack spacing={2} sx={{ mt: 3 }}>{stacked.slice(0, under)}</Stack>}
+                    </Grid>
                     <Grid size={{ xs: 12, md: 6 }}>
                       <Stack spacing={2}>
-                        {images.map((src, k) => (
-                          <Link key={src} href={src} target="_blank" rel="noopener" sx={{ display: 'block' }}>
-                            <Box
-                              component="img"
-                              src={src}
-                              alt={step.imageAlts?.[k] || `${step.title} ${k + 1}`}
-                              loading="lazy"
-                              sx={{ width: '100%', height: 'auto', display: 'block', bgcolor: '#fff', border: '1px solid rgba(0,0,0,0.12)' }}
-                            />
-                            <Box component="span" sx={visuallyHidden}>{t('a11y.newTab')}</Box>
-                          </Link>
-                        ))}
+                        {stacked.slice(under)}
                       </Stack>
                       {step.nda && (
                         <Stack direction="row" spacing={0.75} alignItems="flex-start" sx={{ mt: 1, color: 'text.secondary' }}>
@@ -337,7 +342,7 @@ export default function ProjectDetail() {
                   <Box component="figure" sx={{ m: 0 }}>
                     <Box
                       sx={{
-                        position: 'relative', aspectRatio: '16 / 9', borderRadius: 3, overflow: 'hidden',
+                        position: 'relative', aspectRatio: '16 / 9', borderRadius: 0, overflow: 'hidden',
                         bgcolor: '#000', border: '1px solid rgba(0,0,0,0.08)',
                       }}
                     >

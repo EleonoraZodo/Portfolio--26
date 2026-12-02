@@ -45,7 +45,7 @@ export default function ScoreChart({ data, compact = false }) {
   const max = data.max || 7;
   const groups = data.groups || [{ items: data.items }];
   return (
-    <Box component="figure" sx={{ m: 0, p: { xs: 2, md: 3 }, borderRadius: 4, border: '1px solid rgba(0,0,0,0.08)', bgcolor: '#fff' }}>
+    <Box component="figure" sx={{ m: 0, p: { xs: 2, md: 3 }, borderRadius: 1, border: '1px solid rgba(0,0,0,0.08)', bgcolor: '#fff' }}>
       <Typography sx={{ fontWeight: 700, mb: 2 }}>{data.title}</Typography>
       <Box sx={{ display: 'grid', gap: 3 }}>
         {groups.map((g, k) => (

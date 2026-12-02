@@ -57,7 +57,7 @@ function SkipLink() {
         zIndex: 2000,
         px: 2,
         py: 1.5,
-        borderRadius: 2,
+        borderRadius: 1,
         bgcolor: '#1d1d1f',
         color: '#fff',
         fontWeight: 600,

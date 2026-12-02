@@ -240,7 +240,7 @@ export default {
           title: 'Contextueel onderzoek',
           short: 'Polijsters op locatie geobserveerd en geïnterviewd.',
           paragraphs: [
-            'Tijdens een workshop met eindgebruikers werd bij [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) contextueel onderzoek gedaan: we observeerden en spraken met de werknemers die wastafels met de hand polijsten. We bezochten hun werkplaats in Reichraming (Opper-Oostenrijk).',
+            'Om de concrete en gesitueerde handmatige praktijken te begrijpen van werknemers die verantwoordelijk zijn voor de kwaliteitscontrole en afwerking van keramische wastafels, bezochten we de fabriek van [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). We observeerden en interviewden de werknemers om goede praktijken en inherente moeilijkheden van de handmatige taak in kaart te brengen.',
           ],
         },
         {

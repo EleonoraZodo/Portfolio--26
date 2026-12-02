@@ -240,7 +240,7 @@ export default {
           title: 'Contextual Inquiry',
           short: 'Polierer vor Ort beobachtet und befragt.',
           paragraphs: [
-            'Im Rahmen eines Workshops mit Endnutzern wurde bei [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) eine Contextual Inquiry durchgeführt: Wir beobachteten die Beschäftigten beim manuellen Polieren von Waschbecken und sprachen mit ihnen. Wir besuchten ihre Werkstatt in Reichraming (Oberösterreich).',
+            'Um die konkreten und situierten manuellen Praktiken der Beschäftigten zu verstehen, die für die Qualitätskontrolle und Nachbearbeitung keramischer Waschbecken verantwortlich sind, besuchten wir das Werk der [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). Wir beobachteten und befragten die Beschäftigten, um bewährte Praktiken und inhärente Schwierigkeiten der manuellen Aufgabe zu ermitteln.',
           ],
         },
         {

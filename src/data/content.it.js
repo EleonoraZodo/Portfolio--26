@@ -240,7 +240,7 @@ export default {
           title: 'Contextual inquiry',
           short: 'Osservati e intervistati i lucidatori sul posto.',
           paragraphs: [
-            'Durante un workshop con gli utenti finali è stata condotta una contextual inquiry presso [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer): abbiamo osservato e parlato con gli operai addetti alla lucidatura manuale dei lavabi. Abbiamo visitato la loro officina a Reichraming (Alta Austria).',
+            'Per comprendere le pratiche manuali concrete e situate degli operai responsabili del controllo qualità e della rifinitura dei lavabi in ceramica, abbiamo visitato la fabbrica di [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). Abbiamo osservato e intervistato gli operai per identificare le buone pratiche e le difficoltà intrinseche del compito manuale.',
           ],
         },
         {

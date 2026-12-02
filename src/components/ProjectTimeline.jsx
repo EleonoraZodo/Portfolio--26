@@ -47,7 +47,7 @@ export default function ProjectTimeline({ steps, active, onSelect }) {
               aria-current={isActive ? 'step' : undefined}
               sx={{
                 width: '100%',
-                borderRadius: 3,
+                borderRadius: 1,
                 p: 1,
                 display: 'flex',
                 flexDirection: { xs: 'row', md: 'column' },

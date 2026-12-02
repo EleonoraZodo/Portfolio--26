@@ -240,7 +240,7 @@ export default {
           title: 'Investigación contextual',
           short: 'Observación y entrevistas a pulidores in situ.',
           paragraphs: [
-            'Durante un taller con usuarios finales se llevó a cabo una investigación contextual en [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer): observamos y hablamos con los trabajadores que pulen lavabos a mano. Visitamos su taller en Reichraming (Alta Austria).',
+            'Para comprender las prácticas manuales concretas y situadas de los trabajadores responsables del control de calidad y el acabado de lavabos cerámicos, visitamos la fábrica de [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). Observamos y entrevistamos a los trabajadores para identificar las buenas prácticas y las dificultades inherentes a la tarea manual.',
           ],
         },
         {
