@@ -247,8 +247,7 @@ export default {
           title: 'Modello di attività',
           short: 'Modellato uno scenario umano-robot senza recinzioni.',
           paragraphs: [
-            'Le informazioni raccolte in reparto sono servite a modellare un nuovo scenario d’uso: una collaborazione congiunta e senza recinzioni tra un robot e un operatore umano per l’ispezione di qualità e la lucidatura dei lavabi in ceramica.',
-            'Gli scenari d’uso sono stati sviluppati e validati con Profactor.',
+            'Ho sintetizzato i dati raccolti durante la contextual inquiry e ho esaminato la letteratura accademica sul design di interfacce per controllare cobot industriali e semi-automatizzare processi di produzione personalizzata. Il modello di allocazione dei compiti è stato sviluppato per assomigliare alla pratica originale degli operai, riducendo al contempo lo sforzo fisico che richiedeva, delegando la lucidatura al robot.',
           ],
         },
         {

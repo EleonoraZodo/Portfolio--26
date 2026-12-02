@@ -247,8 +247,7 @@ export default {
           title: 'Aufgabenmodell',
           short: 'Ein zaunloses Mensch-Roboter-Szenario modelliert.',
           paragraphs: [
-            'Die in der Fertigung gesammelten Informationen dienten dazu, ein neues Nutzungsszenario zu modellieren: eine gemeinsame, zaunlose Zusammenarbeit von Roboter und menschlichem Bediener bei Qualitätsprüfung und Polieren keramischer Becken.',
-            'Die Nutzungsszenarien wurden gemeinsam mit Profactor entwickelt und validiert.',
+            'Ich fasste die in der Contextual Inquiry erhobenen Daten zusammen und sichtete wissenschaftliche Literatur zur Gestaltung von Interfaces, mit denen industrielle Cobots gesteuert und individuelle Fertigungsprozesse teilautomatisiert werden. Das Modell der Aufgabenverteilung wurde so entwickelt, dass es der ursprünglichen Arbeitspraxis der Beschäftigten ähnelt und zugleich die damit verbundene körperliche Belastung verringert, indem das Polieren an den Roboter übertragen wird.',
           ],
         },
         {

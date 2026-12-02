@@ -247,8 +247,7 @@ export default {
           title: 'Modelo de tarea',
           short: 'Modelado de un escenario humano-robot sin vallas.',
           paragraphs: [
-            'La información recogida en planta sirvió para modelar un nuevo escenario de uso: una colaboración conjunta y sin vallas entre un robot y un operario humano para la inspección de calidad y el pulido de lavabos de cerámica.',
-            'Los escenarios de uso se desarrollaron y validaron con Profactor.',
+            'Sinteticé los datos recogidos durante la investigación contextual y revisé la literatura académica sobre el diseño de interfaces para controlar cobots industriales y semiautomatizar procesos de fabricación personalizada. El modelo de asignación de tareas se desarrolló para asemejarse a la práctica original de los trabajadores y, a la vez, reducir el esfuerzo físico que exigía, delegando el pulido en el robot.',
           ],
         },
         {

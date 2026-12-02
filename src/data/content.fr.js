@@ -248,8 +248,7 @@ export default {
           title: 'Modèle de tâche',
           short: 'Modélisation d’un scénario humain-robot sans barrière.',
           paragraphs: [
-            'Les informations recueillies en atelier ont servi à modéliser un nouveau scénario d’usage : une collaboration conjointe et sans barrière entre un robot et un opérateur humain pour l’inspection qualité et le polissage de vasques en céramique.',
-            'Les scénarios d’usage ont été développés et validés avec Profactor.',
+            'J’ai synthétisé les données recueillies lors de l’enquête contextuelle et passé en revue la littérature scientifique sur la conception d’interfaces permettant de contrôler des cobots industriels et de semi-automatiser des procédés de fabrication sur mesure. Le modèle de répartition des tâches a été conçu pour se rapprocher de la pratique d’origine des ouvriers tout en réduisant l’effort physique qu’elle exigeait, en déléguant le polissage au robot.',
           ],
         },
         {

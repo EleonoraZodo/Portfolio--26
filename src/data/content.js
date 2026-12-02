@@ -383,10 +383,10 @@ export const projects = [
         title: 'Task model',
         short: 'Modelled a fenceless human–robot scenario.',
         image: 'images/task-model.png',
+        nda: true,
         imageMaxWidth: 230,
         paragraphs: [
-          'The information collected on the shop floor was used to model a new use scenario: a joint, fenceless collaboration between a robot and a human operator for the quality inspection and polishing of ceramic basins.',
-          'The use scenarios were developed and validated with Profactor.',
+          'I synthesized the data collected during the contextual inquiry and reviewed academic literature on the design of interfaces to control industrial cobots and semi-automate custom manufacturing processes. The task allocation model was developed to resemble the workers’ original practice whilst reducing the physical strain it demanded by delegating the polishing to the robot.',
         ],
       },
       {

@@ -247,8 +247,7 @@ export default {
           title: 'Taakmodel',
           short: 'Een hekloos mens-robotscenario gemodelleerd.',
           paragraphs: [
-            'De informatie van de werkvloer werd gebruikt om een nieuw gebruiksscenario te modelleren: een gezamenlijke, hekloze samenwerking tussen een robot en een menselijke operator voor de kwaliteitsinspectie en het polijsten van keramische wastafels.',
-            'De gebruiksscenario’s werden samen met Profactor ontwikkeld en gevalideerd.',
+            'Ik bracht de gegevens uit het contextueel onderzoek samen en bestudeerde academische literatuur over het ontwerp van interfaces om industriële cobots te besturen en maatwerkproductieprocessen deels te automatiseren. Het taakverdelingsmodel werd zo ontwikkeld dat het lijkt op de oorspronkelijke werkwijze van de werknemers en tegelijk de fysieke belasting daarvan vermindert, door het polijsten aan de robot over te laten.',
           ],
         },
         {
