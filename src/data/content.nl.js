@@ -211,7 +211,7 @@ export default {
       ],
     },
     {
-      subtitle: 'Mens-robotsamenwerking voor Industrie 5.0',
+      subtitle: 'Ontwerp van een projectiegebaseerde interface voor mens-robotsamenwerking',
       location: 'Wenen, Oostenrijk',
       summary:
         'Een Human-in-the-Loop-oplossing om de kwaliteitsinspectie en het polijsten van keramische wastafels semi-automatisch te maken, ontworpen met en voor werknemers op de werkvloer en geëvalueerd in een VR-simulatie.',

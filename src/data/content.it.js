@@ -211,7 +211,7 @@ export default {
       ],
     },
     {
-      subtitle: 'Collaborazione umano-robot per l’Industria 5.0',
+      subtitle: 'Design di un’interfaccia basata su proiezione per la collaborazione umano-robot',
       location: 'Vienna, Austria',
       summary:
         'Una soluzione Human-in-the-Loop per semi-automatizzare l’ispezione di qualità e la lucidatura di lavabi in ceramica, progettata con e per gli operai e valutata in una simulazione in realtà virtuale.',

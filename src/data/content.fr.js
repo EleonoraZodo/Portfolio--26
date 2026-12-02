@@ -212,7 +212,7 @@ export default {
       ],
     },
     {
-      subtitle: 'Collaboration humain-robot pour l’Industrie 5.0',
+      subtitle: 'Conception d’une interface par projection pour la collaboration humain-robot',
       location: 'Vienne, Autriche',
       summary:
         'Une solution Human-in-the-Loop pour semi-automatiser l’inspection qualité et le polissage de lavabos en céramique, conçue avec et pour les ouvriers d’atelier et évaluée dans une simulation en réalité virtuelle.',

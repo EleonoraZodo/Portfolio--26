@@ -211,7 +211,7 @@ export default {
       ],
     },
     {
-      subtitle: 'Mensch-Roboter-Kollaboration für Industrie 5.0',
+      subtitle: 'Design einer projektionsbasierten Schnittstelle für die Mensch-Roboter-Kollaboration',
       location: 'Wien, Österreich',
       summary:
         'Eine Human-in-the-Loop-Lösung zur Teilautomatisierung von Qualitätsprüfung und Polieren keramischer Waschbecken, mit und für Beschäftigte in der Fertigung gestaltet und in einer VR-Simulation evaluiert.',
