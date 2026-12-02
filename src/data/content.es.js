@@ -98,7 +98,7 @@ export default {
       outcomes: [
         'Mapa de los puntos de fricción al pasar de la soldadura manual a la robotizada.',
         'Encuesta: satisfacción esperada alta (5,67/7) pero confianza solo moderada (4,38/7).',
-        '9 implicaciones de diseño, p. ej. puntos de aprobación, alertas explicables, incorporación progresiva.',
+        '9 implicaciones de diseño, p. ej. incorporación progresiva, puntos de aprobación de las decisiones basadas en IA, alertas con resolución guiada de errores.',
         'Concepto de interfaz low-code de control de calidad para entrenar modelos de IA de calidad.',
       ],
       background: [

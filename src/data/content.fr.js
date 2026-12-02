@@ -99,7 +99,7 @@ export default {
       outcomes: [
         'Cartographie des points de friction du passage du soudage manuel au soudage robotisé.',
         'Questionnaire : satisfaction attendue élevée (5,67/7) mais confiance seulement modérée (4,38/7).',
-        '9 implications de conception, p. ex. points de validation, alertes explicables, intégration progressive.',
+        '9 implications de conception, p. ex. intégration progressive, points de validation des décisions basées sur l’IA, alertes avec résolution guidée des erreurs.',
         'Concept d’interface low-code d’assurance qualité pour entraîner les modèles d’IA de qualité.',
       ],
       background: [

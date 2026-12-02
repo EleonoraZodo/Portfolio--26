@@ -98,7 +98,7 @@ export default {
       outcomes: [
         'Reibungspunkte beim Wechsel vom manuellen zum robotergestützten Schweißen erfasst.',
         'Umfrage: hohe erwartete Zufriedenheit (5,67/7), aber nur mäßiges Vertrauen (4,38/7).',
-        '9 Gestaltungsimplikationen, z. B. Freigabepunkte, erklärbare Warnungen, schrittweises Onboarding.',
+        '9 Gestaltungsimplikationen, z. B. schrittweises Onboarding, Freigabepunkte für KI-basierte Entscheidungen, Warnungen mit angeleiteter Fehlerbehebung.',
         'Low-Code-Schnittstellenkonzept zur Qualitätssicherung, um KI-Qualitätsmodelle zu trainieren.',
       ],
       background: [

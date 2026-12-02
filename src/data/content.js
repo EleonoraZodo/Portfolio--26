@@ -188,7 +188,7 @@ export const projects = [
     outcomes: [
       'Mapped the friction points of moving from manual to robotic welding.',
       'Survey: high expected satisfaction (5.67/7) but only moderate trust (4.38/7).',
-      '9 design implications, e.g. approval checkpoints, explainable alerts, progressive onboarding.',
+      '9 design implications, e.g. progressive onboarding, approval checkpoints over AI-based decisions, alerts with guided error resolution.',
       'Low-code Quality Assurance interface concept for training AI quality models.',
     ],
     background: [

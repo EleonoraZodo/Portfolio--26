@@ -98,7 +98,7 @@ export default {
       outcomes: [
         'Mappati i punti critici del passaggio dalla saldatura manuale a quella robotizzata.',
         'Questionario: soddisfazione attesa alta (5,67/7) ma fiducia solo moderata (4,38/7).',
-        '9 implicazioni di design, ad es. punti di approvazione, avvisi spiegabili, onboarding progressivo.',
+        '9 implicazioni di design, ad es. onboarding progressivo, punti di approvazione sulle decisioni basate sull’IA, avvisi con risoluzione guidata degli errori.',
         'Concept di interfaccia low-code per il controllo qualità, per addestrare i modelli di IA.',
       ],
       background: [

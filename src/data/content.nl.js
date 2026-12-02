@@ -98,7 +98,7 @@ export default {
       outcomes: [
         'De knelpunten van de overstap van handmatig naar robotlassen in kaart gebracht.',
         'Enquête: hoge verwachte tevredenheid (5,67/7) maar slechts matig vertrouwen (4,38/7).',
-        '9 ontwerpimplicaties, zoals goedkeuringsmomenten, uitlegbare meldingen en stapsgewijze onboarding.',
+        '9 ontwerpimplicaties, zoals stapsgewijze onboarding, goedkeuringsmomenten voor AI-gebaseerde beslissingen en meldingen met begeleide foutoplossing.',
         'Low-code interfaceconcept voor kwaliteitsborging om AI-kwaliteitsmodellen te trainen.',
       ],
       background: [
