@@ -217,7 +217,7 @@ export default {
         'Una soluzione Human-in-the-Loop per semi-automatizzare l’ispezione di qualità e la lucidatura di lavabi in ceramica, progettata con e per gli operai e valutata in una simulazione in realtà virtuale.',
       role: 'Ricercatrice junior in un team interdisciplinare',
       problem:
-        'Lucidare e ispezionare lavabi in ceramica è un lavoro manuale che si basa sull’abilità artigianale. Alcune PMI austriache volevano semi-automatizzarlo con un robot mantenendo il lavoratore nel processo: serve quindi un modo di dividere il compito tra persone e robot che risulti intuitivo, sicuro e affidabile.',
+        'Ispezionare la qualità e lucidare la superficie dei lavabi in ceramica per correggere i difetti è un compito manuale fisicamente faticoso che richiede una conoscenza tacita sviluppata in anni di ripetizione. Alcune PMI austriache volevano semi-automatizzarlo con un robot mantenendo gli operatori esperti nel processo: serve ricerca per trovare e testare un modo in cui lavoratori e robot possano eseguire insieme il processo in maniera sicura ed efficiente, che risulti naturale.',
       roleDetail: [
         'Ho partecipato alla contextual inquiry con gli utenti finali.',
         'Ho contribuito a modellare il nuovo scenario di attività umano-robot.',
@@ -247,27 +247,27 @@ export default {
           title: 'Modello di attività',
           short: 'Modellato uno scenario umano-robot senza recinzioni.',
           paragraphs: [
-            'Ho sintetizzato i dati raccolti durante la contextual inquiry e ho esaminato la letteratura accademica sul design di interfacce per controllare cobot industriali e semi-automatizzare processi di produzione personalizzata. Il modello di allocazione dei compiti è stato sviluppato per assomigliare alla pratica originale degli operai, riducendo al contempo lo sforzo fisico che richiedeva, delegando la lucidatura al robot.',
+            'Ho sintetizzato i dati raccolti durante la contextual inquiry e ho esaminato la letteratura accademica sul design di interfacce per controllare cobot industriali e semi-automatizzare processi di produzione personalizzata. Il modello di allocazione dei compiti è stato sviluppato per assomigliare alla pratica originale degli operai, riducendo al contempo lo sforzo fisico che richiedeva, affidando la lucidatura al robot.',
           ],
         },
         {
           title: 'Prototipazione iterativa',
+          imageCaption: 'Anteprima del paradigma uno (illustrativa).',
           short: 'Schizzate 4 varianti di interazione in realtà mista.',
           paragraphs: [
-            'A partire da quello scenario, abbiamo ideato un sistema di interazione umano-robot per semi-automatizzare il lavoro degli operai, costruito attorno a un’interfaccia in realtà mista a proiezione.',
-            'Gli utenti segnano i difetti con una penna; il robot scansiona il lavabo e mostra come ha interpretato i segni, con rettangoli blu che si possono modificare o eliminare. Dopo aver impostato parametri come pressione e traiettoria e dato una conferma finale, il robot lucida le aree selezionate.',
-            'Abbiamo confrontato due paradigmi di interazione, direttamente sul pezzo (tramite **proiezione**) e su un **monitor separato**, in quattro condizioni:\n- **C1:** segnare e modificare sul pezzo.\n- **C2:** segnare sul pezzo, modificare sul monitor.\n- **C3:** segnare sul monitor, modificare sul pezzo.\n- **C4:** segnare e modificare sul monitor.',
-            'Ho disegnato gli schizzi digitali delle quattro configurazioni in Procreate su iPad Pro. I wireframe sono stati rivisti in modo iterativo in sessioni di critica separate fino alla versione finale.',
+            'A partire dal modello di allocazione dei compiti, ho ideato un’interfaccia basata su proiezione per mediare l’esecuzione del compito. L’agente umano (HA) (ossia l’operaio) e l’agente robotico (RA) (ossia il cobot) collaborano in modo fluido, ma comunque sequenziale: 1. L’operaio segna i difetti della superficie con una penna, disegnando il perimetro dell’area da lucidare e la traiettoria da seguire. 2. Il sistema robotico scansiona il lavabo e mostra i segni rilevati tramite rettangoli blu che gli utenti possono eliminare. 3. L’operaio imposta o regola parametri come pressione e traiettoria e avvia la lucidatura automatizzata.',
+            'Abbiamo proposto due mezzi che differiscono in termini di risoluzione e portabilità: direttamente sul pezzo o su un touchscreen (interfaccia grafica utente portatile), in quattro configurazioni:\n- **C1:** segnare e modificare sul pezzo.\n- **C2:** segnare sul pezzo, modificare sul touchscreen.\n- **C3:** segnare sul touchscreen, modificare sul pezzo.\n- **C4:** segnare e modificare sul touchscreen.',
+            'Ho schizzato le configurazioni in digitale con Procreate. Le configurazioni schizzate sono state riviste e migliorate in modo iterativo in regolari sessioni di critica di design, fino a ottenere la validazione di ingegneri esperti in human-centered computing.',
           ],
         },
         {
           title: 'Test con gli utenti',
           short: 'Studio in VR con 28 partecipanti, think-aloud.',
           paragraphs: [
-            'Un ingegnere junior del team ha sviluppato una simulazione in realtà virtuale che riproduceva le configurazioni in modo realistico e immersivo: quattro condizioni, presentate in ordine casuale, con un disegno within-subject.',
+            'Con l’aiuto di un ingegnere software junior, ho trasformato i miei schizzi digitali in una simulazione in realtà virtuale per riprodurre lo scenario d’uso in modo più immersivo.',
             'La simulazione è stata realizzata in **Unity** per il visore **Varjo XR-3**, con un URDF del robot UR10 e una penna stampata in 3D tracciata da un HTC Vive Tracker.',
-            '30 persone hanno svolto il compito di ispezione e lucidatura in VR, fino a 10 minuti per condizione, pensando ad alta voce; 28 sono state incluse nell’analisi:\n- **Studio pilota:** 5 operai specializzati in levigatura e lucidatura, nella loro fabbrica in Alta Austria.\n- **Studio principale:** 25 persone con un profilo tecnico (23 analizzate), reclutate tramite il panel di partecipanti dell’AIT e tra gli studenti della TU Wien, nell’Extended Reality Lab dell’AIT a Vienna.',
-            'I partecipanti hanno compilato un questionario iniziale, un questionario dopo ogni condizione e un’intervista finale semi-strutturata.',
+            '30 partecipanti hanno completato il compito di ispezione e lucidatura in VR in un massimo di 10 minuti per condizione. L’ordine delle condizioni era randomizzato, con un disegno sperimentale within-subject, e i partecipanti erano invitati a pensare ad alta voce.\n- **Studio pilota:** 5 operai specializzati in levigatura e lucidatura, nella loro fabbrica in Alta Austria.\n- **Studio principale:** 25 persone con un profilo tecnico (23 analizzate), reclutate tramite il panel di partecipanti dell’AIT e tra gli studenti della TU Wien, nell’Extended Reality Lab dell’AIT a Vienna.',
+            'I partecipanti hanno completato un questionario iniziale, un questionario dopo ogni condizione e un’intervista semi-strutturata. Delle 30 sessioni registrate, 28 sono state incluse nell’analisi finale.',
           ],
         },
         {

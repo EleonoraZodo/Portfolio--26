@@ -218,7 +218,7 @@ export default {
         'Une solution Human-in-the-Loop pour semi-automatiser l’inspection qualité et le polissage de lavabos en céramique, conçue avec et pour les ouvriers d’atelier et évaluée dans une simulation en réalité virtuelle.',
       role: 'Jeune chercheuse au sein d’une équipe interdisciplinaire',
       problem:
-        'Le polissage et l’inspection de lavabos en céramique sont des tâches manuelles qui reposent sur le savoir-faire. Des PME autrichiennes voulaient les semi-automatiser avec un robot tout en gardant l’ouvrier dans la boucle — ce qui exige une manière de partager la tâche entre ouvriers et robots qui soit intuitive, sûre et digne de confiance.',
+        'Inspecter la qualité et polir la surface de lavabos en céramique pour corriger les défauts est une tâche manuelle physiquement éprouvante qui exige un savoir tacite développé au fil d’années de répétition. Des PME autrichiennes voulaient la semi-automatiser avec un robot tout en gardant les opérateurs experts dans la boucle : des recherches sont nécessaires pour trouver et tester une manière pour les ouvriers et les robots d’exécuter ensemble le processus de façon sûre, efficace et naturelle.',
       roleDetail: [
         'J’ai participé à l’enquête contextuelle avec les utilisateurs finaux.',
         'J’ai contribué à modéliser le nouveau scénario de tâche humain-robot.',
@@ -248,27 +248,27 @@ export default {
           title: 'Modèle de tâche',
           short: 'Modélisation d’un scénario humain-robot sans barrière.',
           paragraphs: [
-            'J’ai synthétisé les données recueillies lors de l’enquête contextuelle et passé en revue la littérature scientifique sur la conception d’interfaces permettant de contrôler des cobots industriels et de semi-automatiser des procédés de fabrication sur mesure. Le modèle de répartition des tâches a été conçu pour se rapprocher de la pratique d’origine des ouvriers tout en réduisant l’effort physique qu’elle exigeait, en déléguant le polissage au robot.',
+            'J’ai synthétisé les données recueillies lors de l’enquête contextuelle et passé en revue la littérature scientifique sur la conception d’interfaces permettant de contrôler des cobots industriels et de semi-automatiser des procédés de fabrication sur mesure. Le modèle de répartition des tâches a été conçu pour se rapprocher de la pratique d’origine des ouvriers tout en réduisant l’effort physique qu’elle exigeait, en confiant le polissage au robot.',
           ],
         },
         {
           title: 'Prototypage itératif',
+          imageCaption: 'Aperçu du paradigme un (à titre illustratif).',
           short: 'Esquisse de 4 variantes d’interaction en réalité mixte.',
           paragraphs: [
-            'À partir de ce scénario, nous avons imaginé un système d’interaction humain-robot pour semi-automatiser le travail des ouvriers, construit autour d’une interface de réalité mixte par projection.',
-            'Les utilisateurs marquent les défauts avec un stylo ; le robot scanne la vasque et montre comment il a compris les marques, sous forme de rectangles bleus que l’on peut ajuster ou supprimer. Après le réglage de paramètres comme la pression et la trajectoire et une confirmation finale, le robot polit les zones sélectionnées.',
-            'Nous avons comparé deux paradigmes d’interaction, directement sur la pièce (par **projection**) et sur un **écran séparé**, dans quatre conditions :\n- **C1 :** marquer et modifier sur la pièce.\n- **C2 :** marquer sur la pièce, modifier à l’écran.\n- **C3 :** marquer à l’écran, modifier sur la pièce.\n- **C4 :** marquer et modifier à l’écran.',
-            'J’ai dessiné les esquisses numériques des quatre configurations dans Procreate sur iPad Pro. Les wireframes ont été revus de façon itérative lors de critiques successives jusqu’à une version finale.',
+            'À partir du modèle de répartition des tâches, j’ai imaginé une interface par projection pour médier l’exécution de la tâche. L’agent humain (HA) (c’est-à-dire l’ouvrier) et l’agent robotique (RA) (c’est-à-dire le cobot) collaborent de façon fluide, mais toujours séquentielle : 1. L’ouvrier marque les défauts de surface avec un stylo, en traçant le périmètre de la zone à polir et la trajectoire à suivre. 2. Le système robotique scanne la vasque et affiche les marques détectées au moyen de rectangles bleus que les utilisateurs peuvent supprimer. 3. L’ouvrier définit ou ajuste des paramètres comme la pression et la trajectoire et lance le polissage automatisé.',
+            'Nous avons proposé deux supports qui diffèrent en termes de résolution et de portabilité : directement sur la pièce ou sur un écran tactile (interface utilisateur graphique portable), dans quatre configurations :\n- **C1 :** marquer et modifier sur la pièce.\n- **C2 :** marquer sur la pièce, modifier sur l’écran tactile.\n- **C3 :** marquer sur l’écran tactile, modifier sur la pièce.\n- **C4 :** marquer et modifier sur l’écran tactile.',
+            'J’ai esquissé les configurations numériquement avec Procreate. Les configurations esquissées ont été revues et améliorées de façon itérative lors de critiques de design régulières, jusqu’à l’obtention de la validation d’ingénieurs experts en informatique centrée sur l’humain.',
           ],
         },
         {
           title: 'Tests utilisateurs',
           short: 'Étude en RV avec 28 participants, pensée à voix haute.',
           paragraphs: [
-            'Un jeune ingénieur de l’équipe a développé une simulation en réalité virtuelle reproduisant les configurations esquissées de façon réaliste et immersive — quatre conditions, présentées dans un ordre aléatoire, selon un plan intra-sujets.',
+            'Avec l’aide d’un ingénieur logiciel junior, j’ai transformé mes esquisses numériques en une simulation en réalité virtuelle afin de reproduire le scénario d’usage de façon plus immersive.',
             'La simulation a été développée dans **Unity** pour le casque **Varjo XR-3**, avec un URDF du robot UR10 et un stylo imprimé en 3D suivi par un HTC Vive Tracker.',
-            '30 personnes ont réalisé la tâche d’inspection et de polissage en RV, jusqu’à 10 minutes par condition, tout en pensant à voix haute ; 28 ont été retenues pour l’analyse :\n- **Étude pilote :** 5 ouvriers qualifiés en ponçage et polissage, dans leur usine en Haute-Autriche.\n- **Étude principale :** 25 personnes au profil technique (23 analysées), recrutées via le panel de participants de l’AIT et parmi les étudiants de la TU Wien, à l’Extended Reality Lab de l’AIT à Vienne.',
-            'Les participants ont rempli un questionnaire préalable, un questionnaire après chaque condition et un entretien semi-directif final.',
+            '30 participants ont réalisé la tâche d’inspection et de polissage en RV en 10 minutes maximum par condition. L’ordre des conditions était aléatoire, selon un plan expérimental intra-sujets, et les participants étaient invités à penser à voix haute.\n- **Étude pilote :** 5 ouvriers qualifiés en ponçage et polissage, dans leur usine en Haute-Autriche.\n- **Étude principale :** 25 personnes au profil technique (23 analysées), recrutées via le panel de participants de l’AIT et parmi les étudiants de la TU Wien, à l’Extended Reality Lab de l’AIT à Vienne.',
+            'Les participants ont répondu à un questionnaire préalable, à un questionnaire après chaque condition et à un entretien semi-directif. Sur les 30 sessions enregistrées, 28 ont été retenues pour l’analyse finale.',
           ],
         },
         {

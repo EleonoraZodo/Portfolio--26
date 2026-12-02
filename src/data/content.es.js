@@ -217,7 +217,7 @@ export default {
         'Una solución Human-in-the-Loop para semiautomatizar la inspección de calidad y el pulido de lavabos de cerámica, diseñada con y para los trabajadores de planta y evaluada en una simulación de realidad virtual.',
       role: 'Investigadora júnior en un equipo interdisciplinar',
       problem:
-        'Pulir e inspeccionar lavabos de cerámica es un trabajo manual basado en la destreza. Unas pymes austriacas querían semiautomatizarlo con un robot sin dejar de implicar al trabajador, lo que exige repartir la tarea entre personas y robots de una forma intuitiva, segura y fiable.',
+        'Inspeccionar la calidad y pulir la superficie de lavabos de cerámica para corregir defectos es una tarea manual físicamente exigente que requiere un conocimiento tácito desarrollado a lo largo de años de repetición. Unas pymes austriacas querían semiautomatizarla con un robot sin dejar de implicar a los operarios expertos: hace falta investigación para encontrar y probar una forma de que trabajadores y robots ejecuten juntos el proceso de manera segura y eficiente y que resulte natural.',
       roleDetail: [
         'Participé en la investigación contextual con usuarios finales.',
         'Ayudé a modelar el nuevo escenario de tarea humano-robot.',
@@ -247,27 +247,27 @@ export default {
           title: 'Modelo de tarea',
           short: 'Modelado de un escenario humano-robot sin vallas.',
           paragraphs: [
-            'Sinteticé los datos recogidos durante la investigación contextual y revisé la literatura académica sobre el diseño de interfaces para controlar cobots industriales y semiautomatizar procesos de fabricación personalizada. El modelo de asignación de tareas se desarrolló para asemejarse a la práctica original de los trabajadores y, a la vez, reducir el esfuerzo físico que exigía, delegando el pulido en el robot.',
+            'Sinteticé los datos recogidos durante la investigación contextual y revisé la literatura académica sobre el diseño de interfaces para controlar cobots industriales y semiautomatizar procesos de fabricación personalizada. El modelo de asignación de tareas se desarrolló para asemejarse a la práctica original de los trabajadores y, a la vez, reducir el esfuerzo físico que exigía, confiando el pulido al robot.',
           ],
         },
         {
           title: 'Prototipado iterativo',
+          imageCaption: 'Vista previa del paradigma uno (ilustrativa).',
           short: 'Bocetos de 4 variantes de interacción en realidad mixta.',
           paragraphs: [
-            'A partir de ese escenario, ideamos un sistema de interacción humano-robot para semiautomatizar el trabajo de los operarios, construido en torno a una interfaz de realidad mixta por proyección.',
-            'Los usuarios marcan los defectos con un lápiz; el robot escanea el lavabo y muestra cómo ha entendido las marcas, con rectángulos azules que se pueden ajustar o borrar. Tras definir parámetros como la presión y la trayectoria y dar una confirmación final, el robot pule las zonas seleccionadas.',
-            'Comparamos dos paradigmas de interacción, directamente sobre la pieza (mediante **proyección**) y en un **monitor aparte**, en cuatro condiciones:\n- **C1:** marcar y editar sobre la pieza.\n- **C2:** marcar sobre la pieza, editar en el monitor.\n- **C3:** marcar en el monitor, editar sobre la pieza.\n- **C4:** marcar y editar en el monitor.',
-            'Dibujé bocetos digitales de las cuatro configuraciones en Procreate con un iPad Pro. Los wireframes se revisaron de forma iterativa en sesiones de crítica independientes hasta llegar a una versión final.',
+            'A partir del modelo de asignación de tareas, ideé una interfaz basada en proyección para mediar la ejecución de la tarea. El agente humano (HA) (es decir, el trabajador) y el agente robótico (RA) (es decir, el cobot) colaboran de forma fluida, pero aún secuencial: 1. El trabajador marca los defectos de la superficie con un lápiz, dibujando el perímetro de la zona que se debe pulir y la trayectoria que se debe seguir. 2. El sistema robótico escanea el lavabo y muestra las marcas detectadas mediante rectángulos azules que los usuarios pueden eliminar. 3. El trabajador define o ajusta parámetros como la presión y la trayectoria e inicia el pulido automatizado.',
+            'Propusimos dos medios que difieren en resolución y portabilidad: directamente sobre la pieza o en una pantalla táctil (interfaz gráfica de usuario portátil), en cuatro configuraciones:\n- **C1:** marcar y editar sobre la pieza.\n- **C2:** marcar sobre la pieza, editar en la pantalla táctil.\n- **C3:** marcar en la pantalla táctil, editar sobre la pieza.\n- **C4:** marcar y editar en la pantalla táctil.',
+            'Bosquejé las configuraciones digitalmente con Procreate. Las configuraciones bosquejadas se revisaron y mejoraron de forma iterativa en sesiones periódicas de crítica de diseño hasta obtener la validación de ingenieros expertos en computación centrada en el ser humano.',
           ],
         },
         {
           title: 'Pruebas con usuarios',
           short: 'Estudio en RV con 28 participantes, pensamiento en voz alta.',
           paragraphs: [
-            'Un ingeniero júnior del equipo desarrolló una simulación de realidad virtual que reproducía las configuraciones bocetadas de forma realista e inmersiva: cuatro condiciones, presentadas en orden aleatorio, en un diseño intrasujeto.',
+            'Con la ayuda de un ingeniero de software júnior, convertí mis bocetos digitales en una simulación de realidad virtual para reproducir el escenario de uso de forma más inmersiva.',
             'La simulación se desarrolló en **Unity** para el visor **Varjo XR-3**, con un URDF del robot UR10 y un lápiz impreso en 3D seguido por un HTC Vive Tracker.',
-            '30 personas realizaron la tarea de inspección y pulido en RV, hasta 10 minutos por condición, mientras pensaban en voz alta; 28 se incluyeron en el análisis:\n- **Estudio piloto:** 5 trabajadores cualificados en lijado y pulido, en su fábrica de la Alta Austria.\n- **Estudio principal:** 25 personas con perfil técnico (23 analizadas), reclutadas a través del panel de participantes del AIT y entre estudiantes de la TU Wien, en el Extended Reality Lab del AIT en Viena.',
-            'Los participantes completaron una encuesta previa, un cuestionario después de cada condición y una entrevista semiestructurada final.',
+            '30 participantes completaron la tarea de inspección y pulido en RV en un máximo de 10 minutos por condición. El orden de las condiciones fue aleatorio, en un diseño experimental intrasujeto, y se invitó a los participantes a pensar en voz alta.\n- **Estudio piloto:** 5 trabajadores cualificados en lijado y pulido, en su fábrica de la Alta Austria.\n- **Estudio principal:** 25 personas con perfil técnico (23 analizadas), reclutadas a través del panel de participantes del AIT y entre estudiantes de la TU Wien, en el Extended Reality Lab del AIT en Viena.',
+            'Los participantes completaron una encuesta previa, una encuesta después de cada condición y una entrevista semiestructurada. De las 30 sesiones registradas, 28 se incluyeron en el análisis final.',
           ],
         },
         {

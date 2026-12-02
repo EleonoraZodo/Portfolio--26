@@ -217,7 +217,7 @@ export default {
         'Een Human-in-the-Loop-oplossing om de kwaliteitsinspectie en het polijsten van keramische wastafels semi-automatisch te maken, ontworpen met en voor werknemers op de werkvloer en geëvalueerd in een VR-simulatie.',
       role: 'Junior onderzoeker in een interdisciplinair team',
       problem:
-        'Het polijsten en inspecteren van keramische wastafels is handwerk dat op vakmanschap leunt. Oostenrijkse mkb-bedrijven wilden dit met een robot semi-automatiseren en de werknemer daarbij betrokken houden — en daarvoor is een manier nodig om de taak tussen mens en robot te verdelen die intuïtief, veilig en betrouwbaar aanvoelt.',
+        'De kwaliteit inspecteren en het oppervlak van keramische wastafels polijsten om defecten te corrigeren is een fysiek belastende handmatige taak die impliciete kennis vereist, ontwikkeld door jarenlange herhaling. Oostenrijkse mkb-bedrijven wilden deze met een robot semi-automatiseren en ervaren operators daarbij betrokken houden: er is onderzoek nodig om een manier te vinden en te testen waarop werknemers en robots het proces samen kunnen uitvoeren, veilig, efficiënt en op een manier die natuurlijk aanvoelt.',
       roleDetail: [
         'Nam deel aan het contextueel onderzoek met eindgebruikers.',
         'Hielp het nieuwe mens-robottaakscenario te modelleren.',
@@ -252,22 +252,22 @@ export default {
         },
         {
           title: 'Iteratief prototypen',
+          imageCaption: 'Voorbeeld van paradigma één (illustratief).',
           short: '4 Mixed Reality-interactievarianten geschetst.',
           paragraphs: [
-            'Op basis van dat scenario bedachten we een mens-robotinteractiesysteem om het werk van de werknemers semi-automatisch te maken, opgebouwd rond een Mixed Reality-interface met projectie.',
-            'Gebruikers markeren defecten met een pen; de robot scant de wastafel en toont met blauwe rechthoeken hoe hij de markeringen heeft begrepen. Gebruikers kunnen die aanpassen of verwijderen. Na het instellen van parameters zoals druk en traject en een laatste bevestiging polijst de robot de geselecteerde gebieden.',
-            'We vergeleken twee interactieparadigma’s, rechtstreeks op het werkstuk (via **projectie**) en op een **aparte monitor**, in vier condities:\n- **C1:** markeren en bewerken op het werkstuk.\n- **C2:** markeren op het werkstuk, bewerken op de monitor.\n- **C3:** markeren op de monitor, bewerken op het werkstuk.\n- **C4:** markeren en bewerken op de monitor.',
-            'Ik tekende digitale schetsen van de vier configuraties in Procreate op een iPad Pro. De wireframes werden iteratief besproken in afzonderlijke kritieksessies tot er een definitieve versie lag.',
+            'Uitgaand van het taakverdelingsmodel bedacht ik een projectiegebaseerde interface om de uitvoering van de taak te mediëren. De menselijke agent (HA) (d.w.z. de werknemer) en de robotagent (RA) (d.w.z. de cobot) werken naadloos maar nog steeds sequentieel samen: 1. De werknemer markeert oppervlaktedefecten met een pen en tekent de omtrek van het te polijsten gebied en het te volgen traject. 2. Het robotsysteem scant de wastafel en toont de gedetecteerde markeringen met blauwe rechthoeken die gebruikers kunnen verwijderen. 3. De werknemer stelt parameters zoals druk en traject in of past ze aan en start het automatische polijsten.',
+            'We stelden twee media voor die verschillen in resolutie en draagbaarheid: rechtstreeks op het werkstuk of op een touchscreen (draagbare grafische gebruikersinterface), in vier configuraties:\n- **C1:** markeren en bewerken op het werkstuk.\n- **C2:** markeren op het werkstuk, bewerken op het touchscreen.\n- **C3:** markeren op het touchscreen, bewerken op het werkstuk.\n- **C4:** markeren en bewerken op het touchscreen.',
+            'Ik schetste de configuraties digitaal met Procreate. De geschetste configuraties werden iteratief beoordeeld en verbeterd in regelmatige ontwerpkritieksessies, totdat validatie door deskundige ingenieurs in human-centered computing was verkregen.',
           ],
         },
         {
           title: 'Gebruikerstests',
           short: 'VR-studie met 28 deelnemers, hardop denken.',
           paragraphs: [
-            'Een junior ingenieur uit het team ontwikkelde een virtualrealitysimulatie die de geschetste configuraties realistisch en meeslepend nabootste — vier condities, in willekeurige volgorde aangeboden, in een within-subjectsopzet.',
+            'Met hulp van een junior software-engineer zette ik mijn digitale schetsen om in een virtualrealitysimulatie om het gebruiksscenario meeslepender na te bootsen.',
             'De simulatie werd gebouwd in **Unity** voor de **Varjo XR-3**-headset, met een URDF van de UR10-robot en een 3D-geprinte pen die werd gevolgd door een HTC Vive Tracker.',
-            '30 mensen voerden de inspectie- en polijsttaak in VR uit, maximaal 10 minuten per conditie, terwijl ze hardop dachten; 28 werden in de analyse meegenomen:\n- **Pilotstudie:** 5 vakmensen in slijpen en polijsten, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 25 mensen met een technische achtergrond (23 geanalyseerd), geworven via de deelnemerspool van AIT en onder studenten van de TU Wien, in het Extended Reality Lab van AIT in Wenen.',
-            'Deelnemers vulden vooraf een vragenlijst in, na elke conditie een vragenlijst en tot slot een semigestructureerd interview.',
+            '30 deelnemers voerden de inspectie- en polijsttaak in VR uit in maximaal 10 minuten per conditie. De volgorde van de condities was gerandomiseerd, in een within-subjects experimentele opzet, en deelnemers werden uitgenodigd om hardop te denken.\n- **Pilotstudie:** 5 vakmensen in slijpen en polijsten, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 25 mensen met een technische achtergrond (23 geanalyseerd), geworven via de deelnemerspool van AIT en onder studenten van de TU Wien, in het Extended Reality Lab van AIT in Wenen.',
+            'Deelnemers doorliepen een vragenlijst vooraf, een vragenlijst na elke conditie en een semigestructureerd interview. Van de 30 vastgelegde sessies werden er 28 in de definitieve analyse opgenomen.',
           ],
         },
         {

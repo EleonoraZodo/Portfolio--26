@@ -169,7 +169,9 @@ export default function ProjectDetail() {
         )}
         <Stack spacing={{ xs: 8, md: 10 }} sx={{ mt: 4 }}>
           {p.process.map((step, i) => {
-            const text = (
+            // Phase shown together with the previous one (see pairNext)
+            if (p.process[i - 1]?.pairNext) return null;
+            const phaseText = (step, i) => (
               <Box>
                 {step.period && (
                   <Typography variant="overline" color="text.secondary" sx={{ display: 'block', lineHeight: 1.5, mb: 1 }}>{step.period}</Typography>
@@ -214,7 +216,38 @@ export default function ProjectDetail() {
                 )}
               </Box>
             );
+            const text = phaseText(step, i);
             const sectionSx = { scrollMarginTop: { xs: 80, md: 96 } };
+            // Two phases side by side with one image: image left, both texts right, next phase's figure below
+            if (step.pairNext) {
+              const next = p.process[i + 1];
+              const right = { gridColumn: { md: 2 } };
+              return (
+                <Box key={step.title}>
+                  <Box sx={{ display: 'grid', gridTemplateColumns: { xs: 'minmax(0, 1fr)', md: 'repeat(2, minmax(0, 1fr))' }, gridTemplateRows: { md: 'auto 1fr' }, columnGap: 6, rowGap: { xs: 4, md: 6 } }}>
+                    <Box id={phaseId(i)} data-index={i} component="section" sx={{ ...sectionSx, ...right, gridRow: { md: 1 } }}>{text}</Box>
+                    <Box sx={{ gridColumn: { md: 1 }, gridRow: { md: '1 / span 2' } }}>
+                      <Box sx={{ maxWidth: step.imageMaxWidth || 'none', mx: 'auto' }}>
+                        <Figure src={step.image} alt={step.imageAlt || step.title} />
+                        {step.nda && (
+                          <Stack direction="row" spacing={0.75} alignItems="flex-start" sx={{ mt: 1, color: 'text.secondary' }}>
+                            <LockOutlinedIcon sx={{ fontSize: 16, mt: '2px' }} />
+                            <Typography variant="caption">{t(step.nda === 'privacy' ? 'detail.privacy' : 'detail.nda')}</Typography>
+                          </Stack>
+                        )}
+                      </Box>
+                    </Box>
+                    <Box id={phaseId(i + 1)} data-index={i + 1} component="section" sx={{ ...sectionSx, ...right, gridRow: { md: 2 } }}>{phaseText(next, i + 1)}</Box>
+                  </Box>
+                  <Box component="figure" sx={{ m: 0, mt: 4 }}>
+                    <Figure src={next.image} alt={next.imageAlt || next.title} />
+                    {next.imageCaption && (
+                      <Typography component="figcaption" variant="body2" color="text.secondary" sx={{ mt: 1 }}>{next.imageCaption}</Typography>
+                    )}
+                  </Box>
+                </Box>
+              );
+            }
             const images = step.images || (step.image ? [step.image] : []);
             // Phase with a chart: text on the left, chart on the right (stacked on phones)
             if (step.chart && images.length === 0) {

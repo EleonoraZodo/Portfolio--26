@@ -342,7 +342,7 @@ export const projects = [
     },
     // Overview shown on the Work Projects page — DRAFT: check and adjust wording.
     problem:
-      'Polishing and inspecting ceramic washbasins is manual, skill-based work. Austrian SMEs wanted to semi-automate it with a robot while keeping the worker in the loop — which needs a way for workers and robots to share the task that feels intuitive, safe and trustworthy.',
+      'Inspecting the quality and polishing the surface of ceramic washbasins to correct defects is a physically straining manual task that requires tacit knowledge developed over years of repetition. Austrian SMEs wanted to semi-automate it with a robot while keeping expert operators in the loop: research is needed to find and test a way for workers and robots to co-execute the process in a safe and efficient way that feels natural.',
     roleDetail: [
       'Took part in the contextual inquiry with end users.',
       'Helped model the new human–robot task scenario.',
@@ -382,23 +382,24 @@ export const projects = [
       {
         title: 'Task model',
         short: 'Modelled a fenceless human–robot scenario.',
+        pairNext: true,
         image: 'images/task-model.png',
         nda: true,
         imageMaxWidth: 230,
         paragraphs: [
-          'I synthesized the data collected during the contextual inquiry and reviewed academic literature on the design of interfaces to control industrial cobots and semi-automate custom manufacturing processes. The task allocation model was developed to resemble the workers’ original practice whilst reducing the physical strain it demanded by delegating the polishing to the robot.',
+          'I synthesized the data collected during the contextual inquiry and reviewed academic literature on the design of interfaces to control industrial cobots and semi-automate custom manufacturing processes. The task allocation model was developed to resemble the workers’ original practice whilst reducing the physical strain it demanded by handing over the polishing to the robot.',
         ],
       },
       {
         title: 'Iterative prototyping',
         short: 'Sketched 4 Mixed Reality interaction variants.',
         image: 'images/digital-sketch.png',
-        wide: true,
+        imageAlt: 'Sketches of the steps in paradigm one, from inspecting the workpiece to the end of the polishing process',
+        imageCaption: 'Preview of paradigm one (illustrative).',
         paragraphs: [
-          "Starting from that scenario, we ideated a human–robot interaction system to semi-automate the workers' practice, built around a projection-based Mixed Reality interface.",
-          'Users mark defects with a pen; the robot scans the basin and shows how it understood the markings, as blue rectangles that users can adjust or delete. After setting parameters such as pressure and trajectory and giving a final confirmation, the robot polishes the selected areas.',
-          'We compared two interaction paradigms, directly on the workpiece (via **projection**) vs. on a **separate monitor**, in four conditions:\n- **C1:** mark and edit on the workpiece.\n- **C2:** mark on the workpiece, edit on the monitor.\n- **C3:** mark on the monitor, edit on the workpiece.\n- **C4:** mark and edit on the monitor.',
-          'I drew digital sketches of the four configurations in Procreate on iPad Pro. The wireframes were reviewed iteratively through standalone critiques until a final version was reached.',
+          'Starting from the task allocation model, I ideated a projection-based interface to mediate the task execution. The human agent (HA) (i.e., the worker) and the robot agent (RA) (i.e., the cobot) collaborate seamlessly still sequentially: 1. The worker marks surface defects with a pen, drawing the perimeter of the area to be polished and the trajectory to be followed. 2. The robotic system scans the basin and displays the markings it detected via blue rectangles that users can delete. 3. The worker sets/adjusts parameters such as pressure and trajectory and initiates the automated polishing.',
+          'We proposed two mediums differing in terms of resolution and portability: directly on the workpiece vs. on a touchscreen (portable Graphical User Interface), across four configurations:\n- **C1:** mark and edit on the workpiece.\n- **C2:** mark on the workpiece, edit on the touchscreen.\n- **C3:** mark on the touchscreen, edit on the workpiece.\n- **C4:** mark and edit on the touchscreen.',
+          'I sketched the configurations digitally with Procreate. The sketched configurations were iteratively reviewed and improved via regular design critiques until validation by expert engineers in human-centered computing was obtained.',
         ],
       },
       {
@@ -409,10 +410,10 @@ export const projects = [
         imageAlts: ['VR simulation of the polishing workstation', 'VR view of the pen marking a defect next to the polishing parameters', 'A participant with a VR headset during the test, face blurred, with Eleonora Zodo in the background'],
         nda: 'privacy',
         paragraphs: [
-          'A junior engineer on the team developed a Virtual Reality simulation that reproduced the sketched configurations realistically and immersively — four conditions, presented in randomised order, in a within-subject design.',
+          'With the help of a junior SW engineer, I turned my digital sketches into a Virtual Reality simulation to reproduce the use scenario more immersively.',
           'The simulation was built in **Unity** for the **Varjo XR-3** headset, with a UR10 robot URDF and a 3D-printed pen tracked by an HTC Vive tracker.',
-          '30 people performed the inspection and polishing task in VR, up to 10 minutes per condition, while thinking aloud; 28 were included in the analysis:\n- **Pilot study:** 5 skilled grinding and polishing workers, in their factory in Upper Austria.\n- **Main study:** 25 people with a technical background (23 analysed), recruited via the AIT participant pool and among TU Wien students, in the AIT Extended Reality Lab in Vienna.',
-          'Participants completed a pre-survey, a post-task questionnaire after each condition and a final semi-structured interview.',
+          '30 participants completed the inspection and polishing task in VR in up to 10 minutes per condition. The order of the conditions was randomized, in a within-subject experimental design, and participants were invited to think aloud.\n- **Pilot study:** 5 skilled grinding and polishing workers, in their factory in Upper Austria.\n- **Main study:** 25 people with a technical background (23 analysed), recruited via the AIT participant pool and among TU Wien students, in the AIT Extended Reality Lab in Vienna.',
+          'Participants completed a pre-survey, a post-task survey after each condition and a semi-structured interview. Of the 30 logged sessions, 28 were included in the final analysis.',
         ],
       },
       {

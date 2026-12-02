@@ -217,7 +217,7 @@ export default {
         'Eine Human-in-the-Loop-Lösung zur Teilautomatisierung von Qualitätsprüfung und Polieren keramischer Waschbecken, mit und für Beschäftigte in der Fertigung gestaltet und in einer VR-Simulation evaluiert.',
       role: 'Nachwuchsforscherin in einem interdisziplinären Team',
       problem:
-        'Das Polieren und Prüfen keramischer Waschbecken ist manuelle Arbeit, die auf handwerklichem Können beruht. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei die Beschäftigten einbinden — dafür braucht es eine Aufgabenteilung zwischen Mensch und Roboter, die sich intuitiv, sicher und vertrauenswürdig anfühlt.',
+        'Die Qualitätsprüfung und das Polieren der Oberfläche keramischer Waschbecken zur Korrektur von Fehlern sind eine körperlich belastende manuelle Aufgabe, die implizites, über Jahre der Wiederholung entwickeltes Wissen erfordert. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei erfahrene Bedienpersonen einbinden: Es braucht Forschung, um einen Weg zu finden und zu testen, wie Beschäftigte und Roboter den Prozess sicher, effizient und auf natürlich wirkende Weise gemeinsam ausführen können.',
       roleDetail: [
         'An der Contextual Inquiry mit Endnutzern mitgewirkt.',
         'Beim Modellieren des neuen Mensch-Roboter-Aufgabenszenarios mitgearbeitet.',
@@ -252,22 +252,22 @@ export default {
         },
         {
           title: 'Iteratives Prototyping',
+          imageCaption: 'Vorschau von Paradigma eins (illustrativ).',
           short: '4 Mixed-Reality-Interaktionsvarianten skizziert.',
           paragraphs: [
-            'Ausgehend von diesem Szenario entwickelten wir ein Mensch-Roboter-Interaktionssystem zur Teilautomatisierung der Arbeit, aufgebaut um eine projektionsbasierte Mixed-Reality-Schnittstelle.',
-            'Nutzer markieren Fehler mit einem Stift; der Roboter scannt das Becken und zeigt mit blauen Rechtecken, wie er die Markierungen verstanden hat. Diese lassen sich anpassen oder löschen. Nach dem Einstellen von Parametern wie Druck und Bahn und einer letzten Bestätigung poliert der Roboter die ausgewählten Bereiche.',
-            'Wir verglichen zwei Interaktionsparadigmen, direkt auf dem Werkstück (per **Projektion**) und auf einem **separaten Monitor**, in vier Bedingungen:\n- **C1:** Markieren und Bearbeiten auf dem Werkstück.\n- **C2:** Markieren auf dem Werkstück, Bearbeiten auf dem Monitor.\n- **C3:** Markieren auf dem Monitor, Bearbeiten auf dem Werkstück.\n- **C4:** Markieren und Bearbeiten auf dem Monitor.',
-            'Ich zeichnete digitale Skizzen der vier Konfigurationen in Procreate auf dem iPad Pro. Die Wireframes wurden in eigenständigen Kritikrunden iterativ überarbeitet, bis eine finale Version stand.',
+            'Ausgehend vom Modell der Aufgabenverteilung entwarf ich ein projektionsbasiertes Interface, das die Ausführung der Aufgabe vermittelt. Der menschliche Akteur (HA) (d. h. die Arbeitskraft) und der Roboter-Akteur (RA) (d. h. der Cobot) arbeiten nahtlos, aber weiterhin sequenziell zusammen: 1. Die Arbeitskraft markiert Oberflächenfehler mit einem Stift und zeichnet den Umriss der zu polierenden Fläche und die zu folgende Bahn. 2. Das Robotersystem scannt das Becken und zeigt die erkannten Markierungen mit blauen Rechtecken an, die Nutzer löschen können. 3. Die Arbeitskraft stellt Parameter wie Druck und Bahn ein bzw. passt sie an und startet das automatisierte Polieren.',
+            'Wir schlugen zwei Medien vor, die sich in Auflösung und Portabilität unterscheiden: direkt auf dem Werkstück oder auf einem Touchscreen (portable grafische Benutzeroberfläche), in vier Konfigurationen:\n- **C1:** Markieren und Bearbeiten auf dem Werkstück.\n- **C2:** Markieren auf dem Werkstück, Bearbeiten auf dem Touchscreen.\n- **C3:** Markieren auf dem Touchscreen, Bearbeiten auf dem Werkstück.\n- **C4:** Markieren und Bearbeiten auf dem Touchscreen.',
+            'Ich skizzierte die Konfigurationen digital mit Procreate. Die skizzierten Konfigurationen wurden in regelmäßigen Design-Kritikrunden iterativ überprüft und verbessert, bis die Validierung durch Fachingenieure für Human-Centered Computing vorlag.',
           ],
         },
         {
           title: 'Nutzertests',
           short: 'VR-Studie mit 28 Teilnehmenden, lautes Denken.',
           paragraphs: [
-            'Ein Nachwuchsingenieur im Team entwickelte eine Virtual-Reality-Simulation, die die skizzierten Konfigurationen realistisch und immersiv nachbildete — vier Bedingungen in zufälliger Reihenfolge, im Within-Subject-Design.',
+            'Mit Unterstützung eines Junior-SW-Engineers setzte ich meine digitalen Skizzen in eine Virtual-Reality-Simulation um, um das Nutzungsszenario immersiver nachzubilden.',
             'Die Simulation wurde in **Unity** für das Headset **Varjo XR-3** umgesetzt, mit einem URDF des UR10-Roboters und einem 3D-gedruckten Stift, der über einen HTC-Vive-Tracker erfasst wurde.',
-            '30 Personen führten die Prüf- und Polieraufgabe in VR aus, bis zu 10 Minuten pro Bedingung, und dachten dabei laut; 28 gingen in die Auswertung ein:\n- **Pilotstudie:** 5 Fachkräfte für Schleifen und Polieren, in ihrem Werk in Oberösterreich.\n- **Hauptstudie:** 25 Personen mit technischem Hintergrund (23 ausgewertet), rekrutiert über den Teilnehmerpool des AIT und unter Studierenden der TU Wien, im Extended Reality Lab des AIT in Wien.',
-            'Die Teilnehmenden füllten einen Vorab-Fragebogen, nach jeder Bedingung einen Fragebogen und zum Schluss ein halbstrukturiertes Interview aus.',
+            '30 Teilnehmende führten die Prüf- und Polieraufgabe in VR in bis zu 10 Minuten pro Bedingung durch. Die Reihenfolge der Bedingungen war randomisiert, in einem Within-Subject-Versuchsdesign, und die Teilnehmenden wurden gebeten, laut zu denken.\n- **Pilotstudie:** 5 Fachkräfte für Schleifen und Polieren, in ihrem Werk in Oberösterreich.\n- **Hauptstudie:** 25 Personen mit technischem Hintergrund (23 ausgewertet), rekrutiert über den Teilnehmerpool des AIT und unter Studierenden der TU Wien, im Extended Reality Lab des AIT in Wien.',
+            'Die Teilnehmenden absolvierten eine Vorab-Befragung, eine Befragung nach jeder Bedingung und ein halbstrukturiertes Interview. Von den 30 aufgezeichneten Sitzungen gingen 28 in die endgültige Auswertung ein.',
           ],
         },
         {
