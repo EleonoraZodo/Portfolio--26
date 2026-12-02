@@ -112,7 +112,7 @@ export default {
           short: 'Mapa del reparto de tareas entre el operario y el sistema robótico, teniendo en cuenta sus respectivas capacidades y limitaciones en relación con los procesos a automatizar (GMAW y WAAM).',
           paragraphs: [
             'Revisé la documentación del proyecto COROB para mapear las funciones y limitaciones de las dos células en su nivel de madurez tecnológica (TRL) previsto. El objetivo era definir el papel de los soldadores como futuros usuarios pioneros de la tecnología e identificar qué competencias son necesarias para configurar, supervisar e inspeccionar la calidad final de los procesos automatizados, y qué funciones debería integrar la interfaz para facilitar el control del proceso.',
-            'Para maximizar la seguridad y la eficiencia, humanos y robots comparten espacio de trabajo y objetivo, pero actúan de forma secuencial: la programación de tareas puede inscribirse como colaboración secuencial ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisión de publicaciones recientes relevantes reveló la falta de estudios que tengan en cuenta los **factores humanos** y las **dimensiones psicológicas de la experiencia de usuario** al desarrollar HMI.',
+            'Para maximizar la seguridad y la eficiencia, humanos y robots comparten espacio de trabajo y objetivo, pero actúan de forma secuencial: la programación de tareas puede inscribirse como colaboración secuencial ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisión de publicaciones recientes relevantes reveló la falta de estudios que tengan en cuenta los **factores humanos** y las **dimensiones psicológicas de la experiencia de usuario** al desarrollar HMI y diseñar la arquitectura de sistemas human-in-the-loop.',
           ],
         },
         {
@@ -227,7 +227,7 @@ export default {
       outcomes: [
         'Un modelo de tarea centrado en el trabajador, basado en la observación en planta.',
         'Cuatro conceptos de interacción en realidad mixta comparados directamente.',
-        'Estudio en RV con 30 participantes, incluidos 5 usuarios finales reales.',
+        'Estudio en RV con 28 participantes, incluidos 5 trabajadores cualificados en lijado y pulido.',
         'Directrices de diseño trianguladas para la siguiente fase de desarrollo.',
       ],
       background: [
@@ -255,16 +255,18 @@ export default {
           short: 'Bocetos de 4 variantes de interacción en realidad mixta.',
           paragraphs: [
             'A partir de ese escenario, ideamos un sistema de interacción humano-robot para semiautomatizar el trabajo de los operarios, construido en torno a una interfaz de realidad mixta por proyección.',
-            'Se plantearon cuatro variantes, que diferían en los dispositivos y canales usados para la entrada del usuario y la salida del robot, con el objetivo de identificar la mejor en términos de experiencia de usuario objetiva y subjetiva.',
+            'Los usuarios marcan los defectos con un lápiz; el robot escanea el lavabo y muestra cómo ha entendido las marcas, con rectángulos azules que se pueden ajustar o borrar. Tras definir parámetros como la presión y la trayectoria y dar una confirmación final, el robot pule las zonas seleccionadas.',
+            'Comparamos dos paradigmas de interacción, directamente sobre la pieza (mediante **proyección**) y en un **monitor aparte**, en cuatro condiciones:\n- **C1:** marcar y editar sobre la pieza.\n- **C2:** marcar sobre la pieza, editar en el monitor.\n- **C3:** marcar en el monitor, editar sobre la pieza.\n- **C4:** marcar y editar en el monitor.',
             'Dibujé bocetos digitales de las cuatro configuraciones en Procreate con un iPad Pro. Los wireframes se revisaron de forma iterativa en sesiones de crítica independientes hasta llegar a una versión final.',
           ],
         },
         {
           title: 'Pruebas con usuarios',
-          short: 'Estudio en RV con 30 participantes, pensamiento en voz alta.',
+          short: 'Estudio en RV con 28 participantes, pensamiento en voz alta.',
           paragraphs: [
             'Un ingeniero júnior del equipo desarrolló una simulación de realidad virtual que reproducía las configuraciones bocetadas de forma realista e inmersiva: cuatro condiciones, presentadas en orden aleatorio, en un diseño intrasujeto.',
-            '30 participantes realizaron la tarea de inspección y pulido en RV, interactuando con el robot mediante las cuatro modalidades mientras pensaban en voz alta: 25 personas con perfil técnico (del panel de participantes del AIT y estudiantes de la TU Wien) y 5 usuarios finales del departamento de control de calidad.',
+            'La simulación se desarrolló en **Unity** para el visor **Varjo XR-3**, con un modelo del robot UR10 y un lápiz impreso en 3D seguido por un HTC Vive Tracker.',
+            '28 participantes realizaron la tarea de inspección y pulido en RV, hasta 10 minutos por condición, mientras pensaban en voz alta:\n- **Estudio piloto:** 5 trabajadores cualificados en lijado y pulido, en su fábrica de la Alta Austria.\n- **Estudio principal:** 23 personas con perfil técnico, en el Extended Reality Lab del AIT en Viena.',
             'Los participantes completaron una encuesta previa, un cuestionario después de cada condición y una entrevista semiestructurada final.',
           ],
         },
@@ -274,6 +276,9 @@ export default {
           paragraphs: [
             'Combinamos el rendimiento en la simulación de RV con las respuestas de los cuestionarios y un análisis temático de las transcripciones de entrevistas y las notas de observación para comparar las condiciones.',
             'Ninguna configuración resultó significativamente mejor. La pregunta de investigación original quedó abierta, pero el estudio aportó directrices de diseño clave para el desarrollo futuro de la solución.',
+            'Los participantes se acostumbraron rápido a la RV y entendieron el estado del sistema y su siguiente tarea. Como inconvenientes, a 11 de 28 no les gustaron las condiciones con monitor por la mala resolución, alternar entre la pieza y el monitor resultaba cansado y el visor pesaba.',
+            'A partir de estos comentarios derivamos cuatro recomendaciones para estudios con usuarios en RV en HRI:\n- Hacer transparentes las intenciones del robot.\n- Ofrecer un entorno de prueba bien controlado.\n- Tener en cuenta la ergonomía y el cansancio.\n- Hacer que los elementos sean fáciles de distinguir y realistas.',
+            'Soy primera autora del artículo de workshop sobre estas recomendaciones, “Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies” (Zodo et al., 2023), para VAM-HRI ’23 en Estocolmo.',
             'Mi idea fue finalmente implementada por Profactor.',
           ],
           link: { label: 'Ver la solución en Profactor' },

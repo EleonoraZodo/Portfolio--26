@@ -112,7 +112,7 @@ export default {
           short: 'Die Aufgabenverteilung zwischen Bediener und Robotersystem erfasst, unter Berücksichtigung ihrer jeweiligen Fähigkeiten und Grenzen in Bezug auf die zu automatisierenden Prozesse (GMAW und WAAM).',
           paragraphs: [
             'Ich habe die Projektdokumentation von COROB ausgewertet, um Funktionen und Einschränkungen der beiden Zellen auf ihrem angestrebten Technologie-Reifegrad (TRL) zu erfassen. Ziel war es, die Rolle von Schweißern als künftige Early Adopter der Technologie zu umreißen und herauszufinden, welche Fähigkeiten nötig sind, um die automatisierten Prozesse zu konfigurieren, zu überwachen und ihre Endqualität zu prüfen, und welche Funktionen die Benutzeroberfläche integrieren sollte, um die Prozesssteuerung zu erleichtern.',
-            'Um Sicherheit und Effizienz zu maximieren, teilen Mensch und Roboter Arbeitsraum und Ziel, handeln aber nacheinander: Die Ablaufplanung lässt sich als sequenzielle Kollaboration einordnen ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Eine Sichtung aktueller einschlägiger Publikationen zeigte, dass es kaum Studien gibt, die bei der Entwicklung von HMIs **Human Factors** und die **psychologischen Dimensionen der User Experience** berücksichtigen.',
+            'Um Sicherheit und Effizienz zu maximieren, teilen Mensch und Roboter Arbeitsraum und Ziel, handeln aber nacheinander: Die Ablaufplanung lässt sich als sequenzielle Kollaboration einordnen ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Eine Sichtung aktueller einschlägiger Publikationen zeigte, dass es kaum Studien gibt, die bei der Entwicklung von HMIs und beim Entwurf der Architektur von Human-in-the-Loop-Systemen **Human Factors** und die **psychologischen Dimensionen der User Experience** berücksichtigen.',
           ],
         },
         {
@@ -227,7 +227,7 @@ export default {
       outcomes: [
         'Ein beschäftigtenzentriertes Aufgabenmodell auf Basis von Beobachtungen in der Fertigung.',
         'Vier Mixed-Reality-Interaktionskonzepte direkt miteinander verglichen.',
-        'VR-Studie mit 30 Teilnehmenden, darunter 5 echte Endnutzer.',
+        'VR-Studie mit 28 Teilnehmenden, darunter 5 Fachkräfte für Schleifen und Polieren.',
         'Triangulierte Gestaltungsrichtlinien für die nächste Entwicklungsphase.',
       ],
       background: [
@@ -255,16 +255,18 @@ export default {
           short: '4 Mixed-Reality-Interaktionsvarianten skizziert.',
           paragraphs: [
             'Ausgehend von diesem Szenario entwickelten wir ein Mensch-Roboter-Interaktionssystem zur Teilautomatisierung der Arbeit, aufgebaut um eine projektionsbasierte Mixed-Reality-Schnittstelle.',
-            'Vier Varianten wurden entworfen, die sich in den Geräten und Kanälen für Nutzereingaben und Roboterausgaben unterschieden, um die beste in Bezug auf objektive und subjektive User Experience zu ermitteln.',
+            'Nutzer markieren Fehler mit einem Stift; der Roboter scannt das Becken und zeigt mit blauen Rechtecken, wie er die Markierungen verstanden hat. Diese lassen sich anpassen oder löschen. Nach dem Einstellen von Parametern wie Druck und Bahn und einer letzten Bestätigung poliert der Roboter die ausgewählten Bereiche.',
+            'Wir verglichen zwei Interaktionsparadigmen, direkt auf dem Werkstück (per **Projektion**) und auf einem **separaten Monitor**, in vier Bedingungen:\n- **C1:** Markieren und Bearbeiten auf dem Werkstück.\n- **C2:** Markieren auf dem Werkstück, Bearbeiten auf dem Monitor.\n- **C3:** Markieren auf dem Monitor, Bearbeiten auf dem Werkstück.\n- **C4:** Markieren und Bearbeiten auf dem Monitor.',
             'Ich zeichnete digitale Skizzen der vier Konfigurationen in Procreate auf dem iPad Pro. Die Wireframes wurden in eigenständigen Kritikrunden iterativ überarbeitet, bis eine finale Version stand.',
           ],
         },
         {
           title: 'Nutzertests',
-          short: 'VR-Studie mit 30 Teilnehmenden, lautes Denken.',
+          short: 'VR-Studie mit 28 Teilnehmenden, lautes Denken.',
           paragraphs: [
             'Ein Nachwuchsingenieur im Team entwickelte eine Virtual-Reality-Simulation, die die skizzierten Konfigurationen realistisch und immersiv nachbildete — vier Bedingungen in zufälliger Reihenfolge, im Within-Subject-Design.',
-            '30 Teilnehmende führten die Prüf- und Polieraufgabe in VR aus, interagierten über die vier Modalitäten mit dem Roboter und dachten dabei laut: 25 Personen mit technischem Hintergrund (aus dem Teilnehmerpool des AIT und Studierende der TU Wien) und 5 Endnutzer aus der Qualitätskontrolle.',
+            'Die Simulation wurde in **Unity** für das Headset **Varjo XR-3** umgesetzt, mit einem UR10-Robotermodell und einem 3D-gedruckten Stift, der über einen HTC-Vive-Tracker erfasst wurde.',
+            '28 Teilnehmende führten die Prüf- und Polieraufgabe in VR aus, bis zu 10 Minuten pro Bedingung, und dachten dabei laut:\n- **Pilotstudie:** 5 Fachkräfte für Schleifen und Polieren, in ihrem Werk in Oberösterreich.\n- **Hauptstudie:** 23 Personen mit technischem Hintergrund, im Extended Reality Lab des AIT in Wien.',
             'Die Teilnehmenden füllten einen Vorab-Fragebogen, nach jeder Bedingung einen Fragebogen und zum Schluss ein halbstrukturiertes Interview aus.',
           ],
         },
@@ -274,6 +276,9 @@ export default {
           paragraphs: [
             'Um die Bedingungen zu vergleichen, kombinierten wir die Aufgabenleistung in der VR-Simulation mit Selbstauskünften aus den Fragebögen und einer thematischen Analyse von Interviewtranskripten und Beobachtungsnotizen.',
             'Keine der Konfigurationen erwies sich als signifikant besser. Die ursprüngliche Forschungsfrage blieb offen, doch die Studie lieferte zentrale Gestaltungsrichtlinien für die Weiterentwicklung der Lösung.',
+            'Die Teilnehmenden gewöhnten sich schnell an VR und verstanden den Systemzustand und ihre nächste Aufgabe. Nachteile: 11 von 28 mochten die Monitor-Bedingungen wegen der schlechten Auflösung nicht, der Wechsel zwischen Werkstück und Monitor war anstrengend, und das Headset war schwer.',
+            'Aus diesem Feedback leiteten wir vier Empfehlungen für VR-Nutzerstudien in der HRI ab:\n- Die Absichten des Roboters transparent machen.\n- Für eine gut kontrollierte Testumgebung sorgen.\n- Ergonomie und Ermüdung berücksichtigen.\n- Elemente leicht unterscheidbar und realistisch gestalten.',
+            'Ich bin Erstautorin des Workshop-Papers zu diesen Empfehlungen, „Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies“ (Zodo et al., 2023), für die VAM-HRI ’23 in Stockholm.',
             'Meine Idee wurde schließlich von Profactor umgesetzt.',
           ],
           link: { label: 'Zur Lösung bei Profactor' },

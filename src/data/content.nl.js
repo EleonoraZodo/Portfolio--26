@@ -112,7 +112,7 @@ export default {
           short: 'De taakverdeling tussen de operator en het robotsysteem in kaart gebracht, rekening houdend met hun respectieve vaardigheden en beperkingen ten opzichte van de te automatiseren processen (GMAW en WAAM).',
           paragraphs: [
             'Ik bestudeerde de projectdocumentatie van COROB om de functies en beperkingen van de twee cellen in kaart te brengen op hun beoogde Technology Readiness Level (TRL). Het doel was de rol van lassers als toekomstige early adopters van de technologie te schetsen en vast te stellen welke vaardigheden nodig zijn om de geautomatiseerde processen te configureren, te bewaken en de eindkwaliteit te inspecteren, en welke functies de interface moet bevatten om de procesbesturing te vergemakkelijken.',
-            'Om veiligheid en efficiëntie te maximaliseren, delen mens en robot werkruimte en doel, maar handelen na elkaar: de taakplanning valt te typeren als sequentiële samenwerking ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Een review van recente relevante publicaties liet zien dat er weinig studies zijn die bij de ontwikkeling van HMI’s rekening houden met **human factors** en de **psychologische dimensies van gebruikerservaring**.',
+            'Om veiligheid en efficiëntie te maximaliseren, delen mens en robot werkruimte en doel, maar handelen na elkaar: de taakplanning valt te typeren als sequentiële samenwerking ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Een review van recente relevante publicaties liet zien dat er weinig studies zijn die bij de ontwikkeling van HMI’s en het ontwerp van de architectuur van human-in-the-loop-systemen rekening houden met **human factors** en de **psychologische dimensies van gebruikerservaring**.',
           ],
         },
         {
@@ -227,7 +227,7 @@ export default {
       outcomes: [
         'Een werknemergericht taakmodel, gebaseerd op observatie op de werkvloer.',
         'Vier Mixed Reality-interactieconcepten rechtstreeks met elkaar vergeleken.',
-        'VR-studie met 30 deelnemers, onder wie 5 echte eindgebruikers.',
+        'VR-studie met 28 deelnemers, onder wie 5 vakmensen in slijpen en polijsten.',
         'Getrianguleerde ontwerprichtlijnen voor de volgende ontwikkelfase.',
       ],
       background: [
@@ -255,16 +255,18 @@ export default {
           short: '4 Mixed Reality-interactievarianten geschetst.',
           paragraphs: [
             'Op basis van dat scenario bedachten we een mens-robotinteractiesysteem om het werk van de werknemers semi-automatisch te maken, opgebouwd rond een Mixed Reality-interface met projectie.',
-            'Er werden vier varianten uitgewerkt, die verschilden in de apparaten en kanalen voor gebruikersinvoer en robotuitvoer, met als doel de beste te vinden qua objectieve en subjectieve gebruikerservaring.',
+            'Gebruikers markeren defecten met een pen; de robot scant de wastafel en toont met blauwe rechthoeken hoe hij de markeringen heeft begrepen. Gebruikers kunnen die aanpassen of verwijderen. Na het instellen van parameters zoals druk en traject en een laatste bevestiging polijst de robot de geselecteerde gebieden.',
+            'We vergeleken twee interactieparadigma’s, rechtstreeks op het werkstuk (via **projectie**) en op een **aparte monitor**, in vier condities:\n- **C1:** markeren en bewerken op het werkstuk.\n- **C2:** markeren op het werkstuk, bewerken op de monitor.\n- **C3:** markeren op de monitor, bewerken op het werkstuk.\n- **C4:** markeren en bewerken op de monitor.',
             'Ik tekende digitale schetsen van de vier configuraties in Procreate op een iPad Pro. De wireframes werden iteratief besproken in afzonderlijke kritieksessies tot er een definitieve versie lag.',
           ],
         },
         {
           title: 'Gebruikerstests',
-          short: 'VR-studie met 30 deelnemers, hardop denken.',
+          short: 'VR-studie met 28 deelnemers, hardop denken.',
           paragraphs: [
             'Een junior ingenieur uit het team ontwikkelde een virtualrealitysimulatie die de geschetste configuraties realistisch en meeslepend nabootste — vier condities, in willekeurige volgorde aangeboden, in een within-subjectsopzet.',
-            '30 deelnemers voerden de inspectie- en polijsttaak in VR uit, in interactie met de robot via de vier modaliteiten en terwijl ze hardop dachten: 25 mensen met een technische achtergrond (uit de deelnemerspool van AIT en studenten van de TU Wien) en 5 eindgebruikers van de afdeling kwaliteitscontrole.',
+            'De simulatie werd gebouwd in **Unity** voor de **Varjo XR-3**-headset, met een UR10-robotmodel en een 3D-geprinte pen die werd gevolgd door een HTC Vive Tracker.',
+            '28 deelnemers voerden de inspectie- en polijsttaak in VR uit, maximaal 10 minuten per conditie, terwijl ze hardop dachten:\n- **Pilotstudie:** 5 vakmensen in slijpen en polijsten, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 23 mensen met een technische achtergrond, in het Extended Reality Lab van AIT in Wenen.',
             'Deelnemers vulden vooraf een vragenlijst in, na elke conditie een vragenlijst en tot slot een semigestructureerd interview.',
           ],
         },
@@ -274,6 +276,9 @@ export default {
           paragraphs: [
             'We combineerden de taakprestaties in de VR-simulatie met zelfrapportages uit vragenlijsten en een thematische analyse van interviewtranscripten en observatienotities om de condities te vergelijken.',
             'Geen van de configuraties bleek significant beter. De oorspronkelijke onderzoeksvraag bleef open, maar de studie leverde belangrijke ontwerprichtlijnen op voor de verdere ontwikkeling van de oplossing.',
+            'Deelnemers wenden snel aan VR en begrepen de toestand van het systeem en hun volgende taak. Nadelen: 11 van de 28 vonden de monitorcondities niet prettig door de slechte resolutie, wisselen tussen werkstuk en monitor was vermoeiend en de headset was zwaar.',
+            'Uit deze feedback leidden we vier aanbevelingen af voor VR-gebruikersstudies in HRI:\n- Maak de intenties van de robot transparant.\n- Zorg voor een goed gecontroleerde testomgeving.\n- Houd rekening met ergonomie en vermoeidheid.\n- Maak elementen goed te onderscheiden en realistisch.',
+            'Ik ben eerste auteur van de workshoppaper over deze aanbevelingen, “Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies” (Zodo et al., 2023), voor VAM-HRI ’23 in Stockholm.',
             'Mijn idee is uiteindelijk geïmplementeerd door Profactor.',
           ],
           link: { label: 'Bekijk de oplossing bij Profactor' },

@@ -153,6 +153,7 @@ export const story = {
 export const projects = [
   {
     slug: 'corob-welding-hrc',
+    ongoing: true,
     title: "Enhancing Welders' Autonomy and Competence in the Face of Automation",
     subtitle: 'Designing human-machine interfaces to control multi-robot cells for custom arc metal welding',
     organisation: 'Eindhoven University of Technology (TU/e) — EngD Designing Human-System Interaction',
@@ -175,7 +176,7 @@ export const projects = [
       { label: 'WAAM repair', title: 'COROB WAAM Use Case Demonstrator', youtubeId: 'da92h24TwRM', url: 'https://www.youtube.com/watch?v=da92h24TwRM' },
     ],
     poster: { url: 'documents/poster-nordichi26.pdf', conference: 'NordiCHI ’26', conferenceUrl: 'https://sites.uwasa.fi/nordichi2026/' },
-    tags: ['Human-robot collaboration', 'Human-centric manufacturing', 'HMI design', 'User research'],
+    tags: ['Human-robot collaboration', 'Human-centric manufacturing', 'HMI design', 'Qualitative user research'],
     problem:
       'AI-powered robots are set to turn skilled welders into supervisors of semi-automated production. Human-Robot Collaboration promises safety and productivity, but its impact on workers’ psychological needs is barely explored. How can the interface support welders’ sense of control and competence when interacting with the robots?',
     roleDetail: [
@@ -212,7 +213,7 @@ export const projects = [
         short: 'Mapped the task allocation between the human operator and the robotic system, taking into account their respective skills and limitations relative to the processes to automate (GMAW and WAAM).',
         paragraphs: [
           'I reviewed the COROB project documentation to map the functionalities and constraints of the two cells at their projected Technology Readiness Level (TRL). The goal was to frame the role of welders as future early adopters of the technology and identify which skills are necessary to configure, monitor and inspect the final quality of the automated processes and which features the interface should integrate to facilitate process control.',
-          'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling can be inscribed as sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). A review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience** when developing HMIs.',
+          'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling can be inscribed as sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). A review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience** when developing HMIs and designing the architecture of human-in-the-loop systems.',
         ],
       },
       {
@@ -350,10 +351,10 @@ export const projects = [
     outcomes: [
       'A worker-centred task model grounded in shop-floor observation.',
       'Four Mixed Reality interaction concepts compared head-to-head.',
-      'VR study with 30 participants, including 5 real end users.',
+      'VR study with 28 participants, including 5 skilled grinding and polishing workers.',
       'Triangulated design guidelines for the next development phase.',
     ],
-    tags: ['HRI', 'Mixed Reality', 'VR testing', 'Industry 5.0', 'Mixed methods'],
+    tags: ['Human-robot collaboration', 'Mixed Reality', 'VR user testing', 'Human-centric manufacturing', 'Mixed methods user research'],
     background: [
       {
         label: 'Context',
@@ -390,17 +391,19 @@ export const projects = [
         wide: true,
         paragraphs: [
           "Starting from that scenario, we ideated a human–robot interaction system to semi-automate the workers' practice, built around a projection-based Mixed Reality interface.",
-          'Four variants were outlined, differing in the devices and channels used for user input and robot output, with the aim of identifying the best one in terms of objective and subjective user experience.',
+          'Users mark defects with a pen; the robot scans the basin and shows how it understood the markings, as blue rectangles that users can adjust or delete. After setting parameters such as pressure and trajectory and giving a final confirmation, the robot polishes the selected areas.',
+          'We compared two interaction paradigms, directly on the workpiece (via **projection**) vs. on a **separate monitor**, in four conditions:\n- **C1:** mark and edit on the workpiece.\n- **C2:** mark on the workpiece, edit on the monitor.\n- **C3:** mark on the monitor, edit on the workpiece.\n- **C4:** mark and edit on the monitor.',
           'I drew digital sketches of the four configurations in Procreate on iPad Pro. The wireframes were reviewed iteratively through standalone critiques until a final version was reached.',
         ],
       },
       {
         title: 'User testing',
-        short: 'VR study with 30 participants, think-aloud.',
+        short: 'VR study with 28 participants, think-aloud.',
         image: 'images/vr-simulation.jpg',
         paragraphs: [
           'A junior engineer on the team developed a Virtual Reality simulation that reproduced the sketched configurations realistically and immersively — four conditions, presented in randomised order, in a within-subject design.',
-          '30 participants performed the inspection and polishing task in VR, interacting with the robot through the four modalities while thinking aloud: 25 people with a technical background (from the AIT participant pool and TU Wien students) and 5 end users from the quality-control department.',
+          'The simulation was built in **Unity** for the **Varjo XR-3** headset, with a UR10 robot model and a 3D-printed pen tracked by an HTC Vive tracker.',
+          '28 participants performed the inspection and polishing task in VR, up to 10 minutes per condition, while thinking aloud:\n- **Pilot study:** 5 skilled grinding and polishing workers, in their factory in Upper Austria.\n- **Main study:** 23 people with a technical background, in the AIT Extended Reality Lab in Vienna.',
           'Participants completed a pre-survey, a post-task questionnaire after each condition and a final semi-structured interview.',
         ],
       },
@@ -412,6 +415,9 @@ export const projects = [
         paragraphs: [
           'We combined task performance in the VR simulation with survey self-reports and a thematic analysis of interview transcripts and observation notes to compare the conditions.',
           'None of the configurations emerged as significantly better. The original research question stayed open, but the study produced key design guidelines for the future development of the solution.',
+          'Participants got used to VR quickly and understood the state of the system and their next task. On the downside, 11 of 28 disliked the monitor conditions because of the poor resolution, switching between workpiece and monitor was tiring, and the headset felt heavy.',
+          'From this feedback we derived four recommendations for VR user studies in HRI:\n- Make the robot’s intentions transparent.\n- Provide a well-controlled test environment.\n- Keep ergonomics and exhaustion in mind.\n- Make elements easy to distinguish and realistic to look at.',
+          'I am first author of the workshop paper on these recommendations, “Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies” (Zodo et al., 2023), for VAM-HRI ’23 in Stockholm.',
           'My idea was ultimately implemented by Profactor.',
         ],
         link: {
