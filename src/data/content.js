@@ -380,7 +380,7 @@ export const projects = [
         title: 'Task model',
         short: 'Modelled a fenceless human–robot scenario.',
         image: 'images/task-model.png',
-        imageMaxWidth: 360,
+        imageMaxWidth: 230,
         paragraphs: [
           'The information collected on the shop floor was used to model a new use scenario: a joint, fenceless collaboration between a robot and a human operator for the quality inspection and polishing of ceramic basins.',
           'The use scenarios were developed and validated with Profactor.',
