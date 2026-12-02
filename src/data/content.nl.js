@@ -240,7 +240,7 @@ export default {
           title: 'Contextueel onderzoek',
           short: 'Polijsters op locatie geobserveerd en geïnterviewd.',
           paragraphs: [
-            'Tijdens een workshop met eindgebruikers werd contextueel onderzoek gedaan: we observeerden en spraken met de werknemers die wastafels met de hand polijsten.',
+            'Tijdens een workshop met eindgebruikers werd bij [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) contextueel onderzoek gedaan: we observeerden en spraken met de werknemers die wastafels met de hand polijsten. We bezochten hun werkplaats in Reichraming (Opper-Oostenrijk).',
           ],
         },
         {
@@ -266,7 +266,7 @@ export default {
           short: 'VR-studie met 28 deelnemers, hardop denken.',
           paragraphs: [
             'Een junior ingenieur uit het team ontwikkelde een virtualrealitysimulatie die de geschetste configuraties realistisch en meeslepend nabootste — vier condities, in willekeurige volgorde aangeboden, in een within-subjectsopzet.',
-            'De simulatie werd gebouwd in **Unity** voor de **Varjo XR-3**-headset, met een UR10-robotmodel en een 3D-geprinte pen die werd gevolgd door een HTC Vive Tracker.',
+            'De simulatie werd gebouwd in **Unity** voor de **Varjo XR-3**-headset, met een URDF van de UR10-robot en een 3D-geprinte pen die werd gevolgd door een HTC Vive Tracker.',
             '30 mensen voerden de inspectie- en polijsttaak in VR uit, maximaal 10 minuten per conditie, terwijl ze hardop dachten; 28 werden in de analyse meegenomen:\n- **Pilotstudie:** 5 vakmensen in slijpen en polijsten, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 25 mensen met een technische achtergrond (23 geanalyseerd), geworven via de deelnemerspool van AIT en onder studenten van de TU Wien, in het Extended Reality Lab van AIT in Wenen.',
             'Deelnemers vulden vooraf een vragenlijst in, na elke conditie een vragenlijst en tot slot een semigestructureerd interview.',
           ],
@@ -283,11 +283,13 @@ export default {
             'Deelnemers wenden snel aan VR en begrepen de toestand van het systeem en hun volgende taak. Nadelen: 11 van de 28 vonden de monitorcondities niet prettig door de slechte resolutie, wisselen tussen werkstuk en monitor was vermoeiend en de headset was zwaar.',
             'Uit deze feedback leidden we vier aanbevelingen af voor VR-gebruikersstudies in HRI:\n- Maak de intenties van de robot transparant.\n- Zorg voor een goed gecontroleerde testomgeving.\n- Houd rekening met ergonomie en vermoeidheid.\n- Maak elementen goed te onderscheiden en realistisch.',
             'Beperkingen zijn de focus op de taak in plaats van op contextfactoren, de invloed van de aanwezigheid van de onderzoeker en van de beloning, bijwerkingen van VR en taalbarrières.',
-            'Ik ben eerste auteur van de workshoppaper over deze aanbevelingen, “Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies” (Zodo et al., 2023), voor VAM-HRI ’23 in Stockholm.',
-            'Mijn idee is uiteindelijk geïmplementeerd door Profactor.',
           ],
-          link: { label: 'Bekijk de oplossing bij Profactor' },
         },
+      ],
+      results: [
+        'Gepubliceerde paper op de [6th International Workshop on Virtual, Augmented, and Mixed-Reality for Human-Robot Interactions](https://publications.ait.ac.at/en/publications/unlocking-the-potential-of-virtual-reality-in-human-robot-interac/) (HRI 2023).',
+        'Concept verder ontwikkeld door onderzoekers van het AIT Center for Technology Experience en gebruikt als basis voor [andere publicaties](https://dl.acm.org/doi/epdf/10.1145/3594739.3610719).',
+        'Geïmplementeerd door industriepartner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
       ],
       learnings: [
         'Mijn vaardigheden in digitaal ontwerp en schetsen aangescherpt.',

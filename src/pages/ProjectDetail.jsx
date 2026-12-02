@@ -83,7 +83,7 @@ export default function ProjectDetail() {
           <Button component={RouterLink} to="/projects" startIcon={<ArrowBackIcon />} sx={{ color: 'inherit', mb: 3, ml: -1 }}>
             {t('detail.back')}
           </Button>
-          <Typography variant="h1" sx={{ fontSize: { xs: '2.5rem', md: '4rem' } }}>{p.title}</Typography>
+          <Typography variant="h1" sx={{ fontSize: { xs: '2.5rem', md: '4rem' } }}>{p.title}{p.emoji && <span aria-hidden="true"> {p.emoji}</span>}</Typography>
           <Typography variant="h5" component="p" sx={{ mt: 1, fontWeight: 400, opacity: 0.9 }}>{p.subtitle}</Typography>
           {/* Tags, white outline on the teal banner */}
           <Stack direction="row" spacing={1} useFlexGap flexWrap="wrap" sx={{ mt: 2.5 }}>
@@ -228,6 +228,38 @@ export default function ProjectDetail() {
                 </Box>
               );
             }
+            // Two columns: text on one side, images stacked on the other (text first on phones)
+            if (step.stack && images.length > 1) {
+              return (
+                <Box key={step.title} id={phaseId(i)} data-index={i} component="section" sx={sectionSx}>
+                  <Grid container spacing={{ xs: 3, md: 6 }} alignItems="flex-start" direction={{ xs: 'column', md: i % 2 === 1 ? 'row-reverse' : 'row' }}>
+                    <Grid size={{ xs: 12, md: 6 }}>{text}</Grid>
+                    <Grid size={{ xs: 12, md: 6 }}>
+                      <Stack spacing={2}>
+                        {images.map((src, k) => (
+                          <Link key={src} href={src} target="_blank" rel="noopener" sx={{ display: 'block' }}>
+                            <Box
+                              component="img"
+                              src={src}
+                              alt={step.imageAlts?.[k] || `${step.title} ${k + 1}`}
+                              loading="lazy"
+                              sx={{ width: '100%', height: 'auto', display: 'block', bgcolor: '#fff', border: '1px solid rgba(0,0,0,0.12)' }}
+                            />
+                            <Box component="span" sx={visuallyHidden}>{t('a11y.newTab')}</Box>
+                          </Link>
+                        ))}
+                      </Stack>
+                      {step.nda && (
+                        <Stack direction="row" spacing={0.75} alignItems="flex-start" sx={{ mt: 1, color: 'text.secondary' }}>
+                          <LockOutlinedIcon sx={{ fontSize: 16, mt: '2px' }} />
+                          <Typography variant="caption">{t(step.nda === 'privacy' ? 'detail.privacy' : 'detail.nda')}</Typography>
+                        </Stack>
+                      )}
+                    </Grid>
+                  </Grid>
+                </Box>
+              );
+            }
             // Text-only phase, or wide phase with figure(s) below the text
             if (step.wide || images.length !== 1) {
               return (
@@ -332,6 +364,7 @@ export default function ProjectDetail() {
 
         {/* Closing lists (each optional) */}
         {[
+          [t('detail.results'), p.results, CheckCircleOutlineIcon, false],
           [t('detail.learnings'), p.learnings, CheckCircleOutlineIcon, false],
           [t('detail.nextSteps'), p.nextSteps, null, true],
         ]
@@ -364,7 +397,7 @@ export default function ProjectDetail() {
                           {t('detail.inProgress')}:
                         </Box>
                       )}
-                      {l}
+                      <RichText text={l} />
                     </Typography>
                   </Stack>
                 ))}

@@ -241,7 +241,7 @@ export default {
           title: 'Enquête contextuelle',
           short: 'Observation et entretiens avec les polisseurs sur site.',
           paragraphs: [
-            'Une enquête contextuelle a été menée lors d’un atelier avec les utilisateurs finaux : nous avons observé les ouvriers chargés du polissage manuel des lavabos et échangé avec eux.',
+            'Une enquête contextuelle a été menée chez [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) lors d’un atelier avec les utilisateurs finaux : nous avons observé les ouvriers chargés du polissage manuel des lavabos et échangé avec eux. Nous avons visité leur atelier à Reichraming (Haute-Autriche).',
           ],
         },
         {
@@ -267,7 +267,7 @@ export default {
           short: 'Étude en RV avec 28 participants, pensée à voix haute.',
           paragraphs: [
             'Un jeune ingénieur de l’équipe a développé une simulation en réalité virtuelle reproduisant les configurations esquissées de façon réaliste et immersive — quatre conditions, présentées dans un ordre aléatoire, selon un plan intra-sujets.',
-            'La simulation a été développée dans **Unity** pour le casque **Varjo XR-3**, avec un modèle du robot UR10 et un stylo imprimé en 3D suivi par un HTC Vive Tracker.',
+            'La simulation a été développée dans **Unity** pour le casque **Varjo XR-3**, avec un URDF du robot UR10 et un stylo imprimé en 3D suivi par un HTC Vive Tracker.',
             '30 personnes ont réalisé la tâche d’inspection et de polissage en RV, jusqu’à 10 minutes par condition, tout en pensant à voix haute ; 28 ont été retenues pour l’analyse :\n- **Étude pilote :** 5 ouvriers qualifiés en ponçage et polissage, dans leur usine en Haute-Autriche.\n- **Étude principale :** 25 personnes au profil technique (23 analysées), recrutées via le panel de participants de l’AIT et parmi les étudiants de la TU Wien, à l’Extended Reality Lab de l’AIT à Vienne.',
             'Les participants ont rempli un questionnaire préalable, un questionnaire après chaque condition et un entretien semi-directif final.',
           ],
@@ -284,11 +284,13 @@ export default {
             'Les participants se sont vite habitués à la RV et comprenaient l’état du système et leur prochaine tâche. En revanche, 11 sur 28 n’ont pas aimé les conditions avec écran à cause de la mauvaise résolution, passer de la pièce à l’écran était fatigant et le casque pesait lourd.',
             'De ces retours, nous avons tiré quatre recommandations pour les études utilisateur en RV dans le domaine HRI :\n- Rendre transparentes les intentions du robot.\n- Offrir un environnement de test bien contrôlé.\n- Tenir compte de l’ergonomie et de la fatigue.\n- Rendre les éléments faciles à distinguer et réalistes.',
             'Les limites comprennent l’accent mis sur la tâche plutôt que sur les facteurs contextuels, l’influence de la présence des chercheurs et de la rémunération, les effets secondaires de la RV et les barrières linguistiques.',
-            'Je suis première autrice de l’article de workshop sur ces recommandations, « Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies » (Zodo et al., 2023), pour VAM-HRI ’23 à Stockholm.',
-            'Mon idée a finalement été mise en œuvre par Profactor.',
           ],
-          link: { label: 'Voir la solution chez Profactor' },
         },
+      ],
+      results: [
+        'Article publié au [6th International Workshop on Virtual, Augmented, and Mixed-Reality for Human-Robot Interactions](https://publications.ait.ac.at/en/publications/unlocking-the-potential-of-virtual-reality-in-human-robot-interac/) (HRI 2023).',
+        'Concept approfondi par des chercheurs de l’AIT Center for Technology Experience et utilisé comme base pour [d’autres publications](https://dl.acm.org/doi/epdf/10.1145/3594739.3610719).',
+        'Mis en œuvre par le partenaire industriel [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
       ],
       learnings: [
         'J’ai affiné mes compétences en design numérique et en esquisse.',

@@ -370,10 +370,11 @@ export const projects = [
       {
         title: 'Contextual inquiry',
         short: 'Observed and interviewed polishing workers on site.',
+        stack: true,
         images: ['images/inquiry.gif', 'images/ait-factory-visit.jpg'],
         imageAlts: ['A worker polishing a washbasin by hand', 'A worker showing the sanding tool next to a washbasin, face pixelated'],
         paragraphs: [
-          'A contextual inquiry was carried out during a workshop with end users: we observed and talked with the workers engaged in the manual polishing of washbasins.',
+          'A contextual inquiry was carried out at [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) during a workshop with end users: we observed and talked with the workers engaged in the manual polishing of washbasins. We visited their workshop in Reichraming (Upper Austria).',
         ],
       },
       {
@@ -401,12 +402,13 @@ export const projects = [
       {
         title: 'User testing',
         short: 'VR study with 28 participants, think-aloud.',
+        stack: true,
         images: ['images/vr-simulation.jpg', 'images/ait-vr-marking.jpg', 'images/ait-vr-testing.jpg'],
-        imageAlts: ['VR simulation of the polishing workstation', 'VR view of the pen marking a defect next to the polishing parameters', 'A participant with a VR headset during the test, faces blurred'],
+        imageAlts: ['VR simulation of the polishing workstation', 'VR view of the pen marking a defect next to the polishing parameters', 'A participant with a VR headset during the test, face blurred, with Eleonora Zodo in the background'],
         nda: 'privacy',
         paragraphs: [
           'A junior engineer on the team developed a Virtual Reality simulation that reproduced the sketched configurations realistically and immersively — four conditions, presented in randomised order, in a within-subject design.',
-          'The simulation was built in **Unity** for the **Varjo XR-3** headset, with a UR10 robot model and a 3D-printed pen tracked by an HTC Vive tracker.',
+          'The simulation was built in **Unity** for the **Varjo XR-3** headset, with a UR10 robot URDF and a 3D-printed pen tracked by an HTC Vive tracker.',
           '30 people performed the inspection and polishing task in VR, up to 10 minutes per condition, while thinking aloud; 28 were included in the analysis:\n- **Pilot study:** 5 skilled grinding and polishing workers, in their factory in Upper Austria.\n- **Main study:** 25 people with a technical background (23 analysed), recruited via the AIT participant pool and among TU Wien students, in the AIT Extended Reality Lab in Vienna.',
           'Participants completed a pre-survey, a post-task questionnaire after each condition and a final semi-structured interview.',
         ],
@@ -414,6 +416,7 @@ export const projects = [
       {
         title: 'Results',
         short: 'Triangulated data into design guidelines.',
+        stack: true,
         images: ['images/analysis-miro.png', 'images/ait-sample-table.png'],
         imageAlts: ['Thematic analysis board with coded interview transcripts', 'Pre-survey scores: total sample (N = 28) ATI 4.54, familiarity with robots 1.69, robot anxiety 2.25, ethical implications 2.25; also by factory and laboratory subsample'],
         wide: true,
@@ -426,14 +429,13 @@ export const projects = [
           'Participants got used to VR quickly and understood the state of the system and their next task. On the downside, 11 of 28 disliked the monitor conditions because of the poor resolution, switching between workpiece and monitor was tiring, and the headset felt heavy.',
           'From this feedback we derived four recommendations for VR user studies in HRI:\n- Make the robot’s intentions transparent.\n- Provide a well-controlled test environment.\n- Keep ergonomics and exhaustion in mind.\n- Make elements easy to distinguish and realistic to look at.',
           'Limitations include the focus on the task rather than on contextual factors, the influence of researcher presence and reward, side effects of VR, and language barriers.',
-          'I am first author of the workshop paper on these recommendations, “Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies” (Zodo et al., 2023), for VAM-HRI ’23 in Stockholm.',
-          'My idea was ultimately implemented by Profactor.',
         ],
-        link: {
-          label: 'See the solution at Profactor',
-          url: 'https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/',
-        },
       },
+    ],
+    results: [
+      'Published paper at the [6th International Workshop on Virtual, Augmented, and Mixed-Reality for Human-Robot Interactions](https://publications.ait.ac.at/en/publications/unlocking-the-potential-of-virtual-reality-in-human-robot-interac/) (HRI 2023).',
+      'Concept further developed by AIT Center for Technology Experience researchers and used as a basis for [additional publications](https://dl.acm.org/doi/epdf/10.1145/3594739.3610719).',
+      'Implemented by the industry partner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
     ],
     learnings: [
       'Sharpened my digital design and sketching skills.',
@@ -445,6 +447,7 @@ export const projects = [
   {
     slug: 'corelab-ux-intern',
     title: 'UX Unicorn',
+    emoji: '🦄',
     subtitle: 'UX Designer Intern in IT consultancy',
     organisation: 'Corelab',
     organisationUrl: 'https://www.corelab.it/',

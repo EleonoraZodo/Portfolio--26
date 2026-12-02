@@ -90,7 +90,7 @@ function CompactCard({ project }) {
         <Media project={project} height={200} />
         <CardContent sx={{ p: 3, flex: 1, display: 'flex', flexDirection: 'column', gap: 1 }}>
           <Typography variant="overline" color="primary" sx={{ lineHeight: 1.4 }}>{project.organisation.split(' — ')[0]}</Typography>
-          <Typography variant="h5" component="h3">{project.title}</Typography>
+          <Typography variant="h5" component="h3">{project.title}{project.emoji && <span aria-hidden="true"> {project.emoji}</span>}</Typography>
           <Typography variant="body2" color="text.secondary"
             sx={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
             {project.summary}
@@ -121,7 +121,7 @@ function FullCard({ project }) {
         </Box>
         <CardContent sx={{ p: { xs: 3, md: 5 }, display: 'flex', flexDirection: 'column', gap: 1.5 }}>
           <Typography variant="overline" color="primary" sx={{ lineHeight: 1.5 }}>{project.organisation}</Typography>
-          <Typography variant="h4" component="h2">{project.title}</Typography>
+          <Typography variant="h4" component="h2">{project.title}{project.emoji && <span aria-hidden="true"> {project.emoji}</span>}</Typography>
           <Typography variant="subtitle1" color="text.secondary">{project.subtitle}</Typography>
           {project.publication && (
             <Chip label={t('card.published', { label: project.publication.label })} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />

@@ -240,7 +240,7 @@ export default {
           title: 'Contextual Inquiry',
           short: 'Polierer vor Ort beobachtet und befragt.',
           paragraphs: [
-            'Im Rahmen eines Workshops mit Endnutzern wurde eine Contextual Inquiry durchgeführt: Wir beobachteten die Beschäftigten beim manuellen Polieren von Waschbecken und sprachen mit ihnen.',
+            'Im Rahmen eines Workshops mit Endnutzern wurde bei [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) eine Contextual Inquiry durchgeführt: Wir beobachteten die Beschäftigten beim manuellen Polieren von Waschbecken und sprachen mit ihnen. Wir besuchten ihre Werkstatt in Reichraming (Oberösterreich).',
           ],
         },
         {
@@ -266,7 +266,7 @@ export default {
           short: 'VR-Studie mit 28 Teilnehmenden, lautes Denken.',
           paragraphs: [
             'Ein Nachwuchsingenieur im Team entwickelte eine Virtual-Reality-Simulation, die die skizzierten Konfigurationen realistisch und immersiv nachbildete — vier Bedingungen in zufälliger Reihenfolge, im Within-Subject-Design.',
-            'Die Simulation wurde in **Unity** für das Headset **Varjo XR-3** umgesetzt, mit einem UR10-Robotermodell und einem 3D-gedruckten Stift, der über einen HTC-Vive-Tracker erfasst wurde.',
+            'Die Simulation wurde in **Unity** für das Headset **Varjo XR-3** umgesetzt, mit einem URDF des UR10-Roboters und einem 3D-gedruckten Stift, der über einen HTC-Vive-Tracker erfasst wurde.',
             '30 Personen führten die Prüf- und Polieraufgabe in VR aus, bis zu 10 Minuten pro Bedingung, und dachten dabei laut; 28 gingen in die Auswertung ein:\n- **Pilotstudie:** 5 Fachkräfte für Schleifen und Polieren, in ihrem Werk in Oberösterreich.\n- **Hauptstudie:** 25 Personen mit technischem Hintergrund (23 ausgewertet), rekrutiert über den Teilnehmerpool des AIT und unter Studierenden der TU Wien, im Extended Reality Lab des AIT in Wien.',
             'Die Teilnehmenden füllten einen Vorab-Fragebogen, nach jeder Bedingung einen Fragebogen und zum Schluss ein halbstrukturiertes Interview aus.',
           ],
@@ -283,11 +283,13 @@ export default {
             'Die Teilnehmenden gewöhnten sich schnell an VR und verstanden den Systemzustand und ihre nächste Aufgabe. Nachteile: 11 von 28 mochten die Monitor-Bedingungen wegen der schlechten Auflösung nicht, der Wechsel zwischen Werkstück und Monitor war anstrengend, und das Headset war schwer.',
             'Aus diesem Feedback leiteten wir vier Empfehlungen für VR-Nutzerstudien in der HRI ab:\n- Die Absichten des Roboters transparent machen.\n- Für eine gut kontrollierte Testumgebung sorgen.\n- Ergonomie und Ermüdung berücksichtigen.\n- Elemente leicht unterscheidbar und realistisch gestalten.',
             'Einschränkungen sind der Fokus auf die Aufgabe statt auf Kontextfaktoren, der Einfluss der Anwesenheit der Forschenden und der Vergütung, Nebenwirkungen von VR sowie Sprachbarrieren.',
-            'Ich bin Erstautorin des Workshop-Papers zu diesen Empfehlungen, „Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies“ (Zodo et al., 2023), für die VAM-HRI ’23 in Stockholm.',
-            'Meine Idee wurde schließlich von Profactor umgesetzt.',
           ],
-          link: { label: 'Zur Lösung bei Profactor' },
         },
+      ],
+      results: [
+        'Veröffentlichtes Paper beim [6th International Workshop on Virtual, Augmented, and Mixed-Reality for Human-Robot Interactions](https://publications.ait.ac.at/en/publications/unlocking-the-potential-of-virtual-reality-in-human-robot-interac/) (HRI 2023).',
+        'Konzept von Forschenden des AIT Center for Technology Experience weiterentwickelt und als Grundlage für [weitere Publikationen](https://dl.acm.org/doi/epdf/10.1145/3594739.3610719) genutzt.',
+        'Vom Industriepartner [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/) umgesetzt.',
       ],
       learnings: [
         'Meine Fähigkeiten in digitalem Design und Skizzieren geschärft.',

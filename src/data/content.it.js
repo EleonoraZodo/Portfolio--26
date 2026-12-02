@@ -240,7 +240,7 @@ export default {
           title: 'Contextual inquiry',
           short: 'Osservati e intervistati i lucidatori sul posto.',
           paragraphs: [
-            'Durante un workshop con gli utenti finali è stata condotta una contextual inquiry: abbiamo osservato e parlato con gli operai addetti alla lucidatura manuale dei lavabi.',
+            'Durante un workshop con gli utenti finali è stata condotta una contextual inquiry presso [Lottmann](https://www.helopal.info/unternehmen/team-lottmann-sanitaer): abbiamo osservato e parlato con gli operai addetti alla lucidatura manuale dei lavabi. Abbiamo visitato la loro officina a Reichraming (Alta Austria).',
           ],
         },
         {
@@ -266,7 +266,7 @@ export default {
           short: 'Studio in VR con 28 partecipanti, think-aloud.',
           paragraphs: [
             'Un ingegnere junior del team ha sviluppato una simulazione in realtà virtuale che riproduceva le configurazioni in modo realistico e immersivo: quattro condizioni, presentate in ordine casuale, con un disegno within-subject.',
-            'La simulazione è stata realizzata in **Unity** per il visore **Varjo XR-3**, con un modello del robot UR10 e una penna stampata in 3D tracciata da un HTC Vive Tracker.',
+            'La simulazione è stata realizzata in **Unity** per il visore **Varjo XR-3**, con un URDF del robot UR10 e una penna stampata in 3D tracciata da un HTC Vive Tracker.',
             '30 persone hanno svolto il compito di ispezione e lucidatura in VR, fino a 10 minuti per condizione, pensando ad alta voce; 28 sono state incluse nell’analisi:\n- **Studio pilota:** 5 operai specializzati in levigatura e lucidatura, nella loro fabbrica in Alta Austria.\n- **Studio principale:** 25 persone con un profilo tecnico (23 analizzate), reclutate tramite il panel di partecipanti dell’AIT e tra gli studenti della TU Wien, nell’Extended Reality Lab dell’AIT a Vienna.',
             'I partecipanti hanno compilato un questionario iniziale, un questionario dopo ogni condizione e un’intervista finale semi-strutturata.',
           ],
@@ -283,11 +283,13 @@ export default {
             'I partecipanti si sono abituati in fretta alla VR e capivano lo stato del sistema e il compito successivo. Tra gli svantaggi, a 11 su 28 non sono piaciute le condizioni con il monitor per la scarsa risoluzione, passare dal pezzo al monitor era faticoso e il visore era pesante.',
             'Da questo feedback abbiamo ricavato quattro raccomandazioni per studi con utenti in VR nell’ambito HRI:\n- Rendere trasparenti le intenzioni del robot.\n- Garantire un ambiente di test ben controllato.\n- Tenere conto di ergonomia e affaticamento.\n- Rendere gli elementi facili da distinguere e realistici.',
             'Tra i limiti: l’attenzione al compito più che ai fattori contestuali, l’influenza della presenza dei ricercatori e della ricompensa, gli effetti collaterali della VR e le barriere linguistiche.',
-            'Sono prima autrice dell’articolo di workshop su queste raccomandazioni, “Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies” (Zodo et al., 2023), per VAM-HRI ’23 a Stoccolma.',
-            'La mia idea è stata infine realizzata da Profactor.',
           ],
-          link: { label: 'Vedi la soluzione su Profactor' },
         },
+      ],
+      results: [
+        'Articolo pubblicato al [6th International Workshop on Virtual, Augmented, and Mixed-Reality for Human-Robot Interactions](https://publications.ait.ac.at/en/publications/unlocking-the-potential-of-virtual-reality-in-human-robot-interac/) (HRI 2023).',
+        'Concept sviluppato ulteriormente dai ricercatori dell’AIT Center for Technology Experience e usato come base per [altre pubblicazioni](https://dl.acm.org/doi/epdf/10.1145/3594739.3610719).',
+        'Realizzato dal partner industriale [Profactor](https://www.profactor.at/solution/automatisierung-fuer-die-flexible-fertigung/).',
       ],
       learnings: [
         'Ho affinato le mie competenze di design digitale e di sketching.',
