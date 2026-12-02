@@ -324,6 +324,7 @@ export const projects = [
   },
   {
     slug: 'polishing-5-0',
+    masterThesis: true,
     title: 'Polishing 5.0',
     subtitle: 'Design of a projection-based interface for human–robot collaboration',
     organisation: 'Austrian Institute of Technology — Center for Technology Experience',

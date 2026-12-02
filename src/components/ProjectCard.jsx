@@ -132,6 +132,9 @@ function FullCard({ project }) {
           {project.ongoing && (
             <Chip label={t('card.ongoing')} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
           )}
+          {project.masterThesis && (
+            <Chip label={t('card.masterThesis')} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
+          )}
           {project.implementation && (
             <Chip label={t('card.implemented', { label: project.implementation.label })} color="primary" size="small" sx={{ alignSelf: 'flex-start' }} />
           )}
