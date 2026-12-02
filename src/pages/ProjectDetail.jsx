@@ -244,7 +244,7 @@ export default function ProjectDetail() {
                             <Box
                               component="img"
                               src={src}
-                              alt={`${step.title} ${k + 1}`}
+                              alt={step.imageAlts?.[k] || `${step.title} ${k + 1}`}
                               loading="lazy"
                               sx={{
                                 width: '100%', aspectRatio: '4 / 3', objectFit: 'contain', display: 'block',
@@ -256,6 +256,12 @@ export default function ProjectDetail() {
                         </Grid>
                       ))}
                     </Grid>
+                  )}
+                  {images.length > 1 && step.nda && (
+                    <Stack direction="row" spacing={0.75} alignItems="flex-start" sx={{ mt: 1, color: 'text.secondary' }}>
+                      <LockOutlinedIcon sx={{ fontSize: 16, mt: '2px' }} />
+                      <Typography variant="caption">{t(step.nda === 'privacy' ? 'detail.privacy' : 'detail.nda')}</Typography>
+                    </Stack>
                   )}
                   {/* Optional text that follows the figures */}
                   {step.after?.length > 0 && (

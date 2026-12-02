@@ -248,6 +248,7 @@ export default {
           short: 'Ein zaunloses Mensch-Roboter-Szenario modelliert.',
           paragraphs: [
             'Die in der Fertigung gesammelten Informationen dienten dazu, ein neues Nutzungsszenario zu modellieren: eine gemeinsame, zaunlose Zusammenarbeit von Roboter und menschlichem Bediener bei Qualitätsprüfung und Polieren keramischer Becken.',
+            'Die Nutzungsszenarien wurden gemeinsam mit Profactor entwickelt und validiert.',
           ],
         },
         {
@@ -266,7 +267,7 @@ export default {
           paragraphs: [
             'Ein Nachwuchsingenieur im Team entwickelte eine Virtual-Reality-Simulation, die die skizzierten Konfigurationen realistisch und immersiv nachbildete — vier Bedingungen in zufälliger Reihenfolge, im Within-Subject-Design.',
             'Die Simulation wurde in **Unity** für das Headset **Varjo XR-3** umgesetzt, mit einem UR10-Robotermodell und einem 3D-gedruckten Stift, der über einen HTC-Vive-Tracker erfasst wurde.',
-            '28 Teilnehmende führten die Prüf- und Polieraufgabe in VR aus, bis zu 10 Minuten pro Bedingung, und dachten dabei laut:\n- **Pilotstudie:** 5 Fachkräfte für Schleifen und Polieren, in ihrem Werk in Oberösterreich.\n- **Hauptstudie:** 23 Personen mit technischem Hintergrund, im Extended Reality Lab des AIT in Wien.',
+            '30 Personen führten die Prüf- und Polieraufgabe in VR aus, bis zu 10 Minuten pro Bedingung, und dachten dabei laut; 28 gingen in die Auswertung ein:\n- **Pilotstudie:** 5 Fachkräfte für Schleifen und Polieren, in ihrem Werk in Oberösterreich.\n- **Hauptstudie:** 25 Personen mit technischem Hintergrund (23 ausgewertet), rekrutiert über den Teilnehmerpool des AIT und unter Studierenden der TU Wien, im Extended Reality Lab des AIT in Wien.',
             'Die Teilnehmenden füllten einen Vorab-Fragebogen, nach jeder Bedingung einen Fragebogen und zum Schluss ein halbstrukturiertes Interview aus.',
           ],
         },
@@ -275,9 +276,13 @@ export default {
           short: 'Daten zu Gestaltungsrichtlinien trianguliert.',
           paragraphs: [
             'Um die Bedingungen zu vergleichen, kombinierten wir die Aufgabenleistung in der VR-Simulation mit Selbstauskünften aus den Fragebögen und einer thematischen Analyse von Interviewtranskripten und Beobachtungsnotizen.',
-            'Keine der Konfigurationen erwies sich als signifikant besser. Die ursprüngliche Forschungsfrage blieb offen, doch die Studie lieferte zentrale Gestaltungsrichtlinien für die Weiterentwicklung der Lösung.',
+            'Die Stichprobe (29 % Frauen, 71 % Männer) war altersgemischt und Technik gegenüber insgesamt positiv eingestellt.',
+            '**Aufgabenleistung:** Wenn die Teilnehmenden nur über den Monitor arbeiteten (C4), waren sie signifikant schneller und produktiver, doch die schlechte Auflösung erschwerte eine sorgfältige Fehlererkennung. C1 war der beste Kompromiss aus Bearbeitungszeit, fertigen Werkstücken und übersehenen Fehlern.',
+            '**Subjektives Erleben:** Keine der vier Konfigurationen hob sich signifikant ab; jede hatte Vor- und Nachteile und Verbesserungspotenzial.',
+            'Daraus ergaben sich vier Gestaltungsrichtlinien für die nächste Version:\n- Bewegung und verteilte Interaktion vermeiden.\n- Bei einer anpassbaren Mixed-Reality-Lösung bleiben.\n- Einen mobilen Monitor mit Zoom und einstellbarer Helligkeit verwenden, für den Überblick über die zu polierende Fläche und die Fernsteuerung des Roboters.\n- Das Waschbecken als Referenz zum Markieren der Fehler nutzen und es später durch Ertasten prüfen.',
             'Die Teilnehmenden gewöhnten sich schnell an VR und verstanden den Systemzustand und ihre nächste Aufgabe. Nachteile: 11 von 28 mochten die Monitor-Bedingungen wegen der schlechten Auflösung nicht, der Wechsel zwischen Werkstück und Monitor war anstrengend, und das Headset war schwer.',
             'Aus diesem Feedback leiteten wir vier Empfehlungen für VR-Nutzerstudien in der HRI ab:\n- Die Absichten des Roboters transparent machen.\n- Für eine gut kontrollierte Testumgebung sorgen.\n- Ergonomie und Ermüdung berücksichtigen.\n- Elemente leicht unterscheidbar und realistisch gestalten.',
+            'Einschränkungen sind der Fokus auf die Aufgabe statt auf Kontextfaktoren, der Einfluss der Anwesenheit der Forschenden und der Vergütung, Nebenwirkungen von VR sowie Sprachbarrieren.',
             'Ich bin Erstautorin des Workshop-Papers zu diesen Empfehlungen, „Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies“ (Zodo et al., 2023), für die VAM-HRI ’23 in Stockholm.',
             'Meine Idee wurde schließlich von Profactor umgesetzt.',
           ],

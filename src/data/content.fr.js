@@ -249,6 +249,7 @@ export default {
           short: 'Modélisation d’un scénario humain-robot sans barrière.',
           paragraphs: [
             'Les informations recueillies en atelier ont servi à modéliser un nouveau scénario d’usage : une collaboration conjointe et sans barrière entre un robot et un opérateur humain pour l’inspection qualité et le polissage de vasques en céramique.',
+            'Les scénarios d’usage ont été développés et validés avec Profactor.',
           ],
         },
         {
@@ -267,7 +268,7 @@ export default {
           paragraphs: [
             'Un jeune ingénieur de l’équipe a développé une simulation en réalité virtuelle reproduisant les configurations esquissées de façon réaliste et immersive — quatre conditions, présentées dans un ordre aléatoire, selon un plan intra-sujets.',
             'La simulation a été développée dans **Unity** pour le casque **Varjo XR-3**, avec un modèle du robot UR10 et un stylo imprimé en 3D suivi par un HTC Vive Tracker.',
-            '28 participants ont réalisé la tâche d’inspection et de polissage en RV, jusqu’à 10 minutes par condition, tout en pensant à voix haute :\n- **Étude pilote :** 5 ouvriers qualifiés en ponçage et polissage, dans leur usine en Haute-Autriche.\n- **Étude principale :** 23 personnes au profil technique, à l’Extended Reality Lab de l’AIT à Vienne.',
+            '30 personnes ont réalisé la tâche d’inspection et de polissage en RV, jusqu’à 10 minutes par condition, tout en pensant à voix haute ; 28 ont été retenues pour l’analyse :\n- **Étude pilote :** 5 ouvriers qualifiés en ponçage et polissage, dans leur usine en Haute-Autriche.\n- **Étude principale :** 25 personnes au profil technique (23 analysées), recrutées via le panel de participants de l’AIT et parmi les étudiants de la TU Wien, à l’Extended Reality Lab de l’AIT à Vienne.',
             'Les participants ont rempli un questionnaire préalable, un questionnaire après chaque condition et un entretien semi-directif final.',
           ],
         },
@@ -276,9 +277,13 @@ export default {
           short: 'Données triangulées en recommandations de conception.',
           paragraphs: [
             'Nous avons combiné la performance dans la simulation en RV, les auto-évaluations des questionnaires et une analyse thématique des transcriptions d’entretiens et des notes d’observation pour comparer les conditions.',
-            'Aucune configuration ne s’est révélée significativement meilleure. La question de recherche initiale est restée ouverte, mais l’étude a produit des recommandations de conception clés pour le développement futur de la solution.',
+            'L’échantillon (29 % de femmes, 71 % d’hommes) était varié en âge et globalement favorable à la technologie.',
+            '**Performance :** les participants étaient significativement plus rapides et productifs en travaillant uniquement avec l’écran (C4), mais sa mauvaise résolution gênait une détection soigneuse des défauts. C1 était le meilleur compromis entre temps, pièces livrées et défauts manqués.',
+            '**Expérience subjective :** aucune des quatre configurations ne s’est démarquée significativement ; chacune avait des avantages et des inconvénients, avec une marge d’amélioration.',
+            'Quatre recommandations de conception en sont ressorties pour la version suivante :\n- Éviter les déplacements et l’interaction répartie.\n- Conserver une solution de réalité mixte personnalisable.\n- Utiliser un écran mobile avec zoom et luminosité réglable, pour avoir une vue d’ensemble de la zone à polir et commander le robot à distance.\n- Utiliser la vasque comme référence pour marquer les défauts, puis la vérifier au toucher.',
             'Les participants se sont vite habitués à la RV et comprenaient l’état du système et leur prochaine tâche. En revanche, 11 sur 28 n’ont pas aimé les conditions avec écran à cause de la mauvaise résolution, passer de la pièce à l’écran était fatigant et le casque pesait lourd.',
             'De ces retours, nous avons tiré quatre recommandations pour les études utilisateur en RV dans le domaine HRI :\n- Rendre transparentes les intentions du robot.\n- Offrir un environnement de test bien contrôlé.\n- Tenir compte de l’ergonomie et de la fatigue.\n- Rendre les éléments faciles à distinguer et réalistes.',
+            'Les limites comprennent l’accent mis sur la tâche plutôt que sur les facteurs contextuels, l’influence de la présence des chercheurs et de la rémunération, les effets secondaires de la RV et les barrières linguistiques.',
             'Je suis première autrice de l’article de workshop sur ces recommandations, « Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies » (Zodo et al., 2023), pour VAM-HRI ’23 à Stockholm.',
             'Mon idée a finalement été mise en œuvre par Profactor.',
           ],

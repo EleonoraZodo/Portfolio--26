@@ -248,6 +248,7 @@ export default {
           short: 'Een hekloos mens-robotscenario gemodelleerd.',
           paragraphs: [
             'De informatie van de werkvloer werd gebruikt om een nieuw gebruiksscenario te modelleren: een gezamenlijke, hekloze samenwerking tussen een robot en een menselijke operator voor de kwaliteitsinspectie en het polijsten van keramische wastafels.',
+            'De gebruiksscenario’s werden samen met Profactor ontwikkeld en gevalideerd.',
           ],
         },
         {
@@ -266,7 +267,7 @@ export default {
           paragraphs: [
             'Een junior ingenieur uit het team ontwikkelde een virtualrealitysimulatie die de geschetste configuraties realistisch en meeslepend nabootste — vier condities, in willekeurige volgorde aangeboden, in een within-subjectsopzet.',
             'De simulatie werd gebouwd in **Unity** voor de **Varjo XR-3**-headset, met een UR10-robotmodel en een 3D-geprinte pen die werd gevolgd door een HTC Vive Tracker.',
-            '28 deelnemers voerden de inspectie- en polijsttaak in VR uit, maximaal 10 minuten per conditie, terwijl ze hardop dachten:\n- **Pilotstudie:** 5 vakmensen in slijpen en polijsten, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 23 mensen met een technische achtergrond, in het Extended Reality Lab van AIT in Wenen.',
+            '30 mensen voerden de inspectie- en polijsttaak in VR uit, maximaal 10 minuten per conditie, terwijl ze hardop dachten; 28 werden in de analyse meegenomen:\n- **Pilotstudie:** 5 vakmensen in slijpen en polijsten, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 25 mensen met een technische achtergrond (23 geanalyseerd), geworven via de deelnemerspool van AIT en onder studenten van de TU Wien, in het Extended Reality Lab van AIT in Wenen.',
             'Deelnemers vulden vooraf een vragenlijst in, na elke conditie een vragenlijst en tot slot een semigestructureerd interview.',
           ],
         },
@@ -275,9 +276,13 @@ export default {
           short: 'Data getrianguleerd tot ontwerprichtlijnen.',
           paragraphs: [
             'We combineerden de taakprestaties in de VR-simulatie met zelfrapportages uit vragenlijsten en een thematische analyse van interviewtranscripten en observatienotities om de condities te vergelijken.',
-            'Geen van de configuraties bleek significant beter. De oorspronkelijke onderzoeksvraag bleef open, maar de studie leverde belangrijke ontwerprichtlijnen op voor de verdere ontwikkeling van de oplossing.',
+            'De steekproef (29% vrouwen, 71% mannen) was gevarieerd in leeftijd en over het algemeen positief over technologie.',
+            '**Taakprestatie:** deelnemers waren significant sneller en productiever wanneer ze alleen met de monitor werkten (C4), maar de slechte resolutie bemoeilijkte een zorgvuldige defectdetectie. C1 was het beste compromis tussen tijd, afgeleverde stukken en gemiste defecten.',
+            '**Subjectieve ervaring:** geen van de vier configuraties sprong er significant uit; elk had voor- en nadelen en ruimte voor verbetering.',
+            'Daaruit kwamen vier ontwerprichtlijnen voor de volgende versie:\n- Vermijd beweging en verspreide interactie.\n- Houd vast aan een aanpasbare Mixed Reality-oplossing.\n- Gebruik een mobiele monitor met zoom en instelbare helderheid, voor overzicht van het te polijsten gebied en bediening van de robot op afstand.\n- Gebruik de wastafel als referentie om defecten te markeren en controleer die later op de tast.',
             'Deelnemers wenden snel aan VR en begrepen de toestand van het systeem en hun volgende taak. Nadelen: 11 van de 28 vonden de monitorcondities niet prettig door de slechte resolutie, wisselen tussen werkstuk en monitor was vermoeiend en de headset was zwaar.',
             'Uit deze feedback leidden we vier aanbevelingen af voor VR-gebruikersstudies in HRI:\n- Maak de intenties van de robot transparant.\n- Zorg voor een goed gecontroleerde testomgeving.\n- Houd rekening met ergonomie en vermoeidheid.\n- Maak elementen goed te onderscheiden en realistisch.',
+            'Beperkingen zijn de focus op de taak in plaats van op contextfactoren, de invloed van de aanwezigheid van de onderzoeker en van de beloning, bijwerkingen van VR en taalbarrières.',
             'Ik ben eerste auteur van de workshoppaper over deze aanbevelingen, “Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies” (Zodo et al., 2023), voor VAM-HRI ’23 in Stockholm.',
             'Mijn idee is uiteindelijk geïmplementeerd door Profactor.',
           ],

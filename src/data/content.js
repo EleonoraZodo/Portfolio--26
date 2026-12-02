@@ -370,7 +370,8 @@ export const projects = [
       {
         title: 'Contextual inquiry',
         short: 'Observed and interviewed polishing workers on site.',
-        image: 'images/inquiry.gif',
+        images: ['images/inquiry.gif', 'images/ait-factory-visit.jpg'],
+        imageAlts: ['A worker polishing a washbasin by hand', 'A worker showing the sanding tool next to a washbasin, face pixelated'],
         paragraphs: [
           'A contextual inquiry was carried out during a workshop with end users: we observed and talked with the workers engaged in the manual polishing of washbasins.',
         ],
@@ -382,6 +383,7 @@ export const projects = [
         imageMaxWidth: 360,
         paragraphs: [
           'The information collected on the shop floor was used to model a new use scenario: a joint, fenceless collaboration between a robot and a human operator for the quality inspection and polishing of ceramic basins.',
+          'The use scenarios were developed and validated with Profactor.',
         ],
       },
       {
@@ -399,24 +401,31 @@ export const projects = [
       {
         title: 'User testing',
         short: 'VR study with 28 participants, think-aloud.',
-        image: 'images/vr-simulation.jpg',
+        images: ['images/vr-simulation.jpg', 'images/ait-vr-marking.jpg', 'images/ait-vr-testing.jpg'],
+        imageAlts: ['VR simulation of the polishing workstation', 'VR view of the pen marking a defect next to the polishing parameters', 'A participant with a VR headset during the test, faces blurred'],
+        nda: 'privacy',
         paragraphs: [
           'A junior engineer on the team developed a Virtual Reality simulation that reproduced the sketched configurations realistically and immersively — four conditions, presented in randomised order, in a within-subject design.',
           'The simulation was built in **Unity** for the **Varjo XR-3** headset, with a UR10 robot model and a 3D-printed pen tracked by an HTC Vive tracker.',
-          '28 participants performed the inspection and polishing task in VR, up to 10 minutes per condition, while thinking aloud:\n- **Pilot study:** 5 skilled grinding and polishing workers, in their factory in Upper Austria.\n- **Main study:** 23 people with a technical background, in the AIT Extended Reality Lab in Vienna.',
+          '30 people performed the inspection and polishing task in VR, up to 10 minutes per condition, while thinking aloud; 28 were included in the analysis:\n- **Pilot study:** 5 skilled grinding and polishing workers, in their factory in Upper Austria.\n- **Main study:** 25 people with a technical background (23 analysed), recruited via the AIT participant pool and among TU Wien students, in the AIT Extended Reality Lab in Vienna.',
           'Participants completed a pre-survey, a post-task questionnaire after each condition and a final semi-structured interview.',
         ],
       },
       {
         title: 'Results',
         short: 'Triangulated data into design guidelines.',
-        image: 'images/analysis-miro.png',
+        images: ['images/analysis-miro.png', 'images/ait-sample-table.png'],
+        imageAlts: ['Thematic analysis board with coded interview transcripts', 'Pre-survey scores: total sample (N = 28) ATI 4.54, familiarity with robots 1.69, robot anxiety 2.25, ethical implications 2.25; also by factory and laboratory subsample'],
         wide: true,
         paragraphs: [
           'We combined task performance in the VR simulation with survey self-reports and a thematic analysis of interview transcripts and observation notes to compare the conditions.',
-          'None of the configurations emerged as significantly better. The original research question stayed open, but the study produced key design guidelines for the future development of the solution.',
+          'The sample (29% women, 71% men) was varied in age and generally favourable towards technology.',
+          '**Task performance:** participants were significantly quicker and more productive when working only via the monitor (C4), but its poor resolution hindered careful defect detection. C1 was the best compromise across completion time, delivered items and missed defects.',
+          '**Subjective experience:** none of the four configurations stood out significantly; each had pros and cons, with room for improvement.',
+          'Four design guidelines emerged for the next version:\n- Avoid movement and distributed interaction.\n- Stick to a customizable Mixed Reality solution.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
           'Participants got used to VR quickly and understood the state of the system and their next task. On the downside, 11 of 28 disliked the monitor conditions because of the poor resolution, switching between workpiece and monitor was tiring, and the headset felt heavy.',
           'From this feedback we derived four recommendations for VR user studies in HRI:\n- Make the robot’s intentions transparent.\n- Provide a well-controlled test environment.\n- Keep ergonomics and exhaustion in mind.\n- Make elements easy to distinguish and realistic to look at.',
+          'Limitations include the focus on the task rather than on contextual factors, the influence of researcher presence and reward, side effects of VR, and language barriers.',
           'I am first author of the workshop paper on these recommendations, “Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies” (Zodo et al., 2023), for VAM-HRI ’23 in Stockholm.',
           'My idea was ultimately implemented by Profactor.',
         ],

@@ -248,6 +248,7 @@ export default {
           short: 'Modelado de un escenario humano-robot sin vallas.',
           paragraphs: [
             'La información recogida en planta sirvió para modelar un nuevo escenario de uso: una colaboración conjunta y sin vallas entre un robot y un operario humano para la inspección de calidad y el pulido de lavabos de cerámica.',
+            'Los escenarios de uso se desarrollaron y validaron con Profactor.',
           ],
         },
         {
@@ -266,7 +267,7 @@ export default {
           paragraphs: [
             'Un ingeniero júnior del equipo desarrolló una simulación de realidad virtual que reproducía las configuraciones bocetadas de forma realista e inmersiva: cuatro condiciones, presentadas en orden aleatorio, en un diseño intrasujeto.',
             'La simulación se desarrolló en **Unity** para el visor **Varjo XR-3**, con un modelo del robot UR10 y un lápiz impreso en 3D seguido por un HTC Vive Tracker.',
-            '28 participantes realizaron la tarea de inspección y pulido en RV, hasta 10 minutos por condición, mientras pensaban en voz alta:\n- **Estudio piloto:** 5 trabajadores cualificados en lijado y pulido, en su fábrica de la Alta Austria.\n- **Estudio principal:** 23 personas con perfil técnico, en el Extended Reality Lab del AIT en Viena.',
+            '30 personas realizaron la tarea de inspección y pulido en RV, hasta 10 minutos por condición, mientras pensaban en voz alta; 28 se incluyeron en el análisis:\n- **Estudio piloto:** 5 trabajadores cualificados en lijado y pulido, en su fábrica de la Alta Austria.\n- **Estudio principal:** 25 personas con perfil técnico (23 analizadas), reclutadas a través del panel de participantes del AIT y entre estudiantes de la TU Wien, en el Extended Reality Lab del AIT en Viena.',
             'Los participantes completaron una encuesta previa, un cuestionario después de cada condición y una entrevista semiestructurada final.',
           ],
         },
@@ -275,9 +276,13 @@ export default {
           short: 'Datos triangulados en directrices de diseño.',
           paragraphs: [
             'Combinamos el rendimiento en la simulación de RV con las respuestas de los cuestionarios y un análisis temático de las transcripciones de entrevistas y las notas de observación para comparar las condiciones.',
-            'Ninguna configuración resultó significativamente mejor. La pregunta de investigación original quedó abierta, pero el estudio aportó directrices de diseño clave para el desarrollo futuro de la solución.',
+            'La muestra (29 % mujeres, 71 % hombres) era variada en edad y en general favorable a la tecnología.',
+            '**Rendimiento en la tarea:** los participantes fueron significativamente más rápidos y productivos al trabajar solo con el monitor (C4), pero su mala resolución dificultaba detectar los defectos con cuidado. C1 fue el mejor compromiso entre tiempo, piezas entregadas y defectos no detectados.',
+            '**Experiencia subjetiva:** ninguna de las cuatro configuraciones destacó de forma significativa; cada una tenía ventajas e inconvenientes y margen de mejora.',
+            'De ahí surgieron cuatro directrices de diseño para la siguiente versión:\n- Evitar el movimiento y la interacción distribuida.\n- Mantener una solución de realidad mixta personalizable.\n- Usar un monitor móvil con zoom y brillo ajustable, para tener una visión general de la zona a pulir y controlar el robot a distancia.\n- Usar el lavabo como referencia para marcar los defectos y comprobarlo después al tacto.',
             'Los participantes se acostumbraron rápido a la RV y entendieron el estado del sistema y su siguiente tarea. Como inconvenientes, a 11 de 28 no les gustaron las condiciones con monitor por la mala resolución, alternar entre la pieza y el monitor resultaba cansado y el visor pesaba.',
             'A partir de estos comentarios derivamos cuatro recomendaciones para estudios con usuarios en RV en HRI:\n- Hacer transparentes las intenciones del robot.\n- Ofrecer un entorno de prueba bien controlado.\n- Tener en cuenta la ergonomía y el cansancio.\n- Hacer que los elementos sean fáciles de distinguir y realistas.',
+            'Entre las limitaciones están el foco en la tarea más que en los factores contextuales, la influencia de la presencia del investigador y de la recompensa, los efectos secundarios de la RV y las barreras lingüísticas.',
             'Soy primera autora del artículo de workshop sobre estas recomendaciones, “Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies” (Zodo et al., 2023), para VAM-HRI ’23 en Estocolmo.',
             'Mi idea fue finalmente implementada por Profactor.',
           ],

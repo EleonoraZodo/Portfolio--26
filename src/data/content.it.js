@@ -248,6 +248,7 @@ export default {
           short: 'Modellato uno scenario umano-robot senza recinzioni.',
           paragraphs: [
             'Le informazioni raccolte in reparto sono servite a modellare un nuovo scenario d’uso: una collaborazione congiunta e senza recinzioni tra un robot e un operatore umano per l’ispezione di qualità e la lucidatura dei lavabi in ceramica.',
+            'Gli scenari d’uso sono stati sviluppati e validati con Profactor.',
           ],
         },
         {
@@ -266,7 +267,7 @@ export default {
           paragraphs: [
             'Un ingegnere junior del team ha sviluppato una simulazione in realtà virtuale che riproduceva le configurazioni in modo realistico e immersivo: quattro condizioni, presentate in ordine casuale, con un disegno within-subject.',
             'La simulazione è stata realizzata in **Unity** per il visore **Varjo XR-3**, con un modello del robot UR10 e una penna stampata in 3D tracciata da un HTC Vive Tracker.',
-            '28 partecipanti hanno svolto il compito di ispezione e lucidatura in VR, fino a 10 minuti per condizione, pensando ad alta voce:\n- **Studio pilota:** 5 operai specializzati in levigatura e lucidatura, nella loro fabbrica in Alta Austria.\n- **Studio principale:** 23 persone con un profilo tecnico, nell’Extended Reality Lab dell’AIT a Vienna.',
+            '30 persone hanno svolto il compito di ispezione e lucidatura in VR, fino a 10 minuti per condizione, pensando ad alta voce; 28 sono state incluse nell’analisi:\n- **Studio pilota:** 5 operai specializzati in levigatura e lucidatura, nella loro fabbrica in Alta Austria.\n- **Studio principale:** 25 persone con un profilo tecnico (23 analizzate), reclutate tramite il panel di partecipanti dell’AIT e tra gli studenti della TU Wien, nell’Extended Reality Lab dell’AIT a Vienna.',
             'I partecipanti hanno compilato un questionario iniziale, un questionario dopo ogni condizione e un’intervista finale semi-strutturata.',
           ],
         },
@@ -275,9 +276,13 @@ export default {
           short: 'Dati triangolati in linee guida di design.',
           paragraphs: [
             'Per confrontare le condizioni abbiamo combinato le prestazioni nella simulazione in VR, le autovalutazioni dei questionari e un’analisi tematica delle trascrizioni delle interviste e delle note di osservazione.',
-            'Nessuna configurazione è risultata significativamente migliore. La domanda di ricerca iniziale è rimasta aperta, ma lo studio ha prodotto linee guida di design chiave per lo sviluppo futuro della soluzione.',
+            'Il campione (29% donne, 71% uomini) era eterogeneo per età e in generale ben disposto verso la tecnologia.',
+            '**Prestazioni nel compito:** i partecipanti sono stati significativamente più rapidi e produttivi lavorando solo con il monitor (C4), ma la scarsa risoluzione ostacolava un’individuazione accurata dei difetti. C1 è stata il miglior compromesso tra tempo, pezzi consegnati e difetti mancati.',
+            '**Esperienza soggettiva:** nessuna delle quattro configurazioni si è distinta in modo significativo; ognuna aveva pro e contro e margini di miglioramento.',
+            'Ne sono emerse quattro linee guida di design per la versione successiva:\n- Evitare gli spostamenti e l’interazione distribuita.\n- Mantenere una soluzione in realtà mista personalizzabile.\n- Usare un monitor mobile con zoom e luminosità regolabile, per avere una panoramica dell’area da lucidare e controllare il robot a distanza.\n- Usare il lavabo come riferimento per segnare i difetti e verificarlo poi al tatto.',
             'I partecipanti si sono abituati in fretta alla VR e capivano lo stato del sistema e il compito successivo. Tra gli svantaggi, a 11 su 28 non sono piaciute le condizioni con il monitor per la scarsa risoluzione, passare dal pezzo al monitor era faticoso e il visore era pesante.',
             'Da questo feedback abbiamo ricavato quattro raccomandazioni per studi con utenti in VR nell’ambito HRI:\n- Rendere trasparenti le intenzioni del robot.\n- Garantire un ambiente di test ben controllato.\n- Tenere conto di ergonomia e affaticamento.\n- Rendere gli elementi facili da distinguere e realistici.',
+            'Tra i limiti: l’attenzione al compito più che ai fattori contestuali, l’influenza della presenza dei ricercatori e della ricompensa, gli effetti collaterali della VR e le barriere linguistiche.',
             'Sono prima autrice dell’articolo di workshop su queste raccomandazioni, “Unlocking the Potential of Virtual Reality in Human Robot Interaction: Insights for User Studies” (Zodo et al., 2023), per VAM-HRI ’23 a Stoccolma.',
             'La mia idea è stata infine realizzata da Profactor.',
           ],
