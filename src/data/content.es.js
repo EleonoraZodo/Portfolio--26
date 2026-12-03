@@ -497,17 +497,17 @@ export default {
       brief:
         'Proyecto en grupo: diseño de una plataforma de e-learning para alumnado con dificultades de aprendizaje, supervisado por psicólogos cognitivos y desarrolladores web.',
       steps: [
-        { title: 'Definir pautas', text: 'Principios WCAG y revisión bibliográfica. Me centré en la dislexia y en la enseñanza a alumnado con dislexia.' },
+        { title: 'Diseñar para la accesibilidad', text: 'Revisión de los principios WCAG y de la literatura para diseñar una plataforma de aprendizaje para alumnado con dislexia.' },
         { title: 'Iterar mediante críticas periódicas con las partes interesadas', text: 'Ronda de preguntas con el comité de expertos sobre usuarios finales, contexto de uso y funciones clave. Trabajamos en la interfaz del profesorado.' },
         { title: 'Arquitectura de la información', text: 'Diagramas entidad-relación y modelos de tareas para escenarios como la enseñanza síncrona frente a la asíncrona.' },
-        { title: 'Pensar > Diseñar > Evaluar', text: 'Bocetos en papel y luego wireframes en InVision y Miro, revisados tras reuniones periódicas con los expertos.' },
+        { title: 'Pensar > Diseñar > Evaluar', text: 'Bocetos en papel y luego wireframes en InVision y Miro.' },
       ],
       result:
         'Un mock-up que expertos y profesores calificaron con la nota máxima, que se integrará en la plataforma completa para escuelas de Trentino-Alto Adigio, Italia.',
       learnings: [
         'Trabajo en equipo entre informática, informática de medios y psicología.',
         'Diagramas para seguir el flujo de trabajo del usuario e identificar funciones clave.',
-        'Habilidades de presentación y mediación con el comité de expertos.',
+        'Coordinación con las partes interesadas.',
       ],
     },
   ],

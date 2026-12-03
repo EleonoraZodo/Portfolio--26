@@ -497,17 +497,17 @@ export default {
       brief:
         'Gruppenprojekt: Gestaltung einer E-Learning-Plattform für Schüler:innen mit Lernschwierigkeiten, betreut von Kognitionspsycholog:innen und Webentwickler:innen.',
       steps: [
-        { title: 'Richtlinien festlegen', text: 'WCAG-Prinzipien und Literaturrecherche. Ich habe mich auf Legasthenie und den Unterricht für legasthene Schüler:innen konzentriert.' },
+        { title: 'Barrierefrei gestalten', text: 'Analyse der WCAG-Prinzipien und Literaturrecherche, um eine Lernplattform für Schüler:innen mit Legasthenie zu gestalten.' },
         { title: 'Iterieren durch regelmäßige Kritiken mit Stakeholdern', text: 'Fragerunde mit dem Expertengremium zu Endnutzern, Nutzungskontext und Kernfunktionen. Wir haben an der Oberfläche für Lehrkräfte gearbeitet.' },
         { title: 'Informationsarchitektur', text: 'Entity-Relationship-Diagramme und Aufgabenmodelle für Szenarien wie synchronen und asynchronen Unterricht.' },
-        { title: 'Denken > Gestalten > Bewerten', text: 'Papierskizzen, dann Wireframes in InVision und Miro, nach regelmäßigen Reviews mit den Fachleuten überarbeitet.' },
+        { title: 'Denken > Gestalten > Bewerten', text: 'Papierskizzen, dann Wireframes in InVision und Miro.' },
       ],
       result:
         'Ein Mock-up, das Fachleute und Lehrende mit der Bestnote bewerteten und das in die vollständige Plattform für Schulen in Trentino-Südtirol, Italien, einfließen soll.',
       learnings: [
         'Teamarbeit zwischen Informatik, Medieninformatik und Psychologie.',
         'Diagramme, um Nutzerabläufe nachzuvollziehen und Kernfunktionen zu bestimmen.',
-        'Präsentations- und Vermittlungsfähigkeiten gegenüber dem Expertengremium.',
+        'Abstimmung mit Stakeholdern.',
       ],
     },
   ],

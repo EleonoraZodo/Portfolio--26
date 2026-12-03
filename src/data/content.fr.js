@@ -498,17 +498,17 @@ export default {
       brief:
         'Projet de groupe : conception d’une plateforme d’e-learning pour des élèves ayant des troubles de l’apprentissage, sous la supervision de psychologues cognitivistes et de développeurs web.',
       steps: [
-        { title: 'Définir les lignes directrices', text: 'Principes WCAG et recherche bibliographique. Je me suis concentrée sur la dyslexie et l’enseignement aux élèves dyslexiques.' },
+        { title: 'Concevoir pour l’accessibilité', text: 'Revue des principes WCAG et recherche bibliographique pour concevoir une plateforme d’apprentissage destinée aux élèves dyslexiques.' },
         { title: 'Itérer par des critiques régulières avec les parties prenantes', text: 'Questions-réponses avec le comité d’experts sur les utilisateurs finaux, le contexte d’usage et les fonctionnalités clés. Nous avons travaillé sur l’interface enseignant.' },
         { title: 'Architecture de l’information', text: 'Diagrammes entité-relation et modèles de tâches pour des scénarios comme l’enseignement synchrone ou asynchrone.' },
-        { title: 'Penser > Concevoir > Évaluer', text: 'Croquis papier, puis wireframes dans InVision et Miro, révisés après des revues régulières avec les experts.' },
+        { title: 'Penser > Concevoir > Évaluer', text: 'Croquis papier, puis wireframes dans InVision et Miro.' },
       ],
       result:
         'Une maquette à laquelle experts et professeurs ont attribué la note maximale, destinée à rejoindre la plateforme complète pour les écoles du Trentin-Haut-Adige, en Italie.',
       learnings: [
         'Travail d’équipe entre informatique, informatique des médias et psychologie.',
         'Diagrammes pour retracer le parcours utilisateur et identifier les fonctionnalités clés.',
-        'Compétences de présentation et de médiation avec le comité d’experts.',
+        'Coordination avec les parties prenantes.',
       ],
     },
   ],

@@ -497,17 +497,17 @@ export default {
       brief:
         'Groepsproject: ontwerp van een e-learningplatform voor leerlingen met leerstoornissen, onder begeleiding van cognitief psychologen en webontwikkelaars.',
       steps: [
-        { title: 'Richtlijnen bepalen', text: 'WCAG-principes en literatuuronderzoek. Ik richtte me op dyslexie en lesgeven aan leerlingen met dyslexie.' },
+        { title: 'Ontwerpen voor toegankelijkheid', text: 'Analyse van de WCAG-principes en literatuuronderzoek om een leerplatform voor leerlingen met dyslexie te ontwerpen.' },
         { title: 'Itereren via periodieke kritieksessies met stakeholders', text: 'Vragenronde met het expertpanel over eindgebruikers, gebruikscontext en kernfuncties. Wij werkten aan de docenteninterface.' },
         { title: 'Informatiearchitectuur', text: 'Entiteit-relatiediagrammen en taakmodellen voor scenario’s zoals synchroon versus asynchroon lesgeven.' },
-        { title: 'Denken > Ontwerpen > Beoordelen', text: 'Papieren schetsen, daarna wireframes in InVision en Miro, herzien na periodieke reviews met de experts.' },
+        { title: 'Denken > Ontwerpen > Beoordelen', text: 'Papieren schetsen, daarna wireframes in InVision en Miro.' },
       ],
       result:
         'Een mock-up die van experts en docenten het hoogste cijfer kreeg, bedoeld om te worden opgenomen in het volledige platform voor scholen in Trentino-Zuid-Tirol, Italië.',
       learnings: [
         'Teamwerk tussen informatica, media-informatica en psychologie.',
         'Diagrammen om de workflow van gebruikers te volgen en kernfuncties te bepalen.',
-        'Presentatie- en bemiddelingsvaardigheden richting het expertpanel.',
+        'Afstemming met stakeholders.',
       ],
     },
   ],
