@@ -64,7 +64,7 @@ function PathTimeline({ steps }) {
             {/* Text beside the photo on tablet/desktop, stacked on phones */}
             <Stack direction={{ xs: 'column', sm: 'row' }} spacing={{ xs: 2, sm: 3 }} alignItems="flex-start">
             <Box sx={{ flex: 1, minWidth: 0 }}>
-              <Typography variant="overline" color="primary" sx={{ lineHeight: 1.4, display: 'block' }}>{s.when}</Typography>
+              <Typography variant="overline" color="primary" sx={{ textTransform: 'none', letterSpacing: '0.01em', lineHeight: 1.4, display: 'block' }}>{s.when}</Typography>
               <Typography variant="h5" component="h2" sx={{ mb: 1 }}>{s.place}</Typography>
               <Typography color="text.secondary" sx={{ lineHeight: 1.75 }}><Rich text={s.text} /></Typography>
             </Box>

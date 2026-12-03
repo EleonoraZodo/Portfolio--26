@@ -92,7 +92,7 @@ export default {
         after: ' de la UE en virtud del acuerdo de subvención n.º 101120640. Sin embargo, los puntos de vista y opiniones expresados son únicamente los del autor o autores y no reflejan necesariamente los de la Unión Europea. Ni la Unión Europea ni la autoridad que concede la ayuda pueden ser considerados responsables de ellos.',
       },
       problem:
-        'La integración de modelos avanzados de Machine Learning (ML) para impulsar los robots va a convertir a soldadores cualificados en supervisores pasivos de procesos automatizados. La automatización promete mejorar la seguridad y la productividad, pero su impacto en las necesidades psicológicas de los trabajadores apenas se ha explorado.\n¿Cómo puede la interfaz humano-máquina apoyar la sensación de control y competencia de los soldadores sobre el ensamblaje automatizado y permitirles resolver los fallos de raíz?',
+        'La integración de modelos avanzados de Machine Learning (ML) para impulsar los robots va a convertir a soldadores cualificados en supervisores pasivos de procesos automatizados. La automatización promete mejorar la seguridad y la productividad, pero la investigación apenas ha explorado su impacto en las necesidades psicológicas de los trabajadores.\n¿Cómo puede la interfaz humano-máquina apoyar la sensación de control y competencia de los soldadores sobre el ensamblaje automatizado y permitirles resolver los fallos de raíz?',
       roleDetail: [
         'Realicé la investigación contextual y la entrevista a un experto en el centro de I+D de [LORTEK](https://www.lortek.es/en) para entender el funcionamiento de una celda multirrobot para soldar componentes a medida e idear una solución HITL (human-in-the-loop).',
         'Distribuí una encuesta basada en escenarios a expertos en automatización de la fabricación (del consorcio COROB) para definir la experiencia de usuario anticipada de la celda multirrobot.',
@@ -116,7 +116,7 @@ export default {
           short: 'Mapa del reparto de tareas entre el operario y el sistema robótico, teniendo en cuenta sus respectivas capacidades y limitaciones en relación con los procesos a automatizar (GMAW y WAAM).',
           paragraphs: [
             'Revisé la documentación del proyecto COROB para mapear las funciones y limitaciones de las dos células en su nivel de madurez tecnológica (TRL) previsto. El objetivo era definir el papel de los soldadores como futuros usuarios pioneros de la tecnología e identificar qué competencias son necesarias para configurar, supervisar e inspeccionar la calidad final de los procesos automatizados, y qué funciones debería integrar la interfaz para facilitar el control del proceso.',
-            'Para maximizar la seguridad y la eficiencia, humanos y robots comparten espacio de trabajo y objetivo, pero actúan de forma secuencial: la programación de tareas puede inscribirse como colaboración secuencial ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisión de publicaciones recientes relevantes reveló la falta de estudios que tengan en cuenta los **factores humanos** y las **dimensiones psicológicas de la experiencia de usuario** al desarrollar HMI y diseñar la arquitectura de sistemas human-in-the-loop.',
+            'Para maximizar la seguridad y la eficiencia, humanos y robots comparten espacio de trabajo y objetivo, pero actúan de forma secuencial: la programación de tareas corresponde a una colaboración secuencial ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisión de publicaciones recientes relevantes reveló la falta de estudios que tengan en cuenta los **factores humanos** y las **dimensiones psicológicas de la experiencia de usuario** al desarrollar HMI y diseñar la arquitectura de sistemas human-in-the-loop.',
           ],
         },
         {
@@ -201,10 +201,10 @@ export default {
           short: 'Mock-up de la plataforma digital de COROB (HMI).',
           paragraphs: [
             'En paralelo a la investigación con usuarios que definió la experiencia de usuario prevista, trabajamos en el **mock-up de la interfaz web**. Créditos a [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), que desarrolló el sistema de diseño como parte de su Final Master Project en Industrial Design de la TU/e.',
-            'Como miembro del equipo, me centré en el diseño del **módulo de inspección de calidad**. La función se concibe como una herramienta low-code que permite a los expertos en soldadura entrenar modelos de ML para la detección de defectos. Se basa en la solución de Active Learning desarrollada por socios de COROB. Los usuarios anotan los datos captados durante el proceso, validando los defectos detectados y añadiendo otros nuevos, de modo que su experiencia sigue siendo central.',
+            'Como miembro del equipo, me centré en el diseño del **módulo de inspección de calidad**. La función actúa como una herramienta low-code que permite a los expertos en soldadura entrenar modelos de ML para la detección de defectos. Se basa en la solución de Active Learning que desarrollaron socios de COROB. Los usuarios anotan los datos captados durante el proceso, validando los defectos detectados y añadiendo otros nuevos, de modo que su experiencia sigue siendo central.',
           ],
           after: [
-            'El mock-up se iteró de la V1.0 a la V2.2 en evaluaciones heurísticas con los socios de COROB, asegurando que se ajustara a las pautas de Frijns y Schmidbauer ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)). El concepto y las pantallas están documentados en el entregable público [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf). El mock-up sirvió de referencia para la plataforma digital real, desarrollada por los [beneficiarios del consorcio COROB](https://corob-project.eu/beneficiaries/) como parte de la solución CAN-IA. Los vídeos de abajo muestran un avance de la plataforma implementada.',
+            'Iteré el mock-up de la V1.0 a la V2.2 en evaluaciones heurísticas con los socios de COROB, asegurando que se ajustara a las pautas de Frijns y Schmidbauer ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)). El entregable público [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf) documenta el concepto y las pantallas. El mock-up sirvió de referencia para la plataforma digital real, desarrollada por los [beneficiarios del consorcio COROB](https://corob-project.eu/beneficiaries/) como parte de la solución CAN-IA. Los vídeos de abajo muestran un avance de la plataforma implementada.',
           ],
         },
       ],
@@ -230,7 +230,7 @@ export default {
         'Contribuí al estudio con usuarios en RV y al análisis de datos.',
       ],
       outcomes: [
-        'Un modelo de tarea centrado en el trabajador, basado en la observación en planta.',
+        'Un modelo de asignación de tareas basado en la práctica original y el entorno de trabajo de los trabajadores en planta.',
         'Cuatro conceptos de interacción en realidad mixta comparados directamente.',
         'Estudio en RV con 28 participantes, incluidos 5 trabajadores cualificados de Lottmann.',
         'Directrices de diseño trianguladas para la siguiente fase de desarrollo.',
@@ -252,7 +252,7 @@ export default {
           title: 'Modelo de tarea',
           short: 'Modelado de un escenario de colaboración humano-robot sin vallas.',
           paragraphs: [
-            'Sinteticé los datos recogidos durante la investigación contextual y revisé la literatura académica sobre el diseño de interfaces para controlar cobots industriales y semiautomatizar procesos de fabricación personalizada. El modelo de asignación de tareas se desarrolló para asemejarse a la práctica original de los trabajadores y, a la vez, reducir el esfuerzo físico que exigía, confiando el pulido al robot.',
+            'Sinteticé los datos recogidos durante la investigación contextual y revisé la literatura académica sobre el diseño de interfaces para controlar cobots industriales y semiautomatizar procesos de fabricación personalizada. Desarrollé el modelo de asignación de tareas para que se asemejara a la práctica original de los trabajadores y, a la vez, redujera el esfuerzo físico que exigía, confiando el pulido al robot.',
           ],
         },
         {
@@ -260,9 +260,9 @@ export default {
           imageCaption: 'Vista previa del paradigma uno (ilustrativa).',
           short: 'Bocetos de 4 variantes de interacción en realidad mixta.',
           paragraphs: [
-            'A partir del modelo de asignación de tareas, ideé una interfaz basada en proyección para mediar la ejecución de la tarea. El agente humano (HA) (es decir, el trabajador) y el agente robótico (RA) (es decir, el cobot) colaboran de forma fluida, pero aún secuencial: 1. El trabajador marca los defectos de la superficie con un lápiz, dibujando el perímetro de la zona que se debe pulir y la trayectoria que se debe seguir. 2. El sistema robótico escanea el lavabo y muestra las marcas detectadas mediante rectángulos azules que los usuarios pueden eliminar. 3. El trabajador define o ajusta parámetros como la presión y la trayectoria e inicia el pulido automatizado.',
+            'A partir del modelo de asignación de tareas, ideé una interfaz basada en proyección para mediar la ejecución de la tarea. El agente humano (HA) (es decir, el trabajador) y el agente robótico (RA) (es decir, el cobot) colaboran de forma fluida, pero aún secuencial: 1. El trabajador marca los defectos de la superficie con un lápiz, dibujando el perímetro de la zona que hay que pulir y la trayectoria que hay que seguir. 2. El sistema robótico escanea el lavabo y muestra las marcas detectadas mediante rectángulos azules que los usuarios pueden eliminar. 3. El trabajador define o ajusta parámetros como la presión y la trayectoria e inicia el pulido automatizado.',
             'Propusimos dos medios que difieren en resolución y portabilidad: directamente sobre la pieza o en una pantalla táctil (interfaz gráfica de usuario portátil), en cuatro configuraciones:\n- **C1:** marcar y editar sobre la pieza.\n- **C2:** marcar sobre la pieza, editar en la pantalla táctil.\n- **C3:** marcar en la pantalla táctil, editar sobre la pieza.\n- **C4:** marcar y editar en la pantalla táctil.',
-            'Bosquejé las configuraciones digitalmente con Procreate. Las configuraciones bosquejadas se revisaron y mejoraron de forma iterativa en sesiones periódicas de crítica de diseño hasta obtener la validación de ingenieros expertos en computación centrada en el ser humano.',
+            'Bosquejé las configuraciones digitalmente con Procreate. En sesiones periódicas de crítica de diseño, revisé y mejoré de forma iterativa las configuraciones bosquejadas hasta que ingenieros expertos en computación centrada en el ser humano las validaron.',
           ],
         },
         {
@@ -270,11 +270,11 @@ export default {
           short: 'Desarrollé una simulación en RV en el [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) y la probé con 28 participantes.',
           imageCaptions: ['Captura de pantalla ilustrativa de la condición C3.', 'Captura de pantalla ilustrativa de la condición C4.', ''],
           paragraphs: [
-            'Con la ayuda de un ingeniero de software júnior, convertí mis bocetos digitales en una simulación de realidad virtual (RV) para reproducir y probar el escenario de uso de forma inmersiva. La simulación se desarrolló en **Unity** para el visor **Varjo XR-3**, con un lápiz impreso en 3D seguido por un HTC Vive Tracker.',
-            'Se pidió a los participantes que inspeccionaran y pulieran en RV tantos lavabos como fuera posible en 10 minutos por condición. El estudio siguió un diseño intrasujeto con el orden de las condiciones aleatorizado, y se invitó a los participantes a pensar en voz alta durante todo el proceso. Antes de las condiciones experimentales, cada participante realizó una demo introductoria para acostumbrarse al entorno de RV.',
-            'De 30 participantes, se incluyeron 28 casos válidos en el análisis (2 se excluyeron por sesiones incompletas):\n- **Estudio piloto:** 5 trabajadores cualificados de Lottmann, en su fábrica de la Alta Austria.\n- **Estudio principal:** 23 personas con perfil técnico, reclutadas a través del panel de participantes del AIT y entre estudiantes de la TU Wien, en el Extended Reality Lab del AIT en Viena.',
+            'Con la ayuda de un ingeniero de software júnior, convertí mis bocetos digitales en una simulación de realidad virtual (RV) para reproducir y probar el escenario de uso de forma inmersiva. Desarrollamos la simulación en **Unity** para el visor **Varjo XR-3**, con un lápiz impreso en 3D seguido por un HTC Vive Tracker.',
+            'Los participantes inspeccionaron y pulieron en RV tantos lavabos como fue posible en 10 minutos por condición. El estudio siguió un diseño intrasujeto con el orden de las condiciones aleatorizado, y los participantes pensaron en voz alta durante todo el proceso. Antes de las condiciones experimentales, cada participante realizó una demo introductoria para acostumbrarse al entorno de RV.',
+            'De 30 participantes, incluí 28 casos válidos en el análisis y excluí 2 por sesiones incompletas:\n- **Estudio piloto:** 5 trabajadores cualificados de Lottmann, en su fábrica de la Alta Austria.\n- **Estudio principal:** 23 personas con perfil técnico, reclutadas a través del panel de participantes del AIT y entre estudiantes de la TU Wien, en el Extended Reality Lab del AIT en Viena.',
             'Medidas de rendimiento (por condición):\n- **Tiempo de ejecución:** el tiempo medio (en segundos) necesario para pulir y entregar una pieza.\n- **Lavabos entregados:** el número de piezas pulidas y entregadas dentro de los 10 minutos.\n- **Proporción de defectos no detectados:** el número de defectos no marcados dividido entre el número total de defectos generados, es decir, la proporción de puntos pasados por alto, como medida de la precisión en la tarea.',
-            'Encuestas y entrevista:\n- **Encuesta previa:** afinidad por la interacción con la tecnología (ATI; [Franke et al., 2019](https://ati-scale.org/)), experiencia previa con maquinaria industrial (12 tipos de robots, adaptado de Schomakers et al., 2021), y *ansiedad ante los robots* e *implicaciones éticas* de TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Encuesta después de cada condición:** carga de trabajo (NASA-TLX; Hart & Staveland, 1988), experiencia de usuario (UEQ-S; Schrepp et al., 2017), aceptación tecnológica (12 factores de TAM Reloaded) y *confianza en la automatización* (un ítem adaptado de Beller et al., 2013). Para controlar la habituación, los puntos de anclaje de algunos ítems se invirtieron entre condiciones.\n- **Entrevista semiestructurada:** una conversación final de unos 15 minutos en torno a tres preguntas:\n  - Imagine que en el futuro colabora con el robot para pulir superficies. ¿Cuál de las cuatro configuraciones preferiría y por qué?\n  - ¿Cuáles son las principales ventajas y desventajas de cada una de las cuatro condiciones?\n  - Si pudiera cambiar la posición y las funciones de los dispositivos en el puesto de trabajo, ¿cómo sería esta quinta configuración?',
+            'Encuestas y entrevista:\n- **Encuesta previa:** afinidad por la interacción con la tecnología (ATI; [Franke et al., 2019](https://ati-scale.org/)), experiencia previa con maquinaria industrial (12 tipos de robots, adaptado de Schomakers et al., 2021), y *ansiedad ante los robots* e *implicaciones éticas* de TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Encuesta después de cada condición:** carga de trabajo (NASA-TLX; Hart & Staveland, 1988), experiencia de usuario (UEQ-S; Schrepp et al., 2017), aceptación tecnológica (12 factores de TAM Reloaded) y *confianza en la automatización* (un ítem adaptado de Beller et al., 2013). Para controlar la habituación, invertí los puntos de anclaje de algunos ítems entre condiciones.\n- **Entrevista semiestructurada:** una conversación final de unos 15 minutos en torno a tres preguntas:\n  - Imagine que en el futuro colabora con el robot para pulir superficies. ¿Cuál de las cuatro configuraciones preferiría y por qué?\n  - ¿Cuáles son las principales ventajas y desventajas de cada una de las cuatro condiciones?\n  - Si pudiera cambiar la posición y las funciones de los dispositivos en el puesto de trabajo, ¿cómo sería esta quinta configuración?',
           ],
         },
         {
@@ -349,7 +349,7 @@ export default {
         'Unas prácticas curriculares de 6 meses en una agencia digital: ideación, diseño y pruebas de plataformas web para el Consorcio para la Innovación Tecnológica de la Unión de Cámaras de Comercio italianas, con un enfoque ágil.',
       role: 'Becaria de diseño UX',
       problem:
-        'Dos plataformas web encargadas por el Consorcio para la Innovación Tecnológica de la [Unión de Cámaras de Comercio italianas](https://www.unioncamere.gov.it/) debían rediseñarse en torno a sus usuarios y entregarse con un enfoque ágil.',
+        'El Consorcio para la Innovación Tecnológica de la [Unión de Cámaras de Comercio italianas](https://www.unioncamere.gov.it/) encargó el rediseño de dos plataformas web en torno a sus usuarios, con una entrega ágil.',
       roleDetail: [
         'Elaboré personas mediante investigación documental (desk research).',
         'Esbocé un customer journey para mapear la experiencia de usuario.',
@@ -372,14 +372,14 @@ export default {
           short: 'Consulta con los stakeholders, personas, customer journey.',
           paragraphs: [
             'Los proyectos empezaron con una consulta inicial con los stakeholders para identificar los principales requisitos de diseño.',
-            'Se realizó una investigación documental (desk research) para elaborar personas de los principales grupos de usuarios a los que estaba destinada la plataforma web. Se creó un customer journey map para visualizar las acciones y el estado de ánimo de los usuarios a lo largo de los puntos de contacto, e identificar pain points y oportunidades de diseño.',
+            'Realicé una investigación documental (desk research) para elaborar personas de los principales grupos de usuarios a los que estaba destinada la plataforma web. Creé un customer journey map para visualizar las acciones y el estado de ánimo de los usuarios a lo largo de los puntos de contacto, e identificar pain points y oportunidades de diseño.',
           ],
         },
         {
           title: 'Diseño iterativo',
           short: 'Wireframes en Miro, revisados con los stakeholders.',
           paragraphs: [
-            'Junto con el diseñador visual júnior, creé wireframes de páginas web en Miro. Los prototipos se fueron revisando y ajustando según el feedback de los stakeholders.',
+            'Junto con el diseñador visual júnior, creé wireframes de páginas web en Miro. Fuimos revisando y ajustando los prototipos según el feedback de los stakeholders.',
           ],
         },
         {
@@ -387,7 +387,7 @@ export default {
           short: 'Hoja de cálculo UAT y ciclos de pruebas alfa.',
           paragraphs: [
             'Preparé la hoja de cálculo de las pruebas internas de aceptación de usuario (UAT) y trabajé con el equipo de desarrollo en varios ciclos de pruebas alfa antes del lanzamiento, para detectar errores y problemas de usabilidad.',
-            'Los proyectos continuaron tras el final de mis prácticas en julio de 2022, y las plataformas web se lanzaron en su versión completa a finales de 2022.',
+            'Los proyectos continuaron tras el final de mis prácticas en julio de 2022, y las plataformas web salieron en su versión completa a finales de 2022.',
           ],
         },
       ],
@@ -427,7 +427,7 @@ export default {
         { title: 'Objeto provocador', text: 'Un cartel que pedía más coches, probado en Seestadt y en la TU Wien.' },
       ],
       result:
-        'Un mueble modular y accesible con sensores y un código QR, y un entorno de RA donde las plantas crecen a medida que se cuentan más viajeros del metro.',
+        'Un mueble modular y accesible con sensores y un código QR, y un entorno de RA donde las plantas crecen a medida que los sensores cuentan más viajeros del metro.',
       learnings: [
         'Adopción de una mentalidad de design thinking.',
         'Uso de múltiples herramientas de investigación y creativas.',

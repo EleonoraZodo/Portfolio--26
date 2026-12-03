@@ -128,7 +128,7 @@ export default function ProjectDetail() {
             position: 'relative',
           }}
         >
-          <Typography variant="overline" color="primary" sx={{ display: 'block', mb: 2 }}>
+          <Typography variant="overline" color="primary" sx={{ textTransform: 'none', letterSpacing: '0.01em', display: 'block', mb: 2 }}>
             {t('detail.timeline', { n: p.process.length })}
           </Typography>
           <ProjectTimeline steps={p.process} active={active} onSelect={scrollToPhase} />

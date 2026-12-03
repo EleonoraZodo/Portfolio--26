@@ -75,7 +75,7 @@ export default function ScoreChart({ data, compact = false }) {
                 '&:hover': { bgcolor: 'rgba(31,111,103,0.06)' },
               }}
             >
-              <Typography variant="overline" component="span" sx={{ lineHeight: 1.6, flex: 1 }}>{g.title}</Typography>
+              <Typography variant="overline" component="span" sx={{ textTransform: 'none', letterSpacing: '0.01em', lineHeight: 1.6, flex: 1 }}>{g.title}</Typography>
               <Typography variant="caption" color="text.secondary" component="span">{g.items.length}</Typography>
               <ExpandMoreIcon className="chev" fontSize="small" sx={{ transition: 'transform .2s' }} />
             </Box>
@@ -86,7 +86,7 @@ export default function ScoreChart({ data, compact = false }) {
         ) : (
           <Box key={g.title || k}>
             {g.title && (
-              <Typography variant="overline" color="primary" component="h4" sx={{ display: 'block', lineHeight: 1.6, mb: 1 }}>
+              <Typography variant="overline" color="primary" component="h4" sx={{ textTransform: 'none', letterSpacing: '0.01em', display: 'block', lineHeight: 1.6, mb: 1 }}>
                 {g.title}
               </Typography>
             )}

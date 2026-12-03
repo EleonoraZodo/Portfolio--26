@@ -25,9 +25,9 @@ let theme = createTheme({
     h4: { fontWeight: 600 },
     h5: { fontWeight: 600 },
     button: { textTransform: 'none', fontWeight: 500 },
-    // Small text no smaller than 13px
-    overline: { fontWeight: 600, letterSpacing: '0.1em', fontSize: '0.8125rem' },
-    caption: { fontSize: '0.8125rem', lineHeight: 1.5 },
+    // Small text no smaller than 14px
+    overline: { fontWeight: 600, letterSpacing: '0.1em', fontSize: '0.875rem' },
+    caption: { fontSize: '0.875rem', lineHeight: 1.5 },
   },
   shape: { borderRadius: 6 },
   components: {
@@ -39,6 +39,8 @@ let theme = createTheme({
           // Keeps focused elements and anchors clear of the sticky navbar (2.4.11)
           scrollPaddingTop: 96,
         },
+        // Comfortable line length for running text: about 75 characters at most (1.4.8)
+        'p.MuiTypography-body1, p.MuiTypography-body2, li': { maxWidth: '62ch' },
         // Visible keyboard focus everywhere (2.4.7 / 2.4.13)
         ':focus-visible': { outline: `3px solid ${FOCUS}`, outlineOffset: 2 },
         // Respect reduced-motion preferences (2.3.3)

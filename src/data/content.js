@@ -182,7 +182,7 @@ export const projects = [
     poster: { url: 'documents/poster-nordichi26.pdf', conference: 'NordiCHI ’26', conferenceUrl: 'https://sites.uwasa.fi/nordichi2026/' },
     tags: ['Human-robot collaboration', 'Human-centric manufacturing', 'HMI design', 'Qualitative user research'],
     problem:
-      'The integration of advanced Machine Learning (ML) models to power robots is set to turn skilled welders into passive supervisors of automated processes. Automation promises to improve safety and productivity, but its impact on workers’ psychological needs is barely explored.\nHow can the human-machine interface support welders’ sense of control and competence over the automated assembly and enable them to resolve failures at their root?',
+      'The integration of advanced Machine Learning (ML) models to power robots is set to turn skilled welders into passive supervisors of automated processes. Automation promises to improve safety and productivity, but research has barely explored its impact on workers’ psychological needs.\nHow can the human-machine interface support welders’ sense of control and competence over the automated assembly and enable them to resolve failures at their root?',
     roleDetail: [
       'Conducted the contextual inquiry and expert interview at the [LORTEK](https://www.lortek.es/en) R&D centre to understand the functioning of a multi-robot cell to weld custom components and ideate a HITL (human-in-the-loop) solution.',
       'Distributed a scenario-based survey to manufacturing automation experts (from the COROB consortium) to frame the anticipated user experience of the multi-robot cell.',
@@ -217,7 +217,7 @@ export const projects = [
         short: 'Mapped the task allocation between the human operator and the robotic system, taking into account their respective skills and limitations relative to the processes to automate (GMAW and WAAM).',
         paragraphs: [
           'I reviewed the COROB project documentation to map the functionalities and constraints of the two cells at their projected Technology Readiness Level (TRL). The goal was to frame the role of welders as future early adopters of the technology and identify which skills are necessary to configure, monitor and inspect the final quality of the automated processes and which features the interface should integrate to facilitate process control.',
-          'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling can be inscribed as sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). A review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience** when developing HMIs and designing the architecture of human-in-the-loop systems.',
+          'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling falls under sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). A review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience** when developing HMIs and designing the architecture of human-in-the-loop systems.',
         ],
       },
       {
@@ -312,17 +312,17 @@ export const projects = [
         images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png', 'images/corob-qa-performance.png'],
         paragraphs: [
           'In parallel with the user research that framed the anticipated user experience, we worked on the **mock-up of the web-based interface**. Credits to [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), who developed the design system as part of her Final Master Project at TU/e Industrial Design.',
-          'As a team member, I focused on the design of the **Quality Inspection module**. The feature is conceived as a low-code tool that lets welding experts train ML models for defect detection. It is based on the Active Learning solution developed by COROB partners. Users annotate data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
+          'As a team member, I focused on the design of the **Quality Inspection module**. The feature works as a low-code tool that lets welding experts train ML models for defect detection. It builds on the Active Learning solution that COROB partners developed. Users annotate data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
         ],
         after: [
-          'The mock-up was iterated from V1.0 to V2.2 in heuristic evaluations with COROB partners, ensuring it adhered to the Frijns and Schmidbauer guidelines ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)). The concept and screens are documented in the public deliverable [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf). The mock-up served as a reference for the actual digital platform, developed by the [COROB consortium beneficiaries](https://corob-project.eu/beneficiaries/) as part of the CAN-IA solution. The videos below show a preview of the implemented platform.',
+          'I iterated the mock-up from V1.0 to V2.2 in heuristic evaluations with COROB partners, ensuring it adhered to the Frijns and Schmidbauer guidelines ([Frijns & Schmidbauer, 2021](https://link.springer.com/content/pdf/10.1007/978-3-030-85613-7_28.pdf)). The public deliverable [D3.3 “Human-centred UX Design and Evaluation”](https://corob-project.eu/wp-content/uploads/2026/05/COROB_D3.3_Human-centred-UX-Design-and-Evaluation_v1.0.pdf) documents the concept and screens. The mock-up served as a reference for the actual digital platform, developed by the [COROB consortium beneficiaries](https://corob-project.eu/beneficiaries/) as part of the CAN-IA solution. The videos below show a preview of the implemented platform.',
         ],
       },
     ],
     // Indexes of next steps already under way (shown with a check)
     nextStepsInProgress: [0],
     nextSteps: [
-      'Work on a functional prototype of the interface (using modern front-end development frameworks) that can be connected to the digital twin of the multi-robot cells via IIoT industrial networking protocols. Integrate new literature on the application of ML in the automation of custom arc metal welding into the prototype design, and explore explainable AI solutions to increase user awareness of AI predictions.',
+      'Work on a functional prototype of the interface (using modern front-end development frameworks) that connects to the digital twin of the multi-robot cells via IIoT industrial networking protocols. Integrate new literature on the application of ML in the automation of custom arc metal welding into the prototype design, and explore explainable AI solutions to increase user awareness of AI predictions.',
       'Test it in a Wizard-of-Oz lab study with target user groups.',
       'Compare two configurations that differ in the type of assistance offered to the user.',
       'Assess UX with validated scales on Human-Robot Collaboration and Human-AI interaction.',
@@ -356,7 +356,7 @@ export const projects = [
       'Contributed to the VR user study and data analysis.',
     ],
     outcomes: [
-      'A worker-centred task model grounded in shop-floor observation.',
+      'A task allocation model based on the original practice and operating environment of workers on the shop floor.',
       'Four Mixed Reality interaction concepts compared head-to-head.',
       'VR study with 28 participants, including 5 skilled workers from Lottmann.',
       'Triangulated design guidelines for the next development phase.',
@@ -393,7 +393,7 @@ export const projects = [
         nda: true,
         imageMaxWidth: 230,
         paragraphs: [
-          'I synthesized the data collected during the contextual inquiry and reviewed academic literature on the design of interfaces to control industrial cobots and semi-automate custom manufacturing processes. The task allocation model was developed to resemble the workers’ original practice whilst reducing the physical strain it demanded by handing over the polishing to the robot.',
+          'I synthesized the data collected during the contextual inquiry and reviewed academic literature on the design of interfaces to control industrial cobots and semi-automate custom manufacturing processes. I developed the task allocation model to resemble the workers’ original practice whilst reducing the physical strain it demanded by handing over the polishing to the robot.',
         ],
       },
       {
@@ -403,9 +403,9 @@ export const projects = [
         imageAlt: 'Sketches of the steps in paradigm one, from inspecting the workpiece to the end of the polishing process',
         imageCaption: 'Preview of paradigm one (illustrative).',
         paragraphs: [
-          'Starting from the task allocation model, I ideated a projection-based interface to mediate the task execution. The human agent (HA) (i.e., the worker) and the robot agent (RA) (i.e., the cobot) collaborate seamlessly still sequentially: 1. The worker marks surface defects with a pen, drawing the perimeter of the area to be polished and the trajectory to be followed. 2. The robotic system scans the basin and displays the markings it detected via blue rectangles that users can delete. 3. The worker sets/adjusts parameters such as pressure and trajectory and initiates the automated polishing.',
+          'Starting from the task allocation model, I ideated a projection-based interface to mediate the task execution. The human agent (HA) (i.e., the worker) and the robot agent (RA) (i.e., the cobot) collaborate seamlessly still sequentially: 1. The worker marks surface defects with a pen, drawing the perimeter of the area to polish and the trajectory to follow. 2. The robotic system scans the basin and displays the markings it detected via blue rectangles that users can delete. 3. The worker sets/adjusts parameters such as pressure and trajectory and initiates the automated polishing.',
           'We proposed two mediums differing in terms of resolution and portability: directly on the workpiece vs. on a touchscreen (portable Graphical User Interface), across four configurations:\n- **C1:** mark and edit on the workpiece.\n- **C2:** mark on the workpiece, edit on the touchscreen.\n- **C3:** mark on the touchscreen, edit on the workpiece.\n- **C4:** mark and edit on the touchscreen.',
-          'I sketched the configurations digitally with Procreate. The sketched configurations were iteratively reviewed and improved via regular design critiques until validation by expert engineers in human-centered computing was obtained.',
+          'I sketched the configurations digitally with Procreate. Through regular design critiques, I iteratively reviewed and improved the sketched configurations until expert engineers in human-centered computing validated them.',
         ],
       },
       {
@@ -417,11 +417,11 @@ export const projects = [
         imageAlts: ['VR simulation of the polishing workstation', 'VR view of the screen after scanning, with two marked defects, the polishing parameters and the pen', 'A participant with a VR headset during the test, face blurred, with Eleonora Zodo in the background'],
         nda: 'privacy',
         paragraphs: [
-          'With the help of a junior software engineer, I turned my digital sketches into a Virtual Reality (VR) simulation to reproduce and test the use scenario immersively. The simulation was built in **Unity** for the **Varjo XR-3** headset, with a 3D-printed pen tracked by an HTC Vive tracker.',
-          'Participants were asked to inspect and polish as many washbasins as possible in VR within 10 minutes per condition. The study used a within-subject design with the order of conditions randomized, and participants were invited to think aloud throughout. Before the experimental conditions, each participant completed an introductory demo to get used to the VR setting.',
-          'Of 30 participants, 28 valid cases were included in the analysis (2 were excluded due to incomplete sessions):\n- **Pilot study:** 5 skilled workers from Lottmann, at their factory in Upper Austria.\n- **Main study:** 23 people with a technical background, recruited via the AIT participant pool and among TU Wien students, at the AIT Extended Reality Lab in Vienna.',
+          'With the help of a junior software engineer, I turned my digital sketches into a Virtual Reality (VR) simulation to reproduce and test the use scenario immersively. We built the simulation in **Unity** for the **Varjo XR-3** headset, with a 3D-printed pen tracked by an HTC Vive tracker.',
+          'Participants inspected and polished as many washbasins as possible in VR within 10 minutes per condition. The study used a within-subject design with the order of conditions randomized, and participants thought aloud throughout. Before the experimental conditions, each participant completed an introductory demo to get used to the VR setting.',
+          'Of 30 participants, I included 28 valid cases in the analysis and excluded 2 due to incomplete sessions:\n- **Pilot study:** 5 skilled workers from Lottmann, at their factory in Upper Austria.\n- **Main study:** 23 people with a technical background, recruited via the AIT participant pool and among TU Wien students, at the AIT Extended Reality Lab in Vienna.',
           'Performance measures (per condition):\n- **Completion time:** the average time (in seconds) needed to polish and deliver one workpiece.\n- **Basins delivered:** the number of workpieces polished and delivered within the 10-minute timeframe.\n- **Missed detection ratio:** the number of unmarked defects divided by the total number of generated defects, i.e. the proportion of missed spots, as a measure of task accuracy.',
-          'Surveys and interview:\n- **Pre-survey:** Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), prior experience with industrial machinery (12 robot types, adapted from Schomakers et al., 2021), and *robot anxiety* and *ethical implications* from TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Post-task survey after each condition:** workload (NASA-TLX; Hart & Staveland, 1988), user experience (UEQ-S; Schrepp et al., 2017), technology acceptance (12 TAM Reloaded factors), and *trust in automation* (one item adapted from Beller et al., 2013). To control for habituation, the anchor points of selected items were reversed between conditions.\n- **Semi-structured interview:** a debriefing of about 15 minutes, built around three questions:\n  - Imagine collaborating with the robot to polish surfaces in the future. Which of the four configurations would you prefer, and why?\n  - What are the main advantages and disadvantages of each of the four conditions?\n  - If you could change the position and features of the devices at the workstation, what would this fifth configuration look like?',
+          'Surveys and interview:\n- **Pre-survey:** Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), prior experience with industrial machinery (12 robot types, adapted from Schomakers et al., 2021), and *robot anxiety* and *ethical implications* from TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Post-task survey after each condition:** workload (NASA-TLX; Hart & Staveland, 1988), user experience (UEQ-S; Schrepp et al., 2017), technology acceptance (12 TAM Reloaded factors), and *trust in automation* (one item adapted from Beller et al., 2013). To control for habituation, I reversed the anchor points of selected items between conditions.\n- **Semi-structured interview:** a debriefing of about 15 minutes, built around three questions:\n  - Imagine collaborating with the robot to polish surfaces in the future. Which of the four configurations would you prefer, and why?\n  - What are the main advantages and disadvantages of each of the four conditions?\n  - If you could change the position and features of the devices at the workstation, what would this fifth configuration look like?',
         ],
       },
       {
@@ -511,7 +511,7 @@ export const projects = [
       'A 6-month curricular internship in a digital agency: ideation, design and testing of web platforms for the Consortium for Technological Innovation of the Union of Italian Chambers of Commerce, with an Agile approach.',
     role: 'UX Design Intern',
     problem:
-      'Two web platforms commissioned by the Consortium for Technological Innovation of the [Union of Italian Chambers of Commerce](https://www.unioncamere.gov.it/) needed to be redesigned around their users and delivered in an Agile way.',
+      'The Consortium for Technological Innovation of the [Union of Italian Chambers of Commerce](https://www.unioncamere.gov.it/) commissioned a redesign of two web platforms around their users, with Agile delivery.',
     roleDetail: [
       'Developed personas via desk research.',
       'Outlined a customer journey to map the user experience.',
@@ -540,7 +540,7 @@ export const projects = [
         images: ['images/corelab-personas.jpg', 'images/corelab-journey.jpg'],
         paragraphs: [
           'The projects began with an initial consultation with stakeholders to identify the key design requirements.',
-          'Desk research was conducted to develop personas of the main user groups the web platform was destined for. A customer journey map was created to visualise the users’ actions and state of mind across touchpoints, and to identify pain points and design opportunities.',
+          'I conducted desk research to develop personas of the main user groups the web platform was destined for. I created a customer journey map to visualise the users’ actions and state of mind across touchpoints, and to identify pain points and design opportunities.',
         ],
       },
       {
@@ -548,7 +548,7 @@ export const projects = [
         short: 'Wireframes in Miro, reviewed with the stakeholders.',
         image: 'images/corelab-wireframes.jpg',
         paragraphs: [
-          'Together with the junior visual designer, I created wireframes of webpages in Miro. The prototypes were progressively reviewed and adjusted according to the stakeholders’ feedback.',
+          'Together with the junior visual designer, I created wireframes of webpages in Miro. We progressively reviewed and adjusted the prototypes according to the stakeholders’ feedback.',
         ],
       },
       {
@@ -557,7 +557,7 @@ export const projects = [
         image: 'images/corelab-uat.jpg',
         paragraphs: [
           'I drafted the spreadsheet for the internal User Acceptance Testing (UAT) and worked with the development team on multiple cycles of Alpha Testing before release, to identify bugs and usability issues.',
-          'The projects continued after my internship ended in July 2022, and the web platforms were launched in their full version at the end of 2022.',
+          'The projects continued after my internship ended in July 2022, and the web platforms went live in their full version at the end of 2022.',
         ],
       },
     ],
@@ -601,7 +601,7 @@ export const uniProjects = [
       { title: 'Provocative requisite', text: 'A poster advocating for more cars, tested in Seestadt and at TU Wien.' },
     ],
     result:
-      'A modular, accessible piece of furniture with sensors and a QR code, and an AR environment where plants grow as more metro commuters are counted.',
+      'A modular, accessible piece of furniture with sensors and a QR code, and an AR environment where plants grow as the sensors count more metro commuters.',
     learnings: [
       'Adoption of design thinking mindset.',
       'Use of multiple research and creative tools.',
@@ -626,7 +626,7 @@ export const uniProjects = [
       { title: 'Think > Design > Assess', text: 'Paper sketches, then InVision and Miro wireframes revised after periodic reviews with the experts.' },
     ],
     result:
-      'A mock-up rated with the maximum grade by experts and professors, to be integrated into the full platform for schools in Trentino Alto Adige, Italy.',
+      'A mock-up that experts and professors rated with the maximum grade, ready for integration into the full platform for schools in Trentino Alto Adige, Italy.',
     learnings: [
       'Teamwork across computer science, media informatics and psychology.',
       'Diagrams to trace user workflow and identify key features.',
