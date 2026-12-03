@@ -344,16 +344,16 @@ export default {
       ],
     },
     {
-      subtitle: 'Stagiaire UX designer en conseil informatique',
+      subtitle: 'Stagiaire UX designer en agence digitale',
       summary:
-        'Un stage curriculaire de 6 mois dans le conseil informatique : idéation, conception et tests de plateformes web pour le Consortium pour l’innovation technologique des Chambres de commerce italiennes, avec une approche Agile.',
+        'Un stage curriculaire de 6 mois dans une agence digitale : idéation, conception et tests de plateformes web pour le Consortium pour l’innovation technologique de l’Union des Chambres de commerce italiennes, avec une approche Agile.',
       role: 'Stagiaire UX Design',
       problem:
-        'Deux plateformes web commandées par le Consortium pour l’innovation technologique des Chambres de commerce italiennes devaient être conçues autour de leurs utilisateurs et livrées dans un cadre Agile.',
+        'Deux plateformes web commandées par le Consortium pour l’innovation technologique de l’[Union des Chambres de commerce italiennes](https://www.unioncamere.gov.it/) devaient être conçues autour de leurs utilisateurs et livrées dans un cadre Agile.',
       roleDetail: [
-        'J’ai créé des personas à partir d’analyses web et de recherches antérieures.',
+        'J’ai créé des personas par recherche documentaire (desk research).',
         'J’ai esquissé un parcours client pour cartographier l’expérience utilisateur.',
-        'J’ai créé des wireframes de pages web avec le jeune designer graphique.',
+        'J’ai créé des wireframes de pages web avec le jeune designer graphique et je me suis coordonnée avec l’équipe de développement pour la passation des fonctionnalités.',
         'J’ai préparé le tableur des tests d’acceptation utilisateur (UAT) internes.',
       ],
       outcomes: [
@@ -362,8 +362,8 @@ export default {
         'Plateformes web lancées dans leur version complète fin 2022.',
       ],
       background: [
-        { label: 'Contexte', text: 'Stage curriculaire de 6 mois dans le conseil informatique.' },
-        { label: 'Projets', text: 'Deux projets principaux commandés par le Consortium pour l’innovation technologique des Chambres de commerce italiennes.' },
+        { label: 'Contexte', text: 'Stage curriculaire de 6 mois dans une agence digitale.' },
+        { label: 'Projets', text: 'Deux projets principaux commandés par le Consortium pour l’innovation technologique de l’[Union des Chambres de commerce italiennes](https://www.unioncamere.gov.it/).' },
         { label: 'Méthode', text: 'Design Thinking, conception centrée utilisateur et prototypage Agile.' },
       ],
       process: [
@@ -372,7 +372,7 @@ export default {
           short: 'Consultation client, personas, parcours client.',
           paragraphs: [
             'Les projets ont commencé par une consultation avec les clients pour identifier les principales exigences de conception.',
-            'Des personas ont été élaborés à partir d’analyses web et de recherches antérieures pour mieux connaître les utilisateurs cibles. Un parcours client a été esquissé pour visualiser le processus interactif et cartographier l’expérience utilisateur.',
+            'Des personas ont été élaborés par recherche documentaire (desk research) pour mieux connaître les utilisateurs cibles. Un parcours client a été esquissé pour visualiser le processus interactif et cartographier l’expérience utilisateur.',
           ],
         },
         {
@@ -392,7 +392,7 @@ export default {
         },
       ],
       learnings: [
-        'Le développement Agile dans l’environnement en constante évolution du conseil informatique.',
+        'Le développement Agile dans l’environnement en constante évolution d’une agence digitale.',
         'Compétences créatives et de résolution de problèmes en idéation et en conception.',
         'Travail d’équipe avec des designers et des développeurs sur les livrables UX.',
         'Rédaction de rapports et présentations aux parties prenantes.',

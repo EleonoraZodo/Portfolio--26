@@ -343,16 +343,16 @@ export default {
       ],
     },
     {
-      subtitle: 'Stagiair UX-designer bij een IT-consultancy',
+      subtitle: 'Stagiair UX-designer bij een digitaal bureau',
       summary:
-        'Een curriculaire stage van 6 maanden bij een IT-consultancy: ideevorming, ontwerp en tests van webplatforms voor het Consortium voor Technologische Innovatie van de Italiaanse Kamers van Koophandel, met een Agile aanpak.',
+        'Een curriculaire stage van 6 maanden bij een digitaal bureau: ideevorming, ontwerp en tests van webplatforms voor het Consortium voor Technologische Innovatie van de Unie van Italiaanse Kamers van Koophandel, met een Agile aanpak.',
       role: 'Stagiair UX-design',
       problem:
-        'Twee webplatforms in opdracht van het Consortium voor Technologische Innovatie van de Italiaanse Kamers van Koophandel moesten rond hun gebruikers worden ontworpen en in een Agile omgeving worden opgeleverd.',
+        'Twee webplatforms in opdracht van het Consortium voor Technologische Innovatie van de [Unie van Italiaanse Kamers van Koophandel](https://www.unioncamere.gov.it/) moesten rond hun gebruikers worden ontworpen en in een Agile omgeving worden opgeleverd.',
       roleDetail: [
-        'Ontwikkelde persona’s op basis van webanalytics en eerder onderzoek.',
+        'Ontwikkelde persona’s via deskresearch.',
         'Schetste een customer journey om de gebruikerservaring in kaart te brengen.',
-        'Maakte wireframes van webpagina’s met de junior visual designer.',
+        'Maakte wireframes van webpagina’s met de junior visual designer en stemde af met het ontwikkelteam voor de overdracht van features.',
         'Stelde de spreadsheet op voor de interne User Acceptance Testing (UAT).',
       ],
       outcomes: [
@@ -361,8 +361,8 @@ export default {
         'Webplatforms eind 2022 in hun volledige versie gelanceerd.',
       ],
       background: [
-        { label: 'Context', text: 'Curriculaire stage van 6 maanden bij een IT-consultancy.' },
-        { label: 'Projecten', text: 'Twee hoofdprojecten in opdracht van het Consortium voor Technologische Innovatie van de Italiaanse Kamers van Koophandel.' },
+        { label: 'Context', text: 'Curriculaire stage van 6 maanden bij een digitaal bureau.' },
+        { label: 'Projecten', text: 'Twee hoofdprojecten in opdracht van het Consortium voor Technologische Innovatie van de [Unie van Italiaanse Kamers van Koophandel](https://www.unioncamere.gov.it/).' },
         { label: 'Methode', text: 'Design Thinking, gebruikersgericht ontwerp en Agile prototyping.' },
       ],
       process: [
@@ -371,7 +371,7 @@ export default {
           short: 'Klantgesprekken, persona’s, customer journey.',
           paragraphs: [
             'De projecten begonnen met een eerste gesprek met de klanten om de belangrijkste ontwerpeisen vast te stellen.',
-            'Persona’s werden ontwikkeld op basis van webanalytics en eerder onderzoek om meer te weten te komen over de doelgebruikers. Een customer journey werd geschetst om het interactieve proces te visualiseren en de gebruikerservaring in kaart te brengen.',
+            'Persona’s werden ontwikkeld via deskresearch om meer te weten te komen over de doelgebruikers. Een customer journey werd geschetst om het interactieve proces te visualiseren en de gebruikerservaring in kaart te brengen.',
           ],
         },
         {
@@ -391,7 +391,7 @@ export default {
         },
       ],
       learnings: [
-        'Agile ontwikkeling in de voortdurend veranderende wereld van IT-consultancy.',
+        'Agile ontwikkeling in de voortdurend veranderende wereld van een digitaal bureau.',
         'Creatieve en probleemoplossende vaardigheden bij ideevorming en ontwerp.',
         'Teamwerk met designers en ontwikkelaars aan UX-deliverables.',
         'Rapporteren en presenteren aan stakeholders.',

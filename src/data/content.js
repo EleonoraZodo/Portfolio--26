@@ -500,20 +500,20 @@ export const projects = [
     slug: 'corelab-ux-intern',
     title: 'UX Unicorn',
     emoji: '🦄',
-    subtitle: 'UX Designer Intern in IT consultancy',
+    subtitle: 'UX Designer Intern in a digital agency',
     organisation: 'Corelab',
     organisationUrl: 'https://www.corelab.it/',
     cover: 'images/corelab-wireframes.jpg',
     confidential: true,
     summary:
-      'A 6-month curricular internship in IT consultancy: ideation, design and testing of web platforms for the Consortium for Technological Innovation of the Italian Chamber of Commerce, with an Agile approach.',
+      'A 6-month curricular internship in a digital agency: ideation, design and testing of web platforms for the Consortium for Technological Innovation of the Union of Italian Chambers of Commerce, with an Agile approach.',
     role: 'UX Design Intern',
     problem:
-      'Two web platforms commissioned by the Consortium for Technological Innovation of the Italian Chamber of Commerce needed to be designed around their users and released in an Agile setting.',
+      'Two web platforms commissioned by the Consortium for Technological Innovation of the [Union of Italian Chambers of Commerce](https://www.unioncamere.gov.it/) needed to be designed around their users and released in an Agile setting.',
     roleDetail: [
-      'Developed personas from web analytics and past research.',
+      'Developed personas via desk research.',
       'Outlined a customer journey to map the user experience.',
-      'Created webpage wireframes with the junior visual designer.',
+      'Created webpage wireframes with the junior visual designer and coordinated with the dev team for the handover of features.',
       'Drafted the internal User Acceptance Testing (UAT) spreadsheet.',
     ],
     outcomes: [
@@ -523,10 +523,10 @@ export const projects = [
     ],
     tags: ['CX design', 'Agile', 'Wireframing', 'UAT', 'Internship'],
     background: [
-      { label: 'Context', text: '6-month curricular internship in IT consultancy.' },
+      { label: 'Context', text: '6-month curricular internship in a digital agency.' },
       {
         label: 'Projects',
-        text: 'Two main projects commissioned by the Consortium for Technological Innovation of the Italian Chamber of Commerce.',
+        text: 'Two main projects commissioned by the Consortium for Technological Innovation of the [Union of Italian Chambers of Commerce](https://www.unioncamere.gov.it/).',
       },
       { label: 'Method', text: 'Design Thinking, User-Centered Design and Agile Prototyping.' },
     ],
@@ -537,7 +537,7 @@ export const projects = [
         images: ['images/corelab-personas.jpg', 'images/corelab-journey.jpg'],
         paragraphs: [
           'The projects began with an initial consultation with customers to identify the key design requirements.',
-          'Personas were developed using web analytics and past research to learn more about the target users. A customer journey was outlined to visualise the interactive process and map the user experience.',
+          'Personas were developed via desk research to learn more about the target users. A customer journey was outlined to visualise the interactive process and map the user experience.',
         ],
       },
       {
@@ -559,7 +559,7 @@ export const projects = [
       },
     ],
     learnings: [
-      'Agile development in the constantly evolving environment of IT consultancy.',
+      'Agile development in the constantly evolving environment of a digital agency.',
       'Creative and problem-solving skills in ideation and design.',
       'Teamwork with designers and developers on UX deliverables.',
       'Reporting and presenting to stakeholders.',

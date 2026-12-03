@@ -343,16 +343,16 @@ export default {
       ],
     },
     {
-      subtitle: 'UX-Design-Praktikantin in einer IT-Beratung',
+      subtitle: 'UX-Design-Praktikantin in einer Digitalagentur',
       summary:
-        'Ein sechsmonatiges Pflichtpraktikum in einer IT-Beratung: Ideenfindung, Gestaltung und Test von Webplattformen für das Konsortium für technologische Innovation der italienischen Handelskammern, mit einem agilen Ansatz.',
+        'Ein sechsmonatiges Pflichtpraktikum in einer Digitalagentur: Ideenfindung, Gestaltung und Test von Webplattformen für das Konsortium für technologische Innovation der Union der italienischen Handelskammern, mit einem agilen Ansatz.',
       role: 'UX-Design-Praktikantin',
       problem:
-        'Zwei Webplattformen im Auftrag des Konsortiums für technologische Innovation der italienischen Handelskammern sollten rund um ihre Nutzer gestaltet und in einem agilen Umfeld ausgeliefert werden.',
+        'Zwei Webplattformen im Auftrag des Konsortiums für technologische Innovation der [Union der italienischen Handelskammern](https://www.unioncamere.gov.it/) sollten rund um ihre Nutzer gestaltet und in einem agilen Umfeld ausgeliefert werden.',
       roleDetail: [
-        'Personas auf Basis von Webanalysen und früheren Studien entwickelt.',
+        'Personas mittels Desk Research entwickelt.',
         'Eine Customer Journey skizziert, um die User Experience abzubilden.',
-        'Wireframes für Webseiten mit dem Junior Visual Designer erstellt.',
+        'Wireframes für Webseiten mit dem Junior Visual Designer erstellt und mich mit dem Entwicklungsteam für die Übergabe der Features abgestimmt.',
         'Die Tabelle für die internen User Acceptance Tests (UAT) entworfen.',
       ],
       outcomes: [
@@ -361,8 +361,8 @@ export default {
         'Webplattformen Ende 2022 in ihrer vollständigen Version gestartet.',
       ],
       background: [
-        { label: 'Kontext', text: 'Sechsmonatiges Pflichtpraktikum in einer IT-Beratung.' },
-        { label: 'Projekte', text: 'Zwei Hauptprojekte im Auftrag des Konsortiums für technologische Innovation der italienischen Handelskammern.' },
+        { label: 'Kontext', text: 'Sechsmonatiges Pflichtpraktikum in einer Digitalagentur.' },
+        { label: 'Projekte', text: 'Zwei Hauptprojekte im Auftrag des Konsortiums für technologische Innovation der [Union der italienischen Handelskammern](https://www.unioncamere.gov.it/).' },
         { label: 'Methode', text: 'Design Thinking, nutzerzentrierte Gestaltung und agiles Prototyping.' },
       ],
       process: [
@@ -371,7 +371,7 @@ export default {
           short: 'Kundengespräch, Personas, Customer Journey.',
           paragraphs: [
             'Die Projekte begannen mit einem ersten Gespräch mit den Kunden, um die wichtigsten Gestaltungsanforderungen zu klären.',
-            'Personas wurden auf Basis von Webanalysen und früheren Studien entwickelt, um mehr über die Zielnutzer zu erfahren. Eine Customer Journey wurde skizziert, um den interaktiven Ablauf zu visualisieren und die User Experience abzubilden.',
+            'Personas wurden mittels Desk Research entwickelt, um mehr über die Zielnutzer zu erfahren. Eine Customer Journey wurde skizziert, um den interaktiven Ablauf zu visualisieren und die User Experience abzubilden.',
           ],
         },
         {
@@ -391,7 +391,7 @@ export default {
         },
       ],
       learnings: [
-        'Agile Entwicklung im sich ständig wandelnden Umfeld der IT-Beratung.',
+        'Agile Entwicklung im sich ständig wandelnden Umfeld einer Digitalagentur.',
         'Kreative Fähigkeiten und Problemlösen in Ideenfindung und Gestaltung.',
         'Teamarbeit mit Designern und Entwicklern an UX-Deliverables.',
         'Berichten und Präsentieren gegenüber Stakeholdern.',

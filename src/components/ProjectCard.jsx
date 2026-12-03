@@ -147,7 +147,7 @@ function FullCard({ project }) {
         <Grid container spacing={{ xs: 3, md: 5 }}>
           <Grid size={{ xs: 12, md: 4 }}>
             <OverviewColumn icon={<FlagOutlinedIcon fontSize="small" />} label={t('card.problem')}>
-              <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.7 }}>{project.problem}</Typography>
+              <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.7 }}><RichText text={project.problem} /></Typography>
             </OverviewColumn>
           </Grid>
           <Grid size={{ xs: 12, md: 4 }}>

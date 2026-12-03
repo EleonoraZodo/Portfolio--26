@@ -343,16 +343,16 @@ export default {
       ],
     },
     {
-      subtitle: 'Becaria de diseño UX en una consultora informática',
+      subtitle: 'Becaria de diseño UX en una agencia digital',
       summary:
-        'Unas prácticas curriculares de 6 meses en una consultora informática: ideación, diseño y pruebas de plataformas web para el Consorcio para la Innovación Tecnológica de las Cámaras de Comercio italianas, con un enfoque ágil.',
+        'Unas prácticas curriculares de 6 meses en una agencia digital: ideación, diseño y pruebas de plataformas web para el Consorcio para la Innovación Tecnológica de la Unión de Cámaras de Comercio italianas, con un enfoque ágil.',
       role: 'Becaria de diseño UX',
       problem:
-        'Dos plataformas web encargadas por el Consorcio para la Innovación Tecnológica de las Cámaras de Comercio italianas debían diseñarse en torno a sus usuarios y lanzarse en un entorno ágil.',
+        'Dos plataformas web encargadas por el Consorcio para la Innovación Tecnológica de la [Unión de Cámaras de Comercio italianas](https://www.unioncamere.gov.it/) debían diseñarse en torno a sus usuarios y lanzarse en un entorno ágil.',
       roleDetail: [
-        'Elaboré personas a partir de analítica web e investigaciones anteriores.',
+        'Elaboré personas mediante investigación documental (desk research).',
         'Esbocé un customer journey para mapear la experiencia de usuario.',
-        'Creé wireframes de páginas web con el diseñador visual júnior.',
+        'Creé wireframes de páginas web con el diseñador visual júnior y me coordiné con el equipo de desarrollo para el traspaso de las funcionalidades.',
         'Preparé la hoja de cálculo de las pruebas internas de aceptación de usuario (UAT).',
       ],
       outcomes: [
@@ -361,8 +361,8 @@ export default {
         'Plataformas web lanzadas en su versión completa a finales de 2022.',
       ],
       background: [
-        { label: 'Contexto', text: 'Prácticas curriculares de 6 meses en una consultora informática.' },
-        { label: 'Proyectos', text: 'Dos proyectos principales encargados por el Consorcio para la Innovación Tecnológica de las Cámaras de Comercio italianas.' },
+        { label: 'Contexto', text: 'Prácticas curriculares de 6 meses en una agencia digital.' },
+        { label: 'Proyectos', text: 'Dos proyectos principales encargados por el Consorcio para la Innovación Tecnológica de la [Unión de Cámaras de Comercio italianas](https://www.unioncamere.gov.it/).' },
         { label: 'Método', text: 'Design Thinking, diseño centrado en el usuario y prototipado ágil.' },
       ],
       process: [
@@ -371,7 +371,7 @@ export default {
           short: 'Consulta con el cliente, personas, customer journey.',
           paragraphs: [
             'Los proyectos empezaron con una consulta inicial con los clientes para identificar los principales requisitos de diseño.',
-            'Se elaboraron personas a partir de analítica web e investigaciones anteriores para conocer mejor a los usuarios objetivo. Se esbozó un customer journey para visualizar el proceso interactivo y mapear la experiencia de usuario.',
+            'Se elaboraron personas mediante investigación documental (desk research) para conocer mejor a los usuarios objetivo. Se esbozó un customer journey para visualizar el proceso interactivo y mapear la experiencia de usuario.',
           ],
         },
         {
@@ -391,7 +391,7 @@ export default {
         },
       ],
       learnings: [
-        'Desarrollo ágil en el entorno en constante cambio de la consultoría informática.',
+        'Desarrollo ágil en el entorno en constante cambio de una agencia digital.',
         'Habilidades creativas y de resolución de problemas en la ideación y el diseño.',
         'Trabajo en equipo con diseñadores y desarrolladores en entregables UX.',
         'Redacción de informes y presentaciones ante las partes interesadas.',

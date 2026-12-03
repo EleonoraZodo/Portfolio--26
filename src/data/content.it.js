@@ -343,16 +343,16 @@ export default {
       ],
     },
     {
-      subtitle: 'Stagista UX designer in una società di consulenza IT',
+      subtitle: 'Stagista UX designer in un’agenzia digitale',
       summary:
-        'Un tirocinio curriculare di 6 mesi in una società di consulenza IT: ideazione, progettazione e test di piattaforme web per il Consorzio per l’Innovazione Tecnologica delle Camere di Commercio italiane, con un approccio Agile.',
+        'Un tirocinio curriculare di 6 mesi in un’agenzia digitale: ideazione, progettazione e test di piattaforme web per il Consorzio per l’Innovazione Tecnologica dell’Unione italiana delle Camere di Commercio, con un approccio Agile.',
       role: 'Stagista UX Design',
       problem:
-        'Due piattaforme web commissionate dal Consorzio per l’Innovazione Tecnologica delle Camere di Commercio italiane dovevano essere progettate attorno ai loro utenti e rilasciate in un contesto Agile.',
+        'Due piattaforme web commissionate dal Consorzio per l’Innovazione Tecnologica dell’[Unione italiana delle Camere di Commercio](https://www.unioncamere.gov.it/) dovevano essere progettate attorno ai loro utenti e rilasciate in un contesto Agile.',
       roleDetail: [
-        'Ho creato personas a partire da web analytics e ricerche precedenti.',
+        'Ho creato personas tramite desk research.',
         'Ho delineato una customer journey per mappare l’esperienza utente.',
-        'Ho realizzato wireframe di pagine web con il visual designer junior.',
+        'Ho realizzato wireframe di pagine web con il visual designer junior e mi sono coordinata con il team di sviluppo per il passaggio delle funzionalità.',
         'Ho preparato il foglio di calcolo per gli User Acceptance Test (UAT) interni.',
       ],
       outcomes: [
@@ -361,8 +361,8 @@ export default {
         'Piattaforme web lanciate nella versione completa a fine 2022.',
       ],
       background: [
-        { label: 'Contesto', text: 'Tirocinio curriculare di 6 mesi in una società di consulenza IT.' },
-        { label: 'Progetti', text: 'Due progetti principali commissionati dal Consorzio per l’Innovazione Tecnologica delle Camere di Commercio italiane.' },
+        { label: 'Contesto', text: 'Tirocinio curriculare di 6 mesi in un’agenzia digitale.' },
+        { label: 'Progetti', text: 'Due progetti principali commissionati dal Consorzio per l’Innovazione Tecnologica dell’[Unione italiana delle Camere di Commercio](https://www.unioncamere.gov.it/).' },
         { label: 'Metodo', text: 'Design Thinking, User-Centered Design e prototipazione Agile.' },
       ],
       process: [
@@ -371,7 +371,7 @@ export default {
           short: 'Consulenza con il cliente, personas, customer journey.',
           paragraphs: [
             'I progetti sono iniziati con una consulenza iniziale con i clienti per individuare i requisiti di design principali.',
-            'Le personas sono state sviluppate a partire da web analytics e ricerche precedenti per conoscere meglio gli utenti target. È stata delineata una customer journey per visualizzare il processo interattivo e mappare l’esperienza utente.',
+            'Le personas sono state sviluppate tramite desk research per conoscere meglio gli utenti target. È stata delineata una customer journey per visualizzare il processo interattivo e mappare l’esperienza utente.',
           ],
         },
         {
@@ -391,7 +391,7 @@ export default {
         },
       ],
       learnings: [
-        'Sviluppo Agile nel contesto in continua evoluzione della consulenza IT.',
+        'Sviluppo Agile nel contesto in continua evoluzione di un’agenzia digitale.',
         'Capacità creative e di problem solving nell’ideazione e nella progettazione.',
         'Lavoro di squadra con designer e sviluppatori sui deliverable UX.',
         'Reportistica e presentazioni agli stakeholder.',
