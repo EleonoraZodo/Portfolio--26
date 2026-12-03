@@ -34,8 +34,8 @@ function Logo({ name }) {
       to="/"
       sx={{ display: 'flex', alignItems: 'center', gap: 1.25, color: 'text.primary', textDecoration: 'none' }}
     >
-      {/* Moon logo, same drawing as public/favicon.svg: burgundy lit crescent, teal dark side */}
-      <Box component="img" src="favicon.svg" alt="" aria-hidden sx={{ width: 30, height: 30, flexShrink: 0 }} />
+      {/* Logo, same drawing as public/favicon.svg: teal sun with rays and a white crescent */}
+      <Box component="img" src="favicon.svg" alt="" aria-hidden sx={{ width: 36, height: 36, flexShrink: 0 }} />
       <Typography sx={{ fontWeight: 600, fontSize: '1.05rem' }}>{name}</Typography>
     </Box>
   );
