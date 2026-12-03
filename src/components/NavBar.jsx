@@ -34,7 +34,13 @@ function Logo({ name }) {
       to="/"
       sx={{ display: 'flex', alignItems: 'center', gap: 1.25, color: 'text.primary', textDecoration: 'none' }}
     >
-      <Box component="svg" viewBox="0 0 32 32" aria-hidden sx={{ width: 26, height: 26, flexShrink: 0, color: 'primary.main' }}>
+      <Box component="svg" viewBox="-9 -9 50 50" aria-hidden sx={{ width: 36, height: 36, flexShrink: 0, color: 'primary.main' }}>
+        {/* eight sun rays around the moon */}
+        <g stroke="currentColor" strokeWidth="3" strokeLinecap="round">
+          {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
+            <line key={a} x1="16" y1="-2.5" x2="16" y2="-6.5" transform={`rotate(${a} 16 16)`} />
+          ))}
+        </g>
         <circle cx="16" cy="16" r="16" fill="currentColor" />
         <path d="M20.5 8.8A8.5 8.5 0 1 0 23.2 20.5A6.5 6.5 0 1 1 20.5 8.8Z" fill="#fff" />
       </Box>
