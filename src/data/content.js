@@ -357,7 +357,7 @@ export const projects = [
     ],
     outcomes: [
       'A task allocation model based on the original practice and operating environment of workers on the shop floor.',
-      'Four Mixed Reality interaction concepts compared head-to-head.',
+      'Four interface configurations to mediate human-robot collaboration, compared as four conditions in a within-subject experiment in VR.',
       'VR study with 28 participants, including 5 skilled workers from Lottmann.',
       'Triangulated design guidelines for the next development phase.',
     ],

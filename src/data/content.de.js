@@ -231,7 +231,7 @@ export default {
       ],
       outcomes: [
         'Ein Modell der Aufgabenverteilung, das auf der ursprünglichen Arbeitspraxis und der Arbeitsumgebung der Beschäftigten in der Fertigung basiert.',
-        'Vier Mixed-Reality-Interaktionskonzepte direkt miteinander verglichen.',
+        'Vier Interface-Konfigurationen zur Vermittlung der Mensch-Roboter-Kollaboration, als vier Bedingungen in einem Within-Subject-Experiment in VR verglichen.',
         'VR-Studie mit 28 Teilnehmenden, darunter 5 Fachkräfte von Lottmann.',
         'Triangulierte Gestaltungsrichtlinien für die nächste Entwicklungsphase.',
       ],

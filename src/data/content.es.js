@@ -231,7 +231,7 @@ export default {
       ],
       outcomes: [
         'Un modelo de asignación de tareas basado en la práctica original y el entorno de trabajo de los trabajadores en planta.',
-        'Cuatro conceptos de interacción en realidad mixta comparados directamente.',
+        'Cuatro configuraciones de interfaz para mediar la colaboración humano-robot, comparadas como cuatro condiciones en un experimento intrasujeto en RV.',
         'Estudio en RV con 28 participantes, incluidos 5 trabajadores cualificados de Lottmann.',
         'Directrices de diseño trianguladas para la siguiente fase de desarrollo.',
       ],

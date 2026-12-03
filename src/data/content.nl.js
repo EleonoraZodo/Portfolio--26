@@ -231,7 +231,7 @@ export default {
       ],
       outcomes: [
         'Een taakverdelingsmodel gebaseerd op de oorspronkelijke werkwijze en werkomgeving van werknemers op de werkvloer.',
-        'Vier Mixed Reality-interactieconcepten rechtstreeks met elkaar vergeleken.',
+        'Vier interfaceconfiguraties om mens-robotsamenwerking te mediëren, vergeleken als vier condities in een within-subjects experiment in VR.',
         'VR-studie met 28 deelnemers, onder wie 5 vakmensen van Lottmann.',
         'Getrianguleerde ontwerprichtlijnen voor de volgende ontwikkelfase.',
       ],
