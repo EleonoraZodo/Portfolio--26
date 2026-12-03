@@ -182,7 +182,7 @@ export const projects = [
     poster: { url: 'documents/poster-nordichi26.pdf', conference: 'NordiCHI ’26', conferenceUrl: 'https://sites.uwasa.fi/nordichi2026/' },
     tags: ['Human-robot collaboration', 'Human-centric manufacturing', 'HMI design', 'Qualitative user research'],
     problem:
-      'AI-powered robots are set to turn skilled welders into supervisors of semi-automated production. Human-Robot Collaboration promises safety and productivity, but its impact on workers’ psychological needs is barely explored. How can the interface support welders’ sense of control and competence when interacting with the robots?',
+      'The integration of advanced Machine Learning (ML) models to power robots is set to turn skilled welders into passive supervisors of automated processes. Human-Robot Collaboration (HRC) promises safety and productivity, but its impact on workers’ psychological needs is barely explored. How can the interface support welders’ sense of control and competence when interacting with the robots and enable them to resolve failures at their root cause?',
     roleDetail: [
       'Conducted the contextual inquiry and expert interview at the [LORTEK](https://www.lortek.es/en) R&D centre to understand the functioning of a multi-robot cell to weld custom components and ideate a HITL (human-in-the-loop) solution.',
       'Distributed a scenario-based survey to manufacturing automation experts (from the COROB consortium) to frame the anticipated user experience of the multi-robot cell.',

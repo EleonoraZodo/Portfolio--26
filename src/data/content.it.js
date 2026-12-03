@@ -92,7 +92,7 @@ export default {
         after: ' dell’UE nell’ambito dell’accordo di sovvenzione n. 101120640. Le opinioni espresse sono tuttavia solo quelle dell’autore o degli autori e non riflettono necessariamente quelle dell’Unione europea. Né l’Unione europea né l’autorità concedente possono esserne ritenute responsabili.',
       },
       problem:
-        'I robot basati sull’IA trasformeranno saldatori esperti in supervisori di una produzione semi-automatizzata. La collaborazione umano-robot promette sicurezza e produttività, ma il suo impatto sui bisogni psicologici dei lavoratori è ancora poco esplorato. Come può l’interfaccia sostenere il senso di controllo e di competenza dei saldatori nell’interazione con i robot?',
+        'L’integrazione di modelli avanzati di Machine Learning (ML) per guidare i robot è destinata a trasformare saldatori esperti in supervisori passivi di processi automatizzati. La collaborazione uomo-robot (HRC) promette sicurezza e produttività, ma il suo impatto sui bisogni psicologici dei lavoratori è poco esplorato. Come può l’interfaccia sostenere il senso di controllo e di competenza dei saldatori nell’interazione con i robot e permettere loro di risolvere i guasti alla radice?',
       roleDetail: [
         'Ho condotto la contextual inquiry e l’intervista all’esperto presso il centro di R&S di [LORTEK](https://www.lortek.es/en) per capire il funzionamento di una cella multi-robot per saldare componenti su misura e ideare una soluzione HITL (human-in-the-loop).',
         'Ho distribuito un questionario basato su scenari a esperti di automazione manifatturiera (del consorzio COROB) per inquadrare la user experience anticipata della cella multi-robot.',
