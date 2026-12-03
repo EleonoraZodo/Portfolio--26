@@ -317,7 +317,7 @@ export default {
               },
             ],
           },
-          bottomImage: { caption: 'Offenes Kodieren der wörtlichen Interviewtranskripte.' },
+          bottomImage: { caption: 'Offenes Kodieren der wörtlichen Transkripte des abschließenden halbstrukturierten Interviews.' },
           postChart: {
             title: 'Ergebnisse der Befragung nach jeder Bedingung, Mittelwerte',
             subtitle: 'N = 28. Die Teilnehmenden füllten die Befragung nach jeder der vier Bedingungen aus.',

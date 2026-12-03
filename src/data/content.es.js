@@ -317,7 +317,7 @@ export default {
               },
             ],
           },
-          bottomImage: { caption: 'Codificación abierta de las transcripciones literales de las entrevistas.' },
+          bottomImage: { caption: 'Codificación abierta de las transcripciones literales de la entrevista semiestructurada final.' },
           postChart: {
             title: 'Resultados de la encuesta tras cada condición, medias',
             subtitle: 'N = 28. Los participantes respondieron la encuesta después de cada una de las cuatro condiciones.',

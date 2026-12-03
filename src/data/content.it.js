@@ -317,7 +317,7 @@ export default {
               },
             ],
           },
-          bottomImage: { caption: 'Codifica aperta delle trascrizioni verbatim delle interviste.' },
+          bottomImage: { caption: 'Codifica aperta delle trascrizioni verbatim dell’intervista semi-strutturata finale.' },
           postChart: {
             title: 'Risultati del questionario dopo ogni condizione, medie',
             subtitle: 'N = 28. I partecipanti hanno compilato il questionario dopo ognuna delle quattro condizioni.',

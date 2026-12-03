@@ -273,16 +273,18 @@ export default function ProjectDetail() {
                     {/* Text stays in view while the taller chart scrolls past */}
                     <Grid size={{ xs: 12, md: 6 }} sx={{ position: { md: 'sticky' }, top: { md: 96 } }}>{text}</Grid>
                     <Grid size={{ xs: 12, md: 6 }}>
-                      <Stack spacing={2}>{[step.chart, step.postChart].filter(Boolean).map((c) => <ScoreChart key={c.title} data={c} compact />)}</Stack>
+                      <Stack spacing={2}>
+                        {[step.chart, step.postChart].filter(Boolean).map((c) => <ScoreChart key={c.title} data={c} compact />)}
+                        {/* Optional image under the charts, with a caption */}
+                        {step.bottomImage && (
+                          <Box component="figure" sx={{ m: 0 }}>
+                            <Figure src={step.bottomImage.src} alt={step.bottomImage.caption} />
+                            <Typography component="figcaption" variant="caption" color="text.secondary" sx={{ display: 'block', mt: 0.75 }}>{step.bottomImage.caption}</Typography>
+                          </Box>
+                        )}
+                      </Stack>
                     </Grid>
                   </Grid>
-                  {/* Optional full-width image under the phase, with a caption */}
-                  {step.bottomImage && (
-                    <Box component="figure" sx={{ m: 0, mt: 5 }}>
-                      <Figure src={step.bottomImage.src} alt={step.bottomImage.caption} />
-                      <Typography component="figcaption" variant="body2" color="text.secondary" sx={{ mt: 1 }}>{step.bottomImage.caption}</Typography>
-                    </Box>
-                  )}
                 </Box>
               );
             }
@@ -308,10 +310,14 @@ export default function ProjectDetail() {
               ));
               return (
                 <Box key={step.title} id={phaseId(i)} data-index={i} component="section" sx={sectionSx}>
-                  <Grid container spacing={{ xs: 3, md: 6 }} alignItems="flex-start" direction={{ xs: 'column', md: i % 2 === 1 ? 'row-reverse' : 'row' }}>
+                  <Grid container spacing={{ xs: 3, md: 6 }} alignItems="flex-start" direction={{ xs: 'column', md: i % 2 === 1 && !step.imagesRight ? 'row-reverse' : 'row' }}>
                     <Grid size={{ xs: 12, md: 6 }}>
                       {text}
                       {under > 0 && <Stack spacing={2} sx={{ mt: 3 }}>{stacked.slice(0, under)}</Stack>}
+                      {/* Optional text that follows the figures */}
+                      {step.after?.map((a, k) => (
+                        <Typography key={k} color="text.secondary" sx={{ mb: 1.5, lineHeight: 1.75 }}><RichText text={a} /></Typography>
+                      ))}
                     </Grid>
                     <Grid size={{ xs: 12, md: 6 }}>
                       <Stack spacing={2}>
@@ -445,7 +451,7 @@ export default function ProjectDetail() {
               {/* Next steps are a numbered (ordered) list; learnings keep their check icons */}
               <Stack component={numbered ? 'ol' : 'ul'} spacing={2} sx={{ listStyle: 'none', m: 0, p: 0 }}>
                 {items.map((l, k) => (
-                  <Stack component="li" key={l} direction="row" spacing={1.5} alignItems="flex-start">
+                  <Stack component="li" key={l} direction="row" spacing={1.5} alignItems="flex-start" sx={{ maxWidth: 'none' }}>
                     {numbered ? (
                       <Box
                         aria-hidden
@@ -459,7 +465,7 @@ export default function ProjectDetail() {
                     ) : (
                       <Icon color="primary" sx={{ mt: '2px' }} />
                     )}
-                    <Typography sx={{ pt: numbered ? '1px' : 0 }}>
+                    <Typography sx={{ pt: numbered ? '1px' : 0, maxWidth: 'none' }}>
                       {numbered && p.nextStepsInProgress?.includes(k) && (
                         // Marks a step that is already under way
                         <Box component="span" sx={{ display: 'inline-flex', alignItems: 'center', gap: 0.5, mr: 1, color: 'primary.main', fontWeight: 700, verticalAlign: 'top' }}>

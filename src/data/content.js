@@ -308,7 +308,8 @@ export const projects = [
       {
         title: 'Interface concept',
         short: 'Mock-up of the COROB digital platform (HMI).',
-        wide: true,
+        stack: true,
+        imagesRight: true,
         images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png', 'images/corob-qa-performance.png'],
         paragraphs: [
           'In parallel with the user research that framed the anticipated user experience, we worked on the **mock-up of the web-based interface**. Credits to [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), who developed the design system as part of her Final Master Project at TU/e Industrial Design.',
@@ -471,7 +472,7 @@ export const projects = [
           ],
         },
         wide: true,
-        bottomImage: { src: 'images/polishing-coding.jpg', caption: 'Open coding of interview verbatim transcripts.' },
+        bottomImage: { src: 'images/polishing-coding.jpg', caption: 'Open coding of verbatim transcripts of the final semi-structured interview.' },
         postChart: {
           title: 'Post-task survey results, mean scores per condition',
           collapsible: true,

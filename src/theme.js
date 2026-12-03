@@ -40,7 +40,8 @@ let theme = createTheme({
           scrollPaddingTop: 96,
         },
         // Comfortable line length for running text: about 75 characters at most (1.4.8)
-        'p.MuiTypography-body1, p.MuiTypography-body2, li': { maxWidth: '62ch' },
+        // :where() keeps the rule at zero specificity, so a component can opt out with maxWidth: 'none'
+        ':where(p.MuiTypography-body1, p.MuiTypography-body2, li)': { maxWidth: '62ch' },
         // Visible keyboard focus everywhere (2.4.7 / 2.4.13)
         ':focus-visible': { outline: `3px solid ${FOCUS}`, outlineOffset: 2 },
         // Respect reduced-motion preferences (2.3.3)

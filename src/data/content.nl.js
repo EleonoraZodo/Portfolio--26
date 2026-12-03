@@ -317,7 +317,7 @@ export default {
               },
             ],
           },
-          bottomImage: { caption: 'Open coderen van de letterlijke interviewtranscripten.' },
+          bottomImage: { caption: 'Open coderen van de letterlijke transcripten van het afsluitende semigestructureerde interview.' },
           postChart: {
             title: 'Resultaten van de vragenlijst na elke conditie, gemiddelden',
             subtitle: 'N = 28. Deelnemers vulden de vragenlijst in na elk van de vier condities.',

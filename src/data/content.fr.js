@@ -318,7 +318,7 @@ export default {
               },
             ],
           },
-          bottomImage: { caption: 'Codage ouvert des transcriptions verbatim des entretiens.' },
+          bottomImage: { caption: 'Codage ouvert des transcriptions verbatim de l’entretien semi-directif final.' },
           postChart: {
             title: 'Résultats du questionnaire après chaque condition, moyennes',
             subtitle: 'N = 28. Les participants ont rempli le questionnaire après chacune des quatre conditions.',
