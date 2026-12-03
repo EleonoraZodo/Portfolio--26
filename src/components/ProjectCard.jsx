@@ -95,8 +95,7 @@ function CompactCard({ project }) {
         <CardContent sx={{ p: 3, flex: 1, display: 'flex', flexDirection: 'column', gap: 1 }}>
           <Typography variant="overline" color="primary" sx={{ ...sentenceCase, lineHeight: 1.4 }}>{project.organisation.split(' — ')[0]}</Typography>
           <Typography variant="h5" component="h3">{project.title}{project.emoji && <span aria-hidden="true"> {project.emoji}</span>}</Typography>
-          <Typography variant="body2" color="text.secondary"
-            sx={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
+          <Typography variant="body2" color="text.secondary">
             {project.summary}
           </Typography>
           <Stack direction="row" spacing={0.75} useFlexGap flexWrap="wrap" sx={{ mt: 1 }}>
