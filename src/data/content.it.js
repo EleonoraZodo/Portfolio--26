@@ -132,7 +132,7 @@ export default {
           short: '12 professionisti del manifatturiero, reclutati tramite il [consorzio COROB](https://corob-project.eu/meet-the-consortium/), hanno valutato accettazione e UX della tecnologia e dato feedback su distribuzione dei compiti e modalità di interazione.',
           chart: {
             title: 'Risultati del questionario',
-            subtitle: 'Medie su 7. N = 12, misurato su una scala Likert a 5 punti e interpolato su una scala a 7 punti. Punteggi più alti indicano un atteggiamento più favorevole verso la tecnologia.',
+            subtitle: 'Medie su 7. N = 12, misurato su una scala Likert a 5 punti e riscalato linearmente su una scala a 7 punti, il formato originale di TAM-R e HUROX. Punteggi più alti indicano un atteggiamento più favorevole verso la tecnologia.',
             caption: 'Le implicazioni etiche e sociali (timore di perdere il lavoro e il contatto con i colleghi) sono invertite: un punteggio alto indica poca preoccupazione.',
             groups: [
               {
@@ -273,7 +273,7 @@ export default {
             'I partecipanti hanno ispezionato e lucidato in VR quanti più lavabi possibile in 10 minuti per condizione. Lo studio ha seguito un disegno within-subject con l’ordine delle condizioni randomizzato, e i partecipanti hanno pensato ad alta voce per tutto il tempo. Prima delle condizioni sperimentali, ogni partecipante ha svolto una demo introduttiva per abituarsi all’ambiente VR.',
             'Su 30 partecipanti, ho incluso 28 casi validi nell’analisi ed escluso 2 per sessioni incomplete:\n- **Studio pilota:** 5 operai specializzati di Lottmann, nella loro fabbrica in Alta Austria.\n- **Studio principale:** 23 persone con un profilo tecnico, reclutate tramite il panel di partecipanti dell’AIT e tra gli studenti della TU Wien, nell’Extended Reality Lab dell’AIT a Vienna.',
             'Misure di prestazione (per condizione):\n- **Tempo di completamento:** il tempo medio (in secondi) necessario per lucidare e consegnare un pezzo.\n- **Lavabi consegnati:** il numero di pezzi lucidati e consegnati entro i 10 minuti.\n- **Tasso di mancato rilevamento:** il numero di difetti non marcati diviso per il numero totale di difetti generati, cioè la proporzione di punti mancati, come misura di accuratezza nel compito.',
-            'Questionari e intervista:\n- **Questionario iniziale:** affinità per l’interazione con la tecnologia (ATI; [Franke et al., 2019](https://ati-scale.org/)), esperienza pregressa con macchinari industriali (12 tipi di robot, adattato da Schomakers et al., 2021), e *ansia verso i robot* e *implicazioni etiche* da TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Questionario dopo ogni condizione:** carico di lavoro (NASA-TLX; Hart & Staveland, 1988), user experience (UEQ-S; Schrepp et al., 2017), accettazione tecnologica (12 fattori di TAM Reloaded) e *fiducia nell’automazione* (un item adattato da Beller et al., 2013). Per controllare l’abituazione, ho invertito i punti di ancoraggio di alcuni item tra una condizione e l’altra.\n- **Intervista semi-strutturata:** un debriefing di circa 15 minuti, costruito attorno a tre domande:\n  - Immagini di collaborare in futuro con il robot per lucidare superfici. Quale delle quattro configurazioni preferirebbe, e perché?\n  - Quali sono i principali vantaggi e svantaggi di ciascuna delle quattro condizioni?\n  - Se potesse cambiare la posizione e le funzionalità dei dispositivi nella postazione di lavoro, come sarebbe questa quinta configurazione?',
+            'Questionari e intervista:\n- **Questionario iniziale:** affinità per l’interazione con la tecnologia (ATI; [Franke et al., 2019](https://ati-scale.org/)), esperienza pregressa con macchinari industriali (12 tipi di robot, adattato da Schomakers et al., 2021), e *ansia verso i robot* e *implicazioni etiche* da TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Questionario dopo ogni condizione:** carico di lavoro (NASA-TLX; Hart & Staveland, 1988), user experience (UEQ-S; Schrepp et al., 2017), accettazione tecnologica (12 fattori di TAM Reloaded) e *fiducia nell’automazione* (un item adattato da Beller et al., 2013). Per controllare l’abituazione, ho invertito i punti di ancoraggio di alcuni item tra una condizione e l’altra.\n- **Intervista semi-strutturata:** un debriefing di circa 15 minuti, incentrato su tre domande:\n  1. Immagini di collaborare in futuro con il robot per lucidare superfici. Quale delle quattro configurazioni preferirebbe, e perché?\n  2. Quali sono i principali vantaggi e svantaggi di ciascuna delle quattro condizioni?\n  3. Se potesse cambiare la posizione e le funzionalità dei dispositivi nella postazione di lavoro, come sarebbe questa quinta configurazione?',
           ],
         },
         {
@@ -317,11 +317,63 @@ export default {
               },
             ],
           },
+          postChart: {
+            title: 'Risultati del questionario dopo ogni condizione, medie',
+            subtitle: 'N = 28. I partecipanti hanno compilato il questionario dopo ognuna delle quattro condizioni.',
+            caption: 'SD = deviazione standard, Md = mediana. Per il carico di lavoro, punteggi più bassi sono migliori.',
+            groups: [
+              {
+                title: 'Carico di lavoro (NASA-TLX, somma grezza 6–60)',
+                items: [
+                  { label: 'C1: pezzo' },
+                  { label: 'C2: pezzo + touchscreen' },
+                  { label: 'C3: touchscreen + pezzo' },
+                  { label: 'C4: touchscreen' },
+                ],
+              },
+              {
+                title: 'User experience complessiva (UEQ-S, da −3 a +3)',
+                items: [
+                  { label: 'C1: pezzo' },
+                  { label: 'C2: pezzo + touchscreen' },
+                  { label: 'C3: touchscreen + pezzo' },
+                  { label: 'C4: touchscreen' },
+                ],
+              },
+              {
+                title: 'Qualità pragmatica (UEQ-S, da −3 a +3)',
+                items: [
+                  { label: 'C1: pezzo' },
+                  { label: 'C2: pezzo + touchscreen' },
+                  { label: 'C3: touchscreen + pezzo' },
+                  { label: 'C4: touchscreen' },
+                ],
+              },
+              {
+                title: 'Qualità edonica (UEQ-S, da −3 a +3)',
+                items: [
+                  { label: 'C1: pezzo' },
+                  { label: 'C2: pezzo + touchscreen' },
+                  { label: 'C3: touchscreen + pezzo' },
+                  { label: 'C4: touchscreen' },
+                ],
+              },
+              {
+                title: 'Fiducia nell’automazione (1–7)',
+                items: [
+                  { label: 'C1: pezzo' },
+                  { label: 'C2: pezzo + touchscreen' },
+                  { label: 'C3: touchscreen + pezzo' },
+                  { label: 'C4: touchscreen' },
+                ],
+              },
+            ],
+          },
           paragraphs: [
             'Per confrontare le condizioni abbiamo combinato le prestazioni nella simulazione in VR, le autovalutazioni dei questionari e un’analisi tematica delle trascrizioni delle interviste e delle note di osservazione.',
             '**Caratteristiche del campione:** il 71% dei partecipanti si è identificato come maschio e il 29% come femmina (N = 28), con un’età media di 39 anni (SD = 13). Il campione era in generale favorevole alla tecnologia. Tra i partecipanti in laboratorio (N = 23), l’82,6% aveva già usato la VR e ne apprezzava soprattutto immersività e realismo, ma molti trovavano faticoso indossare il visore a lungo.',
             '**Prestazioni nel compito:** i partecipanti sono stati significativamente più rapidi e produttivi lavorando solo con il monitor (C4), ma la scarsa risoluzione ostacolava un’individuazione accurata dei difetti. C1 è stata il miglior compromesso tra tempo, pezzi consegnati e difetti mancati.',
-            '**Esperienza soggettiva:** nessuna configurazione si è distinta chiaramente; ognuna aveva pro e contro e margini di miglioramento. La user experience complessiva e la qualità pragmatica, le singole dimensioni del carico di lavoro e l’accettazione tecnologica non differivano in modo significativo. Sono emerse differenze significative solo per la qualità edonica, più alta in C4 che in C2, e per la *fiducia nell’automazione*, più alta in C3 che in C2.',
+            '**Esperienza soggettiva:** nessuna configurazione si è distinta chiaramente; ognuna aveva pro e contro e margini di miglioramento. La user experience complessiva e la qualità pragmatica, le singole dimensioni del carico di lavoro e l’accettazione tecnologica non differivano in modo significativo. Sono emerse differenze significative solo per la qualità edonica (UEQ-S, da −3 a +3), più alta in C4 (M = 1,07) che in C2 (M = 0,63), e per la *fiducia nell’automazione* (1–7), più alta in C3 (M = 5,82) che in C2 (M = 5,32).',
             'Ne sono emerse quattro linee guida di design per la versione successiva:\n- Evitare gli spostamenti e l’interazione distribuita.\n- Mantenere una soluzione in realtà mista personalizzabile.\n- Usare un monitor mobile con zoom e luminosità regolabile, per avere una panoramica dell’area da lucidare e controllare il robot a distanza.\n- Usare il lavabo come riferimento per segnare i difetti e verificarlo poi al tatto.',
             'I partecipanti si sono abituati in fretta alla VR e capivano lo stato del sistema e il compito successivo. Tra gli svantaggi, a 11 su 28 non sono piaciute le condizioni con il monitor per la scarsa risoluzione, passare dal pezzo al monitor era faticoso e il visore era pesante.',
             'Da questo feedback abbiamo ricavato quattro raccomandazioni per studi con utenti in VR nell’ambito HRI:\n- Rendere trasparenti le intenzioni del robot.\n- Garantire un ambiente di test ben controllato.\n- Tenere conto di ergonomia e affaticamento.\n- Rendere gli elementi facili da distinguere e realistici.',
@@ -400,7 +452,7 @@ export default {
 
   masterHci: {
     title: 'Laurea magistrale in HCI',
-    intro: 'Progetti a cui ho contribuito durante la laurea magistrale in Human-Computer Interaction, tra Trento e Vienna.',
+    intro: 'Progetti a cui ho contribuito durante la laurea magistrale in [Human-Computer Interaction](https://corsi.unitn.it/en/human-computer-interaction), tra Trento e Vienna.',
   },
 
   uniProjects: [

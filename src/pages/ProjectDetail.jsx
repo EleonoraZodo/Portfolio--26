@@ -204,13 +204,14 @@ export default function ProjectDetail() {
                       {bullets.length > 0 && (
                         <Box component={ordered ? 'ol' : 'ul'} sx={{ m: 0, mt: 0.75, pl: 3, color: 'text.secondary' }}>
                           {bullets.map((b, j) => {
-                            // Lines starting with "  - " inside a bullet render as a nested list
-                            const [lead, ...subs] = b.split('\n  - ');
+                            // Lines starting with "  - " inside a bullet render as a nested list ("  1. " for a numbered one)
+                            const subOrdered = /\n {2}\d+\. /.test(b);
+                            const [lead, ...subs] = b.split(subOrdered ? /\n {2}\d+\. / : '\n  - ');
                             return (
                               <Typography key={j} component="li" sx={{ lineHeight: 1.75, mb: 0.5 }}>
                                 <RichText text={lead} />
                                 {subs.length > 0 && (
-                                  <Box component="ul" sx={{ m: 0, mt: 0.5, pl: 3, listStyleType: 'circle' }}>
+                                  <Box component={subOrdered ? 'ol' : 'ul'} sx={{ m: 0, mt: 0.5, pl: 3, listStyleType: subOrdered ? 'decimal' : 'circle' }}>
                                     {subs.map((x, n) => (
                                       <Typography key={n} component="li" sx={{ lineHeight: 1.75, mb: 0.25 }}><RichText text={x} /></Typography>
                                     ))}
@@ -271,7 +272,9 @@ export default function ProjectDetail() {
                   <Grid container spacing={{ xs: 3, md: 6 }} alignItems="flex-start">
                     {/* Text stays in view while the taller chart scrolls past */}
                     <Grid size={{ xs: 12, md: 6 }} sx={{ position: { md: 'sticky' }, top: { md: 96 } }}>{text}</Grid>
-                    <Grid size={{ xs: 12, md: 6 }}><ScoreChart data={step.chart} compact /></Grid>
+                    <Grid size={{ xs: 12, md: 6 }}>
+                      <Stack spacing={2}>{[step.chart, step.postChart].filter(Boolean).map((c) => <ScoreChart key={c.title} data={c} compact />)}</Stack>
+                    </Grid>
                   </Grid>
                 </Box>
               );
@@ -306,7 +309,8 @@ export default function ProjectDetail() {
                     <Grid size={{ xs: 12, md: 6 }}>
                       <Stack spacing={2}>
                         {stacked.slice(under)}
-                        {step.chart && <ScoreChart data={step.chart} compact />}
+                        {/* A second chart (e.g. post-task scores) sits under the first */}
+                        {[step.chart, step.postChart].filter(Boolean).map((c) => <ScoreChart key={c.title} data={c} compact />)}
                       </Stack>
                       {step.nda && (
                         <Stack direction="row" spacing={0.75} alignItems="flex-start" sx={{ mt: 1, color: 'text.secondary' }}>

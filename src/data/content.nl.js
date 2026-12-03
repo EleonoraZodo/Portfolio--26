@@ -132,7 +132,7 @@ export default {
           short: '12 professionals uit de maakindustrie, geworven via het [COROB-consortium](https://corob-project.eu/meet-the-consortium/), beoordeelden de acceptatie en UX van de technologie en gaven feedback op taakverdeling en interactiemodaliteiten.',
           chart: {
             title: 'Enquêteresultaten',
-            subtitle: 'Gemiddelden op 7. N = 12, gemeten op een 5-punts Likertschaal en geïnterpoleerd naar een 7-puntsschaal. Hogere scores wijzen op een positievere houding tegenover de technologie.',
+            subtitle: 'Gemiddelden op 7. N = 12, gemeten op een 5-punts Likertschaal en lineair herschaald naar een 7-puntsschaal, het oorspronkelijke formaat van TAM-R en HUROX. Hogere scores wijzen op een positievere houding tegenover de technologie.',
             caption: 'Ethische en sociale implicaties (angst voor baanverlies en voor verlies van contact met collega’s) zijn omgecodeerd: een hoge score betekent weinig zorg.',
             groups: [
               {
@@ -273,7 +273,7 @@ export default {
             'Deelnemers inspecteerden en polijstten in VR binnen 10 minuten per conditie zoveel mogelijk wastafels. De studie had een within-subjects opzet met een gerandomiseerde volgorde van de condities, en deelnemers dachten de hele tijd hardop. Vóór de experimentele condities doorliep elke deelnemer een introductiedemo om te wennen aan de VR-omgeving.',
             'Van de 30 deelnemers nam ik 28 geldige cases op in de analyse en sloot ik er 2 uit wegens onvolledige sessies:\n- **Pilotstudie:** 5 vakmensen van Lottmann, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 23 mensen met een technische achtergrond, geworven via de deelnemerspool van AIT en onder studenten van de TU Wien, in het Extended Reality Lab van AIT in Wenen.',
             'Prestatiematen (per conditie):\n- **Voltooiingstijd:** de gemiddelde tijd (in seconden) die nodig was om één werkstuk te polijsten en af te leveren.\n- **Afgeleverde wastafels:** het aantal werkstukken dat binnen de 10 minuten werd gepolijst en afgeleverd.\n- **Aandeel gemiste defecten:** het aantal niet-gemarkeerde defecten gedeeld door het totale aantal gegenereerde defecten, d.w.z. het aandeel gemiste plekken, als maat voor de taaknauwkeurigheid.',
-            'Vragenlijsten en interview:\n- **Vragenlijst vooraf:** affiniteit met technologie-interactie (ATI; [Franke et al., 2019](https://ati-scale.org/)), eerdere ervaring met industriële machines (12 soorten robots, bewerkt naar Schomakers et al., 2021), en *angst voor robots* en *ethische implicaties* uit TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Vragenlijst na elke conditie:** werkbelasting (NASA-TLX; Hart & Staveland, 1988), gebruikerservaring (UEQ-S; Schrepp et al., 2017), technologieacceptatie (12 factoren uit TAM Reloaded) en *vertrouwen in automatisering* (één item, bewerkt naar Beller et al., 2013). Om te controleren voor gewenning keerde ik de ankerpunten van geselecteerde items tussen de condities om.\n- **Semigestructureerd interview:** een nagesprek van ongeveer 15 minuten rond drie vragen:\n  - Stel u voor dat u in de toekomst met de robot samenwerkt om oppervlakken te polijsten. Welke van de vier configuraties zou u verkiezen, en waarom?\n  - Wat zijn de belangrijkste voor- en nadelen van elk van de vier condities?\n  - Als u de positie en functies van de apparaten op de werkplek kon veranderen, hoe zou deze vijfde configuratie er dan uitzien?',
+            'Vragenlijsten en interview:\n- **Vragenlijst vooraf:** affiniteit met technologie-interactie (ATI; [Franke et al., 2019](https://ati-scale.org/)), eerdere ervaring met industriële machines (12 soorten robots, bewerkt naar Schomakers et al., 2021), en *angst voor robots* en *ethische implicaties* uit TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Vragenlijst na elke conditie:** werkbelasting (NASA-TLX; Hart & Staveland, 1988), gebruikerservaring (UEQ-S; Schrepp et al., 2017), technologieacceptatie (12 factoren uit TAM Reloaded) en *vertrouwen in automatisering* (één item, bewerkt naar Beller et al., 2013). Om te controleren voor gewenning keerde ik de ankerpunten van geselecteerde items tussen de condities om.\n- **Semigestructureerd interview:** een nagesprek van ongeveer 15 minuten rond drie vragen:\n  1. Stel u voor dat u in de toekomst met de robot samenwerkt om oppervlakken te polijsten. Welke van de vier configuraties zou u verkiezen, en waarom?\n  2. Wat zijn de belangrijkste voor- en nadelen van elk van de vier condities?\n  3. Als u de positie en functies van de apparaten op de werkplek kon veranderen, hoe zou deze vijfde configuratie er dan uitzien?',
           ],
         },
         {
@@ -317,11 +317,63 @@ export default {
               },
             ],
           },
+          postChart: {
+            title: 'Resultaten van de vragenlijst na elke conditie, gemiddelden',
+            subtitle: 'N = 28. Deelnemers vulden de vragenlijst in na elk van de vier condities.',
+            caption: 'SD = standaarddeviatie, Md = mediaan. Bij werkbelasting zijn lagere scores beter.',
+            groups: [
+              {
+                title: 'Werkbelasting (NASA-TLX, ruwe som 6–60)',
+                items: [
+                  { label: 'C1: werkstuk' },
+                  { label: 'C2: werkstuk + touchscreen' },
+                  { label: 'C3: touchscreen + werkstuk' },
+                  { label: 'C4: touchscreen' },
+                ],
+              },
+              {
+                title: 'Algehele gebruikerservaring (UEQ-S, −3 tot +3)',
+                items: [
+                  { label: 'C1: werkstuk' },
+                  { label: 'C2: werkstuk + touchscreen' },
+                  { label: 'C3: touchscreen + werkstuk' },
+                  { label: 'C4: touchscreen' },
+                ],
+              },
+              {
+                title: 'Pragmatische kwaliteit (UEQ-S, −3 tot +3)',
+                items: [
+                  { label: 'C1: werkstuk' },
+                  { label: 'C2: werkstuk + touchscreen' },
+                  { label: 'C3: touchscreen + werkstuk' },
+                  { label: 'C4: touchscreen' },
+                ],
+              },
+              {
+                title: 'Hedonische kwaliteit (UEQ-S, −3 tot +3)',
+                items: [
+                  { label: 'C1: werkstuk' },
+                  { label: 'C2: werkstuk + touchscreen' },
+                  { label: 'C3: touchscreen + werkstuk' },
+                  { label: 'C4: touchscreen' },
+                ],
+              },
+              {
+                title: 'Vertrouwen in automatisering (1–7)',
+                items: [
+                  { label: 'C1: werkstuk' },
+                  { label: 'C2: werkstuk + touchscreen' },
+                  { label: 'C3: touchscreen + werkstuk' },
+                  { label: 'C4: touchscreen' },
+                ],
+              },
+            ],
+          },
           paragraphs: [
             'We combineerden de taakprestaties in de VR-simulatie met zelfrapportages uit vragenlijsten en een thematische analyse van interviewtranscripten en observatienotities om de condities te vergelijken.',
             '**Kenmerken van de steekproef:** 71% van de deelnemers identificeerde zich als man en 29% als vrouw (N = 28), met een gemiddelde leeftijd van 39 jaar (SD = 13). De steekproef stond over het algemeen positief tegenover technologie. Van de deelnemers in het laboratorium (N = 23) had 82,6% al eerder VR gebruikt en waardeerde vooral de immersie en het realisme, al vonden velen het vermoeiend om de headset lang te dragen.',
             '**Taakprestatie:** deelnemers waren significant sneller en productiever wanneer ze alleen met de monitor werkten (C4), maar de slechte resolutie bemoeilijkte een zorgvuldige defectdetectie. C1 was het beste compromis tussen tijd, afgeleverde stukken en gemiste defecten.',
-            '**Subjectieve ervaring:** geen enkele configuratie sprong er duidelijk uit; elk had voor- en nadelen en ruimte voor verbetering. De algehele gebruikerservaring en pragmatische kwaliteit, de afzonderlijke dimensies van werkbelasting en de technologieacceptatie verschilden niet significant. Significante verschillen waren er alleen voor hedonische kwaliteit, hoger in C4 dan in C2, en voor *vertrouwen in automatisering*, hoger in C3 dan in C2.',
+            '**Subjectieve ervaring:** geen enkele configuratie sprong er duidelijk uit; elk had voor- en nadelen en ruimte voor verbetering. De algehele gebruikerservaring en pragmatische kwaliteit, de afzonderlijke dimensies van werkbelasting en de technologieacceptatie verschilden niet significant. Significante verschillen waren er alleen voor hedonische kwaliteit (UEQ-S, −3 tot +3), hoger in C4 (M = 1,07) dan in C2 (M = 0,63), en voor *vertrouwen in automatisering* (1–7), hoger in C3 (M = 5,82) dan in C2 (M = 5,32).',
             'Daaruit kwamen vier ontwerprichtlijnen voor de volgende versie:\n- Vermijd beweging en verspreide interactie.\n- Houd vast aan een aanpasbare Mixed Reality-oplossing.\n- Gebruik een mobiele monitor met zoom en instelbare helderheid, voor overzicht van het te polijsten gebied en bediening van de robot op afstand.\n- Gebruik de wastafel als referentie om defecten te markeren en controleer die later op de tast.',
             'Deelnemers wenden snel aan VR en begrepen de toestand van het systeem en hun volgende taak. Nadelen: 11 van de 28 vonden de monitorcondities niet prettig door de slechte resolutie, wisselen tussen werkstuk en monitor was vermoeiend en de headset was zwaar.',
             'Uit deze feedback leidden we vier aanbevelingen af voor VR-gebruikersstudies in HRI:\n- Maak de intenties van de robot transparant.\n- Zorg voor een goed gecontroleerde testomgeving.\n- Houd rekening met ergonomie en vermoeidheid.\n- Maak elementen goed te onderscheiden en realistisch.',
@@ -400,7 +452,7 @@ export default {
 
   masterHci: {
     title: 'Master in HCI',
-    intro: 'Projecten waaraan ik tijdens mijn master Human-Computer Interaction heb bijgedragen, tussen Trento en Wenen.',
+    intro: 'Projecten waaraan ik tijdens mijn master [Human-Computer Interaction](https://corsi.unitn.it/en/human-computer-interaction) heb bijgedragen, tussen Trento en Wenen.',
   },
 
   uniProjects: [

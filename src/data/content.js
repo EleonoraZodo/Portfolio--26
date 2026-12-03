@@ -235,7 +235,7 @@ export const projects = [
         short: '12 manufacturing professionals, recruited via the [COROB consortium](https://corob-project.eu/meet-the-consortium/), rated the technology’s acceptance and UX and gave feedback on task allocation and interaction modalities.',
         chart: {
           title: 'Survey results',
-          subtitle: 'Mean scores out of 7. N = 12, measured on a 5-point Likert scale and interpolated to a 7-point scale. Higher scores indicate a more favourable attitude towards the technology.',
+          subtitle: 'Mean scores out of 7. N = 12, measured on a 5-point Likert scale and linearly rescaled to a 7-point scale, the original format of TAM-R and HUROX. Higher scores indicate a more favourable attitude towards the technology.',
           collapsible: true,
           caption: 'Ethical and social implications (fear of job loss and of losing contact with colleagues) are reverse-coded, so a high score means little concern.',
           groups: [
@@ -420,7 +420,7 @@ export const projects = [
           'Participants inspected and polished as many washbasins as possible in VR within 10 minutes per condition. The study used a within-subject design with the order of conditions randomized, and participants thought aloud throughout. Before the experimental conditions, each participant completed an introductory demo to get used to the VR setting.',
           'Of 30 participants, I included 28 valid cases in the analysis and excluded 2 due to incomplete sessions:\n- **Pilot study:** 5 skilled workers from Lottmann, at their factory in Upper Austria.\n- **Main study:** 23 people with a technical background, recruited via the AIT participant pool and among TU Wien students, at the AIT Extended Reality Lab in Vienna.',
           'Performance measures (per condition):\n- **Completion time:** the average time (in seconds) needed to polish and deliver one workpiece.\n- **Basins delivered:** the number of workpieces polished and delivered within the 10-minute timeframe.\n- **Missed detection ratio:** the number of unmarked defects divided by the total number of generated defects, i.e. the proportion of missed spots, as a measure of task accuracy.',
-          'Surveys and interview:\n- **Pre-survey:** Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), prior experience with industrial machinery (12 robot types, adapted from Schomakers et al., 2021), and *robot anxiety* and *ethical implications* from TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Post-task survey after each condition:** workload (NASA-TLX; Hart & Staveland, 1988), user experience (UEQ-S; Schrepp et al., 2017), technology acceptance (12 TAM Reloaded factors), and *trust in automation* (one item adapted from Beller et al., 2013). To control for habituation, I reversed the anchor points of selected items between conditions.\n- **Semi-structured interview:** a debriefing of about 15 minutes, built around three questions:\n  - Imagine collaborating with the robot to polish surfaces in the future. Which of the four configurations would you prefer, and why?\n  - What are the main advantages and disadvantages of each of the four conditions?\n  - If you could change the position and features of the devices at the workstation, what would this fifth configuration look like?',
+          'Surveys and interview:\n- **Pre-survey:** Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), prior experience with industrial machinery (12 robot types, adapted from Schomakers et al., 2021), and *robot anxiety* and *ethical implications* from TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Post-task survey after each condition:** workload (NASA-TLX; Hart & Staveland, 1988), user experience (UEQ-S; Schrepp et al., 2017), technology acceptance (12 TAM Reloaded factors), and *trust in automation* (one item adapted from Beller et al., 2013). To control for habituation, I reversed the anchor points of selected items between conditions.\n- **Semi-structured interview:** a debrief of about 15 minutes, addressing three questions:\n  1. Imagine collaborating with the robot to polish surfaces in the future. Which of the four configurations would you prefer, and why?\n  2. What are the main advantages and disadvantages of each of the four conditions?\n  3. If you could change the position and features of the devices at the workstation, what would this fifth configuration look like?',
         ],
       },
       {
@@ -431,6 +431,7 @@ export const projects = [
         imageAlts: ['Thematic analysis board with coded interview transcripts'],
         chart: {
           title: 'Pre-survey results, mean scores',
+          collapsible: true,
           caption: 'SD = standard deviation, Md = median.',
           groups: [
             {
@@ -472,11 +473,69 @@ export const projects = [
           ],
         },
         wide: true,
+        postChart: {
+          title: 'Post-task survey results, mean scores per condition',
+          collapsible: true,
+          subtitle: 'N = 28. Participants filled in the survey after each of the four conditions.',
+          caption: 'SD = standard deviation, Md = median. For workload, lower scores are better.',
+          groups: [
+            {
+              title: 'Workload (NASA-TLX, raw sum 6–60)',
+              max: 60,
+              items: [
+                { label: 'C1: workpiece', value: 28.29, sd: 9.28, md: 28, level: 'high' },
+                { label: 'C2: workpiece + touchscreen', value: 28.53, sd: 7.76, md: 28, level: 'high' },
+                { label: 'C3: touchscreen + workpiece', value: 27.29, sd: 7.78, md: 28, level: 'high' },
+                { label: 'C4: touchscreen', value: 28.71, sd: 7.58, md: 29, level: 'high' },
+              ],
+            },
+            {
+              title: 'Overall user experience (UEQ-S, −3 to +3)',
+              max: 3,
+              items: [
+                { label: 'C1: workpiece', value: 1.24, sd: 1.03, level: 'high' },
+                { label: 'C2: workpiece + touchscreen', value: 0.88, sd: 1.11, level: 'high' },
+                { label: 'C3: touchscreen + workpiece', value: 1.35, sd: 0.99, level: 'high' },
+                { label: 'C4: touchscreen', value: 1.25, sd: 1, level: 'high' },
+              ],
+            },
+            {
+              title: 'Pragmatic quality (UEQ-S, −3 to +3)',
+              max: 3,
+              items: [
+                { label: 'C1: workpiece', value: 1.63, sd: 1.14, level: 'high' },
+                { label: 'C2: workpiece + touchscreen', value: 1.13, sd: 1.32, level: 'high' },
+                { label: 'C3: touchscreen + workpiece', value: 1.86, sd: 0.91, level: 'high' },
+                { label: 'C4: touchscreen', value: 1.43, sd: 1.26, level: 'high' },
+              ],
+            },
+            {
+              title: 'Hedonic quality (UEQ-S, −3 to +3)',
+              max: 3,
+              items: [
+                { label: 'C1: workpiece', value: 0.85, sd: 1.27, level: 'high' },
+                { label: 'C2: workpiece + touchscreen', value: 0.63, sd: 1.24, level: 'high' },
+                { label: 'C3: touchscreen + workpiece', value: 0.85, sd: 1.34, level: 'high' },
+                { label: 'C4: touchscreen', value: 1.07, sd: 1.18, level: 'high' },
+              ],
+            },
+            {
+              title: 'Trust in automation (1–7)',
+              max: 7,
+              items: [
+                { label: 'C1: workpiece', value: 5.82, sd: 0.94, md: 6, level: 'high' },
+                { label: 'C2: workpiece + touchscreen', value: 5.32, sd: 1.28, md: 6, level: 'high' },
+                { label: 'C3: touchscreen + workpiece', value: 5.82, sd: 1.02, md: 6, level: 'high' },
+                { label: 'C4: touchscreen', value: 5.6, sd: 0.88, md: 6, level: 'high' },
+              ],
+            },
+          ],
+        },
         paragraphs: [
           'We combined task performance in the VR simulation with survey self-reports and a thematic analysis of interview transcripts and observation notes to compare the conditions.',
           '**Sample characteristics:** 71% of participants identified as male and 29% as female (N = 28), with a mean age of 39 years (SD = 13). The sample was generally favourable towards technology. Of the laboratory participants (N = 23), 82.6% had used VR before and mostly appreciated its immersion and realism, though many found it tiring to wear the headset for a long time.',
           '**Task performance:** participants were significantly quicker and more productive when working only via the monitor (C4), but its poor resolution hindered careful defect detection. C1 was the best compromise across completion time, delivered items and missed defects.',
-          '**Subjective experience:** no configuration clearly stood out; each had pros and cons, with room for improvement. Overall user experience and pragmatic quality, the single workload dimensions and technology acceptance did not differ significantly. Significant differences emerged only for hedonic quality, higher in C4 than in C2, and for *trust in automation*, higher in C3 than in C2.',
+          '**Subjective experience:** no configuration clearly stood out; each had pros and cons, with room for improvement. Overall user experience and pragmatic quality, the single workload dimensions and technology acceptance did not differ significantly. Significant differences emerged only for hedonic quality (UEQ-S, −3 to +3), higher in C4 (M = 1.07) than in C2 (M = 0.63), and for *trust in automation* (1–7), higher in C3 (M = 5.82) than in C2 (M = 5.32).',
           'Four design guidelines emerged for the next version:\n- Avoid movement and distributed interaction.\n- Stick to a customizable Mixed Reality solution.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
           'Participants got used to VR quickly and understood the state of the system and their next task. On the downside, 11 of 28 disliked the monitor conditions because of the poor resolution, switching between workpiece and monitor was tiring, and the headset felt heavy.',
           'From this feedback we derived four recommendations for VR user studies in HRI:\n- Make the robot’s intentions transparent.\n- Provide a well-controlled test environment.\n- Keep ergonomics and exhaustion in mind.\n- Make elements easy to distinguish and realistic to look at.',
@@ -571,7 +630,7 @@ export const projects = [
 // University projects (MSc coursework) — text from the old Wix site, condensed.
 export const masterHci = {
   title: 'Master in HCI',
-  intro: 'Projects I contributed to during my master in Human-Computer Interaction, between Trento and Vienna.',
+  intro: 'Projects I contributed to during my master in [Human-Computer Interaction](https://corsi.unitn.it/en/human-computer-interaction), between Trento and Vienna.',
 };
 
 export const uniProjects = [

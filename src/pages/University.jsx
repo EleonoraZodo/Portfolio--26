@@ -129,7 +129,7 @@ export default function University() {
       </Button>
       <Typography variant="h2" component="h1" sx={{ mb: 2 }}>{masterHci.title}</Typography>
       <Typography variant="h6" component="p" color="text.secondary" sx={{ fontWeight: 400, maxWidth: 720, mb: 5 }}>
-        {masterHci.intro}
+        <RichText text={masterHci.intro} />
       </Typography>
 
       <Typography variant="h4" component="h2" sx={{ mb: 3 }}>{t('uni.glance')}</Typography>

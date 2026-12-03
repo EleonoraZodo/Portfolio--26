@@ -133,7 +133,7 @@ export default {
           short: '12 professionnels de l’industrie manufacturière, recrutés via le [consortium COROB](https://corob-project.eu/meet-the-consortium/), ont évalué l’acceptation et l’UX de la technologie et donné leur avis sur la répartition des tâches et les modalités d’interaction.',
           chart: {
             title: 'Résultats du questionnaire',
-            subtitle: 'Moyennes sur 7. N = 12, mesuré sur une échelle de Likert en 5 points et interpolé sur une échelle en 7 points. Les scores élevés indiquent une attitude plus favorable envers la technologie.',
+            subtitle: 'Moyennes sur 7. N = 12, mesuré sur une échelle de Likert en 5 points et converti linéairement sur une échelle en 7 points, le format d’origine de TAM-R et HUROX. Les scores élevés indiquent une attitude plus favorable envers la technologie.',
             caption: 'Les implications éthiques et sociales (crainte de perdre son emploi et le contact avec les collègues) sont inversées : un score élevé signifie peu d’inquiétude.',
             groups: [
               {
@@ -274,7 +274,7 @@ export default {
             'Les participants ont inspecté et poli en RV autant de lavabos que possible en 10 minutes par condition. L’étude suivait un plan intra-sujets avec un ordre des conditions aléatoire, et les participants pensaient à voix haute tout au long de la tâche. Avant les conditions expérimentales, chaque participant a suivi une démo d’introduction pour s’habituer à l’environnement de RV.',
             'Sur 30 participants, j’ai retenu 28 cas valides pour l’analyse et exclu 2 en raison de sessions incomplètes :\n- **Étude pilote :** 5 ouvriers qualifiés de Lottmann, dans leur usine en Haute-Autriche.\n- **Étude principale :** 23 personnes au profil technique, recrutées via le panel de participants de l’AIT et parmi les étudiants de la TU Wien, à l’Extended Reality Lab de l’AIT à Vienne.',
             'Mesures de performance (par condition) :\n- **Temps d’exécution :** le temps moyen (en secondes) nécessaire pour polir et livrer une pièce.\n- **Lavabos livrés :** le nombre de pièces polies et livrées dans les 10 minutes.\n- **Taux de défauts non détectés :** le nombre de défauts non marqués divisé par le nombre total de défauts générés, c’est-à-dire la proportion de points manqués, comme mesure de la précision de la tâche.',
-            'Questionnaires et entretien :\n- **Questionnaire préalable :** affinité pour l’interaction technologique (ATI ; [Franke et al., 2019](https://ati-scale.org/)), expérience préalable des machines industrielles (12 types de robots, adapté de Schomakers et al., 2021), ainsi qu’*anxiété face aux robots* et *implications éthiques* issues de TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Questionnaire après chaque condition :** charge de travail (NASA-TLX ; Hart & Staveland, 1988), expérience utilisateur (UEQ-S ; Schrepp et al., 2017), acceptation technologique (12 facteurs de TAM Reloaded) et *confiance dans l’automatisation* (un item adapté de Beller et al., 2013). Pour contrôler l’habituation, j’ai inversé les points d’ancrage de certains items d’une condition à l’autre.\n- **Entretien semi-directif :** un débriefing d’environ 15 minutes autour de trois questions :\n  - Imaginez collaborer avec le robot pour polir des surfaces à l’avenir. Laquelle des quatre configurations préféreriez-vous, et pourquoi ?\n  - Quels sont les principaux avantages et inconvénients de chacune des quatre conditions ?\n  - Si vous pouviez changer la position et les fonctionnalités des dispositifs au poste de travail, à quoi ressemblerait cette cinquième configuration ?',
+            'Questionnaires et entretien :\n- **Questionnaire préalable :** affinité pour l’interaction technologique (ATI ; [Franke et al., 2019](https://ati-scale.org/)), expérience préalable des machines industrielles (12 types de robots, adapté de Schomakers et al., 2021), ainsi qu’*anxiété face aux robots* et *implications éthiques* issues de TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Questionnaire après chaque condition :** charge de travail (NASA-TLX ; Hart & Staveland, 1988), expérience utilisateur (UEQ-S ; Schrepp et al., 2017), acceptation technologique (12 facteurs de TAM Reloaded) et *confiance dans l’automatisation* (un item adapté de Beller et al., 2013). Pour contrôler l’habituation, j’ai inversé les points d’ancrage de certains items d’une condition à l’autre.\n- **Entretien semi-directif :** un débriefing d’environ 15 minutes autour de trois questions :\n  1. Imaginez collaborer avec le robot pour polir des surfaces à l’avenir. Laquelle des quatre configurations préféreriez-vous, et pourquoi ?\n  2. Quels sont les principaux avantages et inconvénients de chacune des quatre conditions ?\n  3. Si vous pouviez changer la position et les fonctionnalités des dispositifs au poste de travail, à quoi ressemblerait cette cinquième configuration ?',
           ],
         },
         {
@@ -318,11 +318,63 @@ export default {
               },
             ],
           },
+          postChart: {
+            title: 'Résultats du questionnaire après chaque condition, moyennes',
+            subtitle: 'N = 28. Les participants ont rempli le questionnaire après chacune des quatre conditions.',
+            caption: 'SD = écart type, Md = médiane. Pour la charge de travail, les scores bas sont meilleurs.',
+            groups: [
+              {
+                title: 'Charge de travail (NASA-TLX, somme brute 6–60)',
+                items: [
+                  { label: 'C1 : pièce' },
+                  { label: 'C2 : pièce + écran tactile' },
+                  { label: 'C3 : écran tactile + pièce' },
+                  { label: 'C4 : écran tactile' },
+                ],
+              },
+              {
+                title: 'Expérience utilisateur globale (UEQ-S, de −3 à +3)',
+                items: [
+                  { label: 'C1 : pièce' },
+                  { label: 'C2 : pièce + écran tactile' },
+                  { label: 'C3 : écran tactile + pièce' },
+                  { label: 'C4 : écran tactile' },
+                ],
+              },
+              {
+                title: 'Qualité pragmatique (UEQ-S, de −3 à +3)',
+                items: [
+                  { label: 'C1 : pièce' },
+                  { label: 'C2 : pièce + écran tactile' },
+                  { label: 'C3 : écran tactile + pièce' },
+                  { label: 'C4 : écran tactile' },
+                ],
+              },
+              {
+                title: 'Qualité hédonique (UEQ-S, de −3 à +3)',
+                items: [
+                  { label: 'C1 : pièce' },
+                  { label: 'C2 : pièce + écran tactile' },
+                  { label: 'C3 : écran tactile + pièce' },
+                  { label: 'C4 : écran tactile' },
+                ],
+              },
+              {
+                title: 'Confiance dans l’automatisation (1–7)',
+                items: [
+                  { label: 'C1 : pièce' },
+                  { label: 'C2 : pièce + écran tactile' },
+                  { label: 'C3 : écran tactile + pièce' },
+                  { label: 'C4 : écran tactile' },
+                ],
+              },
+            ],
+          },
           paragraphs: [
             'Nous avons combiné la performance dans la simulation en RV, les auto-évaluations des questionnaires et une analyse thématique des transcriptions d’entretiens et des notes d’observation pour comparer les conditions.',
             '**Caractéristiques de l’échantillon :** 71 % des participants se sont identifiés comme hommes et 29 % comme femmes (N = 28), avec un âge moyen de 39 ans (SD = 13). L’échantillon était globalement favorable à la technologie. Parmi les participants en laboratoire (N = 23), 82,6 % avaient déjà utilisé la RV et en appréciaient surtout l’immersion et le réalisme, mais beaucoup trouvaient fatigant de porter le casque longtemps.',
             '**Performance :** les participants étaient significativement plus rapides et productifs en travaillant uniquement avec l’écran (C4), mais sa mauvaise résolution gênait une détection soigneuse des défauts. C1 était le meilleur compromis entre temps, pièces livrées et défauts manqués.',
-            '**Expérience subjective :** aucune configuration ne s’est clairement démarquée ; chacune avait des avantages et des inconvénients, avec une marge d’amélioration. L’expérience utilisateur globale et la qualité pragmatique, les dimensions individuelles de la charge de travail et l’acceptation technologique ne différaient pas significativement. Des différences significatives sont apparues uniquement pour la qualité hédonique, plus élevée en C4 qu’en C2, et pour la *confiance dans l’automatisation*, plus élevée en C3 qu’en C2.',
+            '**Expérience subjective :** aucune configuration ne s’est clairement démarquée ; chacune avait des avantages et des inconvénients, avec une marge d’amélioration. L’expérience utilisateur globale et la qualité pragmatique, les dimensions individuelles de la charge de travail et l’acceptation technologique ne différaient pas significativement. Des différences significatives sont apparues uniquement pour la qualité hédonique (UEQ-S, de −3 à +3), plus élevée en C4 (M = 1,07) qu’en C2 (M = 0,63), et pour la *confiance dans l’automatisation* (1–7), plus élevée en C3 (M = 5,82) qu’en C2 (M = 5,32).',
             'Quatre recommandations de conception en sont ressorties pour la version suivante :\n- Éviter les déplacements et l’interaction répartie.\n- Conserver une solution de réalité mixte personnalisable.\n- Utiliser un écran mobile avec zoom et luminosité réglable, pour avoir une vue d’ensemble de la zone à polir et commander le robot à distance.\n- Utiliser la vasque comme référence pour marquer les défauts, puis la vérifier au toucher.',
             'Les participants se sont vite habitués à la RV et comprenaient l’état du système et leur prochaine tâche. En revanche, 11 sur 28 n’ont pas aimé les conditions avec écran à cause de la mauvaise résolution, passer de la pièce à l’écran était fatigant et le casque pesait lourd.',
             'De ces retours, nous avons tiré quatre recommandations pour les études utilisateur en RV dans le domaine HRI :\n- Rendre transparentes les intentions du robot.\n- Offrir un environnement de test bien contrôlé.\n- Tenir compte de l’ergonomie et de la fatigue.\n- Rendre les éléments faciles à distinguer et réalistes.',
@@ -401,7 +453,7 @@ export default {
 
   masterHci: {
     title: 'Master en IHM',
-    intro: 'Projets auxquels j’ai contribué pendant mon master en interaction humain-machine, entre Trente et Vienne.',
+    intro: 'Projets auxquels j’ai contribué pendant mon master en [interaction humain-machine](https://corsi.unitn.it/en/human-computer-interaction), entre Trente et Vienne.',
   },
 
   uniProjects: [
