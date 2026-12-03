@@ -323,7 +323,7 @@ export const projects = [
     // Indexes of next steps already under way (shown with a check)
     nextStepsInProgress: [0],
     nextSteps: [
-      'Work on a functional prototype of the interface (using modern front-end development frameworks) that connects to the digital twin of the multi-robot cells via IIoT industrial networking protocols. Integrate new literature on the application of ML in the automation of custom arc metal welding into the prototype design, and explore explainable AI solutions to increase user awareness of AI predictions.',
+      'Work on a functional prototype of the interface (using modern front-end development frameworks) that connects to the digital twin of the multi-robot cells via IIoT industrial networking protocols. Integrate new literature on the application of ML in the automation of custom arc metal welding into the prototype design, and explore explainable AI solutions to increase user understanding of AI predictions.',
       'Test it in a Wizard-of-Oz lab study with target user groups.',
       'Compare two configurations that differ in the type of assistance offered to the user.',
       'Assess UX with validated scales on Human-Robot Collaboration and Human-AI interaction.',
