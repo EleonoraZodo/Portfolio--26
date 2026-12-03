@@ -102,7 +102,7 @@ export default {
       ],
       outcomes: [
         'Cartographie des points de friction du passage du soudage manuel au soudage robotisé.',
-        'Questionnaire : satisfaction attendue élevée (5,67/7) mais confiance seulement modérée (4,38/7).',
+        'Questionnaire et focus group pour évaluer l’expérience utilisateur (UX) anticipée selon les dimensions critiques qui déterminent l’adoption positive d’une nouvelle technologie.',
         '5 implications de conception (p. ex. intégration progressive, points de validation des décisions basées sur l’IA, alertes avec résolution guidée des erreurs).',
         'Module d’interface low-code pour entraîner des modèles de ML à la détection de défauts (concept).',
       ],

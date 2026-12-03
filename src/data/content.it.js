@@ -101,7 +101,7 @@ export default {
       ],
       outcomes: [
         'Mappati i punti critici del passaggio dalla saldatura manuale a quella robotizzata.',
-        'Questionario: soddisfazione attesa alta (5,67/7) ma fiducia solo moderata (4,38/7).',
+        'Questionario e focus group per valutare la user experience (UX) anticipata lungo le dimensioni critiche che determinano l’adozione positiva di una nuova tecnologia.',
         '5 implicazioni di design (ad es. onboarding progressivo, punti di approvazione sulle decisioni basate sull’IA, avvisi con risoluzione guidata degli errori).',
         'Modulo di interfaccia low-code per addestrare modelli di ML per il rilevamento dei difetti (concept).',
       ],

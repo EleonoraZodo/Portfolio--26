@@ -101,7 +101,7 @@ export default {
       ],
       outcomes: [
         'Mapa de los puntos de fricción al pasar de la soldadura manual a la robotizada.',
-        'Encuesta: satisfacción esperada alta (5,67/7) pero confianza solo moderada (4,38/7).',
+        'Encuesta y grupo focal para evaluar la experiencia de usuario (UX) anticipada en las dimensiones críticas que determinan la adopción positiva de una nueva tecnología.',
         '5 implicaciones de diseño (p. ej., incorporación progresiva, puntos de aprobación de las decisiones basadas en IA, alertas con resolución guiada de errores).',
         'Módulo de interfaz low-code para entrenar modelos de ML para la detección de defectos (concepto).',
       ],

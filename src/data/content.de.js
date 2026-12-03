@@ -101,7 +101,7 @@ export default {
       ],
       outcomes: [
         'Reibungspunkte beim Wechsel vom manuellen zum robotergestützten Schweißen erfasst.',
-        'Umfrage: hohe erwartete Zufriedenheit (5,67/7), aber nur mäßiges Vertrauen (4,38/7).',
+        'Umfrage und Fokusgruppe zur Bewertung der antizipierten User Experience (UX) entlang kritischer Dimensionen, die über die positive Akzeptanz neuer Technologien entscheiden.',
         '5 Gestaltungsimplikationen (z. B. schrittweises Onboarding, Freigabepunkte für KI-basierte Entscheidungen, Warnungen mit angeleiteter Fehlerbehebung).',
         'Low-Code-Interface-Modul zum Trainieren von ML-Modellen für die Fehlererkennung (Konzept).',
       ],

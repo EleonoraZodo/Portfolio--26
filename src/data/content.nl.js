@@ -101,7 +101,7 @@ export default {
       ],
       outcomes: [
         'De knelpunten van de overstap van handmatig naar robotlassen in kaart gebracht.',
-        'Enquête: hoge verwachte tevredenheid (5,67/7) maar slechts matig vertrouwen (4,38/7).',
+        'Enquête en focusgroep om de verwachte gebruikerservaring (UX) te beoordelen op de kritieke dimensies die bepalen of nieuwe technologie positief wordt aangenomen.',
         '5 ontwerpimplicaties (bijv. stapsgewijze onboarding, goedkeuringsmomenten voor AI-gebaseerde beslissingen, meldingen met begeleide foutoplossing).',
         'Low-code-interfacemodule om ML-modellen voor defectdetectie te trainen (concept).',
       ],

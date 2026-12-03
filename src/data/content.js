@@ -191,7 +191,7 @@ export const projects = [
     ],
     outcomes: [
       'Mapped the friction points of moving from manual to robotic welding.',
-      'Survey: high expected satisfaction (5.67/7) but only moderate trust (4.38/7).',
+      'Survey and focus group to assess anticipated user experience (UX) along critical dimensions that determine positive adoption of new technology.',
       '5 design implications (e.g., progressive onboarding, approval checkpoints over AI-based decisions, alerts with guided error resolution).',
       'Low-code interface module to train ML models for defect detection (concept).',
     ],
