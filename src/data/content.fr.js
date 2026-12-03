@@ -22,7 +22,7 @@ export default {
       {
         place: 'Milan, Italie',
         when: 'Par un soir venteux de fin d’été…',
-        text: 'Née et élevée à Milan — mais personne ne m’a appris à être une **fashion victim**.',
+        text: 'Née en 1997 et élevée à Milan — mais personne ne m’a appris à être une **fashion victim**.',
         image: { alt: 'La coupole de verre de la Galleria Vittorio Emanuele II à Milan, vue d’en bas' },
       },
       {
@@ -130,7 +130,7 @@ export default {
         },
         {
           title: 'Questionnaire',
-          short: '12 professionnels de l’industrie manufacturière, recrutés via le consortium COROB, ont évalué l’acceptation et l’UX de la technologie et donné leur avis sur la répartition des tâches et les modalités d’interaction.',
+          short: '12 professionnels de l’industrie manufacturière, recrutés via le [consortium COROB](https://corob-project.eu/meet-the-consortium/), ont évalué l’acceptation et l’UX de la technologie et donné leur avis sur la répartition des tâches et les modalités d’interaction.',
           chart: {
             title: 'Résultats du questionnaire, moyennes sur 7',
             caption: 'N = 12. Les scores élevés sont plus favorables. Les implications éthiques et sociales (crainte de perdre son emploi et le contact avec les collègues) sont inversées : un score élevé signifie peu d’inquiétude.',

@@ -21,7 +21,7 @@ export default {
       {
         place: 'Milano, Italia',
         when: 'In una ventosa sera di fine estate…',
-        text: 'Nata e cresciuta a Milano — ma nessuno mi ha insegnato a essere una **fashion victim**.',
+        text: 'Nata nel 1997 e cresciuta a Milano — ma nessuno mi ha insegnato a essere una **fashion victim**.',
         image: { alt: 'La cupola di vetro della Galleria Vittorio Emanuele II a Milano, vista dal basso' },
       },
       {
@@ -129,7 +129,7 @@ export default {
         },
         {
           title: 'Questionario',
-          short: '12 professionisti del manifatturiero, reclutati tramite il consorzio COROB, hanno valutato accettazione e UX della tecnologia e dato feedback su distribuzione dei compiti e modalità di interazione.',
+          short: '12 professionisti del manifatturiero, reclutati tramite il [consorzio COROB](https://corob-project.eu/meet-the-consortium/), hanno valutato accettazione e UX della tecnologia e dato feedback su distribuzione dei compiti e modalità di interazione.',
           chart: {
             title: 'Risultati del questionario, medie su 7',
             caption: 'N = 12. Punteggi più alti sono più favorevoli. Le implicazioni etiche e sociali (timore di perdere il lavoro e il contatto con i colleghi) sono invertite: un punteggio alto indica poca preoccupazione.',

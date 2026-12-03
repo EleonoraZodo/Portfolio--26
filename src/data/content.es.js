@@ -21,7 +21,7 @@ export default {
       {
         place: 'Milán, Italia',
         when: 'Una ventosa tarde de finales de verano…',
-        text: 'Nací y crecí en Milán — pero nadie me enseñó a ser una **fashion victim**.',
+        text: 'Nací en 1997 y crecí en Milán — pero nadie me enseñó a ser una **fashion victim**.',
         image: { alt: 'La cúpula de cristal de la Galleria Vittorio Emanuele II de Milán, vista desde abajo' },
       },
       {
@@ -129,7 +129,7 @@ export default {
         },
         {
           title: 'Encuesta',
-          short: '12 profesionales de la fabricación, reclutados a través del consorcio COROB, valoraron la aceptación y la UX de la tecnología y opinaron sobre el reparto de tareas y las modalidades de interacción.',
+          short: '12 profesionales de la fabricación, reclutados a través del [consorcio COROB](https://corob-project.eu/meet-the-consortium/), valoraron la aceptación y la UX de la tecnología y opinaron sobre el reparto de tareas y las modalidades de interacción.',
           chart: {
             title: 'Resultados de la encuesta, medias sobre 7',
             caption: 'N = 12. Las puntuaciones más altas son más favorables. Las implicaciones éticas y sociales (miedo a perder el empleo y el contacto con compañeros) están invertidas: una puntuación alta indica poca preocupación.',

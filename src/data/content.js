@@ -37,7 +37,7 @@ export const story = {
     {
       place: 'Milan, Italy',
       when: 'On a breezy late summer evening…',
-      text: 'Born and raised in Milan — but nobody taught me how to be a **fashion victim**.',
+      text: 'Born in 1997 and raised in Milan — but nobody taught me how to be a **fashion victim**.',
       image: {
         src: 'images/story-milan.jpg',
         alt: 'The glass dome of the Galleria Vittorio Emanuele II in Milan, seen from below',
@@ -232,7 +232,7 @@ export const projects = [
       },
       {
         title: 'Survey',
-        short: '12 manufacturing professionals, recruited via the COROB consortium, rated the technology’s acceptance and UX and gave feedback on task allocation and interaction modalities.',
+        short: '12 manufacturing professionals, recruited via the [COROB consortium](https://corob-project.eu/meet-the-consortium/), rated the technology’s acceptance and UX and gave feedback on task allocation and interaction modalities.',
         chart: {
           title: 'Survey results, mean scores out of 7',
           collapsible: true,

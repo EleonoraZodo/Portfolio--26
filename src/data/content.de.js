@@ -21,7 +21,7 @@ export default {
       {
         place: 'Mailand, Italien',
         when: 'An einem windigen Spätsommerabend…',
-        text: 'Geboren und aufgewachsen in Mailand — aber niemand hat mir beigebracht, ein **Fashion Victim** zu sein.',
+        text: 'Geboren 1997 und aufgewachsen in Mailand — aber niemand hat mir beigebracht, ein **Fashion Victim** zu sein.',
         image: { alt: 'Die Glaskuppel der Galleria Vittorio Emanuele II in Mailand, von unten gesehen' },
       },
       {
@@ -129,7 +129,7 @@ export default {
         },
         {
           title: 'Umfrage',
-          short: '12 Fachleute aus der Fertigung, rekrutiert über das COROB-Konsortium, bewerteten Akzeptanz und UX der Technologie und gaben Feedback zu Aufgabenverteilung und Interaktionsmodalitäten.',
+          short: '12 Fachleute aus der Fertigung, rekrutiert über das [COROB-Konsortium](https://corob-project.eu/meet-the-consortium/), bewerteten Akzeptanz und UX der Technologie und gaben Feedback zu Aufgabenverteilung und Interaktionsmodalitäten.',
           chart: {
             title: 'Umfrageergebnisse, Mittelwerte von 7',
             caption: 'N = 12. Höhere Werte sind günstiger. Ethische und soziale Implikationen (Angst vor Jobverlust und vor dem Verlust des Kontakts zu Kollegen) sind umgepolt: Ein hoher Wert bedeutet wenig Sorge.',

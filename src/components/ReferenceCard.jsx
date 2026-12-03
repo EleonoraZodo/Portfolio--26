@@ -1,4 +1,4 @@
-import { Avatar, Box, Button, Card, CardActions, CardContent, IconButton, Stack, Tooltip, Typography } from '@mui/material';
+import { Box, Button, Card, CardActions, CardContent, IconButton, Stack, Tooltip, Typography } from '@mui/material';
 import FormatQuoteIcon from '@mui/icons-material/FormatQuote';
 import OpenInNewIcon from '@mui/icons-material/OpenInNew';
 import DownloadIcon from '@mui/icons-material/Download';
@@ -6,13 +6,10 @@ import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import RichText from './RichText';
 import { useLang } from '../i18n';
 
-const initials = (name) => name.split(' ').map((w) => w[0]).slice(0, 2).join('');
-
 function Author({ a }) {
   const { t } = useLang();
   return (
     <Stack direction="row" spacing={1.5} alignItems="flex-start">
-      <Avatar sx={{ bgcolor: 'primary.main', width: 40, height: 40, fontSize: '0.95rem' }}>{initials(a.name)}</Avatar>
       <Box sx={{ flex: 1, minWidth: 0 }}>
         <Stack direction="row" spacing={0.5} alignItems="center">
           <Typography sx={{ fontWeight: 600 }}>{a.name}</Typography>

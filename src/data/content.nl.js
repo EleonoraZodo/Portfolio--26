@@ -21,7 +21,7 @@ export default {
       {
         place: 'Milaan, Italië',
         when: 'Op een winderige nazomeravond…',
-        text: 'Geboren en getogen in Milaan — maar niemand heeft me geleerd een **fashion victim** te zijn.',
+        text: 'Geboren in 1997 en getogen in Milaan — maar niemand heeft me geleerd een **fashion victim** te zijn.',
         image: { alt: 'De glazen koepel van de Galleria Vittorio Emanuele II in Milaan, van onderaf gezien' },
       },
       {
@@ -129,7 +129,7 @@ export default {
         },
         {
           title: 'Enquête',
-          short: '12 professionals uit de maakindustrie, geworven via het COROB-consortium, beoordeelden de acceptatie en UX van de technologie en gaven feedback op taakverdeling en interactiemodaliteiten.',
+          short: '12 professionals uit de maakindustrie, geworven via het [COROB-consortium](https://corob-project.eu/meet-the-consortium/), beoordeelden de acceptatie en UX van de technologie en gaven feedback op taakverdeling en interactiemodaliteiten.',
           chart: {
             title: 'Enquêteresultaten, gemiddelden op 7',
             caption: 'N = 12. Hogere scores zijn gunstiger. Ethische en sociale implicaties (angst voor baanverlies en voor verlies van contact met collega’s) zijn omgecodeerd: een hoge score betekent weinig zorg.',
