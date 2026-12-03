@@ -255,7 +255,7 @@ export default {
         {
           title: 'Iteratives Prototyping',
           imageCaption: 'Vorschau von C1 (illustrativ).',
-          short: '4 Mixed-Reality-Interaktionsvarianten skizziert.',
+          short: '4 projektionsbasierte Interaktionsvarianten skizziert.',
           paragraphs: [
             'Ausgehend vom Modell der Aufgabenverteilung entwarf ich ein projektionsbasiertes Interface, das die Ausführung der Aufgabe vermittelt. Der menschliche Akteur (HA) (d. h. die Arbeitskraft) und der Roboter-Akteur (RA) (d. h. der Cobot) arbeiten nahtlos, aber weiterhin sequenziell zusammen: 1. Die Arbeitskraft markiert Oberflächenfehler mit einem Stift und zeichnet den Umriss der zu polierenden Fläche und die zu folgende Bahn. 2. Das Robotersystem scannt das Becken und zeigt die erkannten Markierungen mit blauen Rechtecken an, die Nutzer löschen können. 3. Die Arbeitskraft stellt Parameter wie Druck und Bahn ein bzw. passt sie an und startet das automatisierte Polieren.',
             'Wir schlugen zwei Medien vor, die sich in Auflösung und Portabilität unterscheiden: direkt auf dem Werkstück oder auf einem Touchscreen (portable grafische Benutzeroberfläche), in vier Konfigurationen:\n- **C1:** Markieren und Bearbeiten auf dem Werkstück.\n- **C2:** Markieren auf dem Werkstück, Bearbeiten auf dem Touchscreen.\n- **C3:** Markieren auf dem Touchscreen, Bearbeiten auf dem Werkstück.\n- **C4:** Markieren und Bearbeiten auf dem Touchscreen.',

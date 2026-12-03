@@ -332,7 +332,7 @@ export const projects = [
     masterThesis: true,
     title: 'Polishing 5.0',
     subtitle: 'Design of a projection-based interface for human–robot collaboration for semi-automated quality inspection and finishing of polished surfaces',
-    organisation: 'Austrian Institute of Technology — Center for Technology Experience',
+    organisation: 'Austrian Institute of Technology (AIT) — Center for Technology Experience',
     organisationUrl: 'https://www.ait.ac.at/en/about-the-ait/center/center-for-technology-experience/',
     location: 'Vienna, Austria',
     cover: 'images/vr-simulation.jpg',
@@ -396,7 +396,7 @@ export const projects = [
       },
       {
         title: 'Iterative prototyping',
-        short: 'Sketched 4 Mixed Reality interaction variants.',
+        short: 'Sketched 4 projection-based interaction variants.',
         image: 'images/digital-sketch.png',
         imageAlt: 'Sketches of the steps in C1, from inspecting the workpiece to the end of the polishing process',
         imageCaption: 'Preview of C1 (illustrative).',

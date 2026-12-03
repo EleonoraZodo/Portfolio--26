@@ -255,7 +255,7 @@ export default {
         {
           title: 'Prototipazione iterativa',
           imageCaption: 'Anteprima di C1 (illustrativa).',
-          short: 'Schizzate 4 varianti di interazione in realtà mista.',
+          short: 'Schizzate 4 varianti di interazione basate su proiezione.',
           paragraphs: [
             'A partire dal modello di allocazione dei compiti, ho ideato un’interfaccia basata su proiezione per mediare l’esecuzione del compito. L’agente umano (HA) (ossia l’operaio) e l’agente robotico (RA) (ossia il cobot) collaborano in modo fluido, ma comunque sequenziale: 1. L’operaio segna i difetti della superficie con una penna, disegnando il perimetro dell’area da lucidare e la traiettoria da seguire. 2. Il sistema robotico scansiona il lavabo e mostra i segni rilevati tramite rettangoli blu che gli utenti possono eliminare. 3. L’operaio imposta o regola parametri come pressione e traiettoria e avvia la lucidatura automatizzata.',
             'Abbiamo proposto due mezzi che differiscono in termini di risoluzione e portabilità: direttamente sul pezzo o su un touchscreen (interfaccia grafica utente portatile), in quattro configurazioni:\n- **C1:** segnare e modificare sul pezzo.\n- **C2:** segnare sul pezzo, modificare sul touchscreen.\n- **C3:** segnare sul touchscreen, modificare sul pezzo.\n- **C4:** segnare e modificare sul touchscreen.',

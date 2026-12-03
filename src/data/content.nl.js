@@ -255,7 +255,7 @@ export default {
         {
           title: 'Iteratief prototypen',
           imageCaption: 'Voorbeeld van C1 (illustratief).',
-          short: '4 Mixed Reality-interactievarianten geschetst.',
+          short: '4 projectiegebaseerde interactievarianten geschetst.',
           paragraphs: [
             'Uitgaand van het taakverdelingsmodel bedacht ik een projectiegebaseerde interface om de uitvoering van de taak te mediëren. De menselijke agent (HA) (d.w.z. de werknemer) en de robotagent (RA) (d.w.z. de cobot) werken naadloos maar nog steeds sequentieel samen: 1. De werknemer markeert oppervlaktedefecten met een pen en tekent de omtrek van het te polijsten gebied en het te volgen traject. 2. Het robotsysteem scant de wastafel en toont de gedetecteerde markeringen met blauwe rechthoeken die gebruikers kunnen verwijderen. 3. De werknemer stelt parameters zoals druk en traject in of past ze aan en start het automatische polijsten.',
             'We stelden twee media voor die verschillen in resolutie en draagbaarheid: rechtstreeks op het werkstuk of op een touchscreen (draagbare grafische gebruikersinterface), in vier configuraties:\n- **C1:** markeren en bewerken op het werkstuk.\n- **C2:** markeren op het werkstuk, bewerken op het touchscreen.\n- **C3:** markeren op het touchscreen, bewerken op het werkstuk.\n- **C4:** markeren en bewerken op het touchscreen.',

@@ -255,7 +255,7 @@ export default {
         {
           title: 'Prototipado iterativo',
           imageCaption: 'Vista previa de C1 (ilustrativa).',
-          short: 'Bocetos de 4 variantes de interacción en realidad mixta.',
+          short: 'Bocetos de 4 variantes de interacción basadas en proyección.',
           paragraphs: [
             'A partir del modelo de asignación de tareas, ideé una interfaz basada en proyección para mediar la ejecución de la tarea. El agente humano (HA) (es decir, el trabajador) y el agente robótico (RA) (es decir, el cobot) colaboran de forma fluida, pero aún secuencial: 1. El trabajador marca los defectos de la superficie con un lápiz, dibujando el perímetro de la zona que hay que pulir y la trayectoria que hay que seguir. 2. El sistema robótico escanea el lavabo y muestra las marcas detectadas mediante rectángulos azules que los usuarios pueden eliminar. 3. El trabajador define o ajusta parámetros como la presión y la trayectoria e inicia el pulido automatizado.',
             'Propusimos dos medios que difieren en resolución y portabilidad: directamente sobre la pieza o en una pantalla táctil (interfaz gráfica de usuario portátil), en cuatro configuraciones:\n- **C1:** marcar y editar sobre la pieza.\n- **C2:** marcar sobre la pieza, editar en la pantalla táctil.\n- **C3:** marcar en la pantalla táctil, editar sobre la pieza.\n- **C4:** marcar y editar en la pantalla táctil.',
