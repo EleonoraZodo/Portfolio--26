@@ -92,7 +92,7 @@ export default {
         after: ' dell’UE nell’ambito dell’accordo di sovvenzione n. 101120640. Le opinioni espresse sono tuttavia solo quelle dell’autore o degli autori e non riflettono necessariamente quelle dell’Unione europea. Né l’Unione europea né l’autorità concedente possono esserne ritenute responsabili.',
       },
       problem:
-        'L’integrazione di modelli avanzati di Machine Learning (ML) per guidare i robot è destinata a trasformare saldatori esperti in supervisori passivi di processi automatizzati. La collaborazione uomo-robot (HRC) promette sicurezza e produttività, ma il suo impatto sui bisogni psicologici dei lavoratori è poco esplorato. Come può l’interfaccia sostenere il senso di controllo e di competenza dei saldatori nell’interazione con i robot e permettere loro di risolvere i guasti alla radice?',
+        'L’integrazione di modelli avanzati di Machine Learning (ML) per guidare i robot è destinata a trasformare saldatori esperti in supervisori passivi di processi automatizzati. L’automazione promette di migliorare sicurezza e produttività, ma il suo impatto sui bisogni psicologici dei lavoratori è poco esplorato.\nCome può l’interfaccia uomo-macchina sostenere il senso di controllo e di competenza dei saldatori sull’assemblaggio automatizzato e permettere loro di risolvere i guasti alla radice?',
       roleDetail: [
         'Ho condotto la contextual inquiry e l’intervista all’esperto presso il centro di R&S di [LORTEK](https://www.lortek.es/en) per capire il funzionamento di una cella multi-robot per saldare componenti su misura e ideare una soluzione HITL (human-in-the-loop).',
         'Ho distribuito un questionario basato su scenari a esperti di automazione manifatturiera (del consorzio COROB) per inquadrare la user experience anticipata della cella multi-robot.',
@@ -221,7 +221,7 @@ export default {
         'Una soluzione Human-in-the-Loop per semi-automatizzare l’ispezione di qualità e la lucidatura di lavabi in ceramica, progettata con e per gli operai e valutata in una simulazione in realtà virtuale.',
       role: 'Ricercatrice junior in un team interdisciplinare',
       problem:
-        'Ispezionare la qualità e lucidare la superficie dei lavabi in ceramica per correggere i difetti è un compito manuale fisicamente faticoso che richiede una conoscenza tacita sviluppata in anni di ripetizione. Alcune PMI austriache volevano semi-automatizzarlo con un robot mantenendo gli operatori esperti nel processo: serve ricerca per trovare e testare un modo in cui lavoratori e robot possano eseguire insieme il processo in maniera sicura ed efficiente, che risulti naturale.',
+        'Ispezionare la qualità e lucidare la superficie dei lavabi in ceramica per correggere i difetti è un compito manuale fisicamente faticoso che richiede una conoscenza tacita sviluppata in anni di pratica. Alcune PMI austriache volevano semi-automatizzarlo con un robot mantenendo gli operatori esperti nel processo.\nIn che modo lavoratori e robot possono eseguire il processo in modo collaborativo, sicuro ed efficiente, e che risulti naturale?',
       roleDetail: [
         'Ho partecipato alla contextual inquiry con gli utenti finali.',
         'Ho contribuito a modellare il nuovo scenario di attività umano-robot.',
@@ -235,21 +235,21 @@ export default {
         'Linee guida di design triangolate per la fase di sviluppo successiva.',
       ],
       background: [
-        { label: 'Contesto', text: 'Progetto faro sull’automazione basata sull’IA per un’Industria 5.0, in collaborazione con PMI austriache.' },
+        { label: 'Contesto', text: 'Progetto faro sull’automazione di processi di produzione su misura, in collaborazione con PMI austriache.' },
         { label: 'Ambito del progetto', text: 'Sviluppo di una soluzione Human-in-the-Loop per la semi-automazione di processi produttivi.' },
-        { label: 'Metodo', text: 'Approccio a metodi misti, design centrato sul lavoratore.' },
+        { label: 'Metodo', text: 'Approccio a metodi misti, design centrato sulla persona.' },
       ],
       process: [
         {
           title: 'Contextual inquiry',
-          short: 'Osservati e intervistati i lucidatori sul posto.',
+          short: 'Osservati e intervistati gli artigiani al lavoro presso [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer).',
           paragraphs: [
             'Per comprendere le pratiche manuali concrete e situate degli operai responsabili del controllo qualità e della rifinitura dei lavabi in ceramica, abbiamo visitato la fabbrica di [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). Abbiamo osservato e intervistato gli operai per identificare le buone pratiche e le difficoltà intrinseche del compito manuale.',
           ],
         },
         {
           title: 'Modello di attività',
-          short: 'Modellato uno scenario umano-robot senza recinzioni.',
+          short: 'Modellato uno scenario di collaborazione uomo-robot senza recinzioni.',
           paragraphs: [
             'Ho sintetizzato i dati raccolti durante la contextual inquiry e ho esaminato la letteratura accademica sul design di interfacce per controllare cobot industriali e semi-automatizzare processi di produzione personalizzata. Il modello di allocazione dei compiti è stato sviluppato per assomigliare alla pratica originale degli operai, riducendo al contempo lo sforzo fisico che richiedeva, affidando la lucidatura al robot.',
           ],

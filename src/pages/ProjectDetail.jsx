@@ -287,7 +287,7 @@ export default function ProjectDetail() {
                       src={src}
                       alt={step.imageCaptions?.[k] || step.imageAlts?.[k] || `${step.title} ${k + 1}`}
                       loading="lazy"
-                      sx={{ width: '100%', height: 'auto', display: 'block', bgcolor: '#fff', border: '1px solid rgba(0,0,0,0.12)' }}
+                      sx={{ width: '100%', height: 'auto', display: 'block', bgcolor: '#fff', border: '1px solid rgba(0,0,0,0.12)', borderRadius: 1 }}
                     />
                     <Box component="span" sx={visuallyHidden}>{t('a11y.newTab')}</Box>
                   </Link>
@@ -339,7 +339,7 @@ export default function ProjectDetail() {
                               loading="lazy"
                               sx={{
                                 width: '100%', aspectRatio: '4 / 3', objectFit: 'contain', display: 'block',
-                                bgcolor: '#f2f2f2', borderRadius: 0, border: '1px solid rgba(0,0,0,0.12)',
+                                bgcolor: '#f2f2f2', borderRadius: 1, border: '1px solid rgba(0,0,0,0.12)',
                               }}
                             />
                             <Box component="span" sx={visuallyHidden}>{t('a11y.newTab')}</Box>
@@ -396,7 +396,7 @@ export default function ProjectDetail() {
                   <Box component="figure" sx={{ m: 0 }}>
                     <Box
                       sx={{
-                        position: 'relative', aspectRatio: '16 / 9', borderRadius: 0, overflow: 'hidden',
+                        position: 'relative', aspectRatio: '16 / 9', borderRadius: 1, overflow: 'hidden',
                         bgcolor: '#000', border: '1px solid rgba(0,0,0,0.08)',
                       }}
                     >

@@ -93,7 +93,7 @@ export default {
         after: ' de l’UE dans le cadre de la convention de subvention n° 101120640. Les points de vue et avis exprimés n’engagent toutefois que leur(s) auteur(s) et ne reflètent pas nécessairement ceux de l’Union européenne. Ni l’Union européenne ni l’autorité chargée de l’octroi ne sauraient en être tenues pour responsables.',
       },
       problem:
-        'L’intégration de modèles avancés de Machine Learning (ML) pour piloter les robots va transformer des soudeurs qualifiés en superviseurs passifs de processus automatisés. La collaboration humain-robot (HRC) promet sécurité et productivité, mais son impact sur les besoins psychologiques des travailleurs est à peine exploré. Comment l’interface peut-elle soutenir le sentiment de contrôle et de compétence des soudeurs lorsqu’ils interagissent avec les robots, et leur permettre de résoudre les défaillances à leur cause première ?',
+        'L’intégration de modèles avancés de Machine Learning (ML) pour piloter les robots va transformer des soudeurs qualifiés en superviseurs passifs de processus automatisés. L’automatisation promet d’améliorer la sécurité et la productivité, mais son impact sur les besoins psychologiques des travailleurs est à peine exploré.\nComment l’interface humain-machine peut-elle soutenir le sentiment de contrôle et de compétence des soudeurs sur l’assemblage automatisé, et leur permettre de résoudre les défaillances à la racine ?',
       roleDetail: [
         'J’ai mené l’enquête contextuelle et l’entretien d’expert au centre de R&D de [LORTEK](https://www.lortek.es/en) pour comprendre le fonctionnement d’une cellule multi-robots destinée à souder des composants sur mesure et imaginer une solution HITL (human-in-the-loop).',
         'J’ai diffusé un questionnaire basé sur des scénarios auprès d’experts en automatisation de la production (du consortium COROB) pour cerner l’expérience utilisateur anticipée de la cellule multi-robots.',
@@ -222,7 +222,7 @@ export default {
         'Une solution Human-in-the-Loop pour semi-automatiser l’inspection qualité et le polissage de lavabos en céramique, conçue avec et pour les ouvriers d’atelier et évaluée dans une simulation en réalité virtuelle.',
       role: 'Jeune chercheuse au sein d’une équipe interdisciplinaire',
       problem:
-        'Inspecter la qualité et polir la surface de lavabos en céramique pour corriger les défauts est une tâche manuelle physiquement éprouvante qui exige un savoir tacite développé au fil d’années de répétition. Des PME autrichiennes voulaient la semi-automatiser avec un robot tout en gardant les opérateurs experts dans la boucle : des recherches sont nécessaires pour trouver et tester une manière pour les ouvriers et les robots d’exécuter ensemble le processus de façon sûre, efficace et naturelle.',
+        'Inspecter la qualité et polir la surface de lavabos en céramique pour corriger les défauts est une tâche manuelle physiquement éprouvante qui exige un savoir tacite développé au fil d’années de pratique. Des PME autrichiennes voulaient la semi-automatiser avec un robot tout en gardant les opérateurs experts dans la boucle.\nDe quelle manière ouvriers et robots peuvent-ils exécuter le processus ensemble de façon sûre et efficace, et qui paraisse naturelle ?',
       roleDetail: [
         'J’ai participé à l’enquête contextuelle avec les utilisateurs finaux.',
         'J’ai contribué à modéliser le nouveau scénario de tâche humain-robot.',
@@ -236,21 +236,21 @@ export default {
         'Recommandations de conception triangulées pour la phase de développement suivante.',
       ],
       background: [
-        { label: 'Contexte', text: 'Projet phare sur l’automatisation fondée sur l’IA pour une Industrie 5.0, en coopération avec des PME autrichiennes.' },
+        { label: 'Contexte', text: 'Projet phare sur l’automatisation de processus de fabrication sur mesure, en coopération avec des PME autrichiennes.' },
         { label: 'Périmètre du projet', text: 'Développement d’une solution Human-in-the-Loop pour la semi-automatisation de processus de fabrication.' },
-        { label: 'Méthode', text: 'Approche à méthodes mixtes, conception centrée sur l’ouvrier.' },
+        { label: 'Méthode', text: 'Approche à méthodes mixtes, conception centrée sur l’humain.' },
       ],
       process: [
         {
           title: 'Enquête contextuelle',
-          short: 'Observation et entretiens avec les polisseurs sur site.',
+          short: 'Observation et entretiens avec des artisans au travail chez [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer).',
           paragraphs: [
             'Pour comprendre les pratiques manuelles concrètes et situées des ouvriers chargés du contrôle qualité et de la finition des lavabos en céramique, nous avons visité l’usine de [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). Nous avons observé et interrogé les ouvriers afin d’identifier les bonnes pratiques et les difficultés inhérentes à la tâche manuelle.',
           ],
         },
         {
           title: 'Modèle de tâche',
-          short: 'Modélisation d’un scénario humain-robot sans barrière.',
+          short: 'Modélisation d’un scénario de collaboration humain-robot sans barrière.',
           paragraphs: [
             'J’ai synthétisé les données recueillies lors de l’enquête contextuelle et passé en revue la littérature scientifique sur la conception d’interfaces permettant de contrôler des cobots industriels et de semi-automatiser des procédés de fabrication sur mesure. Le modèle de répartition des tâches a été conçu pour se rapprocher de la pratique d’origine des ouvriers tout en réduisant l’effort physique qu’elle exigeait, en confiant le polissage au robot.',
           ],

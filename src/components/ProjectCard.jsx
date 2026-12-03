@@ -147,7 +147,17 @@ function FullCard({ project }) {
         <Grid container spacing={{ xs: 3, md: 5 }}>
           <Grid size={{ xs: 12, md: 4 }}>
             <OverviewColumn icon={<FlagOutlinedIcon fontSize="small" />} label={t('card.problem')}>
-              <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.7 }}><RichText text={project.problem} /></Typography>
+              {/* A second line in the problem text is the research question, shown under its own heading */}
+              {project.problem.split('\n').map((part, k) => (
+                <Box key={k}>
+                  {k > 0 && (
+                    <Typography variant="overline" color="primary" component="p" sx={{ display: 'block', fontWeight: 700, lineHeight: 1.5, mt: 2, mb: 0.5 }}>
+                      {t('card.researchQuestion')}
+                    </Typography>
+                  )}
+                  <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.7 }}><RichText text={part} /></Typography>
+                </Box>
+              ))}
             </OverviewColumn>
           </Grid>
           <Grid size={{ xs: 12, md: 4 }}>

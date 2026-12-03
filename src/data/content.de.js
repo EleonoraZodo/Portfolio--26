@@ -92,7 +92,7 @@ export default {
         after: ' unter der Finanzhilfevereinbarung Nr. 101120640 gefördert. Die geäußerten Ansichten und Meinungen entsprechen jedoch ausschließlich denen des Autors bzw. der Autoren und spiegeln nicht zwingend die der Europäischen Union wider. Weder die Europäische Union noch die Bewilligungsbehörde können dafür verantwortlich gemacht werden.',
       },
       problem:
-        'Die Integration fortschrittlicher Machine-Learning-Modelle (ML) zur Steuerung von Robotern droht erfahrene Schweißer zu passiven Aufsichtspersonen automatisierter Prozesse zu machen. Die Mensch-Roboter-Kollaboration (HRC) verspricht Sicherheit und Produktivität, doch ihre Auswirkungen auf die psychologischen Bedürfnisse der Beschäftigten sind kaum erforscht. Wie kann die Benutzeroberfläche das Gefühl von Kontrolle und Kompetenz der Schweißer im Umgang mit den Robotern stärken und sie befähigen, Fehler an ihrer Ursache zu beheben?',
+        'Die Integration fortschrittlicher Machine-Learning-Modelle (ML) zur Steuerung von Robotern droht erfahrene Schweißer zu passiven Aufsichtspersonen automatisierter Prozesse zu machen. Automatisierung verspricht mehr Sicherheit und Produktivität, doch ihre Auswirkungen auf die psychologischen Bedürfnisse der Beschäftigten sind kaum erforscht.\nWie kann die Mensch-Maschine-Schnittstelle das Gefühl von Kontrolle und Kompetenz der Schweißer über die automatisierte Montage stärken und sie befähigen, Fehler an der Wurzel zu beheben?',
       roleDetail: [
         'Contextual Inquiry und Experteninterview im F&E-Zentrum von [LORTEK](https://www.lortek.es/en) durchgeführt, um die Funktionsweise einer Multi-Roboter-Zelle zum Schweißen kundenspezifischer Bauteile zu verstehen und eine HITL-Lösung (Human-in-the-Loop) zu entwerfen.',
         'Szenariobasierte Umfrage an Fachleute für Fertigungsautomatisierung (aus dem COROB-Konsortium) verteilt, um die erwartete User Experience der Multi-Roboter-Zelle zu erfassen.',
@@ -221,7 +221,7 @@ export default {
         'Eine Human-in-the-Loop-Lösung zur Teilautomatisierung von Qualitätsprüfung und Polieren keramischer Waschbecken, mit und für Beschäftigte in der Fertigung gestaltet und in einer VR-Simulation evaluiert.',
       role: 'Nachwuchsforscherin in einem interdisziplinären Team',
       problem:
-        'Die Qualitätsprüfung und das Polieren der Oberfläche keramischer Waschbecken zur Korrektur von Fehlern sind eine körperlich belastende manuelle Aufgabe, die implizites, über Jahre der Wiederholung entwickeltes Wissen erfordert. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei erfahrene Bedienpersonen einbinden: Es braucht Forschung, um einen Weg zu finden und zu testen, wie Beschäftigte und Roboter den Prozess sicher, effizient und auf natürlich wirkende Weise gemeinsam ausführen können.',
+        'Die Qualitätsprüfung und das Polieren der Oberfläche keramischer Waschbecken zur Korrektur von Fehlern sind eine körperlich belastende manuelle Aufgabe, die implizites, über Jahre der Praxis entwickeltes Wissen erfordert. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei erfahrene Bedienpersonen einbinden.\nAuf welche Weise können Beschäftigte und Roboter den Prozess gemeinsam so ausführen, dass er sicher und effizient ist und sich natürlich anfühlt?',
       roleDetail: [
         'An der Contextual Inquiry mit Endnutzern mitgewirkt.',
         'Beim Modellieren des neuen Mensch-Roboter-Aufgabenszenarios mitgearbeitet.',
@@ -235,21 +235,21 @@ export default {
         'Triangulierte Gestaltungsrichtlinien für die nächste Entwicklungsphase.',
       ],
       background: [
-        { label: 'Kontext', text: 'Leuchtturmprojekt zu KI-gestützter Automatisierung für eine Industrie 5.0, in Kooperation mit österreichischen KMU.' },
+        { label: 'Kontext', text: 'Leuchtturmprojekt zur Automatisierung kundenspezifischer Fertigungsprozesse, in Kooperation mit österreichischen KMU.' },
         { label: 'Projektumfang', text: 'Entwicklung einer Human-in-the-Loop-Lösung zur Teilautomatisierung von Fertigungsprozessen.' },
-        { label: 'Methode', text: 'Ansatz mit gemischten Methoden, beschäftigtenzentrierte Gestaltung.' },
+        { label: 'Methode', text: 'Ansatz mit gemischten Methoden, menschzentrierte Gestaltung.' },
       ],
       process: [
         {
           title: 'Contextual Inquiry',
-          short: 'Polierer vor Ort beobachtet und befragt.',
+          short: 'Handwerker bei [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) bei der Arbeit beobachtet und befragt.',
           paragraphs: [
             'Um die konkreten und situierten manuellen Praktiken der Beschäftigten zu verstehen, die für die Qualitätskontrolle und Nachbearbeitung keramischer Waschbecken verantwortlich sind, besuchten wir das Werk der [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). Wir beobachteten und befragten die Beschäftigten, um bewährte Praktiken und inhärente Schwierigkeiten der manuellen Aufgabe zu ermitteln.',
           ],
         },
         {
           title: 'Aufgabenmodell',
-          short: 'Ein zaunloses Mensch-Roboter-Szenario modelliert.',
+          short: 'Ein zaunloses Szenario der Mensch-Roboter-Kollaboration modelliert.',
           paragraphs: [
             'Ich fasste die in der Contextual Inquiry erhobenen Daten zusammen und sichtete wissenschaftliche Literatur zur Gestaltung von Interfaces, mit denen industrielle Cobots gesteuert und individuelle Fertigungsprozesse teilautomatisiert werden. Das Modell der Aufgabenverteilung wurde so entwickelt, dass es der ursprünglichen Arbeitspraxis der Beschäftigten ähnelt und zugleich die damit verbundene körperliche Belastung verringert, indem das Polieren an den Roboter übertragen wird.',
           ],

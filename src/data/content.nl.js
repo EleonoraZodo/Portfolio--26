@@ -92,7 +92,7 @@ export default {
         after: '-programma van de EU onder subsidieovereenkomst nr. 101120640. De geuite standpunten en meningen zijn echter uitsluitend die van de auteur(s) en weerspiegelen niet noodzakelijk die van de Europese Unie. Noch de Europese Unie, noch de subsidieverlenende autoriteit kan hiervoor aansprakelijk worden gesteld.',
       },
       problem:
-        'De integratie van geavanceerde Machine Learning-modellen (ML) om robots aan te sturen dreigt ervaren lassers te veranderen in passieve toezichthouders van geautomatiseerde processen. Mens-robotsamenwerking (HRC) belooft veiligheid en productiviteit, maar de impact ervan op de psychologische behoeften van werknemers is nauwelijks onderzocht. Hoe kan de interface het gevoel van controle en competentie van lassers ondersteunen in de interactie met de robots, en hen in staat stellen storingen bij de oorzaak op te lossen?',
+        'De integratie van geavanceerde Machine Learning-modellen (ML) om robots aan te sturen dreigt ervaren lassers te veranderen in passieve toezichthouders van geautomatiseerde processen. Automatisering belooft de veiligheid en productiviteit te verbeteren, maar de impact ervan op de psychologische behoeften van werknemers is nauwelijks onderzocht.\nHoe kan de mens-machine-interface het gevoel van controle en competentie van lassers over de geautomatiseerde assemblage ondersteunen, en hen in staat stellen storingen bij de wortel op te lossen?',
       roleDetail: [
         'Voerde het contextueel onderzoek en het expertinterview uit bij het R&D-centrum van [LORTEK](https://www.lortek.es/en) om de werking te begrijpen van een multirobotcel voor het lassen van maatwerkcomponenten en een HITL-oplossing (human-in-the-loop) te bedenken.',
         'Verspreidde een scenariogebaseerde enquête onder experts in productieautomatisering (uit het COROB-consortium) om de verwachte gebruikerservaring van de multirobotcel in kaart te brengen.',
@@ -221,7 +221,7 @@ export default {
         'Een Human-in-the-Loop-oplossing om de kwaliteitsinspectie en het polijsten van keramische wastafels semi-automatisch te maken, ontworpen met en voor werknemers op de werkvloer en geëvalueerd in een VR-simulatie.',
       role: 'Junior onderzoeker in een interdisciplinair team',
       problem:
-        'De kwaliteit inspecteren en het oppervlak van keramische wastafels polijsten om defecten te corrigeren is een fysiek belastende handmatige taak die impliciete kennis vereist, ontwikkeld door jarenlange herhaling. Oostenrijkse mkb-bedrijven wilden deze met een robot semi-automatiseren en ervaren operators daarbij betrokken houden: er is onderzoek nodig om een manier te vinden en te testen waarop werknemers en robots het proces samen kunnen uitvoeren, veilig, efficiënt en op een manier die natuurlijk aanvoelt.',
+        'De kwaliteit inspecteren en het oppervlak van keramische wastafels polijsten om defecten te corrigeren is een fysiek belastende handmatige taak die impliciete kennis vereist, ontwikkeld door jarenlange praktijk. Oostenrijkse mkb-bedrijven wilden deze met een robot semi-automatiseren en ervaren operators daarbij betrokken houden.\nOp welke manier kunnen werknemers en robots het proces samen uitvoeren, veilig en efficiënt en op een manier die natuurlijk aanvoelt?',
       roleDetail: [
         'Nam deel aan het contextueel onderzoek met eindgebruikers.',
         'Hielp het nieuwe mens-robottaakscenario te modelleren.',
@@ -235,21 +235,21 @@ export default {
         'Getrianguleerde ontwerprichtlijnen voor de volgende ontwikkelfase.',
       ],
       background: [
-        { label: 'Context', text: 'Vlaggenschipproject over AI-gestuurde automatisering voor Industrie 5.0, in samenwerking met Oostenrijkse mkb-bedrijven.' },
+        { label: 'Context', text: 'Vlaggenschipproject over de automatisering van maatwerkproductieprocessen, in samenwerking met Oostenrijkse mkb-bedrijven.' },
         { label: 'Projectscope', text: 'Ontwikkeling van een Human-in-the-Loop-oplossing voor de semi-automatisering van productieprocessen.' },
-        { label: 'Methode', text: 'Aanpak met gemengde methoden, werknemergericht ontwerp.' },
+        { label: 'Methode', text: 'Aanpak met gemengde methoden, mensgericht ontwerp.' },
       ],
       process: [
         {
           title: 'Contextueel onderzoek',
-          short: 'Polijsters op locatie geobserveerd en geïnterviewd.',
+          short: 'Vakmensen aan het werk bij [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) geobserveerd en geïnterviewd.',
           paragraphs: [
             'Om de concrete en gesitueerde handmatige praktijken te begrijpen van werknemers die verantwoordelijk zijn voor de kwaliteitscontrole en afwerking van keramische wastafels, bezochten we de fabriek van [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer). We observeerden en interviewden de werknemers om goede praktijken en inherente moeilijkheden van de handmatige taak in kaart te brengen.',
           ],
         },
         {
           title: 'Taakmodel',
-          short: 'Een hekloos mens-robotscenario gemodelleerd.',
+          short: 'Een hekloos scenario voor mens-robotsamenwerking gemodelleerd.',
           paragraphs: [
             'Ik bracht de gegevens uit het contextueel onderzoek samen en bestudeerde academische literatuur over het ontwerp van interfaces om industriële cobots te besturen en maatwerkproductieprocessen deels te automatiseren. Het taakverdelingsmodel werd zo ontwikkeld dat het lijkt op de oorspronkelijke werkwijze van de werknemers en tegelijk de fysieke belasting daarvan vermindert, door het polijsten aan de robot over te laten.',
           ],

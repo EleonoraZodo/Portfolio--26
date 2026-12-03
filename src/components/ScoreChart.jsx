@@ -1,4 +1,5 @@
 import { Box, Typography } from '@mui/material';
+import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import { useLang } from '../i18n';
 
 // Site palette: teal for favourable scores, light teal for moderate, amber for a clear concern
@@ -51,8 +52,35 @@ export default function ScoreChart({ data, compact = false }) {
   return (
     <Box component="figure" sx={{ m: 0, p: { xs: 2, md: 3 }, borderRadius: 1, border: '1px solid rgba(0,0,0,0.08)', bgcolor: '#fff' }}>
       <Typography sx={{ fontWeight: 700, mb: 2 }}>{data.title}</Typography>
-      <Box sx={{ display: 'grid', gap: 3 }}>
-        {groups.map((g, k) => (
+      <Box sx={{ display: 'grid', gap: data.collapsible ? 1 : 3 }}>
+        {groups.map((g, k) => data.collapsible && g.title ? (
+          // Each scale opens on demand (native details/summary: keyboard and screen-reader friendly)
+          <Box
+            component="details"
+            key={g.title}
+            sx={{
+              borderTop: k ? '1px solid rgba(0,0,0,0.08)' : 'none', pt: k ? 1 : 0,
+              '&[open] .chev': { transform: 'rotate(180deg)' },
+              '& > summary::-webkit-details-marker': { display: 'none' },
+            }}
+          >
+            <Box
+              component="summary"
+              sx={{
+                listStyle: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 1, py: 0.75,
+                color: 'primary.main', borderRadius: 0.5,
+                '&:hover': { bgcolor: 'rgba(31,111,103,0.06)' },
+              }}
+            >
+              <Typography variant="overline" component="span" sx={{ lineHeight: 1.6, flex: 1 }}>{g.title}</Typography>
+              <Typography variant="caption" color="text.secondary" component="span">{g.items.length}</Typography>
+              <ExpandMoreIcon className="chev" fontSize="small" sx={{ transition: 'transform .2s' }} />
+            </Box>
+            <Box sx={{ pt: 1, pb: 1.5 }}>
+              <Rows items={g.items} max={g.max || max} lang={lang} compact={compact} />
+            </Box>
+          </Box>
+        ) : (
           <Box key={g.title || k}>
             {g.title && (
               <Typography variant="overline" color="primary" component="h4" sx={{ display: 'block', lineHeight: 1.6, mb: 1 }}>

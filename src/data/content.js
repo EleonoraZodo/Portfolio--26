@@ -182,7 +182,7 @@ export const projects = [
     poster: { url: 'documents/poster-nordichi26.pdf', conference: 'NordiCHI ’26', conferenceUrl: 'https://sites.uwasa.fi/nordichi2026/' },
     tags: ['Human-robot collaboration', 'Human-centric manufacturing', 'HMI design', 'Qualitative user research'],
     problem:
-      'The integration of advanced Machine Learning (ML) models to power robots is set to turn skilled welders into passive supervisors of automated processes. Human-Robot Collaboration (HRC) promises safety and productivity, but its impact on workers’ psychological needs is barely explored. How can the interface support welders’ sense of control and competence when interacting with the robots and enable them to resolve failures at their root cause?',
+      'The integration of advanced Machine Learning (ML) models to power robots is set to turn skilled welders into passive supervisors of automated processes. Automation promises to improve safety and productivity, but its impact on workers’ psychological needs is barely explored.\nHow can the human-machine interface support welders’ sense of control and competence over the automated assembly and enable them to resolve failures at their root?',
     roleDetail: [
       'Conducted the contextual inquiry and expert interview at the [LORTEK](https://www.lortek.es/en) R&D centre to understand the functioning of a multi-robot cell to weld custom components and ideate a HITL (human-in-the-loop) solution.',
       'Distributed a scenario-based survey to manufacturing automation experts (from the COROB consortium) to frame the anticipated user experience of the multi-robot cell.',
@@ -235,6 +235,7 @@ export const projects = [
         short: '12 manufacturing professionals, recruited via the COROB consortium, rated the technology’s acceptance and UX and gave feedback on task allocation and interaction modalities.',
         chart: {
           title: 'Survey results, mean scores out of 7',
+          collapsible: true,
           caption: 'N = 12. Higher scores are more favourable. Ethical and social implications (fear of job loss and of losing contact with colleagues) are reverse-coded, so a high score means little concern.',
           groups: [
             {
@@ -346,7 +347,7 @@ export const projects = [
     },
     // Overview shown on the Work Projects page — DRAFT: check and adjust wording.
     problem:
-      'Inspecting the quality and polishing the surface of ceramic washbasins to correct defects is a physically straining manual task that requires tacit knowledge developed over years of repetition. Austrian SMEs wanted to semi-automate it with a robot while keeping expert operators in the loop: research is needed to find and test a way for workers and robots to co-execute the process in a safe and efficient way that feels natural.',
+      'Inspecting the quality and polishing the surface of ceramic washbasins to correct defects is a physically straining manual task that requires tacit knowledge developed over years of practice. Austrian SMEs wanted to semi-automate it with a robot while keeping expert operators in the loop.\nIn which way can workers and robots collaboratively execute the process in a safe and efficient way that feels natural?',
     roleDetail: [
       'Took part in the contextual inquiry with end users.',
       'Helped model the new human–robot task scenario.',
@@ -363,18 +364,18 @@ export const projects = [
     background: [
       {
         label: 'Context',
-        text: 'Lighthouse Project on AI-Enabled Automation for an Industry 5.0, in cooperation with Austrian SMEs.',
+        text: 'Lighthouse Project on automation of custom manufacturing processes, in cooperation with Austrian SMEs.',
       },
       {
         label: 'Project scope',
         text: 'Development of a Human-in-the-Loop solution for the semi-automation of manufacturing processes.',
       },
-      { label: 'Method', text: 'Mixed-methods approach, worker-centred design.' },
+      { label: 'Method', text: 'Mixed-methods approach, human-centred design.' },
     ],
     process: [
       {
         title: 'Contextual inquiry',
-        short: 'Observed and interviewed polishing workers on site.',
+        short: 'Observed and interviewed craftsmen at work at [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer).',
         stack: true,
         imagesUnderText: 1,
         images: ['images/inquiry.gif', 'images/ait-factory-visit.jpg'],
@@ -385,7 +386,7 @@ export const projects = [
       },
       {
         title: 'Task model',
-        short: 'Modelled a fenceless human–robot scenario.',
+        short: 'Modelled a fenceless human-robot collaboration scenario.',
         pairNext: true,
         image: 'images/task-model.png',
         nda: true,
