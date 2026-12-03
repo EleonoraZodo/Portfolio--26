@@ -232,8 +232,7 @@ export default {
       ],
       outcomes: [
         'Un modèle de répartition des tâches fondé sur la pratique d’origine et l’environnement de travail des ouvriers en atelier.',
-        'Quatre configurations d’interface pour médier la collaboration humain-robot, comparées comme quatre conditions dans une expérience intra-sujets en RV.',
-        'Étude en RV avec 28 participants, dont 5 ouvriers qualifiés de Lottmann.',
+        'Quatre configurations d’interface pour médier la collaboration humain-robot, comparées comme quatre conditions dans une expérience intra-sujets en RV (N = 28).',
         'Recommandations de conception triangulées pour la phase de développement suivante.',
       ],
       background: [

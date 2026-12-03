@@ -357,8 +357,7 @@ export const projects = [
     ],
     outcomes: [
       'A task allocation model based on the original practice and operating environment of workers on the shop floor.',
-      'Four interface configurations to mediate human-robot collaboration, compared as four conditions in a within-subject experiment in VR.',
-      'VR study with 28 participants, including 5 skilled workers from Lottmann.',
+      'Four interface configurations to mediate human-robot collaboration, compared as four conditions in a within-subject experiment in VR (N = 28).',
       'Triangulated design guidelines for the next development phase.',
     ],
     tags: ['Human-robot collaboration', 'VR user testing', 'Human-centric manufacturing', 'Mixed methods user research'],

@@ -231,8 +231,7 @@ export default {
       ],
       outcomes: [
         'Un modello di allocazione dei compiti basato sulla pratica originale e sull’ambiente operativo degli operai in reparto.',
-        'Quattro configurazioni d’interfaccia per mediare la collaborazione uomo-robot, confrontate come quattro condizioni in un esperimento within-subject in VR.',
-        'Studio in VR con 28 partecipanti, tra cui 5 operai specializzati di Lottmann.',
+        'Quattro configurazioni d’interfaccia per mediare la collaborazione uomo-robot, confrontate come quattro condizioni in un esperimento within-subject in VR (N = 28).',
         'Linee guida di design triangolate per la fase di sviluppo successiva.',
       ],
       background: [

@@ -231,8 +231,7 @@ export default {
       ],
       outcomes: [
         'Een taakverdelingsmodel gebaseerd op de oorspronkelijke werkwijze en werkomgeving van werknemers op de werkvloer.',
-        'Vier interfaceconfiguraties om mens-robotsamenwerking te mediëren, vergeleken als vier condities in een within-subjects experiment in VR.',
-        'VR-studie met 28 deelnemers, onder wie 5 vakmensen van Lottmann.',
+        'Vier interfaceconfiguraties om mens-robotsamenwerking te mediëren, vergeleken als vier condities in een within-subjects experiment in VR (N = 28).',
         'Getrianguleerde ontwerprichtlijnen voor de volgende ontwikkelfase.',
       ],
       background: [
