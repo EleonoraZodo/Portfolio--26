@@ -510,9 +510,9 @@ export default {
   ],
 
   references: [
-    { date: 'Diciembre de 2026', context: 'Investigadora doctoral, COROB · proyecto europeo Horizon Europe' },
-    { date: 'Noviembre de 2026', context: 'Doctoranda EngD, Universidad Tecnológica de Eindhoven' },
-    { date: 'Febrero de 2026', context: 'Investigadora doctoral, COROB · proyecto europeo Horizon Europe' },
+    { date: 'Diciembre de 2026', context: 'Trainee del Engineering Doctorate, COROB · proyecto europeo Horizon Europe' },
+    { date: 'Noviembre de 2026', context: 'Trainee del Engineering Doctorate, Universidad Tecnológica de Eindhoven' },
+    { date: 'Febrero de 2026', context: 'Trainee del Engineering Doctorate, COROB · proyecto europeo Horizon Europe' },
     { date: 'Junio de 2024', context: 'Tutora, DXB110 Principles of Interaction and UX Design' },
     { date: 'Junio de 2023', context: 'Beca de doctorado, Australian Cobotics Centre' },
     { date: 'Abril de 2023', context: 'Investigadora titulada, AIT Center for Technology Experience' },

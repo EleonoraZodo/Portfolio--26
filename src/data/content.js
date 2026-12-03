@@ -696,7 +696,7 @@ export const references = [
   {
     pdf: 'references/reference-netcompany.pdf',
     date: 'December 2026',
-    context: 'Doctoral researcher, COROB · EU Horizon Europe project',
+    context: 'Engineering Doctorate trainee, COROB · EU Horizon Europe project',
     quote: 'ability to bring the often-overlooked perspective of shopfloor operators into a predominantly engineering-driven project [...] **ability to combine sound scientific research with a practical, user-focused approach** [...] demonstrated independence, reliability and the ability to deliver effectively under tight deadlines',
     authors: [
       {
@@ -710,7 +710,7 @@ export const references = [
   {
     pdf: 'references/reference-tue.pdf',
     date: 'November 2026',
-    context: 'EngD trainee, Eindhoven University of Technology',
+    context: 'Engineering Doctorate trainee, Eindhoven University of Technology',
     quote: 'The NordiCHI reviewers singled out her empirical material for particular praise [...] Eleonora brings a **curious and inclusive approach** to her design practice [...] critical, focused, and highly motivated to achieve her goals. She actively works on her professional growth, for example by attending individual and group coaching sessions. She **communicates promptly and clearly with stakeholders** and colleagues from different professional and cultural backgrounds',
     authors: [
       {
@@ -724,7 +724,7 @@ export const references = [
   {
     pdf: 'references/reference-lortek.pdf',
     date: 'February 2026',
-    context: 'Doctoral researcher, COROB · EU Horizon Europe project',
+    context: 'Engineering Doctorate trainee, COROB · EU Horizon Europe project',
     quote: 'Eleonora conducted, with **rigor and professionalism**, in-depth contextual inquiries [...] The teamwork resulted in an intuitive, informative HMI adapted to the dynamic constraints of the operational context, helping to strengthen safety, situation awareness, and cognitive load management for operators facing failures, while enabling them to effectively solve unexpected problems [...] she stands out for her **remarkable ability to analyse and understand the functioning of complex sociotechnical systems**',
     authors: [
       { name: 'Iñaki Sainz', role: 'Project Manager', org: 'Lortek', linkedin: 'https://www.linkedin.com/in/inakisainz/' },
