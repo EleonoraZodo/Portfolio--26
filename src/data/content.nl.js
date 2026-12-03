@@ -348,7 +348,7 @@ export default {
         'Een curriculaire stage van 6 maanden bij een digitaal bureau: ideevorming, ontwerp en tests van webplatforms voor het Consortium voor Technologische Innovatie van de Unie van Italiaanse Kamers van Koophandel, met een Agile aanpak.',
       role: 'Stagiair UX-design',
       problem:
-        'Twee webplatforms in opdracht van het Consortium voor Technologische Innovatie van de [Unie van Italiaanse Kamers van Koophandel](https://www.unioncamere.gov.it/) moesten rond hun gebruikers worden ontworpen en in een Agile omgeving worden opgeleverd.',
+        'Twee webplatforms in opdracht van het Consortium voor Technologische Innovatie van de [Unie van Italiaanse Kamers van Koophandel](https://www.unioncamere.gov.it/) moesten rond hun gebruikers opnieuw worden ontworpen en op een Agile manier worden opgeleverd.',
       roleDetail: [
         'Ontwikkelde persona’s via deskresearch.',
         'Schetste een customer journey om de gebruikerservaring in kaart te brengen.',
@@ -356,7 +356,7 @@ export default {
         'Stelde de spreadsheet op voor de interne User Acceptance Testing (UAT).',
       ],
       outcomes: [
-        'Wireframes besproken en aangepast op basis van feedback van de klant.',
+        'Wireframes besproken en aangepast op basis van feedback van de stakeholders.',
         'Meerdere rondes alfatests om bugs en bruikbaarheidsproblemen vóór de lancering te vinden.',
         'Webplatforms eind 2022 in hun volledige versie gelanceerd.',
       ],
@@ -368,17 +368,17 @@ export default {
       process: [
         {
           title: 'Ideevorming',
-          short: 'Klantgesprekken, persona’s, customer journey.',
+          short: 'Gesprekken met stakeholders, persona’s, customer journey.',
           paragraphs: [
-            'De projecten begonnen met een eerste gesprek met de klanten om de belangrijkste ontwerpeisen vast te stellen.',
-            'Persona’s werden ontwikkeld via deskresearch om meer te weten te komen over de doelgebruikers. Een customer journey werd geschetst om het interactieve proces te visualiseren en de gebruikerservaring in kaart te brengen.',
+            'De projecten begonnen met een eerste gesprek met de stakeholders om de belangrijkste ontwerpeisen vast te stellen.',
+            'Er werd deskresearch uitgevoerd om persona’s te ontwikkelen van de belangrijkste gebruikersgroepen waarvoor het webplatform bedoeld was. Er werd een customer journey map gemaakt om de handelingen en gemoedstoestand van gebruikers over de touchpoints heen te visualiseren, en om pijnpunten en ontwerpkansen te identificeren.',
           ],
         },
         {
           title: 'Iteratief ontwerp',
-          short: 'Wireframes in Miro, besproken met de klant.',
+          short: 'Wireframes in Miro, besproken met de stakeholders.',
           paragraphs: [
-            'Samen met de junior visual designer maakte ik wireframes van webpagina’s in Miro. De prototypes werden stap voor stap besproken en aangepast op basis van de feedback van de klant.',
+            'Samen met de junior visual designer maakte ik wireframes van webpagina’s in Miro. De prototypes werden stap voor stap besproken en aangepast op basis van de feedback van de stakeholders.',
           ],
         },
         {

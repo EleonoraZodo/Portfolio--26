@@ -349,7 +349,7 @@ export default {
         'Un stage curriculaire de 6 mois dans une agence digitale : idéation, conception et tests de plateformes web pour le Consortium pour l’innovation technologique de l’Union des Chambres de commerce italiennes, avec une approche Agile.',
       role: 'Stagiaire UX Design',
       problem:
-        'Deux plateformes web commandées par le Consortium pour l’innovation technologique de l’[Union des Chambres de commerce italiennes](https://www.unioncamere.gov.it/) devaient être conçues autour de leurs utilisateurs et livrées dans un cadre Agile.',
+        'Deux plateformes web commandées par le Consortium pour l’innovation technologique de l’[Union des Chambres de commerce italiennes](https://www.unioncamere.gov.it/) devaient être repensées autour de leurs utilisateurs et livrées selon une approche Agile.',
       roleDetail: [
         'J’ai créé des personas par recherche documentaire (desk research).',
         'J’ai esquissé un parcours client pour cartographier l’expérience utilisateur.',
@@ -357,7 +357,7 @@ export default {
         'J’ai préparé le tableur des tests d’acceptation utilisateur (UAT) internes.',
       ],
       outcomes: [
-        'Wireframes revus et ajustés selon les retours du client.',
+        'Wireframes revus et ajustés selon les retours des parties prenantes.',
         'Plusieurs cycles de tests Alpha pour repérer bugs et problèmes d’utilisabilité avant la mise en ligne.',
         'Plateformes web lancées dans leur version complète fin 2022.',
       ],
@@ -369,17 +369,17 @@ export default {
       process: [
         {
           title: 'Idéation',
-          short: 'Consultation client, personas, parcours client.',
+          short: 'Consultation des parties prenantes, personas, parcours client.',
           paragraphs: [
-            'Les projets ont commencé par une consultation avec les clients pour identifier les principales exigences de conception.',
-            'Des personas ont été élaborés par recherche documentaire (desk research) pour mieux connaître les utilisateurs cibles. Un parcours client a été esquissé pour visualiser le processus interactif et cartographier l’expérience utilisateur.',
+            'Les projets ont commencé par une consultation avec les parties prenantes pour identifier les principales exigences de conception.',
+            'Une recherche documentaire (desk research) a été menée pour élaborer des personas des principaux groupes d’utilisateurs auxquels la plateforme web était destinée. Une carte du parcours client (customer journey map) a été créée pour visualiser les actions et l’état d’esprit des utilisateurs à travers les points de contact, et identifier les points de friction et les opportunités de conception.',
           ],
         },
         {
           title: 'Conception itérative',
-          short: 'Wireframes dans Miro, revus avec le client.',
+          short: 'Wireframes dans Miro, revus avec les parties prenantes.',
           paragraphs: [
-            'Avec le jeune designer graphique, j’ai créé des wireframes de pages web dans Miro. Les prototypes ont été progressivement revus et ajustés selon les retours du client.',
+            'Avec le jeune designer graphique, j’ai créé des wireframes de pages web dans Miro. Les prototypes ont été progressivement revus et ajustés selon les retours des parties prenantes.',
           ],
         },
         {

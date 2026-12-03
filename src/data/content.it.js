@@ -348,7 +348,7 @@ export default {
         'Un tirocinio curriculare di 6 mesi in un’agenzia digitale: ideazione, progettazione e test di piattaforme web per il Consorzio per l’Innovazione Tecnologica dell’Unione italiana delle Camere di Commercio, con un approccio Agile.',
       role: 'Stagista UX Design',
       problem:
-        'Due piattaforme web commissionate dal Consorzio per l’Innovazione Tecnologica dell’[Unione italiana delle Camere di Commercio](https://www.unioncamere.gov.it/) dovevano essere progettate attorno ai loro utenti e rilasciate in un contesto Agile.',
+        'Due piattaforme web commissionate dal Consorzio per l’Innovazione Tecnologica dell’[Unione italiana delle Camere di Commercio](https://www.unioncamere.gov.it/) dovevano essere riprogettate attorno ai loro utenti e realizzate con un approccio Agile.',
       roleDetail: [
         'Ho creato personas tramite desk research.',
         'Ho delineato una customer journey per mappare l’esperienza utente.',
@@ -356,7 +356,7 @@ export default {
         'Ho preparato il foglio di calcolo per gli User Acceptance Test (UAT) interni.',
       ],
       outcomes: [
-        'Wireframe rivisti e adattati in base al feedback del cliente.',
+        'Wireframe rivisti e adattati in base al feedback degli stakeholder.',
         'Diversi cicli di Alpha Testing per individuare bug e problemi di usabilità prima del rilascio.',
         'Piattaforme web lanciate nella versione completa a fine 2022.',
       ],
@@ -368,17 +368,17 @@ export default {
       process: [
         {
           title: 'Ideazione',
-          short: 'Consulenza con il cliente, personas, customer journey.',
+          short: 'Consulenza con gli stakeholder, personas, customer journey.',
           paragraphs: [
-            'I progetti sono iniziati con una consulenza iniziale con i clienti per individuare i requisiti di design principali.',
-            'Le personas sono state sviluppate tramite desk research per conoscere meglio gli utenti target. È stata delineata una customer journey per visualizzare il processo interattivo e mappare l’esperienza utente.',
+            'I progetti sono iniziati con una consulenza iniziale con gli stakeholder per individuare i requisiti di design principali.',
+            'È stata condotta una desk research per sviluppare le personas dei principali gruppi di utenti a cui era destinata la piattaforma web. È stata creata una customer journey map per visualizzare azioni e stato d’animo degli utenti lungo i touchpoint, e individuare pain point e opportunità di design.',
           ],
         },
         {
           title: 'Design iterativo',
-          short: 'Wireframe in Miro, rivisti con il cliente.',
+          short: 'Wireframe in Miro, rivisti con gli stakeholder.',
           paragraphs: [
-            'Insieme al visual designer junior ho realizzato i wireframe delle pagine web in Miro. I prototipi sono stati rivisti e adattati progressivamente in base al feedback del cliente.',
+            'Insieme al visual designer junior ho realizzato i wireframe delle pagine web in Miro. I prototipi sono stati rivisti e adattati progressivamente in base al feedback degli stakeholder.',
           ],
         },
         {

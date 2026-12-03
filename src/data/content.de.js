@@ -348,7 +348,7 @@ export default {
         'Ein sechsmonatiges Pflichtpraktikum in einer Digitalagentur: Ideenfindung, Gestaltung und Test von Webplattformen für das Konsortium für technologische Innovation der Union der italienischen Handelskammern, mit einem agilen Ansatz.',
       role: 'UX-Design-Praktikantin',
       problem:
-        'Zwei Webplattformen im Auftrag des Konsortiums für technologische Innovation der [Union der italienischen Handelskammern](https://www.unioncamere.gov.it/) sollten rund um ihre Nutzer gestaltet und in einem agilen Umfeld ausgeliefert werden.',
+        'Zwei Webplattformen im Auftrag des Konsortiums für technologische Innovation der [Union der italienischen Handelskammern](https://www.unioncamere.gov.it/) sollten rund um ihre Nutzer neu gestaltet und agil umgesetzt werden.',
       roleDetail: [
         'Personas mittels Desk Research entwickelt.',
         'Eine Customer Journey skizziert, um die User Experience abzubilden.',
@@ -356,7 +356,7 @@ export default {
         'Die Tabelle für die internen User Acceptance Tests (UAT) entworfen.',
       ],
       outcomes: [
-        'Wireframes anhand des Kundenfeedbacks überprüft und angepasst.',
+        'Wireframes anhand des Feedbacks der Stakeholder überprüft und angepasst.',
         'Mehrere Alpha-Testzyklen, um Fehler und Usability-Probleme vor dem Launch zu finden.',
         'Webplattformen Ende 2022 in ihrer vollständigen Version gestartet.',
       ],
@@ -368,17 +368,17 @@ export default {
       process: [
         {
           title: 'Ideenfindung',
-          short: 'Kundengespräch, Personas, Customer Journey.',
+          short: 'Gespräch mit Stakeholdern, Personas, Customer Journey.',
           paragraphs: [
-            'Die Projekte begannen mit einem ersten Gespräch mit den Kunden, um die wichtigsten Gestaltungsanforderungen zu klären.',
-            'Personas wurden mittels Desk Research entwickelt, um mehr über die Zielnutzer zu erfahren. Eine Customer Journey wurde skizziert, um den interaktiven Ablauf zu visualisieren und die User Experience abzubilden.',
+            'Die Projekte begannen mit einem ersten Gespräch mit den Stakeholdern, um die wichtigsten Gestaltungsanforderungen zu klären.',
+            'Mittels Desk Research wurden Personas der wichtigsten Nutzergruppen entwickelt, für die die Webplattform bestimmt war. Eine Customer Journey Map wurde erstellt, um die Handlungen und die Gemütsverfassung der Nutzer über die Touchpoints hinweg zu visualisieren und Pain Points sowie Gestaltungschancen zu erkennen.',
           ],
         },
         {
           title: 'Iterative Gestaltung',
-          short: 'Wireframes in Miro, mit dem Kunden abgestimmt.',
+          short: 'Wireframes in Miro, mit den Stakeholdern abgestimmt.',
           paragraphs: [
-            'Gemeinsam mit dem Junior Visual Designer habe ich Wireframes für Webseiten in Miro erstellt. Die Prototypen wurden schrittweise überprüft und nach dem Feedback des Kunden angepasst.',
+            'Gemeinsam mit dem Junior Visual Designer habe ich Wireframes für Webseiten in Miro erstellt. Die Prototypen wurden schrittweise überprüft und nach dem Feedback der Stakeholder angepasst.',
           ],
         },
         {

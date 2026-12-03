@@ -348,7 +348,7 @@ export default {
         'Unas prácticas curriculares de 6 meses en una agencia digital: ideación, diseño y pruebas de plataformas web para el Consorcio para la Innovación Tecnológica de la Unión de Cámaras de Comercio italianas, con un enfoque ágil.',
       role: 'Becaria de diseño UX',
       problem:
-        'Dos plataformas web encargadas por el Consorcio para la Innovación Tecnológica de la [Unión de Cámaras de Comercio italianas](https://www.unioncamere.gov.it/) debían diseñarse en torno a sus usuarios y lanzarse en un entorno ágil.',
+        'Dos plataformas web encargadas por el Consorcio para la Innovación Tecnológica de la [Unión de Cámaras de Comercio italianas](https://www.unioncamere.gov.it/) debían rediseñarse en torno a sus usuarios y entregarse con un enfoque ágil.',
       roleDetail: [
         'Elaboré personas mediante investigación documental (desk research).',
         'Esbocé un customer journey para mapear la experiencia de usuario.',
@@ -356,7 +356,7 @@ export default {
         'Preparé la hoja de cálculo de las pruebas internas de aceptación de usuario (UAT).',
       ],
       outcomes: [
-        'Wireframes revisados y ajustados según el feedback del cliente.',
+        'Wireframes revisados y ajustados según el feedback de los stakeholders.',
         'Varios ciclos de pruebas alfa para detectar errores y problemas de usabilidad antes del lanzamiento.',
         'Plataformas web lanzadas en su versión completa a finales de 2022.',
       ],
@@ -368,17 +368,17 @@ export default {
       process: [
         {
           title: 'Ideación',
-          short: 'Consulta con el cliente, personas, customer journey.',
+          short: 'Consulta con los stakeholders, personas, customer journey.',
           paragraphs: [
-            'Los proyectos empezaron con una consulta inicial con los clientes para identificar los principales requisitos de diseño.',
-            'Se elaboraron personas mediante investigación documental (desk research) para conocer mejor a los usuarios objetivo. Se esbozó un customer journey para visualizar el proceso interactivo y mapear la experiencia de usuario.',
+            'Los proyectos empezaron con una consulta inicial con los stakeholders para identificar los principales requisitos de diseño.',
+            'Se realizó una investigación documental (desk research) para elaborar personas de los principales grupos de usuarios a los que estaba destinada la plataforma web. Se creó un customer journey map para visualizar las acciones y el estado de ánimo de los usuarios a lo largo de los puntos de contacto, e identificar pain points y oportunidades de diseño.',
           ],
         },
         {
           title: 'Diseño iterativo',
-          short: 'Wireframes en Miro, revisados con el cliente.',
+          short: 'Wireframes en Miro, revisados con los stakeholders.',
           paragraphs: [
-            'Junto con el diseñador visual júnior, creé wireframes de páginas web en Miro. Los prototipos se fueron revisando y ajustando según el feedback del cliente.',
+            'Junto con el diseñador visual júnior, creé wireframes de páginas web en Miro. Los prototipos se fueron revisando y ajustando según el feedback de los stakeholders.',
           ],
         },
         {

@@ -509,7 +509,7 @@ export const projects = [
       'A 6-month curricular internship in a digital agency: ideation, design and testing of web platforms for the Consortium for Technological Innovation of the Union of Italian Chambers of Commerce, with an Agile approach.',
     role: 'UX Design Intern',
     problem:
-      'Two web platforms commissioned by the Consortium for Technological Innovation of the [Union of Italian Chambers of Commerce](https://www.unioncamere.gov.it/) needed to be designed around their users and released in an Agile setting.',
+      'Two web platforms commissioned by the Consortium for Technological Innovation of the [Union of Italian Chambers of Commerce](https://www.unioncamere.gov.it/) needed to be redesigned around their users and delivered in an Agile way.',
     roleDetail: [
       'Developed personas via desk research.',
       'Outlined a customer journey to map the user experience.',
@@ -517,7 +517,7 @@ export const projects = [
       'Drafted the internal User Acceptance Testing (UAT) spreadsheet.',
     ],
     outcomes: [
-      'Wireframes reviewed and adjusted with customer feedback.',
+      'Wireframes reviewed and adjusted with stakeholder feedback.',
       'Multiple Alpha Testing cycles to catch bugs and usability issues before release.',
       'Web platforms launched in their full version at the end of 2022.',
     ],
@@ -533,19 +533,20 @@ export const projects = [
     process: [
       {
         title: 'Ideation',
-        short: 'Customer consultation, personas, customer journey.',
+        short: 'Stakeholder consultation, personas, customer journey.',
+        stack: true,
         images: ['images/corelab-personas.jpg', 'images/corelab-journey.jpg'],
         paragraphs: [
-          'The projects began with an initial consultation with customers to identify the key design requirements.',
-          'Personas were developed via desk research to learn more about the target users. A customer journey was outlined to visualise the interactive process and map the user experience.',
+          'The projects began with an initial consultation with stakeholders to identify the key design requirements.',
+          'Desk research was conducted to develop personas of the main user groups the web platform was destined for. A customer journey map was created to visualise the users’ actions and state of mind across touchpoints, and to identify pain points and design opportunities.',
         ],
       },
       {
         title: 'Iterative design',
-        short: 'Wireframes in Miro, reviewed with the customer.',
+        short: 'Wireframes in Miro, reviewed with the stakeholders.',
         image: 'images/corelab-wireframes.jpg',
         paragraphs: [
-          'Together with the junior visual designer, I created wireframes of webpages in Miro. The prototypes were progressively reviewed and adjusted according to the customer’s feedback.',
+          'Together with the junior visual designer, I created wireframes of webpages in Miro. The prototypes were progressively reviewed and adjusted according to the stakeholders’ feedback.',
         ],
       },
       {
