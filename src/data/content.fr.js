@@ -429,7 +429,7 @@ export default {
         },
         {
           title: 'Conception itérative',
-          short: 'Wireframes dans Miro, revus avec les parties prenantes.',
+          short: 'Wireframes dans Miro, revus avec l’équipe interne et les parties prenantes externes.',
           paragraphs: [
             'Avec le jeune designer graphique, j’ai créé des wireframes de pages web dans Miro. Nous avons progressivement revu et ajusté les prototypes selon les retours des parties prenantes.',
           ],

@@ -602,7 +602,7 @@ export const projects = [
       },
       {
         title: 'Iterative design',
-        short: 'Wireframes in Miro, reviewed with the stakeholders.',
+        short: 'Wireframes in Miro, reviewed with the internal team and external stakeholders.',
         image: 'images/corelab-wireframes.jpg',
         paragraphs: [
           'Together with the junior visual designer, I created wireframes of webpages in Miro. We progressively reviewed and adjusted the prototypes according to the stakeholders’ feedback.',

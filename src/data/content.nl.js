@@ -428,7 +428,7 @@ export default {
         },
         {
           title: 'Iteratief ontwerp',
-          short: 'Wireframes in Miro, besproken met de stakeholders.',
+          short: 'Wireframes in Miro, besproken met het interne team en externe stakeholders.',
           paragraphs: [
             'Samen met de junior visual designer maakte ik wireframes van webpagina’s in Miro. We bespraken de prototypes stap voor stap en pasten ze aan op basis van de feedback van de stakeholders.',
           ],

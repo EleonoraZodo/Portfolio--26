@@ -428,7 +428,7 @@ export default {
         },
         {
           title: 'Iterative Gestaltung',
-          short: 'Wireframes in Miro, mit den Stakeholdern abgestimmt.',
+          short: 'Wireframes in Miro, mit dem internen Team und externen Stakeholdern abgestimmt.',
           paragraphs: [
             'Gemeinsam mit dem Junior Visual Designer habe ich Wireframes für Webseiten in Miro erstellt. Wir überprüften die Prototypen schrittweise und passten sie nach dem Feedback der Stakeholder an.',
           ],
