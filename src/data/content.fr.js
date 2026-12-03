@@ -132,8 +132,9 @@ export default {
           title: 'Questionnaire',
           short: '12 professionnels de l’industrie manufacturière, recrutés via le [consortium COROB](https://corob-project.eu/meet-the-consortium/), ont évalué l’acceptation et l’UX de la technologie et donné leur avis sur la répartition des tâches et les modalités d’interaction.',
           chart: {
-            title: 'Résultats du questionnaire, moyennes sur 7',
-            caption: 'N = 12. Les scores élevés sont plus favorables. Les implications éthiques et sociales (crainte de perdre son emploi et le contact avec les collègues) sont inversées : un score élevé signifie peu d’inquiétude.',
+            title: 'Résultats du questionnaire',
+            subtitle: 'Moyennes sur 7. N = 12, mesuré sur une échelle de Likert en 5 points et interpolé sur une échelle en 7 points. Les scores élevés indiquent une attitude plus favorable envers la technologie.',
+            caption: 'Les implications éthiques et sociales (crainte de perdre son emploi et le contact avec les collègues) sont inversées : un score élevé signifie peu d’inquiétude.',
             groups: [
               {
                 title: 'Affinité technologique (ATI)',
@@ -238,7 +239,7 @@ export default {
       background: [
         { label: 'Contexte', text: 'Projet phare sur l’automatisation de processus de fabrication sur mesure, en coopération avec des PME autrichiennes.' },
         { label: 'Périmètre du projet', text: 'Développement d’une solution Human-in-the-Loop pour la semi-automatisation de processus de fabrication.' },
-        { label: 'Méthode', text: 'Approche à méthodes mixtes, conception centrée sur l’humain.' },
+        { label: 'Méthode', text: 'Recherche utilisateur à méthodes mixtes, conception centrée sur l’humain.' },
       ],
       process: [
         {
@@ -267,7 +268,7 @@ export default {
         },
         {
           title: 'Tests utilisateurs',
-          short: 'Étude en RV avec 28 participants, pensée à voix haute.',
+          short: 'J’ai développé une simulation en RV au [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) et l’ai testée avec 28 participants.',
           imageCaptions: ['Capture d’écran illustrative de la condition C3.', 'Capture d’écran illustrative de la condition C4.', ''],
           paragraphs: [
             'Avec l’aide d’un ingénieur logiciel junior, j’ai transformé mes esquisses numériques en une simulation en réalité virtuelle (RV) pour reproduire et tester le scénario d’usage de façon immersive. La simulation a été développée dans **Unity** pour le casque **Varjo XR-3**, avec un stylo imprimé en 3D suivi par un HTC Vive Tracker.',
@@ -279,7 +280,7 @@ export default {
         },
         {
           title: 'Résultats',
-          short: 'Données triangulées en recommandations de conception.',
+          short: 'J’ai triangulé les données pour identifier la configuration d’interface optimale en termes d’expérience utilisateur pragmatique et hédonique.',
           chart: {
             title: 'Résultats du pré-questionnaire, moyennes',
             caption: 'SD = écart type, Md = médiane.',

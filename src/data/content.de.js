@@ -131,8 +131,9 @@ export default {
           title: 'Umfrage',
           short: '12 Fachleute aus der Fertigung, rekrutiert über das [COROB-Konsortium](https://corob-project.eu/meet-the-consortium/), bewerteten Akzeptanz und UX der Technologie und gaben Feedback zu Aufgabenverteilung und Interaktionsmodalitäten.',
           chart: {
-            title: 'Umfrageergebnisse, Mittelwerte von 7',
-            caption: 'N = 12. Höhere Werte sind günstiger. Ethische und soziale Implikationen (Angst vor Jobverlust und vor dem Verlust des Kontakts zu Kollegen) sind umgepolt: Ein hoher Wert bedeutet wenig Sorge.',
+            title: 'Umfrageergebnisse',
+            subtitle: 'Mittelwerte von 7. N = 12, erhoben auf einer 5-stufigen Likert-Skala und auf eine 7-stufige Skala interpoliert. Höhere Werte zeigen eine positivere Einstellung gegenüber der Technologie.',
+            caption: 'Ethische und soziale Implikationen (Angst vor Jobverlust und vor dem Verlust des Kontakts zu Kollegen) sind umgepolt: Ein hoher Wert bedeutet wenig Sorge.',
             groups: [
               {
                 title: 'Technikaffinität (ATI)',
@@ -237,7 +238,7 @@ export default {
       background: [
         { label: 'Kontext', text: 'Leuchtturmprojekt zur Automatisierung kundenspezifischer Fertigungsprozesse, in Kooperation mit österreichischen KMU.' },
         { label: 'Projektumfang', text: 'Entwicklung einer Human-in-the-Loop-Lösung zur Teilautomatisierung von Fertigungsprozessen.' },
-        { label: 'Methode', text: 'Ansatz mit gemischten Methoden, menschzentrierte Gestaltung.' },
+        { label: 'Methode', text: 'Nutzerforschung mit gemischten Methoden, menschzentrierte Gestaltung.' },
       ],
       process: [
         {
@@ -266,7 +267,7 @@ export default {
         },
         {
           title: 'Nutzertests',
-          short: 'VR-Studie mit 28 Teilnehmenden, lautes Denken.',
+          short: 'Eine VR-Simulation im [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) entwickelt und mit 28 Teilnehmenden getestet.',
           imageCaptions: ['Illustrativer Screenshot der Bedingung C3.', 'Illustrativer Screenshot der Bedingung C4.', ''],
           paragraphs: [
             'Mit Unterstützung eines Junior-Softwareentwicklers setzte ich meine digitalen Skizzen in eine Virtual-Reality-Simulation (VR) um, um das Nutzungsszenario immersiv nachzubilden und zu testen. Die Simulation wurde in **Unity** für das Headset **Varjo XR-3** umgesetzt, mit einem 3D-gedruckten Stift, der über einen HTC-Vive-Tracker erfasst wurde.',
@@ -278,7 +279,7 @@ export default {
         },
         {
           title: 'Ergebnisse',
-          short: 'Daten zu Gestaltungsrichtlinien trianguliert.',
+          short: 'Daten trianguliert, um die optimale Interface-Konfiguration hinsichtlich pragmatischer und hedonischer User Experience zu ermitteln.',
           chart: {
             title: 'Ergebnisse der Vorbefragung, Mittelwerte',
             caption: 'SD = Standardabweichung, Md = Median.',

@@ -51,7 +51,10 @@ export default function ScoreChart({ data, compact = false }) {
   const groups = data.groups || [{ items: data.items }];
   return (
     <Box component="figure" sx={{ m: 0, p: { xs: 2, md: 3 }, borderRadius: 1, border: '1px solid rgba(0,0,0,0.08)', bgcolor: '#fff' }}>
-      <Typography sx={{ fontWeight: 700, mb: 2 }}>{data.title}</Typography>
+      <Typography sx={{ fontWeight: 700, mb: data.subtitle ? 0.5 : 2 }}>{data.title}</Typography>
+      {data.subtitle && (
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 2, lineHeight: 1.6 }}>{data.subtitle}</Typography>
+      )}
       <Box sx={{ display: 'grid', gap: data.collapsible ? 1 : 3 }}>
         {groups.map((g, k) => data.collapsible && g.title ? (
           // Each scale opens on demand (native details/summary: keyboard and screen-reader friendly)

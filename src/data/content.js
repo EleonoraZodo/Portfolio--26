@@ -234,9 +234,10 @@ export const projects = [
         title: 'Survey',
         short: '12 manufacturing professionals, recruited via the [COROB consortium](https://corob-project.eu/meet-the-consortium/), rated the technology’s acceptance and UX and gave feedback on task allocation and interaction modalities.',
         chart: {
-          title: 'Survey results, mean scores out of 7',
+          title: 'Survey results',
+          subtitle: 'Mean scores out of 7. N = 12, measured on a 5-point Likert scale and interpolated to a 7-point scale. Higher scores indicate a more favourable attitude towards the technology.',
           collapsible: true,
-          caption: 'N = 12. Higher scores are more favourable. Ethical and social implications (fear of job loss and of losing contact with colleagues) are reverse-coded, so a high score means little concern.',
+          caption: 'Ethical and social implications (fear of job loss and of losing contact with colleagues) are reverse-coded, so a high score means little concern.',
           groups: [
             {
               title: 'Affinity for technology (ATI)',
@@ -370,7 +371,7 @@ export const projects = [
         label: 'Project scope',
         text: 'Development of a Human-in-the-Loop solution for the semi-automation of manufacturing processes.',
       },
-      { label: 'Method', text: 'Mixed-methods approach, human-centred design.' },
+      { label: 'Method', text: 'Mixed methods user research, human-centred design.' },
     ],
     process: [
       {
@@ -409,7 +410,7 @@ export const projects = [
       },
       {
         title: 'User testing',
-        short: 'VR study with 28 participants, think-aloud.',
+        short: 'Developed a VR simulation at the [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) and tested it with 28 participants.',
         imageCaptions: ['Illustrative screenshot of condition C3.', 'Illustrative screenshot of condition C4.', ''],
         stack: true,
         images: ['images/vr-simulation.jpg', 'images/ait-vr-scan.jpg', 'images/ait-vr-testing.jpg'],
@@ -425,7 +426,7 @@ export const projects = [
       },
       {
         title: 'Results',
-        short: 'Triangulated data into design guidelines.',
+        short: 'Triangulated data to identify the optimal interface configuration in terms of pragmatic and hedonic user experience.',
         stack: true,
         images: ['images/analysis-miro.png'],
         imageAlts: ['Thematic analysis board with coded interview transcripts'],

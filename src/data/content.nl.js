@@ -131,8 +131,9 @@ export default {
           title: 'Enquête',
           short: '12 professionals uit de maakindustrie, geworven via het [COROB-consortium](https://corob-project.eu/meet-the-consortium/), beoordeelden de acceptatie en UX van de technologie en gaven feedback op taakverdeling en interactiemodaliteiten.',
           chart: {
-            title: 'Enquêteresultaten, gemiddelden op 7',
-            caption: 'N = 12. Hogere scores zijn gunstiger. Ethische en sociale implicaties (angst voor baanverlies en voor verlies van contact met collega’s) zijn omgecodeerd: een hoge score betekent weinig zorg.',
+            title: 'Enquêteresultaten',
+            subtitle: 'Gemiddelden op 7. N = 12, gemeten op een 5-punts Likertschaal en geïnterpoleerd naar een 7-puntsschaal. Hogere scores wijzen op een positievere houding tegenover de technologie.',
+            caption: 'Ethische en sociale implicaties (angst voor baanverlies en voor verlies van contact met collega’s) zijn omgecodeerd: een hoge score betekent weinig zorg.',
             groups: [
               {
                 title: 'Technologieaffiniteit (ATI)',
@@ -237,7 +238,7 @@ export default {
       background: [
         { label: 'Context', text: 'Vlaggenschipproject over de automatisering van maatwerkproductieprocessen, in samenwerking met Oostenrijkse mkb-bedrijven.' },
         { label: 'Projectscope', text: 'Ontwikkeling van een Human-in-the-Loop-oplossing voor de semi-automatisering van productieprocessen.' },
-        { label: 'Methode', text: 'Aanpak met gemengde methoden, mensgericht ontwerp.' },
+        { label: 'Methode', text: 'Gebruikersonderzoek met gemengde methoden, mensgericht ontwerp.' },
       ],
       process: [
         {
@@ -266,7 +267,7 @@ export default {
         },
         {
           title: 'Gebruikerstests',
-          short: 'VR-studie met 28 deelnemers, hardop denken.',
+          short: 'Een VR-simulatie ontwikkeld in het [AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) en getest met 28 deelnemers.',
           imageCaptions: ['Illustratieve schermafbeelding van conditie C3.', 'Illustratieve schermafbeelding van conditie C4.', ''],
           paragraphs: [
             'Met hulp van een junior software-engineer zette ik mijn digitale schetsen om in een virtualrealitysimulatie (VR) om het gebruiksscenario immersief na te bootsen en te testen. De simulatie werd gebouwd in **Unity** voor de **Varjo XR-3**-headset, met een 3D-geprinte pen die werd gevolgd door een HTC Vive Tracker.',
@@ -278,7 +279,7 @@ export default {
         },
         {
           title: 'Resultaten',
-          short: 'Data getrianguleerd tot ontwerprichtlijnen.',
+          short: 'Data getrianguleerd om de optimale interfaceconfiguratie te bepalen op het gebied van pragmatische en hedonische gebruikerservaring.',
           chart: {
             title: 'Resultaten van de voorafgaande enquête, gemiddelden',
             caption: 'SD = standaarddeviatie, Md = mediaan.',

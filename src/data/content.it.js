@@ -131,8 +131,9 @@ export default {
           title: 'Questionario',
           short: '12 professionisti del manifatturiero, reclutati tramite il [consorzio COROB](https://corob-project.eu/meet-the-consortium/), hanno valutato accettazione e UX della tecnologia e dato feedback su distribuzione dei compiti e modalità di interazione.',
           chart: {
-            title: 'Risultati del questionario, medie su 7',
-            caption: 'N = 12. Punteggi più alti sono più favorevoli. Le implicazioni etiche e sociali (timore di perdere il lavoro e il contatto con i colleghi) sono invertite: un punteggio alto indica poca preoccupazione.',
+            title: 'Risultati del questionario',
+            subtitle: 'Medie su 7. N = 12, misurato su una scala Likert a 5 punti e interpolato su una scala a 7 punti. Punteggi più alti indicano un atteggiamento più favorevole verso la tecnologia.',
+            caption: 'Le implicazioni etiche e sociali (timore di perdere il lavoro e il contatto con i colleghi) sono invertite: un punteggio alto indica poca preoccupazione.',
             groups: [
               {
                 title: 'Affinità tecnologica (ATI)',
@@ -237,7 +238,7 @@ export default {
       background: [
         { label: 'Contesto', text: 'Progetto faro sull’automazione di processi di produzione su misura, in collaborazione con PMI austriache.' },
         { label: 'Ambito del progetto', text: 'Sviluppo di una soluzione Human-in-the-Loop per la semi-automazione di processi produttivi.' },
-        { label: 'Metodo', text: 'Approccio a metodi misti, design centrato sulla persona.' },
+        { label: 'Metodo', text: 'Ricerca sugli utenti a metodi misti, design centrato sulla persona.' },
       ],
       process: [
         {
@@ -266,7 +267,7 @@ export default {
         },
         {
           title: 'Test con gli utenti',
-          short: 'Studio in VR con 28 partecipanti, think-aloud.',
+          short: 'Ho sviluppato una simulazione in VR presso l’[AIT Technology Experience Lab](https://www.ait.ac.at/en/technology-experience-lab) e l’ho testata con 28 partecipanti.',
           imageCaptions: ['Screenshot illustrativo della condizione C3.', 'Screenshot illustrativo della condizione C4.', ''],
           paragraphs: [
             'Con l’aiuto di un ingegnere software junior, ho trasformato i miei schizzi digitali in una simulazione in realtà virtuale (VR) per riprodurre e testare lo scenario d’uso in modo immersivo. La simulazione è stata realizzata in **Unity** per il visore **Varjo XR-3**, con una penna stampata in 3D tracciata da un HTC Vive Tracker.',
@@ -278,7 +279,7 @@ export default {
         },
         {
           title: 'Risultati',
-          short: 'Dati triangolati in linee guida di design.',
+          short: 'Ho triangolato i dati per identificare la configurazione dell’interfaccia ottimale in termini di user experience pragmatica ed edonica.',
           chart: {
             title: 'Risultati del pre-questionario, medie',
             caption: 'SD = deviazione standard, Md = mediana.',
