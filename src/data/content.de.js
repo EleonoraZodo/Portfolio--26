@@ -500,7 +500,7 @@ export default {
         { title: 'Barrierefrei gestalten', text: 'Analyse der WCAG-Prinzipien und Literaturrecherche, um eine Lernplattform für Schüler:innen mit Legasthenie zu gestalten.' },
         { title: 'Iterieren durch regelmäßige Kritiken mit Stakeholdern', text: 'Fragerunde mit dem Expertengremium zu Endnutzern, Nutzungskontext und Kernfunktionen. Wir haben an der Oberfläche für Lehrkräfte gearbeitet.' },
         { title: 'Informationsarchitektur', text: 'Entity-Relationship-Diagramme und Aufgabenmodelle für Szenarien wie synchronen und asynchronen Unterricht.' },
-        { title: 'Denken > Gestalten > Bewerten', text: 'Papierskizzen, dann Wireframes in InVision und Miro.' },
+        { title: 'Mock-up-Design im Miro-Board', text: 'Papierskizzen, dann Wireframes in InVision und Miro.' },
       ],
       result:
         'Ein Mock-up, das Fachleute und Lehrende mit der Bestnote bewerteten und das in die vollständige Plattform für Schulen in Trentino-Südtirol, Italien, einfließen soll.',

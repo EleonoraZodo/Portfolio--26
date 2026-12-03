@@ -682,7 +682,7 @@ export const uniProjects = [
       { title: 'Design for accessibility', text: 'Review of WCAG principles and literature research to design a learning platform for dyslexic students.' },
       { title: 'Iterate via periodic critiques with stakeholders', text: 'Q&A with the expert board on end users, context of use and core functionalities. We worked on the teacher interface.' },
       { title: 'Information architecture', text: 'Entity-relationship diagrams and task models for scenarios such as synchronous vs. asynchronous teaching.' },
-      { title: 'Think > Design > Assess', text: 'Paper sketches, then InVision and Miro wireframes.' },
+      { title: 'Mock-up design in Miro board', text: 'Paper sketches, then InVision and Miro wireframes.' },
     ],
     result:
       'A mock-up that experts and professors rated with the maximum grade, ready for integration into the full platform for schools in Trentino Alto Adige, Italy.',

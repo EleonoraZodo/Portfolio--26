@@ -500,7 +500,7 @@ export default {
         { title: 'Ontwerpen voor toegankelijkheid', text: 'Analyse van de WCAG-principes en literatuuronderzoek om een leerplatform voor leerlingen met dyslexie te ontwerpen.' },
         { title: 'Itereren via periodieke kritieksessies met stakeholders', text: 'Vragenronde met het expertpanel over eindgebruikers, gebruikscontext en kernfuncties. Wij werkten aan de docenteninterface.' },
         { title: 'Informatiearchitectuur', text: 'Entiteit-relatiediagrammen en taakmodellen voor scenario’s zoals synchroon versus asynchroon lesgeven.' },
-        { title: 'Denken > Ontwerpen > Beoordelen', text: 'Papieren schetsen, daarna wireframes in InVision en Miro.' },
+        { title: 'Mock-upontwerp in een Miro-board', text: 'Papieren schetsen, daarna wireframes in InVision en Miro.' },
       ],
       result:
         'Een mock-up die van experts en docenten het hoogste cijfer kreeg, bedoeld om te worden opgenomen in het volledige platform voor scholen in Trentino-Zuid-Tirol, Italië.',

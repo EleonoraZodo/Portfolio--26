@@ -500,7 +500,7 @@ export default {
         { title: 'Diseñar para la accesibilidad', text: 'Revisión de los principios WCAG y de la literatura para diseñar una plataforma de aprendizaje para alumnado con dislexia.' },
         { title: 'Iterar mediante críticas periódicas con las partes interesadas', text: 'Ronda de preguntas con el comité de expertos sobre usuarios finales, contexto de uso y funciones clave. Trabajamos en la interfaz del profesorado.' },
         { title: 'Arquitectura de la información', text: 'Diagramas entidad-relación y modelos de tareas para escenarios como la enseñanza síncrona frente a la asíncrona.' },
-        { title: 'Pensar > Diseñar > Evaluar', text: 'Bocetos en papel y luego wireframes en InVision y Miro.' },
+        { title: 'Diseño del mock-up en un tablero de Miro', text: 'Bocetos en papel y luego wireframes en InVision y Miro.' },
       ],
       result:
         'Un mock-up que expertos y profesores calificaron con la nota máxima, que se integrará en la plataforma completa para escuelas de Trentino-Alto Adigio, Italia.',

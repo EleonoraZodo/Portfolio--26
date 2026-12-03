@@ -501,7 +501,7 @@ export default {
         { title: 'Concevoir pour l’accessibilité', text: 'Revue des principes WCAG et recherche bibliographique pour concevoir une plateforme d’apprentissage destinée aux élèves dyslexiques.' },
         { title: 'Itérer par des critiques régulières avec les parties prenantes', text: 'Questions-réponses avec le comité d’experts sur les utilisateurs finaux, le contexte d’usage et les fonctionnalités clés. Nous avons travaillé sur l’interface enseignant.' },
         { title: 'Architecture de l’information', text: 'Diagrammes entité-relation et modèles de tâches pour des scénarios comme l’enseignement synchrone ou asynchrone.' },
-        { title: 'Penser > Concevoir > Évaluer', text: 'Croquis papier, puis wireframes dans InVision et Miro.' },
+        { title: 'Conception de la maquette dans un tableau Miro', text: 'Croquis papier, puis wireframes dans InVision et Miro.' },
       ],
       result:
         'Une maquette à laquelle experts et professeurs ont attribué la note maximale, destinée à rejoindre la plateforme complète pour les écoles du Trentin-Haut-Adige, en Italie.',

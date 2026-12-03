@@ -500,7 +500,7 @@ export default {
         { title: 'Progettare per l’accessibilità', text: 'Analisi dei principi WCAG e ricerca bibliografica per progettare una piattaforma di apprendimento per alunni dislessici.' },
         { title: 'Iterare tramite revisioni critiche periodiche con gli stakeholder', text: 'Sessione di domande con il comitato di esperti su utenti finali, contesto d’uso e funzionalità chiave. Abbiamo lavorato sull’interfaccia per gli insegnanti.' },
         { title: 'Architettura dell’informazione', text: 'Diagrammi entità-relazione e modelli di attività per scenari come la didattica sincrona e asincrona.' },
-        { title: 'Pensare > Progettare > Valutare', text: 'Schizzi su carta, poi wireframe in InVision e Miro.' },
+        { title: 'Progettazione del mock-up su una board Miro', text: 'Schizzi su carta, poi wireframe in InVision e Miro.' },
       ],
       result:
         'Un mock-up a cui esperti e docenti hanno dato il voto massimo, destinato a confluire nella piattaforma completa per le scuole del Trentino-Alto Adige.',
