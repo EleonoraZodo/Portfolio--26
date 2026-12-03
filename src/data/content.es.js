@@ -101,14 +101,13 @@ export default {
       ],
       outcomes: [
         'Mapa de los puntos de fricción al pasar de la soldadura manual a la robotizada.',
-        'Encuesta y grupo focal para evaluar la experiencia de usuario (UX) anticipada en las dimensiones críticas que determinan la adopción positiva de una nueva tecnología.',
         '5 implicaciones de diseño (p. ej., incorporación progresiva, puntos de aprobación de las decisiones basadas en IA, alertas con resolución guiada de errores).',
         'Módulo de interfaz low-code para entrenar modelos de ML para la detección de defectos (concepto).',
       ],
       background: [
         { label: 'Contexto', text: '[COROB](https://corob-project.eu/), un proyecto europeo Horizon Europe que desarrolla dos células multirrobot impulsadas por IA: soldadura por arco sin utillaje (GMAW) y reparación de herramientas mediante fabricación aditiva por arco e hilo (WAAM). Dentro del consorcio, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) lidera el diseño y la evaluación de la UX centrados en las personas.' },
         { label: 'Alcance del proyecto', text: 'Explorar cómo la adopción de los robots transformará las prácticas de trabajo de los operarios y cómo unas interfaces diseñadas con intención pueden apoyar sus necesidades psicológicas básicas.' },
-        { label: 'Método', text: 'Caso de estudio de diseño ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) con métodos mixtos, analizado de forma inductiva y a través del marco METUX (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
+        { label: 'Método', text: 'Caso de estudio de diseño ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) con métodos mixtos, analizado de forma inductiva y a través del marco METUX.' },
       ],
       process: [
         {
@@ -191,9 +190,8 @@ export default {
           link: { label: 'Ver el póster de congreso' },
           short: 'Hallazgos relacionados con autonomía, competencia y vínculo; publicados en NordiCHI ’26.',
           paragraphs: [
-            'Los hallazgos de las tres fuentes se triangularon y se relacionaron con la autonomía, la competencia y el vínculo mediante el **marco METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describe si una tecnología – y su diseño – satisface o frustra, y cómo, tres necesidades psicológicas básicas: **autonomía**, es decir, sentir capacidad de acción y que uno respalda sus propios actos (autoaprobación), con control sobre ellos; **competencia**, es decir, sentirse capaz, eficaz y con posibilidad de crecer; y **vínculo**, es decir, sentirse conectado socialmente y parte de un grupo. De sus seis esferas de experiencia tecnológica, me centré en tres: **adopción**, **interfaz** y **tarea**. Destacaron tres temas:\n- La incorporación y la preparación son grandes barreras para la adopción.\n- La experiencia tácita en soldadura y las competencias en robótica son complementarias, no intercambiables.\n- Los operarios quieren transparencia y la última palabra en las decisiones basadas en IA (predicciones).',
+            'Los hallazgos de las tres fuentes se triangularon y se relacionaron con la autonomía, la competencia y el vínculo mediante el **marco METUX** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describe si una tecnología – y su diseño – satisface o frustra, y cómo, tres necesidades psicológicas básicas: **autonomía**, es decir, sentir capacidad de acción y que uno respalda sus propios actos (autoaprobación), con control sobre ellos; **competencia**, es decir, sentirse capaz, eficaz y con posibilidad de crecer; y **vínculo**, es decir, sentirse conectado socialmente y parte de un grupo. De sus seis esferas de experiencia tecnológica, me centré en tres: **adopción**, **interfaz** y **tarea**. Destacaron tres temas:\n- La incorporación y la preparación son grandes barreras para la adopción.\n- La experiencia tácita en soldadura y las competencias en robótica son complementarias, no intercambiables.\n- Los operarios quieren transparencia y la última palabra en las decisiones basadas en IA (predicciones).',
             'De ahí surgieron 5 implicaciones de diseño:\n1. Ofrecer incorporación a los nuevos operarios (tutorial y chatbot basado en LLM).\n2. Permitir a los operarios configurar el ensamblaje y guiarlos en ello, en particular en el caso de nuevos lotes personalizados.\n3. Mostrar los parámetros esenciales del proceso y mensajes de error explícitos con causas probables y pasos de resolución (mediante un asistente), basados en el registro de actividad de operarios expertos.\n4. Mostrar claramente las opciones para anular la actividad de los robots y los puntos de control que requieren la intervención del operario en las decisiones críticas.\n5. Involucrar a los operarios en el entrenamiento de los algoritmos de ML mediante soluciones low-code para la detección y clasificación de defectos.',
-            'Los resultados de mi proceso de investigación con usuarios dieron lugar a un artículo Late-Breaking Work publicado en [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },
         {
@@ -413,7 +411,6 @@ export default {
         'Plataformas web lanzadas en su versión completa a finales de 2022.',
       ],
       background: [
-        { label: 'Contexto', text: 'Prácticas curriculares de 6 meses en una agencia digital.' },
         { label: 'Proyectos', text: 'Dos proyectos principales encargados por el Consorcio para la Innovación Tecnológica de la [Unión de Cámaras de Comercio italianas](https://www.unioncamere.gov.it/).' },
         { label: 'Método', text: 'Design Thinking, diseño centrado en el usuario y prototipado ágil.' },
       ],
@@ -491,21 +488,21 @@ export default {
       subtitle: 'Para alumnado con necesidades educativas especiales',
       university: 'Universidad de Trento — MSc Human-Computer Interaction',
       course: 'Tecnología educativa',
-      role: 'Diseñadora UX en un equipo horizontal, comunicación con las partes interesadas',
+      role: 'Diseñadora UX en un equipo horizontal',
       method: 'Diseño centrado en el usuario, enfoque iterativo',
       output: 'Wireframes de alta fidelidad de la interfaz de la plataforma',
       brief:
         'Proyecto en grupo: diseño de una plataforma de e-learning para alumnado con dificultades de aprendizaje, supervisado por psicólogos cognitivos y desarrolladores web.',
       steps: [
         { title: 'Diseñar para la accesibilidad', text: 'Revisión de los principios WCAG y de la literatura para diseñar una plataforma de aprendizaje para alumnado con dislexia.' },
-        { title: 'Iterar mediante críticas periódicas con las partes interesadas', text: 'Ronda de preguntas con el comité de expertos sobre usuarios finales, contexto de uso y funciones clave. Trabajamos en la interfaz del profesorado.' },
+        { title: 'Definición de los requisitos de usuario', text: 'Ronda de preguntas con el comité de expertos sobre usuarios finales, contexto de uso y funciones clave. Trabajamos en la interfaz del profesorado.' },
         { title: 'Arquitectura de la información', text: 'Diagramas entidad-relación y modelos de tareas para escenarios como la enseñanza síncrona frente a la asíncrona.' },
-        { title: 'Diseño del mock-up en un tablero de Miro', text: 'Bocetos en papel y luego wireframes en InVision y Miro.' },
+        { title: 'Diseño del mock-up', text: 'Bocetos en papel y luego wireframes en InVision y Miro.' },
       ],
       result:
         'Un mock-up que expertos y profesores calificaron con la nota máxima, que se integrará en la plataforma completa para escuelas de Trentino-Alto Adigio, Italia.',
       learnings: [
-        'Trabajo en equipo entre informática, informática de medios y psicología.',
+        'Trabajo en equipo interdisciplinar.',
         'Diagramas para seguir el flujo de trabajo del usuario e identificar funciones clave.',
         'Coordinación con las partes interesadas.',
       ],

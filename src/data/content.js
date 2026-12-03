@@ -191,7 +191,6 @@ export const projects = [
     ],
     outcomes: [
       'Mapped the friction points of moving from manual to robotic welding.',
-      'Survey and focus group to assess anticipated user experience (UX) along critical dimensions that determine positive adoption of new technology.',
       '5 design implications (e.g., progressive onboarding, approval checkpoints over AI-based decisions, alerts with guided error resolution).',
       'Low-code interface module to train ML models for defect detection (concept).',
     ],
@@ -206,7 +205,7 @@ export const projects = [
       },
       {
         label: 'Method',
-        text: 'Design Case Study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) with mixed methods, analysed inductively and through the METUX framework (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).',
+        text: 'Design Case Study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) with mixed methods, analysed inductively and through the METUX framework.',
       },
     ],
     process: [
@@ -300,9 +299,8 @@ export const projects = [
         link: { label: 'See the conference poster', url: 'documents/poster-nordichi26.pdf' },
         short: 'Mapped findings onto autonomy, competence and relatedness; published at NordiCHI ’26.',
         paragraphs: [
-          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes if and how a technology – and its design – satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over AI-based decisions (predictions).',
+          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes if and how a technology – and its design – satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over AI-based decisions (predictions).',
           'These became 5 design implications:\n1. Provide onboarding for new operators (tutorial and LLM-powered chatbot).\n2. Enable and guide operators to configure the assembly, in particular in case of new custom batches.\n3. Display essential process parameters and explicit error messages with likely causes & resolution steps (via wizard) based on activity log of expert operators.\n4. Clearly display affordances to override robots’ activity & checkpoints that require operator input over critical decisions.\n5. Involve operators in the training of the ML algorithms via low-code solutions for defect detection and classification.',
-          'The findings of my user research process resulted in a published Late-Breaking Work paper at [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
         ],
       },
       {
@@ -582,7 +580,6 @@ export const projects = [
     ],
     tags: ['CX design', 'Agile', 'Wireframing', 'UAT', 'Internship'],
     background: [
-      { label: 'Context', text: '6-month curricular internship in a digital agency.' },
       {
         label: 'Projects',
         text: 'Two main projects commissioned by the Consortium for Technological Innovation of the [Union of Italian Chambers of Commerce](https://www.unioncamere.gov.it/).',
@@ -672,7 +669,7 @@ export const uniProjects = [
     subtitle: 'For pupils with Special Educational Needs',
     university: 'University of Trento — MSc Human-Computer Interaction',
     course: 'Educational Technology',
-    role: 'UX designer in horizontal team, communication with stakeholders',
+    role: 'UX designer in horizontal team',
     method: 'User-centred design, iterative approach',
     output: 'Hi-Fi wireframes of the platform UI',
     tags: ['Accessible design', 'Iterative prototyping', 'Heuristic evaluation'],
@@ -680,14 +677,14 @@ export const uniProjects = [
       'Group project: design of an e-learning platform for students with learning impairments, supervised by cognitive psychologists and web developers.',
     steps: [
       { title: 'Design for accessibility', text: 'Review of WCAG principles and literature research to design a learning platform for dyslexic students.' },
-      { title: 'Iterate via periodic critiques with stakeholders', text: 'Q&A with the expert board on end users, context of use and core functionalities. We worked on the teacher interface.' },
+      { title: 'Definition of user requirements', text: 'Q&A with the expert board on end users, context of use and core functionalities. We worked on the teacher interface.' },
       { title: 'Information architecture', text: 'Entity-relationship diagrams and task models for scenarios such as synchronous vs. asynchronous teaching.' },
-      { title: 'Mock-up design in Miro board', text: 'Paper sketches, then InVision and Miro wireframes.' },
+      { title: 'Mock-up design', text: 'Paper sketches, then InVision and Miro wireframes.' },
     ],
     result:
       'A mock-up that experts and professors rated with the maximum grade, ready for integration into the full platform for schools in Trentino Alto Adige, Italy.',
     learnings: [
-      'Teamwork across computer science, media informatics and psychology.',
+      'Interdisciplinary teamwork.',
       'Diagrams to trace user workflow and identify key features.',
       'Coordination with stakeholders.',
     ],

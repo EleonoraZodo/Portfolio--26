@@ -102,14 +102,13 @@ export default {
       ],
       outcomes: [
         'Cartographie des points de friction du passage du soudage manuel au soudage robotisé.',
-        'Questionnaire et focus group pour évaluer l’expérience utilisateur (UX) anticipée selon les dimensions critiques qui déterminent l’adoption positive d’une nouvelle technologie.',
         '5 implications de conception (p. ex. intégration progressive, points de validation des décisions basées sur l’IA, alertes avec résolution guidée des erreurs).',
         'Module d’interface low-code pour entraîner des modèles de ML à la détection de défauts (concept).',
       ],
       background: [
         { label: 'Contexte', text: '[COROB](https://corob-project.eu/), un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM). Au sein du consortium, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) pilote la conception et l’évaluation UX centrées sur l’humain.' },
         { label: 'Périmètre du projet', text: 'Explorer comment l’adoption des robots va transformer les pratiques de travail des opérateurs, et comment des interfaces conçues avec intention peuvent soutenir leurs besoins psychologiques fondamentaux.' },
-        { label: 'Méthode', text: 'Étude de cas de conception ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) à méthodes mixtes, analysée de manière inductive et à travers le cadre METUX (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
+        { label: 'Méthode', text: 'Étude de cas de conception ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) à méthodes mixtes, analysée de manière inductive et à travers le cadre METUX.' },
       ],
       process: [
         {
@@ -192,9 +191,8 @@ export default {
           link: { label: 'Voir le poster de conférence' },
           short: 'Résultats rapportés à l’autonomie, la compétence et l’appartenance ; publiés à NordiCHI ’26.',
           paragraphs: [
-            'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance à l’aide du **cadre METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX décrit si et comment une technologie – et son design – satisfait ou frustre trois besoins psychologiques fondamentaux : l’**autonomie**, c’est-à-dire se sentir acteur, adhérer pleinement à ses propres actions (auto-approbation) et en garder la maîtrise ; la **compétence**, c’est-à-dire se sentir capable, efficace et en mesure de progresser ; et l’**appartenance sociale**, c’est-à-dire se sentir lié aux autres et intégré. Parmi ses six sphères d’expérience technologique, je me suis concentrée sur trois : l’**adoption**, l’**interface** et la **tâche**. Trois thèmes se sont dégagés :\n- L’intégration et la mise en place sont des freins majeurs à l’adoption.\n- L’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables.\n- Les opérateurs veulent de la transparence et le dernier mot sur les décisions basées sur l’IA (prédictions).',
+            'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance à l’aide du **cadre METUX** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX décrit si et comment une technologie – et son design – satisfait ou frustre trois besoins psychologiques fondamentaux : l’**autonomie**, c’est-à-dire se sentir acteur, adhérer pleinement à ses propres actions (auto-approbation) et en garder la maîtrise ; la **compétence**, c’est-à-dire se sentir capable, efficace et en mesure de progresser ; et l’**appartenance sociale**, c’est-à-dire se sentir lié aux autres et intégré. Parmi ses six sphères d’expérience technologique, je me suis concentrée sur trois : l’**adoption**, l’**interface** et la **tâche**. Trois thèmes se sont dégagés :\n- L’intégration et la mise en place sont des freins majeurs à l’adoption.\n- L’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables.\n- Les opérateurs veulent de la transparence et le dernier mot sur les décisions basées sur l’IA (prédictions).',
             'Ils ont donné lieu à 5 implications de conception :\n1. Proposer un accueil aux nouveaux opérateurs (tutoriel et chatbot basé sur un LLM).\n2. Permettre aux opérateurs de configurer l’assemblage et les guider, en particulier pour de nouveaux lots personnalisés.\n3. Afficher les paramètres essentiels du procédé et des messages d’erreur explicites avec causes probables et étapes de résolution (via un assistant), fondés sur le journal d’activité d’opérateurs experts.\n4. Afficher clairement les possibilités de reprendre la main sur l’activité des robots et les points de contrôle qui requièrent l’intervention de l’opérateur pour les décisions critiques.\n5. Impliquer les opérateurs dans l’entraînement des algorithmes de ML via des solutions low-code de détection et de classification des défauts.',
-            'Les résultats de ma recherche utilisateur ont donné lieu à un article Late-Breaking Work publié à [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },
         {
@@ -414,7 +412,6 @@ export default {
         'Plateformes web lancées dans leur version complète fin 2022.',
       ],
       background: [
-        { label: 'Contexte', text: 'Stage curriculaire de 6 mois dans une agence digitale.' },
         { label: 'Projets', text: 'Deux projets principaux commandés par le Consortium pour l’innovation technologique de l’[Union des Chambres de commerce italiennes](https://www.unioncamere.gov.it/).' },
         { label: 'Méthode', text: 'Design Thinking, conception centrée utilisateur et prototypage Agile.' },
       ],
@@ -492,21 +489,21 @@ export default {
       subtitle: 'Pour des élèves à besoins éducatifs particuliers',
       university: 'Université de Trente — MSc Human-Computer Interaction',
       course: 'Technologies éducatives',
-      role: 'UX designer dans une équipe horizontale, communication avec les parties prenantes',
+      role: 'UX designer dans une équipe horizontale',
       method: 'Conception centrée utilisateur, approche itérative',
       output: 'Wireframes haute fidélité de l’interface de la plateforme',
       brief:
         'Projet de groupe : conception d’une plateforme d’e-learning pour des élèves ayant des troubles de l’apprentissage, sous la supervision de psychologues cognitivistes et de développeurs web.',
       steps: [
         { title: 'Concevoir pour l’accessibilité', text: 'Revue des principes WCAG et recherche bibliographique pour concevoir une plateforme d’apprentissage destinée aux élèves dyslexiques.' },
-        { title: 'Itérer par des critiques régulières avec les parties prenantes', text: 'Questions-réponses avec le comité d’experts sur les utilisateurs finaux, le contexte d’usage et les fonctionnalités clés. Nous avons travaillé sur l’interface enseignant.' },
+        { title: 'Définition des exigences utilisateur', text: 'Questions-réponses avec le comité d’experts sur les utilisateurs finaux, le contexte d’usage et les fonctionnalités clés. Nous avons travaillé sur l’interface enseignant.' },
         { title: 'Architecture de l’information', text: 'Diagrammes entité-relation et modèles de tâches pour des scénarios comme l’enseignement synchrone ou asynchrone.' },
-        { title: 'Conception de la maquette dans un tableau Miro', text: 'Croquis papier, puis wireframes dans InVision et Miro.' },
+        { title: 'Conception de la maquette', text: 'Croquis papier, puis wireframes dans InVision et Miro.' },
       ],
       result:
         'Une maquette à laquelle experts et professeurs ont attribué la note maximale, destinée à rejoindre la plateforme complète pour les écoles du Trentin-Haut-Adige, en Italie.',
       learnings: [
-        'Travail d’équipe entre informatique, informatique des médias et psychologie.',
+        'Travail d’équipe interdisciplinaire.',
         'Diagrammes pour retracer le parcours utilisateur et identifier les fonctionnalités clés.',
         'Coordination avec les parties prenantes.',
       ],

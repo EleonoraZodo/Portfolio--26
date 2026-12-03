@@ -101,14 +101,13 @@ export default {
       ],
       outcomes: [
         'Mappati i punti critici del passaggio dalla saldatura manuale a quella robotizzata.',
-        'Questionario e focus group per valutare la user experience (UX) anticipata lungo le dimensioni critiche che determinano l’adozione positiva di una nuova tecnologia.',
         '5 implicazioni di design (ad es. onboarding progressivo, punti di approvazione sulle decisioni basate sull’IA, avvisi con risoluzione guidata degli errori).',
         'Modulo di interfaccia low-code per addestrare modelli di ML per il rilevamento dei difetti (concept).',
       ],
       background: [
         { label: 'Contesto', text: '[COROB](https://corob-project.eu/), un progetto europeo Horizon Europe che sviluppa due celle multi-robot basate sull’IA: saldatura ad arco senza attrezzature di fissaggio (GMAW) e riparazione di utensili tramite produzione additiva ad arco e filo (WAAM). All’interno del consorzio, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) guida il design e la valutazione della UX centrati sulla persona.' },
         { label: 'Ambito del progetto', text: 'Esplorare come l’adozione dei robot trasformerà le pratiche di lavoro degli operatori, e come interfacce progettate con intenzione possano sostenerne i bisogni psicologici di base.' },
-        { label: 'Metodo', text: 'Caso studio di design ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) a metodi misti, analizzato in modo induttivo e attraverso il framework METUX (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
+        { label: 'Metodo', text: 'Caso studio di design ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) a metodi misti, analizzato in modo induttivo e attraverso il framework METUX.' },
       ],
       process: [
         {
@@ -191,9 +190,8 @@ export default {
           link: { label: 'Guarda il poster della conferenza' },
           short: 'Risultati ricondotti ad autonomia, competenza e relazione; pubblicati a NordiCHI ’26.',
           paragraphs: [
-            'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione attraverso il **framework METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX descrive se e come una tecnologia – e il suo design – soddisfa o frustra tre bisogni psicologici di base: **autonomia**, cioè sentirsi agenti, riconoscersi nelle proprie azioni (self-endorsement) e averne il controllo; **competenza**, cioè sentirsi capaci, efficaci e in grado di crescere; e **relazione**, cioè sentirsi connessi agli altri e parte di un gruppo. Delle sue sei sfere dell’esperienza tecnologica, mi sono concentrata su tre: **adozione**, **interfaccia** e **compito**. Sono emersi tre temi:\n- Onboarding e preparazione sono grandi ostacoli all’adozione.\n- L’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili.\n- Gli operatori vogliono trasparenza e l’ultima parola sulle decisioni basate sull’IA (predizioni).',
+            'I risultati delle tre fonti sono stati triangolati e ricondotti ad autonomia, competenza e relazione attraverso il **framework METUX** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX descrive se e come una tecnologia – e il suo design – soddisfa o frustra tre bisogni psicologici di base: **autonomia**, cioè sentirsi agenti, riconoscersi nelle proprie azioni (self-endorsement) e averne il controllo; **competenza**, cioè sentirsi capaci, efficaci e in grado di crescere; e **relazione**, cioè sentirsi connessi agli altri e parte di un gruppo. Delle sue sei sfere dell’esperienza tecnologica, mi sono concentrata su tre: **adozione**, **interfaccia** e **compito**. Sono emersi tre temi:\n- Onboarding e preparazione sono grandi ostacoli all’adozione.\n- L’esperienza tacita di saldatura e le competenze di robotica sono complementari, non intercambiabili.\n- Gli operatori vogliono trasparenza e l’ultima parola sulle decisioni basate sull’IA (predizioni).',
             'Ne sono nate 5 implicazioni di design:\n1. Offrire un onboarding ai nuovi operatori (tutorial e chatbot basato su LLM).\n2. Consentire agli operatori di configurare l’assemblaggio e guidarli, in particolare nel caso di nuovi lotti personalizzati.\n3. Mostrare i parametri essenziali del processo e messaggi di errore espliciti con cause probabili e passaggi di risoluzione (tramite wizard), basati sul registro delle attività di operatori esperti.\n4. Mostrare chiaramente le affordance per intervenire sull’attività dei robot e i checkpoint che richiedono l’input dell’operatore sulle decisioni critiche.\n5. Coinvolgere gli operatori nell’addestramento degli algoritmi di ML tramite soluzioni low-code per il rilevamento e la classificazione dei difetti.',
-            'I risultati del mio processo di ricerca con gli utenti hanno portato a un articolo Late-Breaking Work pubblicato a [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },
         {
@@ -413,7 +411,6 @@ export default {
         'Piattaforme web lanciate nella versione completa a fine 2022.',
       ],
       background: [
-        { label: 'Contesto', text: 'Tirocinio curriculare di 6 mesi in un’agenzia digitale.' },
         { label: 'Progetti', text: 'Due progetti principali commissionati dal Consorzio per l’Innovazione Tecnologica dell’[Unione italiana delle Camere di Commercio](https://www.unioncamere.gov.it/).' },
         { label: 'Metodo', text: 'Design Thinking, User-Centered Design e prototipazione Agile.' },
       ],
@@ -491,21 +488,21 @@ export default {
       subtitle: 'Per alunni con Bisogni Educativi Speciali',
       university: 'Università di Trento — MSc Human-Computer Interaction',
       course: 'Tecnologie per l’educazione',
-      role: 'UX designer in un team orizzontale, comunicazione con gli stakeholder',
+      role: 'UX designer in un team orizzontale',
       method: 'Design centrato sull’utente, approccio iterativo',
       output: 'Wireframe ad alta fedeltà dell’interfaccia della piattaforma',
       brief:
         'Progetto di gruppo: progettazione di una piattaforma di e-learning per alunni con disturbi dell’apprendimento, con la supervisione di psicologi cognitivi e sviluppatori web.',
       steps: [
         { title: 'Progettare per l’accessibilità', text: 'Analisi dei principi WCAG e ricerca bibliografica per progettare una piattaforma di apprendimento per alunni dislessici.' },
-        { title: 'Iterare tramite revisioni critiche periodiche con gli stakeholder', text: 'Sessione di domande con il comitato di esperti su utenti finali, contesto d’uso e funzionalità chiave. Abbiamo lavorato sull’interfaccia per gli insegnanti.' },
+        { title: 'Definizione dei requisiti utente', text: 'Sessione di domande con il comitato di esperti su utenti finali, contesto d’uso e funzionalità chiave. Abbiamo lavorato sull’interfaccia per gli insegnanti.' },
         { title: 'Architettura dell’informazione', text: 'Diagrammi entità-relazione e modelli di attività per scenari come la didattica sincrona e asincrona.' },
-        { title: 'Progettazione del mock-up su una board Miro', text: 'Schizzi su carta, poi wireframe in InVision e Miro.' },
+        { title: 'Progettazione del mock-up', text: 'Schizzi su carta, poi wireframe in InVision e Miro.' },
       ],
       result:
         'Un mock-up a cui esperti e docenti hanno dato il voto massimo, destinato a confluire nella piattaforma completa per le scuole del Trentino-Alto Adige.',
       learnings: [
-        'Lavoro di squadra tra informatica, informatica dei media e psicologia.',
+        'Lavoro di squadra interdisciplinare.',
         'Diagrammi per tracciare il flusso di lavoro degli utenti e individuare le funzionalità chiave.',
         'Coordinamento con gli stakeholder.',
       ],

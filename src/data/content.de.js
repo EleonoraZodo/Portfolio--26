@@ -101,14 +101,13 @@ export default {
       ],
       outcomes: [
         'Reibungspunkte beim Wechsel vom manuellen zum robotergestützten Schweißen erfasst.',
-        'Umfrage und Fokusgruppe zur Bewertung der antizipierten User Experience (UX) entlang kritischer Dimensionen, die über die positive Akzeptanz neuer Technologien entscheiden.',
         '5 Gestaltungsimplikationen (z. B. schrittweises Onboarding, Freigabepunkte für KI-basierte Entscheidungen, Warnungen mit angeleiteter Fehlerbehebung).',
         'Low-Code-Interface-Modul zum Trainieren von ML-Modellen für die Fehlererkennung (Konzept).',
       ],
       background: [
         { label: 'Kontext', text: '[COROB](https://corob-project.eu/), ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM). Im Konsortium leitet die [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) das menschzentrierte UX-Design und dessen Evaluation.' },
         { label: 'Projektumfang', text: 'Untersuchen, wie die Einführung der Roboter die Arbeitspraxis von Bedienern verändern werden und wie bewusst gestaltete Schnittstellen ihre psychologischen Grundbedürfnisse unterstützen können.' },
-        { label: 'Methode', text: 'Design-Fallstudie ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) mit gemischten Methoden, induktiv und mithilfe des METUX-Modells (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) ausgewertet.' },
+        { label: 'Methode', text: 'Design-Fallstudie ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) mit gemischten Methoden, induktiv und mithilfe des METUX-Modells ausgewertet.' },
       ],
       process: [
         {
@@ -191,9 +190,8 @@ export default {
           link: { label: 'Zum Konferenzposter' },
           short: 'Ergebnisse auf Autonomie, Kompetenz und Verbundenheit bezogen; veröffentlicht auf der NordiCHI ’26.',
           paragraphs: [
-            'Die Ergebnisse der drei Quellen wurden trianguliert und mithilfe des **METUX-Modells** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) auf Autonomie, Kompetenz und Verbundenheit bezogen. METUX beschreibt, ob und wie eine Technologie – und ihr Design – drei psychologische Grundbedürfnisse erfüllt oder frustriert: **Autonomie**, d. h. Handlungsfähigkeit und Selbstbestimmtheit (Self-Endorsement) erleben und das eigene Handeln unter Kontrolle haben; **Kompetenz**, d. h. sich fähig und wirksam fühlen und wachsen können; und **soziale Eingebundenheit**, d. h. sich verbunden und zugehörig fühlen. Von den sechs Sphären der Technologieerfahrung habe ich mich auf drei konzentriert: **Adoption**, **Interface** und **Aufgabe**. Drei Themen stachen hervor:\n- Onboarding und Einrichtung sind große Hürden für die Einführung.\n- Implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar.\n- Bediener wünschen sich Transparenz und das letzte Wort bei KI-basierten Entscheidungen (Vorhersagen).',
+            'Die Ergebnisse der drei Quellen wurden trianguliert und mithilfe des **METUX-Modells** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) auf Autonomie, Kompetenz und Verbundenheit bezogen. METUX beschreibt, ob und wie eine Technologie – und ihr Design – drei psychologische Grundbedürfnisse erfüllt oder frustriert: **Autonomie**, d. h. Handlungsfähigkeit und Selbstbestimmtheit (Self-Endorsement) erleben und das eigene Handeln unter Kontrolle haben; **Kompetenz**, d. h. sich fähig und wirksam fühlen und wachsen können; und **soziale Eingebundenheit**, d. h. sich verbunden und zugehörig fühlen. Von den sechs Sphären der Technologieerfahrung habe ich mich auf drei konzentriert: **Adoption**, **Interface** und **Aufgabe**. Drei Themen stachen hervor:\n- Onboarding und Einrichtung sind große Hürden für die Einführung.\n- Implizites Schweißwissen und Robotikkenntnisse ergänzen sich und sind nicht austauschbar.\n- Bediener wünschen sich Transparenz und das letzte Wort bei KI-basierten Entscheidungen (Vorhersagen).',
             'Daraus entstanden 5 Gestaltungsimplikationen:\n1. Onboarding für neue Bedienpersonen bereitstellen (Tutorial und LLM-gestützter Chatbot).\n2. Bedienpersonen befähigen und anleiten, die Baugruppe zu konfigurieren, insbesondere bei neuen Sonderserien.\n3. Wesentliche Prozessparameter und explizite Fehlermeldungen mit wahrscheinlichen Ursachen und Lösungsschritten (per Wizard) anzeigen, basierend auf dem Aktivitätsprotokoll erfahrener Bedienpersonen.\n4. Möglichkeiten zum Eingreifen in die Roboteraktivität und Kontrollpunkte, die bei kritischen Entscheidungen eine Eingabe der Bedienperson erfordern, deutlich anzeigen.\n5. Bedienpersonen über Low-Code-Lösungen zur Fehlererkennung und -klassifizierung in das Training der ML-Algorithmen einbeziehen.',
-            'Die Ergebnisse meiner Nutzerforschung mündeten in ein veröffentlichtes Late-Breaking-Work-Paper auf der [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },
         {
@@ -413,7 +411,6 @@ export default {
         'Webplattformen Ende 2022 in ihrer vollständigen Version gestartet.',
       ],
       background: [
-        { label: 'Kontext', text: 'Sechsmonatiges Pflichtpraktikum in einer Digitalagentur.' },
         { label: 'Projekte', text: 'Zwei Hauptprojekte im Auftrag des Konsortiums für technologische Innovation der [Union der italienischen Handelskammern](https://www.unioncamere.gov.it/).' },
         { label: 'Methode', text: 'Design Thinking, nutzerzentrierte Gestaltung und agiles Prototyping.' },
       ],
@@ -491,21 +488,21 @@ export default {
       subtitle: 'Für Schüler:innen mit sonderpädagogischem Förderbedarf',
       university: 'Universität Trient — MSc Human-Computer Interaction',
       course: 'Bildungstechnologie',
-      role: 'UX-Designerin in einem gleichberechtigten Team, Kommunikation mit Stakeholdern',
+      role: 'UX-Designerin in einem gleichberechtigten Team',
       method: 'Nutzerzentrierte Gestaltung, iterativer Ansatz',
       output: 'High-Fidelity-Wireframes der Plattformoberfläche',
       brief:
         'Gruppenprojekt: Gestaltung einer E-Learning-Plattform für Schüler:innen mit Lernschwierigkeiten, betreut von Kognitionspsycholog:innen und Webentwickler:innen.',
       steps: [
         { title: 'Barrierefrei gestalten', text: 'Analyse der WCAG-Prinzipien und Literaturrecherche, um eine Lernplattform für Schüler:innen mit Legasthenie zu gestalten.' },
-        { title: 'Iterieren durch regelmäßige Kritiken mit Stakeholdern', text: 'Fragerunde mit dem Expertengremium zu Endnutzern, Nutzungskontext und Kernfunktionen. Wir haben an der Oberfläche für Lehrkräfte gearbeitet.' },
+        { title: 'Definition der Nutzeranforderungen', text: 'Fragerunde mit dem Expertengremium zu Endnutzern, Nutzungskontext und Kernfunktionen. Wir haben an der Oberfläche für Lehrkräfte gearbeitet.' },
         { title: 'Informationsarchitektur', text: 'Entity-Relationship-Diagramme und Aufgabenmodelle für Szenarien wie synchronen und asynchronen Unterricht.' },
-        { title: 'Mock-up-Design im Miro-Board', text: 'Papierskizzen, dann Wireframes in InVision und Miro.' },
+        { title: 'Mock-up-Design', text: 'Papierskizzen, dann Wireframes in InVision und Miro.' },
       ],
       result:
         'Ein Mock-up, das Fachleute und Lehrende mit der Bestnote bewerteten und das in die vollständige Plattform für Schulen in Trentino-Südtirol, Italien, einfließen soll.',
       learnings: [
-        'Teamarbeit zwischen Informatik, Medieninformatik und Psychologie.',
+        'Interdisziplinäre Teamarbeit.',
         'Diagramme, um Nutzerabläufe nachzuvollziehen und Kernfunktionen zu bestimmen.',
         'Abstimmung mit Stakeholdern.',
       ],

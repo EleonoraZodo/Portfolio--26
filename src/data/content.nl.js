@@ -101,14 +101,13 @@ export default {
       ],
       outcomes: [
         'De knelpunten van de overstap van handmatig naar robotlassen in kaart gebracht.',
-        'Enquête en focusgroep om de verwachte gebruikerservaring (UX) te beoordelen op de kritieke dimensies die bepalen of nieuwe technologie positief wordt aangenomen.',
         '5 ontwerpimplicaties (bijv. stapsgewijze onboarding, goedkeuringsmomenten voor AI-gebaseerde beslissingen, meldingen met begeleide foutoplossing).',
         'Low-code-interfacemodule om ML-modellen voor defectdetectie te trainen (concept).',
       ],
       background: [
         { label: 'Context', text: '[COROB](https://corob-project.eu/), een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM). Binnen het consortium leidt de [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) het mensgerichte UX-ontwerp en de evaluatie ervan.' },
         { label: 'Projectscope', text: 'Onderzoeken hoe de invoering van de robots de werkpraktijk van operators zullen veranderen, en hoe bewust ontworpen interfaces hun psychologische basisbehoeften kunnen ondersteunen.' },
-        { label: 'Methode', text: 'Ontwerpgerichte casestudy ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) met gemengde methoden, inductief geanalyseerd en via het METUX-raamwerk (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
+        { label: 'Methode', text: 'Ontwerpgerichte casestudy ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) met gemengde methoden, inductief geanalyseerd en via het METUX-raamwerk.' },
       ],
       process: [
         {
@@ -191,9 +190,8 @@ export default {
           link: { label: 'Bekijk de congresposter' },
           short: 'Bevindingen gekoppeld aan autonomie, competentie en verbondenheid; gepubliceerd op NordiCHI ’26.',
           paragraphs: [
-            'De bevindingen uit de drie bronnen werden getrianguleerd en via het **METUX-raamwerk** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) gekoppeld aan autonomie, competentie en verbondenheid. METUX beschrijft of en hoe een technologie – en het ontwerp ervan – drie psychologische basisbehoeften vervult of frustreert: **autonomie**, d.w.z. regie ervaren, achter je eigen handelen staan (self-endorsement) en er controle over hebben; **competentie**, d.w.z. je bekwaam en effectief voelen en kunnen groeien; en **verbondenheid**, d.w.z. je sociaal verbonden voelen en erbij horen. Van de zes sferen van technologie-ervaring richtte ik me op drie: **adoptie**, **interface** en **taak**. Drie thema’s sprongen eruit:\n- Onboarding en voorbereiding zijn grote drempels voor adoptie.\n- Impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar.\n- Operators willen transparantie en het laatste woord over AI-gebaseerde beslissingen (voorspellingen).',
+            'De bevindingen uit de drie bronnen werden getrianguleerd en via het **METUX-raamwerk** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) gekoppeld aan autonomie, competentie en verbondenheid. METUX beschrijft of en hoe een technologie – en het ontwerp ervan – drie psychologische basisbehoeften vervult of frustreert: **autonomie**, d.w.z. regie ervaren, achter je eigen handelen staan (self-endorsement) en er controle over hebben; **competentie**, d.w.z. je bekwaam en effectief voelen en kunnen groeien; en **verbondenheid**, d.w.z. je sociaal verbonden voelen en erbij horen. Van de zes sferen van technologie-ervaring richtte ik me op drie: **adoptie**, **interface** en **taak**. Drie thema’s sprongen eruit:\n- Onboarding en voorbereiding zijn grote drempels voor adoptie.\n- Impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar.\n- Operators willen transparantie en het laatste woord over AI-gebaseerde beslissingen (voorspellingen).',
             'Dit leverde 5 ontwerpimplicaties op:\n1. Bied onboarding voor nieuwe operators (tutorial en LLM-gestuurde chatbot).\n2. Stel operators in staat de assemblage te configureren en begeleid hen daarbij, met name bij nieuwe series op maat.\n3. Toon essentiële procesparameters en expliciete foutmeldingen met waarschijnlijke oorzaken en oplossingsstappen (via een wizard), op basis van het activiteitenlogboek van ervaren operators.\n4. Toon duidelijk de mogelijkheden om de activiteit van de robots over te nemen en de controlepunten die bij kritieke beslissingen input van de operator vereisen.\n5. Betrek operators bij het trainen van de ML-algoritmen via low-code-oplossingen voor defectdetectie en -classificatie.',
-            'De bevindingen van mijn gebruikersonderzoek resulteerden in een gepubliceerd Late-Breaking Work-paper op [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
         },
         {
@@ -413,7 +411,6 @@ export default {
         'Webplatforms eind 2022 in hun volledige versie gelanceerd.',
       ],
       background: [
-        { label: 'Context', text: 'Curriculaire stage van 6 maanden bij een digitaal bureau.' },
         { label: 'Projecten', text: 'Twee hoofdprojecten in opdracht van het Consortium voor Technologische Innovatie van de [Unie van Italiaanse Kamers van Koophandel](https://www.unioncamere.gov.it/).' },
         { label: 'Methode', text: 'Design Thinking, gebruikersgericht ontwerp en Agile prototyping.' },
       ],
@@ -491,21 +488,21 @@ export default {
       subtitle: 'Voor leerlingen met specifieke onderwijsbehoeften',
       university: 'Universiteit van Trento — MSc Human-Computer Interaction',
       course: 'Onderwijstechnologie',
-      role: 'UX-designer in een horizontaal team, communicatie met stakeholders',
+      role: 'UX-designer in een horizontaal team',
       method: 'Gebruikersgericht ontwerp, iteratieve aanpak',
       output: 'High-fidelity wireframes van de platforminterface',
       brief:
         'Groepsproject: ontwerp van een e-learningplatform voor leerlingen met leerstoornissen, onder begeleiding van cognitief psychologen en webontwikkelaars.',
       steps: [
         { title: 'Ontwerpen voor toegankelijkheid', text: 'Analyse van de WCAG-principes en literatuuronderzoek om een leerplatform voor leerlingen met dyslexie te ontwerpen.' },
-        { title: 'Itereren via periodieke kritieksessies met stakeholders', text: 'Vragenronde met het expertpanel over eindgebruikers, gebruikscontext en kernfuncties. Wij werkten aan de docenteninterface.' },
+        { title: 'Definitie van gebruikerseisen', text: 'Vragenronde met het expertpanel over eindgebruikers, gebruikscontext en kernfuncties. Wij werkten aan de docenteninterface.' },
         { title: 'Informatiearchitectuur', text: 'Entiteit-relatiediagrammen en taakmodellen voor scenario’s zoals synchroon versus asynchroon lesgeven.' },
-        { title: 'Mock-upontwerp in een Miro-board', text: 'Papieren schetsen, daarna wireframes in InVision en Miro.' },
+        { title: 'Mock-upontwerp', text: 'Papieren schetsen, daarna wireframes in InVision en Miro.' },
       ],
       result:
         'Een mock-up die van experts en docenten het hoogste cijfer kreeg, bedoeld om te worden opgenomen in het volledige platform voor scholen in Trentino-Zuid-Tirol, Italië.',
       learnings: [
-        'Teamwerk tussen informatica, media-informatica en psychologie.',
+        'Interdisciplinair teamwerk.',
         'Diagrammen om de workflow van gebruikers te volgen en kernfuncties te bepalen.',
         'Afstemming met stakeholders.',
       ],
