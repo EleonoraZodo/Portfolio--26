@@ -20,8 +20,8 @@ export default {
     path: [
       {
         place: 'Milaan, Italië',
-        when: 'Op een winderige nazomeravond…',
-        text: 'Geboren in 1997 en getogen in Milaan — maar niemand heeft me geleerd een **fashion victim** te zijn.',
+        when: 'Op een winderige nazomeravond in ’97…',
+        text: 'Geboren en getogen in Milaan — maar niemand heeft me geleerd een **fashion victim** te zijn.',
         image: { alt: 'De glazen koepel van de Galleria Vittorio Emanuele II in Milaan, van onderaf gezien' },
       },
       {

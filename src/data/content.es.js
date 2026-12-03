@@ -20,8 +20,8 @@ export default {
     path: [
       {
         place: 'Milán, Italia',
-        when: 'Una ventosa tarde de finales de verano…',
-        text: 'Nací en 1997 y crecí en Milán — pero nadie me enseñó a ser una **fashion victim**.',
+        when: 'Una ventosa tarde de finales de verano del ’97…',
+        text: 'Nací y crecí en Milán — pero nadie me enseñó a ser una **fashion victim**.',
         image: { alt: 'La cúpula de cristal de la Galleria Vittorio Emanuele II de Milán, vista desde abajo' },
       },
       {

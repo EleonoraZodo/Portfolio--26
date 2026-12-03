@@ -20,8 +20,8 @@ export default {
     path: [
       {
         place: 'Mailand, Italien',
-        when: 'An einem windigen Spätsommerabend…',
-        text: 'Geboren 1997 und aufgewachsen in Mailand — aber niemand hat mir beigebracht, ein **Fashion Victim** zu sein.',
+        when: 'An einem windigen Spätsommerabend ’97…',
+        text: 'Geboren und aufgewachsen in Mailand — aber niemand hat mir beigebracht, ein **Fashion Victim** zu sein.',
         image: { alt: 'Die Glaskuppel der Galleria Vittorio Emanuele II in Mailand, von unten gesehen' },
       },
       {

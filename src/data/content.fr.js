@@ -21,8 +21,8 @@ export default {
     path: [
       {
         place: 'Milan, Italie',
-        when: 'Par un soir venteux de fin d’été…',
-        text: 'Née en 1997 et élevée à Milan — mais personne ne m’a appris à être une **fashion victim**.',
+        when: 'Par un soir venteux de la fin de l’été 97…',
+        text: 'Née et élevée à Milan — mais personne ne m’a appris à être une **fashion victim**.',
         image: { alt: 'La coupole de verre de la Galleria Vittorio Emanuele II à Milan, vue d’en bas' },
       },
       {

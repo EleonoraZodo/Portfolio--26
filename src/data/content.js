@@ -36,8 +36,8 @@ export const story = {
   path: [
     {
       place: 'Milan, Italy',
-      when: 'On a breezy late summer evening…',
-      text: 'Born in 1997 and raised in Milan — but nobody taught me how to be a **fashion victim**.',
+      when: 'On a breezy late summer ’97 evening…',
+      text: 'Born and raised in Milan — but nobody taught me how to be a **fashion victim**.',
       image: {
         src: 'images/story-milan.jpg',
         alt: 'The glass dome of the Galleria Vittorio Emanuele II in Milan, seen from below',
