@@ -95,7 +95,7 @@ export default {
         'L’integrazione di modelli avanzati di Machine Learning (ML) per guidare i robot è destinata a trasformare saldatori esperti in supervisori passivi di processi automatizzati. L’automazione promette di migliorare sicurezza e produttività, ma la ricerca ha esplorato poco il suo impatto sui bisogni psicologici dei lavoratori.\nCome può l’interfaccia uomo-macchina sostenere il senso di controllo e di competenza dei saldatori sull’assemblaggio automatizzato e permettere loro di risolvere i guasti alla radice?',
       roleDetail: [
         'Ho condotto la contextual inquiry e l’intervista all’esperto presso il centro di R&S di [LORTEK](https://www.lortek.es/en) per capire il funzionamento di una cella multi-robot per saldare componenti su misura e ideare una soluzione HITL (human-in-the-loop).',
-        'Ho distribuito un questionario basato su scenari a esperti di automazione manifatturiera (del consorzio COROB) per inquadrare la user experience anticipata della cella multi-robot.',
+        'Ho distribuito un questionario basato su scenari a esperti di automazione manifatturiera (del consorzio COROB) per inquadrare la user experience (UX) anticipata della cella multi-robot.',
         'Ho condotto focus group basati su scenari (con user personas e workflow come probe) per individuare potenziali problemi legati all’adozione dei robot da parte degli utenti finali.',
         'Ho analizzato i dati attraverso il framework METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) e tradotto i risultati in implicazioni di design.',
       ],
@@ -115,7 +115,7 @@ export default {
           short: 'Mappata la distribuzione dei compiti tra l’operatore e il sistema robotico, tenendo conto delle rispettive capacità e limiti rispetto ai processi da automatizzare (GMAW e WAAM).',
           paragraphs: [
             'Ho analizzato la documentazione del progetto COROB per mappare funzionalità e vincoli delle due celle al loro livello di maturità tecnologica (TRL) previsto. L’obiettivo era inquadrare il ruolo dei saldatori come futuri early adopter della tecnologia e individuare quali competenze servono per configurare, monitorare e ispezionare la qualità finale dei processi automatizzati, e quali funzionalità l’interfaccia dovrebbe integrare per facilitare il controllo di processo.',
-            'Per massimizzare sicurezza ed efficienza, umani e robot condividono spazio di lavoro e obiettivo ma agiscono in sequenza: la pianificazione delle attività rientra nella collaborazione sequenziale ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisione delle pubblicazioni recenti più rilevanti ha evidenziato la mancanza di studi che considerino i **fattori umani** e le **dimensioni psicologiche dell’esperienza utente** nello sviluppo delle HMI e nella progettazione dell’architettura di sistemi human-in-the-loop.',
+            'Per massimizzare sicurezza ed efficienza, umani e robot condividono spazio di lavoro e obiettivo ma agiscono in sequenza: la pianificazione delle attività rientra nella collaborazione sequenziale ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Una revisione delle pubblicazioni recenti più rilevanti ha evidenziato la mancanza di studi che considerino i **fattori umani** e le **dimensioni psicologiche dell’esperienza utente (UX)** nello sviluppo delle HMI e nella progettazione dell’architettura di sistemi human-in-the-loop.',
           ],
         },
         {
@@ -198,7 +198,7 @@ export default {
           title: 'Concept di interfaccia',
           short: 'Mock-up della piattaforma digitale COROB (HMI).',
           paragraphs: [
-            'In parallelo alla ricerca con gli utenti che ha definito l’esperienza utente attesa, abbiamo lavorato al **mock-up dell’interfaccia web**. Crediti a [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), che ha sviluppato il design system nell’ambito del suo Final Master Project in Industrial Design alla TU/e.',
+            'In parallelo alla ricerca con gli utenti che ha definito l’esperienza utente (UX) attesa, abbiamo lavorato al **mock-up dell’interfaccia web**. Crediti a [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), che ha sviluppato il design system nell’ambito del suo Final Master Project in Industrial Design alla TU/e.',
             'Come membro del team, mi sono concentrata sul design del **modulo di ispezione della qualità**. La funzionalità funge da strumento low-code che permette agli esperti di saldatura di addestrare modelli di ML per il rilevamento dei difetti. Si basa sulla soluzione di Active Learning che hanno sviluppato i partner di COROB. Gli utenti annotano i dati raccolti durante il processo, convalidando i difetti rilevati e aggiungendone di nuovi, così che la loro competenza resti centrale.',
           ],
           after: [
@@ -271,12 +271,12 @@ export default {
             'I partecipanti hanno ispezionato e lucidato in VR quanti più lavabi possibile in 10 minuti per condizione. Lo studio ha seguito un disegno within-subject con l’ordine delle condizioni randomizzato, e i partecipanti hanno pensato ad alta voce per tutto il tempo. Prima delle condizioni sperimentali, ogni partecipante ha svolto una demo introduttiva per abituarsi all’ambiente VR.',
             'Su 30 partecipanti, ho incluso 28 casi validi nell’analisi ed escluso 2 per sessioni incomplete:\n- **Studio pilota:** 5 operai specializzati di Lottmann, nella loro fabbrica in Alta Austria.\n- **Studio principale:** 23 persone con un profilo tecnico, reclutate tramite il panel di partecipanti dell’AIT e tra gli studenti della TU Wien, nell’Extended Reality Lab dell’AIT a Vienna.',
             'Misure di prestazione (per condizione):\n- **Tempo di completamento:** il tempo medio (in secondi) necessario per lucidare e consegnare un pezzo.\n- **Lavabi consegnati:** il numero di pezzi lucidati e consegnati entro i 10 minuti.\n- **Tasso di mancato rilevamento:** il numero di difetti non marcati diviso per il numero totale di difetti generati, cioè la proporzione di punti mancati, come misura di accuratezza nel compito.',
-            'Questionari e intervista:\n- **Questionario iniziale:** affinità per l’interazione con la tecnologia (ATI; [Franke et al., 2019](https://ati-scale.org/)), esperienza pregressa con macchinari industriali (12 tipi di robot, adattato da Schomakers et al., 2021), e *ansia verso i robot* e *implicazioni etiche* da TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Questionario dopo ogni condizione:** carico di lavoro (NASA-TLX; Hart & Staveland, 1988), user experience (UEQ-S; Schrepp et al., 2017), accettazione tecnologica (12 fattori di TAM Reloaded) e *fiducia nell’automazione* (un item adattato da Beller et al., 2013). Per controllare l’abituazione, ho invertito i punti di ancoraggio di alcuni item tra una condizione e l’altra.\n- **Intervista semi-strutturata:** un debriefing di circa 15 minuti, incentrato su tre domande:\n  1. Immagini di collaborare in futuro con il robot per lucidare superfici. Quale delle quattro configurazioni preferirebbe, e perché?\n  2. Quali sono i principali vantaggi e svantaggi di ciascuna delle quattro condizioni?\n  3. Se potesse cambiare la posizione e le funzionalità dei dispositivi nella postazione di lavoro, come sarebbe questa quinta configurazione?',
+            'Questionari e intervista:\n- **Questionario iniziale:** affinità per l’interazione con la tecnologia (ATI; [Franke et al., 2019](https://ati-scale.org/)), esperienza pregressa con macchinari industriali (12 tipi di robot, adattato da Schomakers et al., 2021), e *ansia verso i robot* e *implicazioni etiche* da TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Questionario dopo ogni condizione:** carico di lavoro (NASA-TLX; Hart & Staveland, 1988), user experience (UX; UEQ-S; Schrepp et al., 2017), accettazione tecnologica (12 fattori di TAM Reloaded) e *fiducia nell’automazione* (un item adattato da Beller et al., 2013). Per controllare l’abituazione, ho invertito i punti di ancoraggio di alcuni item tra una condizione e l’altra.\n- **Intervista semi-strutturata:** un debriefing di circa 15 minuti, incentrato su tre domande:\n  1. Immagini di collaborare in futuro con il robot per lucidare superfici. Quale delle quattro configurazioni preferirebbe, e perché?\n  2. Quali sono i principali vantaggi e svantaggi di ciascuna delle quattro condizioni?\n  3. Se potesse cambiare la posizione e le funzionalità dei dispositivi nella postazione di lavoro, come sarebbe questa quinta configurazione?',
           ],
         },
         {
           title: 'Risultati',
-          short: 'Ho triangolato i dati per identificare la configurazione dell’interfaccia ottimale in termini di user experience pragmatica ed edonica.',
+          short: 'Ho triangolato i dati per identificare la configurazione dell’interfaccia ottimale in termini di user experience (UX).',
           chart: {
             title: 'Risultati del pre-questionario, medie',
             caption: 'SD = deviazione standard, Md = mediana.',
@@ -331,7 +331,7 @@ export default {
                 ],
               },
               {
-                title: 'User experience complessiva (UEQ-S, da −3 a +3)',
+                title: 'User experience (UX) complessiva (UEQ-S, da −3 a +3)',
                 items: [
                   { label: 'C1: pezzo' },
                   { label: 'C2: pezzo + touchscreen' },
@@ -372,7 +372,7 @@ export default {
             'Per confrontare le condizioni abbiamo combinato le prestazioni nella simulazione in VR, le autovalutazioni dei questionari e un’analisi tematica delle trascrizioni delle interviste e delle note di osservazione.',
             '**Caratteristiche del campione:** il 71% dei partecipanti si è identificato come maschio e il 29% come femmina (N = 28), con un’età media di 39 anni (SD = 13). Il campione era in generale favorevole alla tecnologia. Tra i partecipanti in laboratorio (N = 23), l’82,6% aveva già usato la VR e ne apprezzava soprattutto immersività e realismo, ma molti trovavano faticoso indossare il visore a lungo.',
             '**Prestazioni nel compito:** i partecipanti sono stati significativamente più rapidi e produttivi lavorando solo con il monitor (C4), ma la scarsa risoluzione ostacolava un’individuazione accurata dei difetti. C1 è stata il miglior compromesso tra tempo, pezzi consegnati e difetti mancati.',
-            '**Esperienza soggettiva:** nessuna configurazione si è distinta chiaramente; ognuna aveva pro e contro e margini di miglioramento. La user experience complessiva e la qualità pragmatica, le singole dimensioni del carico di lavoro e l’accettazione tecnologica non differivano in modo significativo. Sono emerse differenze significative solo per la qualità edonica (UEQ-S, da −3 a +3), più alta in C4 (M = 1,07) che in C2 (M = 0,63), e per la *fiducia nell’automazione* (1–7), più alta in C3 (M = 5,82) che in C2 (M = 5,32).',
+            '**Esperienza soggettiva:** nessuna configurazione si è distinta chiaramente; ognuna aveva pro e contro e margini di miglioramento. La user experience (UX) complessiva e la qualità pragmatica, le singole dimensioni del carico di lavoro e l’accettazione tecnologica non differivano in modo significativo. Sono emerse differenze significative solo per la qualità edonica (UEQ-S, da −3 a +3), più alta in C4 (M = 1,07) che in C2 (M = 0,63), e per la *fiducia nell’automazione* (1–7), più alta in C3 (M = 5,82) che in C2 (M = 5,32).',
             'Ne sono emerse quattro linee guida di design per la versione successiva:\n- Evitare gli spostamenti e l’interazione distribuita.\n- Mantenere una soluzione in realtà mista personalizzabile.\n- Usare un monitor mobile con zoom e luminosità regolabile, per avere una panoramica dell’area da lucidare e controllare il robot a distanza.\n- Usare il lavabo come riferimento per segnare i difetti e verificarlo poi al tatto.',
             'I partecipanti si sono abituati in fretta alla VR e capivano lo stato del sistema e il compito successivo. Tra gli svantaggi, a 11 su 28 non sono piaciute le condizioni con il monitor per la scarsa risoluzione, passare dal pezzo al monitor era faticoso e il visore era pesante.',
             'Da questo feedback abbiamo ricavato quattro raccomandazioni per studi con utenti in VR nell’ambito HRI:\n- Rendere trasparenti le intenzioni del robot.\n- Garantire un ambiente di test ben controllato.\n- Tenere conto di ergonomia e affaticamento.\n- Rendere gli elementi facili da distinguere e realistici.',
@@ -401,7 +401,7 @@ export default {
         'Il Consorzio per l’Innovazione Tecnologica dell’[Unione italiana delle Camere di Commercio](https://www.unioncamere.gov.it/) ha commissionato la riprogettazione di due piattaforme web attorno ai loro utenti, con un approccio Agile.',
       roleDetail: [
         'Ho creato personas tramite desk research.',
-        'Ho delineato una customer journey per mappare l’esperienza utente.',
+        'Ho delineato una customer journey per mappare l’esperienza utente (UX).',
         'Ho realizzato wireframe di pagine web con il visual designer junior e mi sono coordinata con il team di sviluppo per il passaggio delle funzionalità.',
         'Ho preparato il foglio di calcolo per gli User Acceptance Test (UAT) interni.',
       ],

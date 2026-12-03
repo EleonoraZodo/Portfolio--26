@@ -34,7 +34,7 @@ const en = {
   'projects.overline': 'Projects',
   'projects.title': 'Selected work',
   'projects.intro':
-    'Each project at a glance: the user need it addresses, what I did, and what it achieved for the user experience. Open a case study for the full process.',
+    'Each project at a glance: the user need it addresses, what I did, and what it achieved for the user experience (UX). Open a case study for the full process.',
   'projects.educationTitle': 'University education',
   'projects.masterTitle': 'MSc in Human-Computer Interaction',
   'projects.masterText': '**Practice-based learning** and **teamwork in interdisciplinary, international groups**. Extracurricular classes in **business** at the School of Innovation. **Studied abroad thanks to an Erasmus scholarship**: last 2 semesters at [TU Wien](https://www.tuwien.at/en/studies/studies/master-programmes/informatics/visual-computing), where I discovered the fascinating field of **Human-Robot Interaction** in a seminar course.',
@@ -126,7 +126,7 @@ const fr = {
   'projects.overline': 'Projets',
   'projects.title': 'Travaux choisis',
   'projects.intro':
-    'Chaque projet en un coup d’œil : le besoin utilisateur auquel il répond, ce que j’ai fait et ce qu’il a apporté à l’expérience utilisateur. Ouvrez une étude de cas pour découvrir tout le processus.',
+    'Chaque projet en un coup d’œil : le besoin utilisateur auquel il répond, ce que j’ai fait et ce qu’il a apporté à l’expérience utilisateur (UX). Ouvrez une étude de cas pour découvrir tout le processus.',
   'projects.educationTitle': 'Formation universitaire',
   'projects.masterTitle': 'Master en interaction humain-machine',
   'projects.masterText': '**Apprentissage par la pratique** et **travail d’équipe dans des groupes interdisciplinaires et internationaux**. Cours extracurriculaires de **business** à la School of Innovation. **Études à l’étranger grâce à une bourse Erasmus** : les 2 derniers semestres à la [TU Wien](https://www.tuwien.at/en/studies/studies/master-programmes/informatics/visual-computing), où j’ai découvert le domaine fascinant de l’**interaction humain-robot** dans un cours-séminaire.',
@@ -213,7 +213,7 @@ const nl = {
   'projects.overline': 'Projecten',
   'projects.title': 'Geselecteerd werk',
   'projects.intro':
-    'Elk project in één oogopslag: de gebruikersbehoefte waarop het inspeelt, wat ik deed en wat het opleverde voor de gebruikerservaring. Open een casestudy voor het volledige proces.',
+    'Elk project in één oogopslag: de gebruikersbehoefte waarop het inspeelt, wat ik deed en wat het opleverde voor de gebruikerservaring (UX). Open een casestudy voor het volledige proces.',
   'projects.educationTitle': 'Universitaire opleiding',
   'projects.masterTitle': 'MSc in Human-Computer Interaction',
   'projects.masterText': '**Praktijkgericht leren** en **teamwerk in interdisciplinaire, internationale groepen**. Extracurriculaire vakken in **business** aan de School of Innovation. **In het buitenland gestudeerd dankzij een Erasmusbeurs**: de laatste 2 semesters aan de [TU Wien](https://www.tuwien.at/en/studies/studies/master-programmes/informatics/visual-computing), waar ik in een seminarvak het fascinerende vakgebied van **mens-robotinteractie** ontdekte.',
@@ -300,7 +300,7 @@ const de = {
   'projects.overline': 'Projekte',
   'projects.title': 'Schlüsselprojekte',
   'projects.intro':
-    'Jedes Projekt auf einen Blick: das Nutzerbedürfnis, auf das es eingeht, was ich gemacht habe und was es für die User Experience erreicht hat. Öffne eine Fallstudie für den gesamten Prozess.',
+    'Jedes Projekt auf einen Blick: das Nutzerbedürfnis, auf das es eingeht, was ich gemacht habe und was es für die User Experience (UX) erreicht hat. Öffne eine Fallstudie für den gesamten Prozess.',
   'projects.educationTitle': 'Universitäre Ausbildung',
   'projects.masterTitle': 'MSc in Human-Computer Interaction',
   'projects.masterText': '**Praxisorientiertes Lernen** und **Teamarbeit in interdisziplinären, internationalen Gruppen**. Extracurriculare **Business**-Kurse an der School of Innovation. **Auslandsstudium dank eines Erasmus-Stipendiums**: die letzten 2 Semester an der [TU Wien](https://www.tuwien.at/en/studies/studies/master-programmes/informatics/visual-computing), wo ich in einer Seminarveranstaltung das faszinierende Feld der **Mensch-Roboter-Interaktion** entdeckte.',
@@ -387,7 +387,7 @@ const es = {
   'projects.overline': 'Proyectos',
   'projects.title': 'Proyectos clave',
   'projects.intro':
-    'Cada proyecto de un vistazo: la necesidad de usuario que aborda, lo que hice y lo que aportó a la experiencia de usuario. Abre un caso de estudio para ver el proceso completo.',
+    'Cada proyecto de un vistazo: la necesidad de usuario que aborda, lo que hice y lo que aportó a la experiencia de usuario (UX). Abre un caso de estudio para ver el proceso completo.',
   'projects.educationTitle': 'Formación universitaria',
   'projects.masterTitle': 'Máster en Interacción Persona-Ordenador',
   'projects.masterText': '**Aprendizaje basado en la práctica** y **trabajo en equipo en grupos interdisciplinarios e internacionales**. Clases extracurriculares de **negocios** en la School of Innovation. **Estudios en el extranjero gracias a una beca Erasmus**: los últimos 2 semestres en la [TU Wien](https://www.tuwien.at/en/studies/studies/master-programmes/informatics/visual-computing), donde descubrí el fascinante campo de la **interacción humano-robot** en un seminario.',
@@ -474,7 +474,7 @@ const it = {
   'projects.overline': 'Progetti',
   'projects.title': 'Progetti chiave',
   'projects.intro':
-    'Ogni progetto a colpo d’occhio: il bisogno degli utenti a cui risponde, cosa ho fatto e cosa ha portato all’esperienza utente. Apri un caso studio per vedere l’intero processo.',
+    'Ogni progetto a colpo d’occhio: il bisogno degli utenti a cui risponde, cosa ho fatto e cosa ha portato all’esperienza utente (UX). Apri un caso studio per vedere l’intero processo.',
   'projects.educationTitle': 'Formazione universitaria',
   'projects.masterTitle': 'Laurea magistrale in Human-Computer Interaction',
   'projects.masterText': '**Apprendimento basato sulla pratica** e **lavoro di squadra in gruppi interdisciplinari e internazionali**. Corsi extracurricolari di **business** presso la School of Innovation. **Studi all’estero grazie a una borsa Erasmus**: gli ultimi 2 semestri alla [TU Wien](https://www.tuwien.at/en/studies/studies/master-programmes/informatics/visual-computing), dove ho scoperto l’affascinante campo dell’**interazione umano-robot** in un seminario.',

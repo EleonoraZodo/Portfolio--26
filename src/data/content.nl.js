@@ -95,7 +95,7 @@ export default {
         'De integratie van geavanceerde Machine Learning-modellen (ML) om robots aan te sturen dreigt ervaren lassers te veranderen in passieve toezichthouders van geautomatiseerde processen. Automatisering belooft de veiligheid en productiviteit te verbeteren, maar onderzoek heeft de impact ervan op de psychologische behoeften van werknemers nauwelijks verkend.\nHoe kan de mens-machine-interface het gevoel van controle en competentie van lassers over de geautomatiseerde assemblage ondersteunen, en hen in staat stellen storingen bij de wortel op te lossen?',
       roleDetail: [
         'Voerde het contextueel onderzoek en het expertinterview uit bij het R&D-centrum van [LORTEK](https://www.lortek.es/en) om de werking te begrijpen van een multirobotcel voor het lassen van maatwerkcomponenten en een HITL-oplossing (human-in-the-loop) te bedenken.',
-        'Verspreidde een scenariogebaseerde enquête onder experts in productieautomatisering (uit het COROB-consortium) om de verwachte gebruikerservaring van de multirobotcel in kaart te brengen.',
+        'Verspreidde een scenariogebaseerde enquête onder experts in productieautomatisering (uit het COROB-consortium) om de verwachte gebruikerservaring (UX) van de multirobotcel in kaart te brengen.',
         'Voerde scenariogebaseerde focusgroepen uit (met userpersona’s en workflow als probes) om mogelijke problemen rond de adoptie van de robots door eindgebruikers te identificeren.',
         'Analyseerde de data via het METUX-raamwerk ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) en vertaalde de bevindingen naar ontwerpimplicaties.',
       ],
@@ -115,7 +115,7 @@ export default {
           short: 'De taakverdeling tussen de operator en het robotsysteem in kaart gebracht, rekening houdend met hun respectieve vaardigheden en beperkingen ten opzichte van de te automatiseren processen (GMAW en WAAM).',
           paragraphs: [
             'Ik bestudeerde de projectdocumentatie van COROB om de functies en beperkingen van de twee cellen in kaart te brengen op hun beoogde Technology Readiness Level (TRL). Het doel was de rol van lassers als toekomstige early adopters van de technologie te schetsen en vast te stellen welke vaardigheden nodig zijn om de geautomatiseerde processen te configureren, te bewaken en de eindkwaliteit te inspecteren, en welke functies de interface moet bevatten om de procesbesturing te vergemakkelijken.',
-            'Om veiligheid en efficiëntie te maximaliseren, delen mens en robot werkruimte en doel, maar handelen na elkaar: de taakplanning valt onder sequentiële samenwerking ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Een review van recente relevante publicaties liet zien dat er weinig studies zijn die bij de ontwikkeling van HMI’s en het ontwerp van de architectuur van human-in-the-loop-systemen rekening houden met **human factors** en de **psychologische dimensies van gebruikerservaring**.',
+            'Om veiligheid en efficiëntie te maximaliseren, delen mens en robot werkruimte en doel, maar handelen na elkaar: de taakplanning valt onder sequentiële samenwerking ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). Een review van recente relevante publicaties liet zien dat er weinig studies zijn die bij de ontwikkeling van HMI’s en het ontwerp van de architectuur van human-in-the-loop-systemen rekening houden met **human factors** en de **psychologische dimensies van gebruikerservaring (UX)**.',
           ],
         },
         {
@@ -198,7 +198,7 @@ export default {
           title: 'Interfaceconcept',
           short: 'Mock-up van het digitale COROB-platform (HMI).',
           paragraphs: [
-            'Parallel aan het gebruikersonderzoek dat de verwachte gebruikerservaring in kaart bracht, werkten we aan de **mock-up van de webgebaseerde interface**. Credits aan [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), die het designsysteem ontwikkelde als onderdeel van haar Final Master Project bij Industrial Design aan de TU/e.',
+            'Parallel aan het gebruikersonderzoek dat de verwachte gebruikerservaring (UX) in kaart bracht, werkten we aan de **mock-up van de webgebaseerde interface**. Credits aan [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), die het designsysteem ontwikkelde als onderdeel van haar Final Master Project bij Industrial Design aan de TU/e.',
             'Als teamlid richtte ik me op het ontwerp van de **kwaliteitsinspectiemodule**. De functie dient als low-codetool waarmee lasexperts ML-modellen voor defectdetectie kunnen trainen. Ze bouwt voort op de Active Learning-oplossing die COROB-partners hebben ontwikkeld. Gebruikers annoteren tijdens het proces vastgelegde data, valideren gedetecteerde defecten en voegen nieuwe toe, zodat hun expertise centraal blijft.',
           ],
           after: [
@@ -271,12 +271,12 @@ export default {
             'Deelnemers inspecteerden en polijstten in VR binnen 10 minuten per conditie zoveel mogelijk wastafels. De studie had een within-subjects opzet met een gerandomiseerde volgorde van de condities, en deelnemers dachten de hele tijd hardop. Vóór de experimentele condities doorliep elke deelnemer een introductiedemo om te wennen aan de VR-omgeving.',
             'Van de 30 deelnemers nam ik 28 geldige cases op in de analyse en sloot ik er 2 uit wegens onvolledige sessies:\n- **Pilotstudie:** 5 vakmensen van Lottmann, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 23 mensen met een technische achtergrond, geworven via de deelnemerspool van AIT en onder studenten van de TU Wien, in het Extended Reality Lab van AIT in Wenen.',
             'Prestatiematen (per conditie):\n- **Voltooiingstijd:** de gemiddelde tijd (in seconden) die nodig was om één werkstuk te polijsten en af te leveren.\n- **Afgeleverde wastafels:** het aantal werkstukken dat binnen de 10 minuten werd gepolijst en afgeleverd.\n- **Aandeel gemiste defecten:** het aantal niet-gemarkeerde defecten gedeeld door het totale aantal gegenereerde defecten, d.w.z. het aandeel gemiste plekken, als maat voor de taaknauwkeurigheid.',
-            'Vragenlijsten en interview:\n- **Vragenlijst vooraf:** affiniteit met technologie-interactie (ATI; [Franke et al., 2019](https://ati-scale.org/)), eerdere ervaring met industriële machines (12 soorten robots, bewerkt naar Schomakers et al., 2021), en *angst voor robots* en *ethische implicaties* uit TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Vragenlijst na elke conditie:** werkbelasting (NASA-TLX; Hart & Staveland, 1988), gebruikerservaring (UEQ-S; Schrepp et al., 2017), technologieacceptatie (12 factoren uit TAM Reloaded) en *vertrouwen in automatisering* (één item, bewerkt naar Beller et al., 2013). Om te controleren voor gewenning keerde ik de ankerpunten van geselecteerde items tussen de condities om.\n- **Semigestructureerd interview:** een nagesprek van ongeveer 15 minuten rond drie vragen:\n  1. Stel u voor dat u in de toekomst met de robot samenwerkt om oppervlakken te polijsten. Welke van de vier configuraties zou u verkiezen, en waarom?\n  2. Wat zijn de belangrijkste voor- en nadelen van elk van de vier condities?\n  3. Als u de positie en functies van de apparaten op de werkplek kon veranderen, hoe zou deze vijfde configuratie er dan uitzien?',
+            'Vragenlijsten en interview:\n- **Vragenlijst vooraf:** affiniteit met technologie-interactie (ATI; [Franke et al., 2019](https://ati-scale.org/)), eerdere ervaring met industriële machines (12 soorten robots, bewerkt naar Schomakers et al., 2021), en *angst voor robots* en *ethische implicaties* uit TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Vragenlijst na elke conditie:** werkbelasting (NASA-TLX; Hart & Staveland, 1988), gebruikerservaring (UX; UEQ-S; Schrepp et al., 2017), technologieacceptatie (12 factoren uit TAM Reloaded) en *vertrouwen in automatisering* (één item, bewerkt naar Beller et al., 2013). Om te controleren voor gewenning keerde ik de ankerpunten van geselecteerde items tussen de condities om.\n- **Semigestructureerd interview:** een nagesprek van ongeveer 15 minuten rond drie vragen:\n  1. Stel u voor dat u in de toekomst met de robot samenwerkt om oppervlakken te polijsten. Welke van de vier configuraties zou u verkiezen, en waarom?\n  2. Wat zijn de belangrijkste voor- en nadelen van elk van de vier condities?\n  3. Als u de positie en functies van de apparaten op de werkplek kon veranderen, hoe zou deze vijfde configuratie er dan uitzien?',
           ],
         },
         {
           title: 'Resultaten',
-          short: 'Data getrianguleerd om de optimale interfaceconfiguratie te bepalen op het gebied van pragmatische en hedonische gebruikerservaring.',
+          short: 'Data getrianguleerd om de optimale interfaceconfiguratie te bepalen op het gebied van gebruikerservaring (UX).',
           chart: {
             title: 'Resultaten van de voorafgaande enquête, gemiddelden',
             caption: 'SD = standaarddeviatie, Md = mediaan.',
@@ -331,7 +331,7 @@ export default {
                 ],
               },
               {
-                title: 'Algehele gebruikerservaring (UEQ-S, −3 tot +3)',
+                title: 'Algehele gebruikerservaring (UX; UEQ-S, −3 tot +3)',
                 items: [
                   { label: 'C1: werkstuk' },
                   { label: 'C2: werkstuk + touchscreen' },
@@ -372,7 +372,7 @@ export default {
             'We combineerden de taakprestaties in de VR-simulatie met zelfrapportages uit vragenlijsten en een thematische analyse van interviewtranscripten en observatienotities om de condities te vergelijken.',
             '**Kenmerken van de steekproef:** 71% van de deelnemers identificeerde zich als man en 29% als vrouw (N = 28), met een gemiddelde leeftijd van 39 jaar (SD = 13). De steekproef stond over het algemeen positief tegenover technologie. Van de deelnemers in het laboratorium (N = 23) had 82,6% al eerder VR gebruikt en waardeerde vooral de immersie en het realisme, al vonden velen het vermoeiend om de headset lang te dragen.',
             '**Taakprestatie:** deelnemers waren significant sneller en productiever wanneer ze alleen met de monitor werkten (C4), maar de slechte resolutie bemoeilijkte een zorgvuldige defectdetectie. C1 was het beste compromis tussen tijd, afgeleverde stukken en gemiste defecten.',
-            '**Subjectieve ervaring:** geen enkele configuratie sprong er duidelijk uit; elk had voor- en nadelen en ruimte voor verbetering. De algehele gebruikerservaring en pragmatische kwaliteit, de afzonderlijke dimensies van werkbelasting en de technologieacceptatie verschilden niet significant. Significante verschillen waren er alleen voor hedonische kwaliteit (UEQ-S, −3 tot +3), hoger in C4 (M = 1,07) dan in C2 (M = 0,63), en voor *vertrouwen in automatisering* (1–7), hoger in C3 (M = 5,82) dan in C2 (M = 5,32).',
+            '**Subjectieve ervaring:** geen enkele configuratie sprong er duidelijk uit; elk had voor- en nadelen en ruimte voor verbetering. De algehele gebruikerservaring (UX) en pragmatische kwaliteit, de afzonderlijke dimensies van werkbelasting en de technologieacceptatie verschilden niet significant. Significante verschillen waren er alleen voor hedonische kwaliteit (UEQ-S, −3 tot +3), hoger in C4 (M = 1,07) dan in C2 (M = 0,63), en voor *vertrouwen in automatisering* (1–7), hoger in C3 (M = 5,82) dan in C2 (M = 5,32).',
             'Daaruit kwamen vier ontwerprichtlijnen voor de volgende versie:\n- Vermijd beweging en verspreide interactie.\n- Houd vast aan een aanpasbare Mixed Reality-oplossing.\n- Gebruik een mobiele monitor met zoom en instelbare helderheid, voor overzicht van het te polijsten gebied en bediening van de robot op afstand.\n- Gebruik de wastafel als referentie om defecten te markeren en controleer die later op de tast.',
             'Deelnemers wenden snel aan VR en begrepen de toestand van het systeem en hun volgende taak. Nadelen: 11 van de 28 vonden de monitorcondities niet prettig door de slechte resolutie, wisselen tussen werkstuk en monitor was vermoeiend en de headset was zwaar.',
             'Uit deze feedback leidden we vier aanbevelingen af voor VR-gebruikersstudies in HRI:\n- Maak de intenties van de robot transparant.\n- Zorg voor een goed gecontroleerde testomgeving.\n- Houd rekening met ergonomie en vermoeidheid.\n- Maak elementen goed te onderscheiden en realistisch.',
@@ -401,7 +401,7 @@ export default {
         'Het Consortium voor Technologische Innovatie van de [Unie van Italiaanse Kamers van Koophandel](https://www.unioncamere.gov.it/) gaf opdracht om twee webplatforms rond hun gebruikers opnieuw te ontwerpen en op een Agile manier op te leveren.',
       roleDetail: [
         'Ontwikkelde persona’s via deskresearch.',
-        'Schetste een customer journey om de gebruikerservaring in kaart te brengen.',
+        'Schetste een customer journey om de gebruikerservaring (UX) in kaart te brengen.',
         'Maakte wireframes van webpagina’s met de junior visual designer en stemde af met het ontwikkelteam voor de overdracht van features.',
         'Stelde de spreadsheet op voor de interne User Acceptance Testing (UAT).',
       ],

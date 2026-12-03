@@ -185,7 +185,7 @@ export const projects = [
       'The integration of advanced Machine Learning (ML) models to power robots is set to turn skilled welders into passive supervisors of automated processes. Automation promises to improve safety and productivity, but research has barely explored its impact on workers’ psychological needs.\nHow can the human-machine interface support welders’ sense of control and competence over the automated assembly and enable them to resolve failures at their root?',
     roleDetail: [
       'Conducted the contextual inquiry and expert interview at the [LORTEK](https://www.lortek.es/en) R&D centre to understand the functioning of a multi-robot cell to weld custom components and ideate a HITL (human-in-the-loop) solution.',
-      'Distributed a scenario-based survey to manufacturing automation experts (from the COROB consortium) to frame the anticipated user experience of the multi-robot cell.',
+      'Distributed a scenario-based survey to manufacturing automation experts (from the COROB consortium) to frame the anticipated user experience (UX) of the multi-robot cell.',
       'Conducted scenario-based focus groups (with user personas and workflow as probes) to identify potential issues related to end-user adoption of the robots.',
       'Analysed data via the lens of the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) and translated findings into design implications.',
     ],
@@ -216,7 +216,7 @@ export const projects = [
         short: 'Mapped the task allocation between the human operator and the robotic system, taking into account their respective skills and limitations relative to the processes to automate (GMAW and WAAM).',
         paragraphs: [
           'I reviewed the COROB project documentation to map the functionalities and constraints of the two cells at their projected Technology Readiness Level (TRL). The goal was to frame the role of welders as future early adopters of the technology and identify which skills are necessary to configure, monitor and inspect the final quality of the automated processes and which features the interface should integrate to facilitate process control.',
-          'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling falls under sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). A review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience** when developing HMIs and designing the architecture of human-in-the-loop systems.',
+          'To maximize safety and efficiency, humans and robots share the workspace and goal but act sequentially: the scheduling falls under sequential collaboration ([Park et al., 2025](https://www.sciencedirect.com/science/article/pii/S0278612525002390)). A review of recent relevant publications revealed a lack of studies that consider **human factors** and the **psychological dimensions of user experience (UX)** when developing HMIs and designing the architecture of human-in-the-loop systems.',
         ],
       },
       {
@@ -310,7 +310,7 @@ export const projects = [
         imagesRight: true,
         images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png', 'images/corob-qa-performance.png'],
         paragraphs: [
-          'In parallel with the user research that framed the anticipated user experience, we worked on the **mock-up of the web-based interface**. Credits to [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), who developed the design system as part of her Final Master Project at TU/e Industrial Design.',
+          'In parallel with the user research that framed the anticipated user experience (UX), we worked on the **mock-up of the web-based interface**. Credits to [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), who developed the design system as part of her Final Master Project at TU/e Industrial Design.',
           'As a team member, I focused on the design of the **Quality Inspection module**. The feature works as a low-code tool that lets welding experts train ML models for defect detection. It builds on the Active Learning solution that COROB partners developed. Users annotate data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
         ],
         after: [
@@ -419,12 +419,12 @@ export const projects = [
           'Participants inspected and polished as many washbasins as possible in VR within 10 minutes per condition. The study used a within-subject design with the order of conditions randomized, and participants thought aloud throughout. Before the experimental conditions, each participant completed an introductory demo to get used to the VR setting.',
           'Of 30 participants, I included 28 valid cases in the analysis and excluded 2 due to incomplete sessions:\n- **Pilot study:** 5 skilled workers from Lottmann, at their factory in Upper Austria.\n- **Main study:** 23 people with a technical background, recruited via the AIT participant pool and among TU Wien students, at the AIT Extended Reality Lab in Vienna.',
           'Performance measures (per condition):\n- **Completion time:** the average time (in seconds) needed to polish and deliver one workpiece.\n- **Basins delivered:** the number of workpieces polished and delivered within the 10-minute timeframe.\n- **Missed detection ratio:** the number of unmarked defects divided by the total number of generated defects, i.e. the proportion of missed spots, as a measure of task accuracy.',
-          'Surveys and interview:\n- **Pre-survey:** Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), prior experience with industrial machinery (12 robot types, adapted from Schomakers et al., 2021), and *robot anxiety* and *ethical implications* from TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Post-task survey after each condition:** workload (NASA-TLX; Hart & Staveland, 1988), user experience (UEQ-S; Schrepp et al., 2017), technology acceptance (12 TAM Reloaded factors), and *trust in automation* (one item adapted from Beller et al., 2013). To control for habituation, I reversed the anchor points of selected items between conditions.\n- **Semi-structured interview:** a debrief of about 15 minutes, addressing three questions:\n  1. Imagine collaborating with the robot to polish surfaces in the future. Which of the four configurations would you prefer, and why?\n  2. What are the main advantages and disadvantages of each of the four conditions?\n  3. If you could change the position and features of the devices at the workstation, what would this fifth configuration look like?',
+          'Surveys and interview:\n- **Pre-survey:** Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), prior experience with industrial machinery (12 robot types, adapted from Schomakers et al., 2021), and *robot anxiety* and *ethical implications* from TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Post-task survey after each condition:** workload (NASA-TLX; Hart & Staveland, 1988), user experience (UX; UEQ-S; Schrepp et al., 2017), technology acceptance (12 TAM Reloaded factors), and *trust in automation* (one item adapted from Beller et al., 2013). To control for habituation, I reversed the anchor points of selected items between conditions.\n- **Semi-structured interview:** a debrief of about 15 minutes, addressing three questions:\n  1. Imagine collaborating with the robot to polish surfaces in the future. Which of the four configurations would you prefer, and why?\n  2. What are the main advantages and disadvantages of each of the four conditions?\n  3. If you could change the position and features of the devices at the workstation, what would this fifth configuration look like?',
         ],
       },
       {
         title: 'Results',
-        short: 'Triangulated data to identify the optimal interface configuration in terms of pragmatic and hedonic user experience.',
+        short: 'Triangulated data to identify the optimal interface configuration in terms of user experience (UX).',
         stack: true,
         chart: {
           title: 'Pre-survey results, mean scores',
@@ -488,7 +488,7 @@ export const projects = [
               ],
             },
             {
-              title: 'Overall user experience (UEQ-S, −3 to +3)',
+              title: 'Overall user experience (UX; UEQ-S, −3 to +3)',
               max: 3,
               items: [
                 { label: 'C1: workpiece', value: 1.24, sd: 1.03, level: 'high' },
@@ -533,7 +533,7 @@ export const projects = [
           'We combined task performance in the VR simulation with survey self-reports and a thematic analysis of interview transcripts and observation notes to compare the conditions.',
           '**Sample characteristics:** 71% of participants identified as male and 29% as female (N = 28), with a mean age of 39 years (SD = 13). The sample was generally favourable towards technology. Of the laboratory participants (N = 23), 82.6% had used VR before and mostly appreciated its immersion and realism, though many found it tiring to wear the headset for a long time.',
           '**Task performance:** participants were significantly quicker and more productive when working only via the monitor (C4), but its poor resolution hindered careful defect detection. C1 was the best compromise across completion time, delivered items and missed defects.',
-          '**Subjective experience:** no configuration clearly stood out; each had pros and cons, with room for improvement. Overall user experience and pragmatic quality, the single workload dimensions and technology acceptance did not differ significantly. Significant differences emerged only for hedonic quality (UEQ-S, −3 to +3), higher in C4 (M = 1.07) than in C2 (M = 0.63), and for *trust in automation* (1–7), higher in C3 (M = 5.82) than in C2 (M = 5.32).',
+          '**Subjective experience:** no configuration clearly stood out; each had pros and cons, with room for improvement. Overall user experience (UX) and pragmatic quality, the single workload dimensions and technology acceptance did not differ significantly. Significant differences emerged only for hedonic quality (UEQ-S, −3 to +3), higher in C4 (M = 1.07) than in C2 (M = 0.63), and for *trust in automation* (1–7), higher in C3 (M = 5.82) than in C2 (M = 5.32).',
           'Four design guidelines emerged for the next version:\n- Avoid movement and distributed interaction.\n- Stick to a customizable Mixed Reality solution.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
           'Participants got used to VR quickly and understood the state of the system and their next task. On the downside, 11 of 28 disliked the monitor conditions because of the poor resolution, switching between workpiece and monitor was tiring, and the headset felt heavy.',
           'From this feedback we derived four recommendations for VR user studies in HRI:\n- Make the robot’s intentions transparent.\n- Provide a well-controlled test environment.\n- Keep ergonomics and exhaustion in mind.\n- Make elements easy to distinguish and realistic to look at.',
@@ -569,7 +569,7 @@ export const projects = [
       'The Consortium for Technological Innovation of the [Union of Italian Chambers of Commerce](https://www.unioncamere.gov.it/) commissioned a redesign of two web platforms around their users, with Agile delivery.',
     roleDetail: [
       'Developed personas via desk research.',
-      'Outlined a customer journey to map the user experience.',
+      'Outlined a customer journey to map the user experience (UX).',
       'Created webpage wireframes with the junior visual designer and coordinated with the dev team for the handover of features.',
       'Drafted the internal User Acceptance Testing (UAT) spreadsheet.',
     ],
