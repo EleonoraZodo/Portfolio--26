@@ -195,15 +195,30 @@ export default function ProjectDetail() {
                 </Stack>
                 {step.paragraphs.map((t, k) => {
                   // Lines starting with "- " after the first line render as a bullet list
-                  const [head, ...bullets] = t.split('\n- ');
+                  // ("1. ", "2. " … instead of "- " gives a numbered list)
+                  const ordered = /\n\d+\. /.test(t);
+                  const [head, ...bullets] = t.split(ordered ? /\n\d+\. / : '\n- ');
                   return (
                     <Box key={k} sx={{ mb: 1.5 }}>
                       <Typography color="text.secondary" sx={{ lineHeight: 1.75 }}><RichText text={head} /></Typography>
                       {bullets.length > 0 && (
-                        <Box component="ul" sx={{ m: 0, mt: 0.75, pl: 3, color: 'text.secondary' }}>
-                          {bullets.map((b, j) => (
-                            <Typography key={j} component="li" sx={{ lineHeight: 1.75, mb: 0.5 }}><RichText text={b} /></Typography>
-                          ))}
+                        <Box component={ordered ? 'ol' : 'ul'} sx={{ m: 0, mt: 0.75, pl: 3, color: 'text.secondary' }}>
+                          {bullets.map((b, j) => {
+                            // Lines starting with "  - " inside a bullet render as a nested list
+                            const [lead, ...subs] = b.split('\n  - ');
+                            return (
+                              <Typography key={j} component="li" sx={{ lineHeight: 1.75, mb: 0.5 }}>
+                                <RichText text={lead} />
+                                {subs.length > 0 && (
+                                  <Box component="ul" sx={{ m: 0, mt: 0.5, pl: 3, listStyleType: 'circle' }}>
+                                    {subs.map((x, n) => (
+                                      <Typography key={n} component="li" sx={{ lineHeight: 1.75, mb: 0.25 }}><RichText text={x} /></Typography>
+                                    ))}
+                                  </Box>
+                                )}
+                              </Typography>
+                            );
+                          })}
                         </Box>
                       )}
                     </Box>
