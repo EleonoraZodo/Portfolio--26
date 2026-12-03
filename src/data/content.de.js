@@ -487,6 +487,7 @@ export default {
     },
     {
       title: 'E-Learning-Plattform',
+      imageAlt: 'Entity-Relationship-Diagramm in Miro: die Entitäten Schüler:in, Lektion, Aktivität und Bild mit ihren Attributen sowie die Aktionen Erstellen, Lesen, Bearbeiten und Löschen für jede Entität',
       subtitle: 'Für Schüler:innen mit sonderpädagogischem Förderbedarf',
       university: 'Universität Trient — MSc Human-Computer Interaction',
       course: 'Bildungstechnologie',
@@ -497,7 +498,7 @@ export default {
         'Gruppenprojekt: Gestaltung einer E-Learning-Plattform für Schüler:innen mit Lernschwierigkeiten, betreut von Kognitionspsycholog:innen und Webentwickler:innen.',
       steps: [
         { title: 'Richtlinien festlegen', text: 'WCAG-Prinzipien und Literaturrecherche. Ich habe mich auf Legasthenie und den Unterricht für legasthene Schüler:innen konzentriert.' },
-        { title: 'Planung mit den Auftraggebern', text: 'Fragerunde mit dem Expertengremium zu Endnutzern, Nutzungskontext und Kernfunktionen. Wir haben an der Oberfläche für Lehrkräfte gearbeitet.' },
+        { title: 'Iterieren durch regelmäßige Kritiken mit Stakeholdern', text: 'Fragerunde mit dem Expertengremium zu Endnutzern, Nutzungskontext und Kernfunktionen. Wir haben an der Oberfläche für Lehrkräfte gearbeitet.' },
         { title: 'Informationsarchitektur', text: 'Entity-Relationship-Diagramme und Aufgabenmodelle für Szenarien wie synchronen und asynchronen Unterricht.' },
         { title: 'Denken > Gestalten > Bewerten', text: 'Papierskizzen, dann Wireframes in InVision und Miro, nach regelmäßigen Reviews mit den Fachleuten überarbeitet.' },
       ],

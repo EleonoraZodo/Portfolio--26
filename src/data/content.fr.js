@@ -488,6 +488,7 @@ export default {
     },
     {
       title: 'Plateforme d’e-learning',
+      imageAlt: 'Diagramme entité-association dans Miro : les entités élève, leçon, activité et image avec leurs attributs, et les actions créer, lire, modifier et supprimer pour chacune',
       subtitle: 'Pour des élèves à besoins éducatifs particuliers',
       university: 'Université de Trente — MSc Human-Computer Interaction',
       course: 'Technologies éducatives',
@@ -498,7 +499,7 @@ export default {
         'Projet de groupe : conception d’une plateforme d’e-learning pour des élèves ayant des troubles de l’apprentissage, sous la supervision de psychologues cognitivistes et de développeurs web.',
       steps: [
         { title: 'Définir les lignes directrices', text: 'Principes WCAG et recherche bibliographique. Je me suis concentrée sur la dyslexie et l’enseignement aux élèves dyslexiques.' },
-        { title: 'Planifier avec les commanditaires', text: 'Questions-réponses avec le comité d’experts sur les utilisateurs finaux, le contexte d’usage et les fonctionnalités clés. Nous avons travaillé sur l’interface enseignant.' },
+        { title: 'Itérer par des critiques régulières avec les parties prenantes', text: 'Questions-réponses avec le comité d’experts sur les utilisateurs finaux, le contexte d’usage et les fonctionnalités clés. Nous avons travaillé sur l’interface enseignant.' },
         { title: 'Architecture de l’information', text: 'Diagrammes entité-relation et modèles de tâches pour des scénarios comme l’enseignement synchrone ou asynchrone.' },
         { title: 'Penser > Concevoir > Évaluer', text: 'Croquis papier, puis wireframes dans InVision et Miro, révisés après des revues régulières avec les experts.' },
       ],

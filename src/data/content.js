@@ -667,6 +667,8 @@ export const uniProjects = [
   },
   {
     title: 'E-learning platform',
+    image: 'images/elearning-platform.jpg',
+    imageAlt: 'Entity-relationship diagram in Miro: the student, lesson, activity and image entities with their attributes, and the create, read, update and delete actions for each',
     subtitle: 'For pupils with Special Educational Needs',
     university: 'University of Trento — MSc Human-Computer Interaction',
     course: 'Educational Technology',
@@ -678,7 +680,7 @@ export const uniProjects = [
       'Group project: design of an e-learning platform for students with learning impairments, supervised by cognitive psychologists and web developers.',
     steps: [
       { title: 'Define guidelines', text: 'WCAG principles and literature research. I focused on dyslexia and teaching dyslexic students.' },
-      { title: 'Plan with commissioners', text: 'Q&A with the expert board on end users, context of use and core functionalities. We worked on the teacher interface.' },
+      { title: 'Iterate via periodic critiques with stakeholders', text: 'Q&A with the expert board on end users, context of use and core functionalities. We worked on the teacher interface.' },
       { title: 'Information architecture', text: 'Entity-relationship diagrams and task models for scenarios such as synchronous vs. asynchronous teaching.' },
       { title: 'Think > Design > Assess', text: 'Paper sketches, then InVision and Miro wireframes revised after periodic reviews with the experts.' },
     ],

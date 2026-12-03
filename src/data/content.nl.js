@@ -487,6 +487,7 @@ export default {
     },
     {
       title: 'E-learningplatform',
+      imageAlt: 'Entiteit-relatiediagram in Miro: de entiteiten leerling, les, activiteit en afbeelding met hun attributen, en de acties aanmaken, bekijken, wijzigen en verwijderen voor elk',
       subtitle: 'Voor leerlingen met specifieke onderwijsbehoeften',
       university: 'Universiteit van Trento — MSc Human-Computer Interaction',
       course: 'Onderwijstechnologie',
@@ -497,7 +498,7 @@ export default {
         'Groepsproject: ontwerp van een e-learningplatform voor leerlingen met leerstoornissen, onder begeleiding van cognitief psychologen en webontwikkelaars.',
       steps: [
         { title: 'Richtlijnen bepalen', text: 'WCAG-principes en literatuuronderzoek. Ik richtte me op dyslexie en lesgeven aan leerlingen met dyslexie.' },
-        { title: 'Plannen met de opdrachtgevers', text: 'Vragenronde met het expertpanel over eindgebruikers, gebruikscontext en kernfuncties. Wij werkten aan de docenteninterface.' },
+        { title: 'Itereren via periodieke kritieksessies met stakeholders', text: 'Vragenronde met het expertpanel over eindgebruikers, gebruikscontext en kernfuncties. Wij werkten aan de docenteninterface.' },
         { title: 'Informatiearchitectuur', text: 'Entiteit-relatiediagrammen en taakmodellen voor scenario’s zoals synchroon versus asynchroon lesgeven.' },
         { title: 'Denken > Ontwerpen > Beoordelen', text: 'Papieren schetsen, daarna wireframes in InVision en Miro, herzien na periodieke reviews met de experts.' },
       ],

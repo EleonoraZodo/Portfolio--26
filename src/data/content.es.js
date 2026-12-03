@@ -487,6 +487,7 @@ export default {
     },
     {
       title: 'Plataforma de e-learning',
+      imageAlt: 'Diagrama entidad-relación en Miro: las entidades alumno, lección, actividad e imagen con sus atributos, y las acciones de crear, consultar, modificar y eliminar para cada una',
       subtitle: 'Para alumnado con necesidades educativas especiales',
       university: 'Universidad de Trento — MSc Human-Computer Interaction',
       course: 'Tecnología educativa',
@@ -497,7 +498,7 @@ export default {
         'Proyecto en grupo: diseño de una plataforma de e-learning para alumnado con dificultades de aprendizaje, supervisado por psicólogos cognitivos y desarrolladores web.',
       steps: [
         { title: 'Definir pautas', text: 'Principios WCAG y revisión bibliográfica. Me centré en la dislexia y en la enseñanza a alumnado con dislexia.' },
-        { title: 'Planificar con los clientes', text: 'Ronda de preguntas con el comité de expertos sobre usuarios finales, contexto de uso y funciones clave. Trabajamos en la interfaz del profesorado.' },
+        { title: 'Iterar mediante críticas periódicas con las partes interesadas', text: 'Ronda de preguntas con el comité de expertos sobre usuarios finales, contexto de uso y funciones clave. Trabajamos en la interfaz del profesorado.' },
         { title: 'Arquitectura de la información', text: 'Diagramas entidad-relación y modelos de tareas para escenarios como la enseñanza síncrona frente a la asíncrona.' },
         { title: 'Pensar > Diseñar > Evaluar', text: 'Bocetos en papel y luego wireframes en InVision y Miro, revisados tras reuniones periódicas con los expertos.' },
       ],
