@@ -256,7 +256,7 @@ export default {
         },
         {
           title: 'Iteratives Prototyping',
-          imageCaption: 'Vorschau von Paradigma eins (illustrativ).',
+          imageCaption: 'Vorschau von C1 (illustrativ).',
           short: '4 Mixed-Reality-Interaktionsvarianten skizziert.',
           paragraphs: [
             'Ausgehend vom Modell der Aufgabenverteilung entwarf ich ein projektionsbasiertes Interface, das die Ausführung der Aufgabe vermittelt. Der menschliche Akteur (HA) (d. h. die Arbeitskraft) und der Roboter-Akteur (RA) (d. h. der Cobot) arbeiten nahtlos, aber weiterhin sequenziell zusammen: 1. Die Arbeitskraft markiert Oberflächenfehler mit einem Stift und zeichnet den Umriss der zu polierenden Fläche und die zu folgende Bahn. 2. Das Robotersystem scannt das Becken und zeigt die erkannten Markierungen mit blauen Rechtecken an, die Nutzer löschen können. 3. Die Arbeitskraft stellt Parameter wie Druck und Bahn ein bzw. passt sie an und startet das automatisierte Polieren.',
@@ -317,6 +317,7 @@ export default {
               },
             ],
           },
+          bottomImage: { caption: 'Offenes Kodieren der wörtlichen Interviewtranskripte.' },
           postChart: {
             title: 'Ergebnisse der Befragung nach jeder Bedingung, Mittelwerte',
             subtitle: 'N = 28. Die Teilnehmenden füllten die Befragung nach jeder der vier Bedingungen aus.',

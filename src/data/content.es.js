@@ -256,7 +256,7 @@ export default {
         },
         {
           title: 'Prototipado iterativo',
-          imageCaption: 'Vista previa del paradigma uno (ilustrativa).',
+          imageCaption: 'Vista previa de C1 (ilustrativa).',
           short: 'Bocetos de 4 variantes de interacción en realidad mixta.',
           paragraphs: [
             'A partir del modelo de asignación de tareas, ideé una interfaz basada en proyección para mediar la ejecución de la tarea. El agente humano (HA) (es decir, el trabajador) y el agente robótico (RA) (es decir, el cobot) colaboran de forma fluida, pero aún secuencial: 1. El trabajador marca los defectos de la superficie con un lápiz, dibujando el perímetro de la zona que hay que pulir y la trayectoria que hay que seguir. 2. El sistema robótico escanea el lavabo y muestra las marcas detectadas mediante rectángulos azules que los usuarios pueden eliminar. 3. El trabajador define o ajusta parámetros como la presión y la trayectoria e inicia el pulido automatizado.',
@@ -317,6 +317,7 @@ export default {
               },
             ],
           },
+          bottomImage: { caption: 'Codificación abierta de las transcripciones literales de las entrevistas.' },
           postChart: {
             title: 'Resultados de la encuesta tras cada condición, medias',
             subtitle: 'N = 28. Los participantes respondieron la encuesta después de cada una de las cuatro condiciones.',

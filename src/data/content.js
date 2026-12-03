@@ -399,8 +399,8 @@ export const projects = [
         title: 'Iterative prototyping',
         short: 'Sketched 4 Mixed Reality interaction variants.',
         image: 'images/digital-sketch.png',
-        imageAlt: 'Sketches of the steps in paradigm one, from inspecting the workpiece to the end of the polishing process',
-        imageCaption: 'Preview of paradigm one (illustrative).',
+        imageAlt: 'Sketches of the steps in C1, from inspecting the workpiece to the end of the polishing process',
+        imageCaption: 'Preview of C1 (illustrative).',
         paragraphs: [
           'Starting from the task allocation model, I ideated a projection-based interface to mediate the task execution. The human agent (HA) (i.e., the worker) and the robot agent (RA) (i.e., the cobot) collaborate seamlessly still sequentially: 1. The worker marks surface defects with a pen, drawing the perimeter of the area to polish and the trajectory to follow. 2. The robotic system scans the basin and displays the markings it detected via blue rectangles that users can delete. 3. The worker sets/adjusts parameters such as pressure and trajectory and initiates the automated polishing.',
           'We proposed two mediums differing in terms of resolution and portability: directly on the workpiece vs. on a touchscreen (portable Graphical User Interface), across four configurations:\n- **C1:** mark and edit on the workpiece.\n- **C2:** mark on the workpiece, edit on the touchscreen.\n- **C3:** mark on the touchscreen, edit on the workpiece.\n- **C4:** mark and edit on the touchscreen.',
@@ -427,8 +427,6 @@ export const projects = [
         title: 'Results',
         short: 'Triangulated data to identify the optimal interface configuration in terms of pragmatic and hedonic user experience.',
         stack: true,
-        images: ['images/analysis-miro.png'],
-        imageAlts: ['Thematic analysis board with coded interview transcripts'],
         chart: {
           title: 'Pre-survey results, mean scores',
           collapsible: true,
@@ -473,6 +471,7 @@ export const projects = [
           ],
         },
         wide: true,
+        bottomImage: { src: 'images/polishing-coding.jpg', caption: 'Open coding of interview verbatim transcripts.' },
         postChart: {
           title: 'Post-task survey results, mean scores per condition',
           collapsible: true,

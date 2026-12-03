@@ -257,7 +257,7 @@ export default {
         },
         {
           title: 'Prototypage itératif',
-          imageCaption: 'Aperçu du paradigme un (à titre illustratif).',
+          imageCaption: 'Aperçu de C1 (à titre illustratif).',
           short: 'Esquisse de 4 variantes d’interaction en réalité mixte.',
           paragraphs: [
             'À partir du modèle de répartition des tâches, j’ai imaginé une interface par projection pour médier l’exécution de la tâche. L’agent humain (HA) (c’est-à-dire l’ouvrier) et l’agent robotique (RA) (c’est-à-dire le cobot) collaborent de façon fluide, mais toujours séquentielle : 1. L’ouvrier marque les défauts de surface avec un stylo, en traçant le périmètre de la zone à polir et la trajectoire à suivre. 2. Le système robotique scanne la vasque et affiche les marques détectées au moyen de rectangles bleus que les utilisateurs peuvent supprimer. 3. L’ouvrier définit ou ajuste des paramètres comme la pression et la trajectoire et lance le polissage automatisé.',
@@ -318,6 +318,7 @@ export default {
               },
             ],
           },
+          bottomImage: { caption: 'Codage ouvert des transcriptions verbatim des entretiens.' },
           postChart: {
             title: 'Résultats du questionnaire après chaque condition, moyennes',
             subtitle: 'N = 28. Les participants ont rempli le questionnaire après chacune des quatre conditions.',

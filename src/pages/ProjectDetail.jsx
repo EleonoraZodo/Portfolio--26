@@ -276,6 +276,13 @@ export default function ProjectDetail() {
                       <Stack spacing={2}>{[step.chart, step.postChart].filter(Boolean).map((c) => <ScoreChart key={c.title} data={c} compact />)}</Stack>
                     </Grid>
                   </Grid>
+                  {/* Optional full-width image under the phase, with a caption */}
+                  {step.bottomImage && (
+                    <Box component="figure" sx={{ m: 0, mt: 5 }}>
+                      <Figure src={step.bottomImage.src} alt={step.bottomImage.caption} />
+                      <Typography component="figcaption" variant="body2" color="text.secondary" sx={{ mt: 1 }}>{step.bottomImage.caption}</Typography>
+                    </Box>
+                  )}
                 </Box>
               );
             }

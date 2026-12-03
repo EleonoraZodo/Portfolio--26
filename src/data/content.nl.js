@@ -256,7 +256,7 @@ export default {
         },
         {
           title: 'Iteratief prototypen',
-          imageCaption: 'Voorbeeld van paradigma één (illustratief).',
+          imageCaption: 'Voorbeeld van C1 (illustratief).',
           short: '4 Mixed Reality-interactievarianten geschetst.',
           paragraphs: [
             'Uitgaand van het taakverdelingsmodel bedacht ik een projectiegebaseerde interface om de uitvoering van de taak te mediëren. De menselijke agent (HA) (d.w.z. de werknemer) en de robotagent (RA) (d.w.z. de cobot) werken naadloos maar nog steeds sequentieel samen: 1. De werknemer markeert oppervlaktedefecten met een pen en tekent de omtrek van het te polijsten gebied en het te volgen traject. 2. Het robotsysteem scant de wastafel en toont de gedetecteerde markeringen met blauwe rechthoeken die gebruikers kunnen verwijderen. 3. De werknemer stelt parameters zoals druk en traject in of past ze aan en start het automatische polijsten.',
@@ -317,6 +317,7 @@ export default {
               },
             ],
           },
+          bottomImage: { caption: 'Open coderen van de letterlijke interviewtranscripten.' },
           postChart: {
             title: 'Resultaten van de vragenlijst na elke conditie, gemiddelden',
             subtitle: 'N = 28. Deelnemers vulden de vragenlijst in na elk van de vier condities.',

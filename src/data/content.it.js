@@ -256,7 +256,7 @@ export default {
         },
         {
           title: 'Prototipazione iterativa',
-          imageCaption: 'Anteprima del paradigma uno (illustrativa).',
+          imageCaption: 'Anteprima di C1 (illustrativa).',
           short: 'Schizzate 4 varianti di interazione in realtà mista.',
           paragraphs: [
             'A partire dal modello di allocazione dei compiti, ho ideato un’interfaccia basata su proiezione per mediare l’esecuzione del compito. L’agente umano (HA) (ossia l’operaio) e l’agente robotico (RA) (ossia il cobot) collaborano in modo fluido, ma comunque sequenziale: 1. L’operaio segna i difetti della superficie con una penna, disegnando il perimetro dell’area da lucidare e la traiettoria da seguire. 2. Il sistema robotico scansiona il lavabo e mostra i segni rilevati tramite rettangoli blu che gli utenti possono eliminare. 3. L’operaio imposta o regola parametri come pressione e traiettoria e avvia la lucidatura automatizzata.',
@@ -317,6 +317,7 @@ export default {
               },
             ],
           },
+          bottomImage: { caption: 'Codifica aperta delle trascrizioni verbatim delle interviste.' },
           postChart: {
             title: 'Risultati del questionario dopo ogni condizione, medie',
             subtitle: 'N = 28. I partecipanti hanno compilato il questionario dopo ognuna delle quattro condizioni.',
