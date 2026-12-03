@@ -34,16 +34,8 @@ function Logo({ name }) {
       to="/"
       sx={{ display: 'flex', alignItems: 'center', gap: 1.25, color: 'text.primary', textDecoration: 'none' }}
     >
-      <Box component="svg" viewBox="-9 -9 50 50" aria-hidden sx={{ width: 36, height: 36, flexShrink: 0, color: 'primary.main' }}>
-        {/* eight sun rays around the moon */}
-        <g stroke="currentColor" strokeWidth="3" strokeLinecap="round">
-          {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
-            <line key={a} x1="16" y1="-2.5" x2="16" y2="-6.5" transform={`rotate(${a} 16 16)`} />
-          ))}
-        </g>
-        <circle cx="16" cy="16" r="16" fill="currentColor" />
-        <path d="M20.5 8.8A8.5 8.5 0 1 0 23.2 20.5A6.5 6.5 0 1 1 20.5 8.8Z" fill="#fff" />
-      </Box>
+      {/* Moon logo, same drawing as public/favicon.svg: burgundy lit crescent, teal dark side */}
+      <Box component="img" src="favicon.svg" alt="" aria-hidden sx={{ width: 30, height: 30, flexShrink: 0 }} />
       <Typography sx={{ fontWeight: 600, fontSize: '1.05rem' }}>{name}</Typography>
     </Box>
   );
