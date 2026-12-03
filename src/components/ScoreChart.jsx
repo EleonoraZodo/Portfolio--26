@@ -13,7 +13,8 @@ function Rows({ items, max, lang, compact }) {
     <Box component="ul" sx={{ listStyle: 'none', m: 0, p: 0, display: 'grid', gap: 1 }}>
       {items.map((it) => {
         const lv = LEVELS[it.level] || LEVELS.high;
-        const value = it.value.toLocaleString(lang, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        const num = (n) => n.toLocaleString(lang, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        const value = num(it.value);
         return (
           <Box
             component="li"
@@ -25,6 +26,9 @@ function Rows({ items, max, lang, compact }) {
           >
             <Typography variant="body2" sx={{ color: lv.text, fontWeight: it.level === 'concern' ? 700 : 400 }}>
               {it.label}
+              {it.sd != null && (
+                <Box component="span" sx={{ color: 'text.secondary' }}> · SD {num(it.sd)}{it.md != null ? ` · Md ${it.md}` : ''}</Box>
+              )}
             </Typography>
             <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.25, minWidth: 0 }}>
               <Box aria-hidden sx={{ flex: `0 0 ${(it.value / max) * (compact ? 80 : 75)}%`, height: compact ? 14 : 20, borderRadius: '4px', bgcolor: lv.bar }} />
@@ -55,7 +59,7 @@ export default function ScoreChart({ data, compact = false }) {
                 {g.title}
               </Typography>
             )}
-            <Rows items={g.items} max={max} lang={lang} compact={compact} />
+            <Rows items={g.items} max={g.max || max} lang={lang} compact={compact} />
           </Box>
         ))}
       </Box>

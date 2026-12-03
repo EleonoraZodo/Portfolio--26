@@ -27,7 +27,7 @@ export default function Home() {
               maxWidth: 400,
               aspectRatio: '1 / 1',
               objectFit: 'cover',
-              borderRadius: 1,
+              borderRadius: '32px',
               boxShadow: '0 24px 48px rgba(15,40,80,0.18)',
               display: 'block',
               mx: 'auto',

@@ -240,7 +240,7 @@ export default function ProjectDetail() {
                     <Box id={phaseId(i + 1)} data-index={i + 1} component="section" sx={{ ...sectionSx, ...right, gridRow: { md: 2 } }}>{phaseText(next, i + 1)}</Box>
                   </Box>
                   <Box component="figure" sx={{ m: 0, mt: 4 }}>
-                    <Figure src={next.image} alt={next.imageAlt || next.title} />
+                    <Figure src={next.image} alt={next.imageCaption || next.imageAlt || next.title} />
                     {next.imageCaption && (
                       <Typography component="figcaption" variant="body2" color="text.secondary" sx={{ mt: 1 }}>{next.imageCaption}</Typography>
                     )}
@@ -262,19 +262,24 @@ export default function ProjectDetail() {
               );
             }
             // Two columns: text on one side, images stacked on the other (text first on phones)
-            if (step.stack && images.length > 1) {
+            if (step.stack && (images.length > 1 || step.chart)) {
               const under = step.imagesUnderText || 0; // the first images can sit under the text instead
               const stacked = images.map((src, k) => (
-                  <Link key={src} href={src} target="_blank" rel="noopener" sx={{ display: 'block' }}>
+                <Box key={src}>
+                  <Link href={src} target="_blank" rel="noopener" sx={{ display: 'block' }}>
                     <Box
                       component="img"
                       src={src}
-                      alt={step.imageAlts?.[k] || `${step.title} ${k + 1}`}
+                      alt={step.imageCaptions?.[k] || step.imageAlts?.[k] || `${step.title} ${k + 1}`}
                       loading="lazy"
                       sx={{ width: '100%', height: 'auto', display: 'block', bgcolor: '#fff', border: '1px solid rgba(0,0,0,0.12)' }}
                     />
                     <Box component="span" sx={visuallyHidden}>{t('a11y.newTab')}</Box>
                   </Link>
+                  {step.imageCaptions?.[k] && (
+                    <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 0.5 }}>{step.imageCaptions[k]}</Typography>
+                  )}
+                </Box>
               ));
               return (
                 <Box key={step.title} id={phaseId(i)} data-index={i} component="section" sx={sectionSx}>
@@ -286,6 +291,7 @@ export default function ProjectDetail() {
                     <Grid size={{ xs: 12, md: 6 }}>
                       <Stack spacing={2}>
                         {stacked.slice(under)}
+                        {step.chart && <ScoreChart data={step.chart} compact />}
                       </Stack>
                       {step.nda && (
                         <Stack direction="row" spacing={0.75} alignItems="flex-start" sx={{ mt: 1, color: 'text.secondary' }}>

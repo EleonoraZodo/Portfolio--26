@@ -3,6 +3,7 @@ import { Box, Button, Container, Paper, Stack, Typography } from '@mui/material'
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import SchoolOutlinedIcon from '@mui/icons-material/SchoolOutlined';
 import ProjectCard from '../components/ProjectCard';
+import RichText from '../components/RichText';
 import { useLang } from '../i18n';
 
 export default function Projects() {
@@ -21,20 +22,34 @@ export default function Projects() {
         {projects.map((p) => <ProjectCard key={p.slug} project={p} />)}
       </Stack>
 
+      <Typography variant="h4" component="h2" sx={{ mt: 8, mb: 3 }}>{t('projects.educationTitle')}</Typography>
       <Paper
         sx={{
-          mt: 8, p: { xs: 3, md: 5 }, bgcolor: 'rgba(42,140,130,0.07)',
+          p: { xs: 3, md: 5 }, bgcolor: 'rgba(42,140,130,0.07)',
           display: 'flex', flexDirection: { xs: 'column', md: 'row' }, gap: 3, alignItems: { md: 'center' },
         }}
       >
         <SchoolOutlinedIcon color="primary" sx={{ fontSize: 40 }} />
         <Box sx={{ flex: 1 }}>
-          <Typography variant="h5" component="h2">{t('projects.masterTitle')}</Typography>
-          <Typography color="text.secondary">{t('projects.masterText')}</Typography>
+          <Typography variant="h5" component="h3">{t('projects.masterTitle')}</Typography>
+          <Typography color="text.secondary" sx={{ mt: 1, lineHeight: 1.7 }}><RichText text={t('projects.masterText')} /></Typography>
         </Box>
         <Button component={RouterLink} to="/university" variant="contained" endIcon={<ArrowForwardIcon />} sx={{ alignSelf: { xs: 'flex-start', md: 'center' } }}>
           {t('projects.masterButton')}
         </Button>
+      </Paper>
+
+      <Paper
+        sx={{
+          mt: 3, p: { xs: 3, md: 5 }, bgcolor: 'rgba(42,140,130,0.07)',
+          display: 'flex', flexDirection: { xs: 'column', md: 'row' }, gap: 3, alignItems: { md: 'center' },
+        }}
+      >
+        <SchoolOutlinedIcon color="primary" sx={{ fontSize: 40 }} />
+        <Box sx={{ flex: 1 }}>
+          <Typography variant="h5" component="h3">{t('projects.bachelorTitle')}</Typography>
+          <Typography color="text.secondary" sx={{ mt: 1, lineHeight: 1.7 }}><RichText text={t('projects.bachelorText')} /></Typography>
+        </Box>
       </Paper>
     </Container>
   );

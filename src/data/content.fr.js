@@ -28,7 +28,7 @@ export default {
       {
         place: 'Düsseldorf, Allemagne',
         when: 'À 21 ans, l’heure de quitter le nid…',
-        text: 'Grâce à une **bourse Erasmus**, j’ai suivi les deux derniers semestres de ma **licence en psychologie et sciences cognitives** à l’Université Heinrich Heine et j’ai appris l’**allemand**.',
+        text: 'Grâce à une **bourse Erasmus**, j’ai suivi les deux derniers semestres de ma **licence en sciences et techniques psychologiques** à l’Université Heinrich Heine et j’ai appris l’**allemand**.',
         image: { alt: 'Une boule de verre reflétant les toits de Düsseldorf et la Rheinturm au coucher du soleil' },
       },
       {
@@ -71,6 +71,10 @@ export default {
           alt: 'Des amis souriants autour d’une table dressée pour un dîner italien, sous des fanions aux couleurs de l’Italie',
           text: 'Je fais partie de la communauté [Donatues](https://donatues.com/) : de temps en temps, j’aime organiser un **dîner italien** pour des étudiants **neurodivergents** sur le campus de la TU/e.',
         },
+        {
+          alt: 'Photo de groupe dans une cour carrelée, plusieurs personnes tenant un collage en papier dessiné à la main',
+          text: 'En 2026, j’ai été sélectionnée avec 24 autres jeunes acteurs du changement pour la 3e édition de l’[Académie des Talents Méditerranéens](https://www.academie-des-talents-med.com/en) (ATM), avec des formations en ligne, à Marseille et à Tunis. Mon projet avec la coopérative Maroc Nature Culture promeut le **tourisme responsable dans le Maroc rural** et forme des médiateurs culturels et des guides touristiques de la diaspora marocaine en Europe. Je le présente dans [cet épisode de podcast](https://www.radiogrenouille.com/tous-les-episodes/atm-podcast-sustainable-tourism/), dans mon mauvais français.',
+        },
       ],
     },
   },
@@ -91,10 +95,10 @@ export default {
       problem:
         'Les robots dotés d’IA vont transformer des soudeurs qualifiés en superviseurs d’une production semi-automatisée. La collaboration humain-robot promet sécurité et productivité, mais son impact sur les besoins psychologiques des travailleurs reste peu étudié. Comment l’interface peut-elle soutenir le sentiment de contrôle et de compétence des soudeurs lorsqu’ils interagissent avec les robots ?',
       roleDetail: [
-        'J’ai mené l’enquête contextuelle et l’entretien d’expert au centre de R&D.',
-        'J’ai conçu le questionnaire et l’ai rendu disponible en anglais, espagnol et grec.',
-        'J’ai conçu les focus groups basés sur des scénarios (personas et sondes de flux de travail).',
-        'J’ai analysé toutes les données et traduit les résultats en implications de conception.',
+        'J’ai mené l’enquête contextuelle et l’entretien d’expert au centre de R&D de [LORTEK](https://www.lortek.es/en) pour comprendre le fonctionnement d’une cellule multi-robots destinée à souder des composants sur mesure et imaginer une solution HITL (human-in-the-loop).',
+        'J’ai diffusé un questionnaire basé sur des scénarios auprès d’experts en automatisation de la production (du consortium COROB) pour cerner l’expérience utilisateur anticipée de la cellule multi-robots.',
+        'J’ai mené des focus groups basés sur des scénarios (avec des user personas et le flux de travail comme sondes) pour identifier les problèmes potentiels liés à l’adoption des robots par les utilisateurs finaux.',
+        'J’ai analysé les données à travers le cadre METUX ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) et traduit les résultats en implications de conception.',
       ],
       outcomes: [
         'Cartographie des points de friction du passage du soudage manuel au soudage robotisé.',
@@ -171,7 +175,7 @@ export default {
           },
           paragraphs: [
             'Pour trianguler, j’ai diffusé un questionnaire en ligne via les partenaires du consortium COROB, en anglais, espagnol castillan et grec. Les 12 répondants étaient des ingénieurs, soudeurs et techniciens de l’industrie manufacturière, tous des hommes de 21 à 41 ans avec jusqu’à plus de 10 ans d’expérience. Ils se sont imaginés aux commandes d’une cellule de soudage multi-robots et ont rempli les échelles Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) et HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)), ainsi que des questions ouvertes sur l’interaction et la visualisation des données. J’ai combiné les échelles pour mesurer des **dimensions UX de plus haut niveau**, en excluant les construits qui se recoupaient. Ce sont trois **échelles psychométriques** validées.',
-            'Les répondants s’attendaient à une forte **satisfaction**, c’est-à-dire être à l’aise en travaillant aux côtés des robots (M = 5,67/7), et à une bonne **facilité d’apprentissage**, c’est-à-dire pouvoir utiliser le système dès le premier contact et le maîtriser avec la pratique (5,13). La **contrôlabilité**, c’est-à-dire le sentiment de maîtriser les robots (4,92), et surtout la **confiance**, c’est-à-dire croire que les robots fonctionneront comme prévu sans blesser personne (4,38), ont obtenu des scores plus faibles. La préoccupation la plus nette concernait la **protection des données**, c’est-à-dire ne pas vouloir que le robot enregistre des informations personnelles (2,38).',
+            'Les répondants s’attendaient à une forte **satisfaction**, c’est-à-dire *être à l’aise en travaillant aux côtés des robots* (M = 5,67/7), et à une bonne **facilité d’apprentissage**, c’est-à-dire *pouvoir utiliser le système dès le premier contact et le maîtriser avec la pratique* (5,13). La **contrôlabilité**, c’est-à-dire *le sentiment de maîtriser les robots* (4,92), et surtout la **confiance**, c’est-à-dire *croire que les robots fonctionneront comme prévu sans blesser personne* (4,38), ont obtenu des scores plus faibles. La préoccupation la plus nette concernait la **protection des données**, c’est-à-dire *ne pas vouloir que le robot enregistre des informations personnelles* (2,38).',
           ],
         },
         {
@@ -187,7 +191,7 @@ export default {
           link: { label: 'Voir le poster de conférence' },
           short: 'Résultats rapportés à l’autonomie, la compétence et l’appartenance ; publiés à NordiCHI ’26.',
           paragraphs: [
-            'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance à l’aide du **cadre METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX décrit si et comment une technologie – et son design – satisfait ou frustre trois besoins psychologiques fondamentaux : l’**autonomie**, c’est-à-dire se sentir acteur, adhérer pleinement à ses propres actions (auto-approbation) et en garder la maîtrise ; la **compétence**, c’est-à-dire se sentir capable, efficace et en mesure de progresser ; et l’**appartenance sociale**, c’est-à-dire se sentir lié aux autres et intégré. Parmi ses six sphères d’expérience technologique, je me suis concentrée sur trois : l’**adoption**, l’**interface** et la **tâche**. Trois thèmes se sont dégagés :\n- L’intégration et la mise en place sont des freins majeurs à l’adoption.\n- L’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables.\n- Les opérateurs veulent de la transparence et le dernier mot sur les décisions de qualité.',
+            'Les résultats ont été triangulés entre les trois sources et rapportés à l’autonomie, la compétence et l’appartenance à l’aide du **cadre METUX** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX décrit si et comment une technologie – et son design – satisfait ou frustre trois besoins psychologiques fondamentaux : l’**autonomie**, c’est-à-dire se sentir acteur, adhérer pleinement à ses propres actions (auto-approbation) et en garder la maîtrise ; la **compétence**, c’est-à-dire se sentir capable, efficace et en mesure de progresser ; et l’**appartenance sociale**, c’est-à-dire se sentir lié aux autres et intégré. Parmi ses six sphères d’expérience technologique, je me suis concentrée sur trois : l’**adoption**, l’**interface** et la **tâche**. Trois thèmes se sont dégagés :\n- L’intégration et la mise en place sont des freins majeurs à l’adoption.\n- L’expertise tacite du soudage et les compétences en robotique sont complémentaires, pas interchangeables.\n- Les opérateurs veulent de la transparence et le dernier mot sur les décisions basées sur l’IA (prédictions).',
             'Ils ont donné lieu à 5 implications de conception :\n- Proposer un accueil aux nouveaux opérateurs (tutoriel et chatbot basé sur un LLM).\n- Permettre aux opérateurs de configurer l’assemblage et les guider, en particulier pour de nouveaux lots personnalisés.\n- Afficher les paramètres essentiels du procédé et des messages d’erreur explicites avec causes probables et étapes de résolution (via un assistant), fondés sur le journal d’activité d’opérateurs experts.\n- Afficher clairement les possibilités de reprendre la main sur l’activité des robots et les points de contrôle qui requièrent l’intervention de l’opérateur pour les décisions critiques.\n- Impliquer les opérateurs dans l’entraînement des algorithmes de ML via des solutions low-code de détection et de classification des défauts.',
             'Les résultats de ma recherche utilisateur ont donné lieu à un article Late-Breaking Work publié à [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
@@ -196,7 +200,7 @@ export default {
           title: 'Concept d’interface',
           short: 'Maquette de la plateforme numérique COROB (IHM).',
           paragraphs: [
-            'En parallèle de la recherche utilisateur qui a cadré l’expérience utilisateur anticipée, nous avons travaillé sur la **maquette de l’interface**. Crédits à [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), qui a développé le design system dans le cadre de son Final Master Project en Industrial Design à la TU/e.',
+            'En parallèle de la recherche utilisateur qui a cadré l’expérience utilisateur anticipée, nous avons travaillé sur la **maquette de l’interface web**. Crédits à [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), qui a développé le design system dans le cadre de son Final Master Project en Industrial Design à la TU/e.',
             'En tant que membre de l’équipe, je me suis concentrée sur la conception du **module d’inspection qualité**. Cette fonctionnalité est conçue comme un outil low-code permettant aux experts du soudage d’entraîner des modèles de ML pour la détection de défauts. Elle s’appuie sur la solution d’Active Learning développée par des partenaires de COROB. Les utilisateurs annotent les données captées pendant le procédé, valident les défauts détectés et en ajoutent de nouveaux, de sorte que leur expertise reste centrale.',
           ],
           after: [
@@ -212,7 +216,7 @@ export default {
       ],
     },
     {
-      subtitle: 'Conception d’une interface par projection pour la collaboration humain-robot',
+      subtitle: 'Conception d’une interface par projection pour la collaboration humain-robot dans l’inspection qualité et la finition semi-automatisées de surfaces polies',
       location: 'Vienne, Autriche',
       summary:
         'Une solution Human-in-the-Loop pour semi-automatiser l’inspection qualité et le polissage de lavabos en céramique, conçue avec et pour les ouvriers d’atelier et évaluée dans une simulation en réalité virtuelle.',
@@ -228,7 +232,7 @@ export default {
       outcomes: [
         'Un modèle de tâche centré sur l’ouvrier, ancré dans l’observation en atelier.',
         'Quatre concepts d’interaction en réalité mixte comparés directement.',
-        'Étude en RV avec 28 participants, dont 5 ouvriers qualifiés en ponçage et polissage.',
+        'Étude en RV avec 28 participants, dont 5 ouvriers qualifiés de Lottmann.',
         'Recommandations de conception triangulées pour la phase de développement suivante.',
       ],
       background: [
@@ -264,21 +268,64 @@ export default {
         {
           title: 'Tests utilisateurs',
           short: 'Étude en RV avec 28 participants, pensée à voix haute.',
+          imageCaptions: ['Capture d’écran illustrative de la condition C3.', 'Capture d’écran illustrative de la condition C4.', ''],
           paragraphs: [
             'Avec l’aide d’un ingénieur logiciel junior, j’ai transformé mes esquisses numériques en une simulation en réalité virtuelle afin de reproduire le scénario d’usage de façon plus immersive.',
-            'La simulation a été développée dans **Unity** pour le casque **Varjo XR-3**, avec un URDF du robot UR10 et un stylo imprimé en 3D suivi par un HTC Vive Tracker.',
-            '30 participants ont réalisé la tâche d’inspection et de polissage en RV en 10 minutes maximum par condition. L’ordre des conditions était aléatoire, selon un plan expérimental intra-sujets, et les participants étaient invités à penser à voix haute.\n- **Étude pilote :** 5 ouvriers qualifiés en ponçage et polissage, dans leur usine en Haute-Autriche.\n- **Étude principale :** 25 personnes au profil technique (23 analysées), recrutées via le panel de participants de l’AIT et parmi les étudiants de la TU Wien, à l’Extended Reality Lab de l’AIT à Vienne.',
-            'Les participants ont répondu à un questionnaire préalable, à un questionnaire après chaque condition et à un entretien semi-directif. Sur les 30 sessions enregistrées, 28 ont été retenues pour l’analyse finale.',
+            'La simulation a été développée dans **Unity** pour le casque **Varjo XR-3**, avec un stylo imprimé en 3D suivi par un HTC Vive Tracker.',
+            'Les participants ont reçu pour consigne d’inspecter et de polir en RV autant de lavabos que possible en 10 minutes par condition. L’ordre des conditions était aléatoire, selon un plan expérimental intra-sujets, et les participants étaient invités à penser à voix haute. Chaque participant a suivi une démo propédeutique pour se familiariser avec l’environnement de RV avant de commencer les conditions expérimentales.\n- **Étude pilote :** 5 ouvriers qualifiés de Lottmann, dans leur usine en Haute-Autriche.\n- **Étude principale :** 23 personnes au profil technique, recrutées via le panel de participants de l’AIT et parmi les étudiants de la TU Wien, à l’Extended Reality Lab de l’AIT à Vienne.',
+            'Pour chaque condition, la performance des participants a été mesurée en termes de :\n- **Temps d’exécution :** combien de temps (en secondes) les participants ont mis en moyenne pour polir et livrer une pièce dans les quatre conditions.\n- **Nombre de lavabos polis et livrés :** combien de pièces les participants ont réussi à livrer dans le temps fixe de 10 minutes.\n- **Taux de défauts non détectés :** ce quotient a été obtenu en divisant le nombre de défauts non marqués par le nombre total de défauts générés, ce qui donne la proportion de points manqués comme mesure de la précision de la tâche.',
+            'Les participants ont répondu à :\n- **Un questionnaire préalable :** affinité pour l’interaction technologique (ATI ; [Franke et al., 2019](https://ati-scale.org/)), expérience préalable des machines industrielles (12 types de robots, adapté de Schomakers et al., 2021), ainsi qu’*anxiété face aux robots* et *implications éthiques* issues de TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Un questionnaire après chaque condition :** charge de travail (NASA-TLX ; Hart & Staveland, 1988), expérience utilisateur (UEQ-S ; Schrepp et al., 2017), acceptation technologique (12 facteurs de TAM Reloaded) et *confiance dans l’automatisation* (un item adapté de Beller et al., 2013). Lors de l’administration de ce questionnaire entre les conditions, les points d’ancrage de certains items sélectionnés ont été inversés pour contrôler l’habituation.\n- **Un entretien semi-directif.**',
+            'Pour conclure, un entretien d’environ 15 minutes a été mené autour des questions suivantes :\n- Si vous imaginez collaborer avec le robot pour polir la surface à l’avenir, laquelle des quatre configurations préféreriez-vous ? Pourquoi ?\n- Pourriez-vous citer quelques avantages et inconvénients de chacune des quatre conditions ?\n- Si vous imaginez avoir la possibilité de changer la position et les fonctionnalités des dispositifs au poste de travail, à quoi ressemblerait cette « cinquième » configuration ?',
+            '28 cas valides ont été retenus pour l’analyse finale.',
           ],
         },
         {
           title: 'Résultats',
           short: 'Données triangulées en recommandations de conception.',
+          chart: {
+            title: 'Résultats du pré-questionnaire, moyennes',
+            caption: 'SD = écart type, Md = médiane.',
+            groups: [
+              {
+                title: 'Affinité technologique (ATI, 1–6)',
+                items: [
+                  { label: 'Échantillon total (N = 28)' },
+                  { label: 'Sous-échantillon usine (N = 5)' },
+                  { label: 'Sous-échantillon laboratoire (N = 23)' },
+                ],
+              },
+              {
+                title: 'Familiarité avec les robots (1–5)',
+                items: [
+                  { label: 'Échantillon total (N = 28)' },
+                  { label: 'Sous-échantillon usine (N = 5)' },
+                  { label: 'Sous-échantillon laboratoire (N = 23)' },
+                ],
+              },
+              {
+                title: 'Anxiété face aux robots (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Échantillon total (N = 28)' },
+                  { label: 'Sous-échantillon usine (N = 5)' },
+                  { label: 'Sous-échantillon laboratoire (N = 23)' },
+                ],
+              },
+              {
+                title: 'Implications éthiques (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Échantillon total (N = 28)' },
+                  { label: 'Sous-échantillon usine (N = 5)' },
+                  { label: 'Sous-échantillon laboratoire (N = 23)' },
+                ],
+              },
+            ],
+          },
           paragraphs: [
             'Nous avons combiné la performance dans la simulation en RV, les auto-évaluations des questionnaires et une analyse thématique des transcriptions d’entretiens et des notes d’observation pour comparer les conditions.',
-            'L’échantillon (29 % de femmes, 71 % d’hommes) était varié en âge et globalement favorable à la technologie.',
+            'La répartition par genre n’était pas équilibrée : 71 % des participants se sont identifiés comme hommes et 29 % comme femmes (N = 28). La répartition par âge était hétérogène, avec une moyenne de 39 ans (SD = 13). L’échantillon était globalement favorable à la technologie. Un score ATI élevé indique que la personne interrogée sera probablement capable de comprendre de façon autonome comment utiliser la technologie (estimation).',
+            '82,6 % des participants en laboratoire (N = 23) avaient déjà une expérience de la RV. Cette expérience était généralement positive : une appréciation partagée de l’immersion et du réalisme de l’expérience virtuelle est apparue, sauf chez ceux qui n’avaient essayé la technologie que dans sa première version et avec une résolution plus faible. Beaucoup ont indiqué qu’il est fatigant de porter le casque de RV de façon prolongée.',
             '**Performance :** les participants étaient significativement plus rapides et productifs en travaillant uniquement avec l’écran (C4), mais sa mauvaise résolution gênait une détection soigneuse des défauts. C1 était le meilleur compromis entre temps, pièces livrées et défauts manqués.',
-            '**Expérience subjective :** aucune des quatre configurations ne s’est démarquée significativement ; chacune avait des avantages et des inconvénients, avec une marge d’amélioration.',
+            '**Expérience subjective :** aucune configuration ne s’est clairement démarquée ; chacune avait des avantages et des inconvénients, avec une marge d’amélioration. L’expérience utilisateur globale et la qualité pragmatique, les dimensions individuelles de la charge de travail et l’acceptation technologique ne différaient pas significativement. Des différences significatives sont apparues uniquement pour la qualité hédonique, plus élevée en C4 qu’en C2, et pour la *confiance dans l’automatisation*, plus élevée en C3 qu’en C2.',
             'Quatre recommandations de conception en sont ressorties pour la version suivante :\n- Éviter les déplacements et l’interaction répartie.\n- Conserver une solution de réalité mixte personnalisable.\n- Utiliser un écran mobile avec zoom et luminosité réglable, pour avoir une vue d’ensemble de la zone à polir et commander le robot à distance.\n- Utiliser la vasque comme référence pour marquer les défauts, puis la vérifier au toucher.',
             'Les participants se sont vite habitués à la RV et comprenaient l’état du système et leur prochaine tâche. En revanche, 11 sur 28 n’ont pas aimé les conditions avec écran à cause de la mauvaise résolution, passer de la pièce à l’écran était fatigant et le casque pesait lourd.',
             'De ces retours, nous avons tiré quatre recommandations pour les études utilisateur en RV dans le domaine HRI :\n- Rendre transparentes les intentions du robot.\n- Offrir un environnement de test bien contrôlé.\n- Tenir compte de l’ergonomie et de la fatigue.\n- Rendre les éléments faciles à distinguer et réalistes.',
@@ -358,16 +405,11 @@ export default {
   masterHci: {
     title: 'Master en IHM',
     intro: 'Projets auxquels j’ai contribué pendant mon master en interaction humain-machine, entre Trente et Vienne.',
-    diversity: {
-      title: 'Différents pays, des équipes diverses',
-      text: 'J’ai travaillé dans différents pays, au sein d’équipes diverses en âge, expertise, nationalité et histoire personnelle.',
-      places: ['Trente, Italie', 'Vienne, Autriche'],
-      dimensions: ['Âge', 'Expertise', 'Nationalité', 'Histoire personnelle'],
-    },
   },
 
   uniProjects: [
     {
+      imageAlt: 'Esquisse du concept : l’écran d’un téléphone montre des arbres virtuels et un banc devant l’entrée d’une station de métro, qui poussent à mesure qu’un capteur compte les passants',
       subtitle: 'Imaginer une installation en réalité augmentée à Vienne',
       university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
       course: 'Design Thinking — Idéation',
@@ -375,7 +417,7 @@ export default {
       method: 'Design thinking, recherche qualitative, atelier et jeux de conception',
       output: 'Résultats de recherche, concept de design',
       brief:
-        'Projet de groupe : une application de réalité augmentée pour encourager les gestes écologiques et l’usage de l’espace public dans le quartier de Seestadt Aspern, à Vienne.',
+        'Projet de groupe : une application de réalité augmentée pour encourager les gestes écologiques et l’usage de l’espace public dans le quartier de [Seestadt Aspern](https://www.seestadt.at/de/aktuelles), à Vienne.',
       steps: [
         { title: 'Explorer Seestadt', text: 'Lors d’une visite guidée, nous avons constaté un manque de verdure et une faible utilisation des espaces publics.' },
         { title: 'Idéer', text: 'Un système de RA projetant des arbres et des objets virtuels pour animer l’espace gris devant la station de métro.' },
@@ -392,29 +434,6 @@ export default {
         'Adoption d’un état d’esprit design thinking.',
         'Utilisation de multiples outils de recherche et de création.',
         'Résolution de problèmes et coordination d’équipe malgré les contraintes du confinement.',
-      ],
-    },
-    {
-      subtitle: 'Étudier l’expérience d’étudiants suivant les cours à distance',
-      university: 'Université de Trente — MSc Human-Computer Interaction',
-      course: 'Recherche qualitative et conception participative',
-      role: 'Chercheuse UX dans une équipe horizontale',
-      method: 'Recherche qualitative, atelier de conception participative',
-      output: 'Résultats de recherche, personas, productions d’atelier',
-      brief:
-        'Projet de groupe : étude de l’expérience des étudiants suivant leurs cours sur Zoom, et des remèdes contre la « Zoom fatigue ».',
-      steps: [
-        { title: 'Définir la question', text: 'Zoom fatigue : inconfort et épuisement liés à l’usage prolongé des plateformes de visioconférence (Nadler, 2020).' },
-        { title: 'Recherche multiméthode', text: 'Ethnographie virtuelle de 5 lieux, 2 entretiens par membre de l’équipe, 1 focus group en ligne avec 5 étudiants.' },
-        { title: 'Analyser', text: 'Analyse thématique et diagrammes d’affinités : bien-être dégradé, productivité en baisse, manque d’interactions sociales.' },
-        { title: 'Atelier participatif', text: 'Après un pilote, deux groupes d’étudiants ont transformé des scénarios négatifs en scénarios meilleurs.' },
-      ],
-      result:
-        'Des pistes de conception issues des productions de l’atelier, rassemblées dans un document destiné aux étudiants qui commencent des cours en ligne.',
-      learnings: [
-        'J’ai expérimenté un ensemble de techniques de recherche qualitative.',
-        'J’ai examiné de manière critique le processus et les résultats pour repérer les biais, seule et avec mon équipe.',
-        'J’ai animé le focus group et co-animé l’atelier.',
       ],
     },
     {

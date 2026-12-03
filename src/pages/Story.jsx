@@ -98,9 +98,9 @@ export default function Story() {
   const { story } = c;
   const { facts } = story;
   return (
-    // Single column, kept to a comfortable reading width
-    <Container maxWidth="md" sx={{ py: { xs: 6, md: 10 } }}>
-      <Box>
+    <Box sx={{ py: { xs: 6, md: 10 } }}>
+      {/* Single column, kept to a comfortable reading width */}
+      <Container maxWidth="md">
           <Typography variant="h2" component="h1" sx={{ mb: 1.5 }}>
             {t('story.title')}
           </Typography>
@@ -117,17 +117,20 @@ export default function Story() {
             {t('story.seeProjects')}
           </Button>
 
-          {/* Random facts */}
-          <Typography variant="h4" component="h2" sx={{ mt: 10, mb: 3 }}>{facts.title}</Typography>
+      </Container>
+
+      {/* Random facts: wider, so the photo cards fit in one row */}
+      <Container maxWidth="lg">
+          <Typography variant="h4" component="h2" sx={{ mt: 10, mb: 3, textAlign: 'center' }}>{facts.title}</Typography>
           {/* Photo gallery of facts */}
           <Grid container spacing={2.5} alignItems="flex-start">
             {facts.gallery.map((g) => (
-              <Grid key={g.image || g.text} size={{ xs: 12, sm: 6, md: 4 }}>
+              <Grid key={g.image || g.text} size={{ xs: 12, sm: 6, md: 3 }}>
                 <GalleryCard item={g} />
               </Grid>
             ))}
           </Grid>
-      </Box>
-    </Container>
+      </Container>
+    </Box>
   );
 }

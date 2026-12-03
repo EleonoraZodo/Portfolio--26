@@ -27,7 +27,7 @@ export default {
       {
         place: 'Düsseldorf, Duitsland',
         when: 'Op mijn 21e, tijd om uit te vliegen…',
-        text: 'Dankzij een **Erasmusbeurs** volgde ik de laatste twee semesters van mijn **bachelor Psychologie en Cognitieve Wetenschappen** aan de Heinrich-Heine-Universiteit en leerde ik **Duits**.',
+        text: 'Dankzij een **Erasmusbeurs** volgde ik de laatste twee semesters van mijn **bachelor Psychologische Wetenschappen en Technieken** aan de Heinrich-Heine-Universiteit en leerde ik **Duits**.',
         image: { alt: 'Een glazen bol die de skyline van Düsseldorf en de Rheinturm bij zonsondergang weerspiegelt' },
       },
       {
@@ -70,6 +70,10 @@ export default {
           alt: 'Lachende vrienden rond een tafel gedekt voor een Italiaans diner, onder vlaggetjes in de Italiaanse kleuren',
           text: 'Ik maak deel uit van de [Donatues](https://donatues.com/)-community: af en toe organiseer ik graag een **Italiaans diner** voor **neurodivergente** studenten op de TU/e-campus.',
         },
+        {
+          alt: 'Groepsfoto op een betegelde binnenplaats, waarbij enkele mensen een handgetekende papieren collage omhooghouden',
+          text: 'In 2026 werd ik samen met 24 andere jonge changemakers geselecteerd voor de 3e editie van de [Académie des Talents Méditerranéens](https://www.academie-des-talents-med.com/en) (ATM), met training online, in Marseille en in Tunis. Mijn project met de coöperatie Maroc Nature Culture bevordert **verantwoord toerisme op het Marokkaanse platteland** en leidt cultuurbemiddelaars en reisgidsen uit de Marokkaanse diaspora in Europa op. Ik stel het voor in [deze podcastaflevering](https://www.radiogrenouille.com/tous-les-episodes/atm-podcast-sustainable-tourism/), in mijn slechte Frans.',
+        },
       ],
     },
   },
@@ -90,10 +94,10 @@ export default {
       problem:
         'AI-gestuurde robots gaan ervaren lassers veranderen in toezichthouders van semi-geautomatiseerde productie. Mens-robotsamenwerking belooft veiligheid en productiviteit, maar de impact op de psychologische behoeften van werknemers is nauwelijks onderzocht. Hoe kan de interface het gevoel van controle en competentie van lassers ondersteunen bij de interactie met de robots?',
       roleDetail: [
-        'Voerde het contextueel onderzoek en het expertinterview uit bij het R&D-centrum.',
-        'Stelde de enquête op en maakte die beschikbaar in het Engels, Spaans en Grieks.',
-        'Ontwierp de scenariogebaseerde focusgroepen (persona’s en workflowprobes).',
-        'Analyseerde alle data en vertaalde de bevindingen naar ontwerpimplicaties.',
+        'Voerde het contextueel onderzoek en het expertinterview uit bij het R&D-centrum van [LORTEK](https://www.lortek.es/en) om de werking te begrijpen van een multirobotcel voor het lassen van maatwerkcomponenten en een HITL-oplossing (human-in-the-loop) te bedenken.',
+        'Verspreidde een scenariogebaseerde enquête onder experts in productieautomatisering (uit het COROB-consortium) om de verwachte gebruikerservaring van de multirobotcel in kaart te brengen.',
+        'Voerde scenariogebaseerde focusgroepen uit (met userpersona’s en workflow als probes) om mogelijke problemen rond de adoptie van de robots door eindgebruikers te identificeren.',
+        'Analyseerde de data via het METUX-raamwerk ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) en vertaalde de bevindingen naar ontwerpimplicaties.',
       ],
       outcomes: [
         'De knelpunten van de overstap van handmatig naar robotlassen in kaart gebracht.',
@@ -170,7 +174,7 @@ export default {
           },
           paragraphs: [
             'Om te trianguleren verspreidde ik een online enquête via de partners van het COROB-consortium, in het Engels, Castiliaans Spaans en Grieks. De 12 respondenten waren ingenieurs, lassers en technici uit de maakindustrie, allemaal mannen van 21 tot 41 jaar met tot meer dan 10 jaar ervaring. Ze stelden zich voor dat ze een lascel met meerdere robots bedienden en vulden de schalen Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) en HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) in, plus open vragen over interactie en datavisualisatie. Ik combineerde de schalen om **UX-dimensies op hoger niveau** te meten, zonder overlappende constructen. Alle drie zijn gevalideerde **psychometrische schalen**.',
-            'Respondenten verwachtten een hoge **tevredenheid**, d.w.z. met plezier naast de robots werken (M = 5,67/7), en een goede **leerbaarheid**, d.w.z. het systeem vanaf het eerste gebruik kunnen bedienen en met oefening beheersen (5,13). Lager scoorden **bestuurbaarheid**, d.w.z. het gevoel de robots onder controle te hebben (4,92), en vooral **vertrouwen**, d.w.z. geloven dat de robots werken zoals bedoeld zonder iemand schade te doen (4,38). De duidelijkste zorg was **gegevensbescherming**, d.w.z. niet willen dat de robot persoonlijke informatie vastlegt (2,38).',
+            'Respondenten verwachtten een hoge **tevredenheid**, d.w.z. *met plezier naast de robots werken* (M = 5,67/7), en een goede **leerbaarheid**, d.w.z. *het systeem vanaf het eerste gebruik kunnen bedienen en met oefening beheersen* (5,13). Lager scoorden **bestuurbaarheid**, d.w.z. *het gevoel de robots onder controle te hebben* (4,92), en vooral **vertrouwen**, d.w.z. *geloven dat de robots werken zoals bedoeld zonder iemand schade te doen* (4,38). De duidelijkste zorg was **gegevensbescherming**, d.w.z. *niet willen dat de robot persoonlijke informatie vastlegt* (2,38).',
           ],
         },
         {
@@ -186,7 +190,7 @@ export default {
           link: { label: 'Bekijk de congresposter' },
           short: 'Bevindingen gekoppeld aan autonomie, competentie en verbondenheid; gepubliceerd op NordiCHI ’26.',
           paragraphs: [
-            'De bevindingen uit de drie bronnen werden getrianguleerd en via het **METUX-raamwerk** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) gekoppeld aan autonomie, competentie en verbondenheid. METUX beschrijft of en hoe een technologie – en het ontwerp ervan – drie psychologische basisbehoeften vervult of frustreert: **autonomie**, d.w.z. regie ervaren, achter je eigen handelen staan (self-endorsement) en er controle over hebben; **competentie**, d.w.z. je bekwaam en effectief voelen en kunnen groeien; en **verbondenheid**, d.w.z. je sociaal verbonden voelen en erbij horen. Van de zes sferen van technologie-ervaring richtte ik me op drie: **adoptie**, **interface** en **taak**. Drie thema’s sprongen eruit:\n- Onboarding en voorbereiding zijn grote drempels voor adoptie.\n- Impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar.\n- Operators willen transparantie en het laatste woord over kwaliteitsbeslissingen.',
+            'De bevindingen uit de drie bronnen werden getrianguleerd en via het **METUX-raamwerk** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) gekoppeld aan autonomie, competentie en verbondenheid. METUX beschrijft of en hoe een technologie – en het ontwerp ervan – drie psychologische basisbehoeften vervult of frustreert: **autonomie**, d.w.z. regie ervaren, achter je eigen handelen staan (self-endorsement) en er controle over hebben; **competentie**, d.w.z. je bekwaam en effectief voelen en kunnen groeien; en **verbondenheid**, d.w.z. je sociaal verbonden voelen en erbij horen. Van de zes sferen van technologie-ervaring richtte ik me op drie: **adoptie**, **interface** en **taak**. Drie thema’s sprongen eruit:\n- Onboarding en voorbereiding zijn grote drempels voor adoptie.\n- Impliciete lasexpertise en roboticavaardigheden vullen elkaar aan en zijn niet uitwisselbaar.\n- Operators willen transparantie en het laatste woord over AI-gebaseerde beslissingen (voorspellingen).',
             'Dit leverde 5 ontwerpimplicaties op:\n- Bied onboarding voor nieuwe operators (tutorial en LLM-gestuurde chatbot).\n- Stel operators in staat de assemblage te configureren en begeleid hen daarbij, met name bij nieuwe series op maat.\n- Toon essentiële procesparameters en expliciete foutmeldingen met waarschijnlijke oorzaken en oplossingsstappen (via een wizard), op basis van het activiteitenlogboek van ervaren operators.\n- Toon duidelijk de mogelijkheden om de activiteit van de robots over te nemen en de controlepunten die bij kritieke beslissingen input van de operator vereisen.\n- Betrek operators bij het trainen van de ML-algoritmen via low-code-oplossingen voor defectdetectie en -classificatie.',
             'De bevindingen van mijn gebruikersonderzoek resulteerden in een gepubliceerd Late-Breaking Work-paper op [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
           ],
@@ -195,7 +199,7 @@ export default {
           title: 'Interfaceconcept',
           short: 'Mock-up van het digitale COROB-platform (HMI).',
           paragraphs: [
-            'Parallel aan het gebruikersonderzoek dat de verwachte gebruikerservaring in kaart bracht, werkten we aan de **mock-up van de interface**. Credits aan [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), die het designsysteem ontwikkelde als onderdeel van haar Final Master Project bij Industrial Design aan de TU/e.',
+            'Parallel aan het gebruikersonderzoek dat de verwachte gebruikerservaring in kaart bracht, werkten we aan de **mock-up van de webgebaseerde interface**. Credits aan [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), die het designsysteem ontwikkelde als onderdeel van haar Final Master Project bij Industrial Design aan de TU/e.',
             'Als teamlid richtte ik me op het ontwerp van de **kwaliteitsinspectiemodule**. De functie is bedoeld als low-codetool waarmee lasexperts ML-modellen voor defectdetectie kunnen trainen. Ze is gebaseerd op de Active Learning-oplossing die door COROB-partners is ontwikkeld. Gebruikers annoteren tijdens het proces vastgelegde data, valideren gedetecteerde defecten en voegen nieuwe toe, zodat hun expertise centraal blijft.',
           ],
           after: [
@@ -211,7 +215,7 @@ export default {
       ],
     },
     {
-      subtitle: 'Ontwerp van een projectiegebaseerde interface voor mens-robotsamenwerking',
+      subtitle: 'Ontwerp van een projectiegebaseerde interface voor mens-robotsamenwerking bij semi-geautomatiseerde kwaliteitsinspectie en afwerking van gepolijste oppervlakken',
       location: 'Wenen, Oostenrijk',
       summary:
         'Een Human-in-the-Loop-oplossing om de kwaliteitsinspectie en het polijsten van keramische wastafels semi-automatisch te maken, ontworpen met en voor werknemers op de werkvloer en geëvalueerd in een VR-simulatie.',
@@ -227,7 +231,7 @@ export default {
       outcomes: [
         'Een werknemergericht taakmodel, gebaseerd op observatie op de werkvloer.',
         'Vier Mixed Reality-interactieconcepten rechtstreeks met elkaar vergeleken.',
-        'VR-studie met 28 deelnemers, onder wie 5 vakmensen in slijpen en polijsten.',
+        'VR-studie met 28 deelnemers, onder wie 5 vakmensen van Lottmann.',
         'Getrianguleerde ontwerprichtlijnen voor de volgende ontwikkelfase.',
       ],
       background: [
@@ -263,21 +267,64 @@ export default {
         {
           title: 'Gebruikerstests',
           short: 'VR-studie met 28 deelnemers, hardop denken.',
+          imageCaptions: ['Illustratieve schermafbeelding van conditie C3.', 'Illustratieve schermafbeelding van conditie C4.', ''],
           paragraphs: [
             'Met hulp van een junior software-engineer zette ik mijn digitale schetsen om in een virtualrealitysimulatie om het gebruiksscenario meeslepender na te bootsen.',
-            'De simulatie werd gebouwd in **Unity** voor de **Varjo XR-3**-headset, met een URDF van de UR10-robot en een 3D-geprinte pen die werd gevolgd door een HTC Vive Tracker.',
-            '30 deelnemers voerden de inspectie- en polijsttaak in VR uit in maximaal 10 minuten per conditie. De volgorde van de condities was gerandomiseerd, in een within-subjects experimentele opzet, en deelnemers werden uitgenodigd om hardop te denken.\n- **Pilotstudie:** 5 vakmensen in slijpen en polijsten, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 25 mensen met een technische achtergrond (23 geanalyseerd), geworven via de deelnemerspool van AIT en onder studenten van de TU Wien, in het Extended Reality Lab van AIT in Wenen.',
-            'Deelnemers doorliepen een vragenlijst vooraf, een vragenlijst na elke conditie en een semigestructureerd interview. Van de 30 vastgelegde sessies werden er 28 in de definitieve analyse opgenomen.',
+            'De simulatie werd gebouwd in **Unity** voor de **Varjo XR-3**-headset, met een 3D-geprinte pen die werd gevolgd door een HTC Vive Tracker.',
+            'Deelnemers kregen de instructie om in VR binnen 10 minuten per conditie zoveel mogelijk wastafels te inspecteren en te polijsten. De volgorde van de condities was gerandomiseerd, in een within-subjects experimentele opzet, en deelnemers werden uitgenodigd om hardop te denken. Elke deelnemer doorliep een voorbereidende demo om vertrouwd te raken met de VR-omgeving voordat de experimentele condities begonnen.\n- **Pilotstudie:** 5 vakmensen van Lottmann, in hun fabriek in Opper-Oostenrijk.\n- **Hoofdstudie:** 23 mensen met een technische achtergrond, geworven via de deelnemerspool van AIT en onder studenten van de TU Wien, in het Extended Reality Lab van AIT in Wenen.',
+            'Voor elke conditie werd de prestatie van de deelnemers gemeten aan de hand van:\n- **Voltooiingstijd:** hoeveel tijd (in seconden) deelnemers gemiddeld nodig hadden om één werkstuk te polijsten en af te leveren in de vier condities.\n- **Aantal gepolijste en afgeleverde wastafels:** hoeveel werkstukken deelnemers konden afleveren binnen de vaste tijd van 10 minuten.\n- **Aandeel gemiste defecten:** dit quotiënt werd verkregen door het aantal niet-gemarkeerde defecten te delen door het totale aantal gegenereerde defecten, en geeft zo het aandeel gemiste plekken als maat voor de taaknauwkeurigheid.',
+            'Deelnemers doorliepen:\n- **Vragenlijst vooraf:** affiniteit met technologie-interactie (ATI; [Franke et al., 2019](https://ati-scale.org/)), eerdere ervaring met industriële machines (12 soorten robots, bewerkt naar Schomakers et al., 2021), en *angst voor robots* en *ethische implicaties* uit TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Vragenlijst na elke conditie:** werkbelasting (NASA-TLX; Hart & Staveland, 1988), gebruikerservaring (UEQ-S; Schrepp et al., 2017), technologieacceptatie (12 factoren uit TAM Reloaded) en *vertrouwen in automatisering* (één item, bewerkt naar Beller et al., 2013). Bij het afnemen van deze vragenlijst tussen de condities werden de ankerpunten van geselecteerde items omgekeerd om te controleren voor gewenning.\n- **Semigestructureerd interview.**',
+            'Tot slot werd een interview van ongeveer 15 minuten afgenomen, gericht op de volgende vragen:\n- Als u zich voorstelt dat u in de toekomst met de robot samenwerkt om het oppervlak te polijsten, welke van de vier configuraties zou u verkiezen? Waarom?\n- Kunt u een paar voor- en nadelen noemen voor elk van de vier condities?\n- Als u zich voorstelt dat u de positie en functies van de apparaten op de werkplek zou kunnen veranderen, hoe zou deze ‘vijfde’ configuratie er dan uitzien?',
+            '28 geldige cases werden in de definitieve analyse opgenomen.',
           ],
         },
         {
           title: 'Resultaten',
           short: 'Data getrianguleerd tot ontwerprichtlijnen.',
+          chart: {
+            title: 'Resultaten van de voorafgaande enquête, gemiddelden',
+            caption: 'SD = standaarddeviatie, Md = mediaan.',
+            groups: [
+              {
+                title: 'Technologieaffiniteit (ATI, 1–6)',
+                items: [
+                  { label: 'Totale steekproef (N = 28)' },
+                  { label: 'Deelsteekproef fabriek (N = 5)' },
+                  { label: 'Deelsteekproef laboratorium (N = 23)' },
+                ],
+              },
+              {
+                title: 'Vertrouwdheid met robots (1–5)',
+                items: [
+                  { label: 'Totale steekproef (N = 28)' },
+                  { label: 'Deelsteekproef fabriek (N = 5)' },
+                  { label: 'Deelsteekproef laboratorium (N = 23)' },
+                ],
+              },
+              {
+                title: 'Angst voor robots (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Totale steekproef (N = 28)' },
+                  { label: 'Deelsteekproef fabriek (N = 5)' },
+                  { label: 'Deelsteekproef laboratorium (N = 23)' },
+                ],
+              },
+              {
+                title: 'Ethische implicaties (TAM Reloaded, 1–7)',
+                items: [
+                  { label: 'Totale steekproef (N = 28)' },
+                  { label: 'Deelsteekproef fabriek (N = 5)' },
+                  { label: 'Deelsteekproef laboratorium (N = 23)' },
+                ],
+              },
+            ],
+          },
           paragraphs: [
             'We combineerden de taakprestaties in de VR-simulatie met zelfrapportages uit vragenlijsten en een thematische analyse van interviewtranscripten en observatienotities om de condities te vergelijken.',
-            'De steekproef (29% vrouwen, 71% mannen) was gevarieerd in leeftijd en over het algemeen positief over technologie.',
+            'De genderverdeling was niet evenwichtig: 71% van de deelnemers identificeerde zich als man en 29% als vrouw (N = 28). De leeftijdsverdeling was heterogeen, met een gemiddelde van 39 jaar (SD = 13). De steekproef was over het algemeen positief over technologie. Een hoge ATI-score geeft aan dat de respondent waarschijnlijk zelfstandig kan uitzoeken hoe technologie te gebruiken (schatting).',
+            '82,6% van de deelnemers in het laboratorium (N = 23) had eerdere ervaring met VR. Die ervaring was over het algemeen positief: er bleek een gedeelde waardering voor de immersie en het realisme van de virtuele ervaring, behalve bij wie de technologie alleen in een vroege versie en met een lagere resolutie had geprobeerd. Velen gaven aan dat het vermoeiend is om de VR-headset langere tijd te dragen.',
             '**Taakprestatie:** deelnemers waren significant sneller en productiever wanneer ze alleen met de monitor werkten (C4), maar de slechte resolutie bemoeilijkte een zorgvuldige defectdetectie. C1 was het beste compromis tussen tijd, afgeleverde stukken en gemiste defecten.',
-            '**Subjectieve ervaring:** geen van de vier configuraties sprong er significant uit; elk had voor- en nadelen en ruimte voor verbetering.',
+            '**Subjectieve ervaring:** geen enkele configuratie sprong er duidelijk uit; elk had voor- en nadelen en ruimte voor verbetering. De algehele gebruikerservaring en pragmatische kwaliteit, de afzonderlijke dimensies van werkbelasting en de technologieacceptatie verschilden niet significant. Significante verschillen waren er alleen voor hedonische kwaliteit, hoger in C4 dan in C2, en voor *vertrouwen in automatisering*, hoger in C3 dan in C2.',
             'Daaruit kwamen vier ontwerprichtlijnen voor de volgende versie:\n- Vermijd beweging en verspreide interactie.\n- Houd vast aan een aanpasbare Mixed Reality-oplossing.\n- Gebruik een mobiele monitor met zoom en instelbare helderheid, voor overzicht van het te polijsten gebied en bediening van de robot op afstand.\n- Gebruik de wastafel als referentie om defecten te markeren en controleer die later op de tast.',
             'Deelnemers wenden snel aan VR en begrepen de toestand van het systeem en hun volgende taak. Nadelen: 11 van de 28 vonden de monitorcondities niet prettig door de slechte resolutie, wisselen tussen werkstuk en monitor was vermoeiend en de headset was zwaar.',
             'Uit deze feedback leidden we vier aanbevelingen af voor VR-gebruikersstudies in HRI:\n- Maak de intenties van de robot transparant.\n- Zorg voor een goed gecontroleerde testomgeving.\n- Houd rekening met ergonomie en vermoeidheid.\n- Maak elementen goed te onderscheiden en realistisch.',
@@ -357,16 +404,11 @@ export default {
   masterHci: {
     title: 'Master in HCI',
     intro: 'Projecten waaraan ik tijdens mijn master Human-Computer Interaction heb bijgedragen, tussen Trento en Wenen.',
-    diversity: {
-      title: 'Verschillende landen, diverse teams',
-      text: 'Ik heb in verschillende landen gewerkt, in teams die divers waren qua leeftijd, expertise, nationaliteit en persoonlijke verhalen.',
-      places: ['Trento, Italië', 'Wenen, Oostenrijk'],
-      dimensions: ['Leeftijd', 'Expertise', 'Nationaliteit', 'Persoonlijke verhalen'],
-    },
   },
 
   uniProjects: [
     {
+      imageAlt: 'Conceptschets: een telefoonscherm toont virtuele bomen en een bank voor de ingang van een metrostation, die groeien naarmate een sensor voorbijgangers telt',
       subtitle: 'Een AR-installatie bedenken in Wenen',
       university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
       course: 'Design Thinking — Ideevorming',
@@ -374,7 +416,7 @@ export default {
       method: 'Design thinking, kwalitatief onderzoek, ontwerpworkshop en -spellen',
       output: 'Onderzoeksresultaten, ontwerpconcept',
       brief:
-        'Groepsproject: een AR-applicatie om milieuvriendelijk gedrag en het gebruik van de openbare ruimte te stimuleren in de wijk Seestadt Aspern in Wenen.',
+        'Groepsproject: een AR-applicatie om milieuvriendelijk gedrag en het gebruik van de openbare ruimte te stimuleren in de wijk [Seestadt Aspern](https://www.seestadt.at/de/aktuelles) in Wenen.',
       steps: [
         { title: 'Seestadt verkennen', text: 'Tijdens een rondleiding zagen we weinig groen en een beperkt gebruik van de openbare ruimte.' },
         { title: 'Ideeën bedenken', text: 'Een AR-systeem dat bomen en virtuele objecten projecteert om het grijze plein voor het metrostation tot leven te brengen.' },
@@ -391,29 +433,6 @@ export default {
         'Een design-thinking-mindset eigen gemaakt.',
         'Gebruik van meerdere onderzoeks- en creatieve tools.',
         'Problemen oplossen en het team coördineren ondanks de lockdownbeperkingen.',
-      ],
-    },
-    {
-      subtitle: 'De ervaring van studenten die op afstand colleges volgen onderzocht',
-      university: 'Universiteit van Trento — MSc Human-Computer Interaction',
-      course: 'Kwalitatief onderzoek en participatief ontwerp',
-      role: 'UX-onderzoeker in een horizontaal team',
-      method: 'Kwalitatief onderzoek, participatieve ontwerpworkshop',
-      output: 'Onderzoeksresultaten, persona’s, workshopmateriaal',
-      brief:
-        'Groepsproject: onderzoek naar de ervaring van studenten met colleges via Zoom, en naar remedies tegen zoommoeheid.',
-      steps: [
-        { title: 'De vraag bepalen', text: 'Zoommoeheid: ongemak en uitputting door langdurig gebruik van videobelplatforms (Nadler, 2020).' },
-        { title: 'Onderzoek met meerdere methoden', text: 'Virtuele etnografie van 5 omgevingen, 2 interviews per teamlid, 1 online focusgroep met 5 studenten.' },
-        { title: 'Analyseren', text: 'Thematische analyse en affiniteitsdiagrammen: slecht welzijn, lagere productiviteit, gebrek aan sociale interactie.' },
-        { title: 'Participatieve workshop', text: 'Na een pilot zetten twee groepen studenten negatieve scenario’s om in betere.' },
-      ],
-      result:
-        'Ontwerprichtingen op basis van het workshopmateriaal, gebundeld in een document voor studenten die voor het eerst online colleges volgen.',
-      learnings: [
-        'Een reeks kwalitatieve onderzoekstechnieken uitgeprobeerd.',
-        'Proces en resultaten kritisch op vooringenomenheid beoordeeld, alleen en met mijn team.',
-        'De focusgroep begeleid en de workshop mee begeleid.',
       ],
     },
     {

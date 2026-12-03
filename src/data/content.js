@@ -13,7 +13,6 @@ export const profile = {
   landingPhoto: 'images/profile-landing.jpg',
   email: 'eleonora.zodo@gmail.com',
   linkedin: 'https://www.linkedin.com/in/eleonora-zodo/',
-  flickr: 'https://www.flickr.com/photos/148332799@N02/',
   offer: {
     title: 'What I offer to my employer',
     items: [
@@ -51,7 +50,7 @@ export const story = {
     {
       place: 'Düsseldorf, Germany',
       when: 'At 21, time to leave the nest…',
-      text: 'Thanks to an **Erasmus scholarship**, I completed the last two semesters of my **BSc in Psychology and Cognitive Sciences** at Heinrich Heine University and learnt **Deutsch**.',
+      text: 'Thanks to an **Erasmus scholarship**, I completed the last two semesters of my **BSc in Psychological Sciences and Techniques** at Heinrich Heine University and learnt **Deutsch**.',
       image: {
         src: 'images/story-duesseldorf.jpg',
         alt: 'Glass ball reflecting the Düsseldorf skyline and Rheinturm at sunset',
@@ -131,6 +130,11 @@ export const story = {
         alt: 'Friends smiling around a table set for an Italian dinner, with Italian flag bunting overhead',
         text: 'I am part of the [Donatues](https://donatues.com/) community: from time to time I like to host an **Italian dinner** for **neurodivergent** students on TU/e campus.',
       },
+      {
+        image: 'images/fact-atm.jpg',
+        alt: 'Group photo in a tiled courtyard, with some people holding up a hand-drawn paper collage',
+        text: 'In 2026, I was selected with 24 other young changemakers for the 3rd edition of the [Académie des Talents Méditerranéens](https://www.academie-des-talents-med.com/en) (ATM), with training online, in Marseille and in Tunis. My project with the cooperative Maroc Nature Culture promotes **responsible tourism in rural Morocco** and forms cultural mediators and tour guides among the Moroccan diaspora in Europe. I introduce it in [this podcast episode](https://www.radiogrenouille.com/tous-les-episodes/atm-podcast-sustainable-tourism/), in my bad French.',
+      },
     ],
     closing: 'I read, run, sing, share and I stay curious.\nI don’t like heuristics, but mistakes make us human.',
   },
@@ -180,10 +184,10 @@ export const projects = [
     problem:
       'AI-powered robots are set to turn skilled welders into supervisors of semi-automated production. Human-Robot Collaboration promises safety and productivity, but its impact on workers’ psychological needs is barely explored. How can the interface support welders’ sense of control and competence when interacting with the robots?',
     roleDetail: [
-      'Ran the contextual inquiry and expert interview at the R&D centre.',
-      'Built the survey and made it available in English, Spanish and Greek.',
-      'Designed the scenario-based focus groups (personas and workflow probes).',
-      'Analysed all data and translated findings into design implications.',
+      'Conducted the contextual inquiry and expert interview at the [LORTEK](https://www.lortek.es/en) R&D centre to understand the functioning of a multi-robot cell to weld custom components and ideate a HITL (human-in-the-loop) solution.',
+      'Distributed a scenario-based survey to manufacturing automation experts (from the COROB consortium) to frame the anticipated user experience of the multi-robot cell.',
+      'Conducted scenario-based focus groups (with user personas and workflow as probes) to identify potential issues related to end-user adoption of the robots.',
+      'Analysed data via the lens of the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) and translated findings into design implications.',
     ],
     outcomes: [
       'Mapped the friction points of moving from manual to robotic welding.',
@@ -273,7 +277,7 @@ export const projects = [
         },
         paragraphs: [
           'To triangulate, I distributed an online survey via COROB consortium partners, in English, Castilian Spanish and Greek. The 12 respondents were engineers, welders and technicians employed in manufacturing, all men aged 21–41 with up to over 10 years of experience. They imagined operating a multi-robot welding cell and completed the Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), TAM-Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)) and HUROX ([Apraiz et al., 2023](https://www.researchgate.net/publication/375406376_Development_and_validation_of_Human-Robot_Experience_HUROX_questionnaire_for_industrial_collaborative_contexts)) scales, plus open questions on interaction and data visualisation. I combined the scales to measure **higher-level UX dimensions**, excluding overlapping constructs. All three are validated **psychometric scales**.',
-          'Respondents expected high **satisfaction**, i.e., being pleased with working alongside the robots (M = 5.67/7), and good **learnability**, i.e., being able to use the system from the first encounter and become proficient with practice (5.13). Lower scores went to **controllability**, i.e., feeling in control of the robots (4.92), and especially **trust**, i.e., believing the robots will work as intended without harming anyone (4.38). The clearest concern was **data protection**, i.e., not wanting the robot to record personal information (2.38).',
+          'Respondents expected high **satisfaction**, i.e., *being pleased with working alongside the robots* (M = 5.67/7), and good **learnability**, i.e., *being able to use the system from the first encounter and become proficient with practice* (5.13). Lower scores went to **controllability**, i.e., *feeling in control of the robots* (4.92), and especially **trust**, i.e., *believing the robots will work as intended without harming anyone* (4.38). The clearest concern was **data protection**, i.e., *not wanting the robot to record personal information* (2.38).',
         ],
       },
       {
@@ -294,7 +298,7 @@ export const projects = [
         link: { label: 'See the conference poster', url: 'documents/poster-nordichi26.pdf' },
         short: 'Mapped findings onto autonomy, competence and relatedness; published at NordiCHI ’26.',
         paragraphs: [
-          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes if and how a technology – and its design – satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over quality decisions.',
+          'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes if and how a technology – and its design – satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over AI-based decisions (predictions).',
           'These became 5 design implications:\n- Provide onboarding for new operators (tutorial and LLM-powered chatbot).\n- Enable and guide operators to configure the assembly, in particular in case of new custom batches.\n- Display essential process parameters and explicit error messages with likely causes & resolution steps (via wizard) based on activity log of expert operators.\n- Clearly display affordances to override robots’ activity & checkpoints that require operator input over critical decisions.\n- Involve operators in the training of the ML algorithms via low-code solutions for defect detection and classification.',
           'The findings of my user research process resulted in a published Late-Breaking Work paper at [NordiCHI ’26](https://sites.uwasa.fi/nordichi2026/).',
         ],
@@ -305,7 +309,7 @@ export const projects = [
         wide: true,
         images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png', 'images/corob-qa-performance.png'],
         paragraphs: [
-          'In parallel with the user research that framed the anticipated user experience, we worked on the **mock-up of the interface**. Credits to [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), who developed the design system as part of her Final Master Project at TU/e Industrial Design.',
+          'In parallel with the user research that framed the anticipated user experience, we worked on the **mock-up of the web-based interface**. Credits to [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), who developed the design system as part of her Final Master Project at TU/e Industrial Design.',
           'As a team member, I focused on the design of the **Quality Inspection module**. The feature is conceived as a low-code tool that lets welding experts train ML models for defect detection. It is based on the Active Learning solution developed by COROB partners. Users annotate data captured during the process, validating detected defects and adding new ones, so their expertise stays central.',
         ],
         after: [
@@ -326,7 +330,7 @@ export const projects = [
     slug: 'polishing-5-0',
     masterThesis: true,
     title: 'Polishing 5.0',
-    subtitle: 'Design of a projection-based interface for human–robot collaboration',
+    subtitle: 'Design of a projection-based interface for human–robot collaboration for semi-automated quality inspection and finishing of polished surfaces',
     organisation: 'Austrian Institute of Technology — Center for Technology Experience',
     organisationUrl: 'https://www.ait.ac.at/en/about-the-ait/center/center-for-technology-experience/',
     location: 'Vienna, Austria',
@@ -352,10 +356,10 @@ export const projects = [
     outcomes: [
       'A worker-centred task model grounded in shop-floor observation.',
       'Four Mixed Reality interaction concepts compared head-to-head.',
-      'VR study with 28 participants, including 5 skilled grinding and polishing workers.',
+      'VR study with 28 participants, including 5 skilled workers from Lottmann.',
       'Triangulated design guidelines for the next development phase.',
     ],
-    tags: ['Human-robot collaboration', 'Mixed Reality', 'VR user testing', 'Human-centric manufacturing', 'Mixed methods user research'],
+    tags: ['Human-robot collaboration', 'VR user testing', 'Human-centric manufacturing', 'Mixed methods user research'],
     background: [
       {
         label: 'Context',
@@ -405,29 +409,76 @@ export const projects = [
       {
         title: 'User testing',
         short: 'VR study with 28 participants, think-aloud.',
+        imageCaptions: ['Illustrative screenshot of condition C3.', 'Illustrative screenshot of condition C4.', ''],
         stack: true,
-        images: ['images/vr-simulation.jpg', 'images/ait-vr-marking.jpg', 'images/ait-vr-testing.jpg'],
-        imageAlts: ['VR simulation of the polishing workstation', 'VR view of the pen marking a defect next to the polishing parameters', 'A participant with a VR headset during the test, face blurred, with Eleonora Zodo in the background'],
+        images: ['images/vr-simulation.jpg', 'images/ait-vr-scan.jpg', 'images/ait-vr-testing.jpg'],
+        imageAlts: ['VR simulation of the polishing workstation', 'VR view of the screen after scanning, with two marked defects, the polishing parameters and the pen', 'A participant with a VR headset during the test, face blurred, with Eleonora Zodo in the background'],
         nda: 'privacy',
         paragraphs: [
           'With the help of a junior SW engineer, I turned my digital sketches into a Virtual Reality simulation to reproduce the use scenario more immersively.',
-          'The simulation was built in **Unity** for the **Varjo XR-3** headset, with a UR10 robot URDF and a 3D-printed pen tracked by an HTC Vive tracker.',
-          '30 participants completed the inspection and polishing task in VR in up to 10 minutes per condition. The order of the conditions was randomized, in a within-subject experimental design, and participants were invited to think aloud.\n- **Pilot study:** 5 skilled grinding and polishing workers, in their factory in Upper Austria.\n- **Main study:** 25 people with a technical background (23 analysed), recruited via the AIT participant pool and among TU Wien students, in the AIT Extended Reality Lab in Vienna.',
-          'Participants completed a pre-survey, a post-task survey after each condition and a semi-structured interview. Of the 30 logged sessions, 28 were included in the final analysis.',
+          'The simulation was built in **Unity** for the **Varjo XR-3** headset, with a 3D-printed pen tracked by an HTC Vive tracker.',
+          'Participants were instructed to inspect and polish as many washbasins as possible in VR in the span of 10 minutes per condition. The order of the conditions was randomized, in a within-subject experimental design, and participants were invited to think aloud. Each participant underwent a propaedeutic demo to familiarize them with the VR setting before starting with the experimental conditions.\n- **Pilot study:** 5 skilled workers from Lottmann, in their factory in Upper Austria.\n- **Main study:** 23 people with a technical background, recruited via the AIT participant pool and among TU Wien students, in the AIT Extended Reality Lab in Vienna.',
+          'For each condition, participant performance was measured in terms of:\n- **Completion time:** measuring how much time (in seconds) participants needed on average to polish and deliver one workpiece across the four conditions.\n- **Number of basins polished and delivered:** counting how many workpieces participants managed to deliver within the fixed timeframe of 10 minutes.\n- **Missed detection ratio:** this quotient was obtained by dividing the number of non-marked defects by the total number of defects generated, thus calculating the proportion of missed spots as a measure of task accuracy.',
+          'Participants completed:\n- **Pre-survey:** Affinity for Technology Interaction (ATI; [Franke et al., 2019](https://ati-scale.org/)), prior experience with industrial machinery (12 types of robots, adapted from Schomakers et al., 2021), and *robot anxiety* and *ethical implications* from TAM Reloaded ([Bröhl et al., 2016](https://link.springer.com/chapter/10.1007/978-3-319-40548-3_16)).\n- **Post-task survey, after each condition:** workload (NASA-TLX; Hart & Staveland, 1988), user experience (UEQ-S; Schrepp et al., 2017), technology acceptance (12 TAM Reloaded factors) and *trust in automation* (one item adapted from Beller et al., 2013). When administering the post-task survey between conditions, anchor points of selected items were reversed to control for habituation.\n- **Semi-structured interview.**',
+          'To conclude, an interview of approximately 15 minutes was conducted, focusing on the following questions:\n- If you imagine collaborating with the robot to polish the surface in the future, which one of the four configurations would you prefer? Why?\n- Could you name a couple of advantages and disadvantages for each of the four conditions?\n- If you imagine that you had the chance to change the position and features of the devices at the workstation, what would this ‘fifth’ configuration look like?',
+          '28 valid cases were included in the final analysis.',
         ],
       },
       {
         title: 'Results',
         short: 'Triangulated data into design guidelines.',
         stack: true,
-        images: ['images/analysis-miro.png', 'images/ait-sample-table.png'],
-        imageAlts: ['Thematic analysis board with coded interview transcripts', 'Pre-survey scores: total sample (N = 28) ATI 4.54, familiarity with robots 1.69, robot anxiety 2.25, ethical implications 2.25; also by factory and laboratory subsample'],
+        images: ['images/analysis-miro.png'],
+        imageAlts: ['Thematic analysis board with coded interview transcripts'],
+        chart: {
+          title: 'Pre-survey results, mean scores',
+          caption: 'SD = standard deviation, Md = median.',
+          groups: [
+            {
+              title: 'Affinity for technology (ATI, 1–6)',
+              max: 6,
+              items: [
+                { label: 'Total sample (N = 28)', value: 4.54, sd: 0.41, md: 5, level: 'high' },
+                { label: 'Factory subsample (N = 5)', value: 4.38, sd: 0.58, md: 5, level: 'mid' },
+                { label: 'Laboratory subsample (N = 23)', value: 4.57, sd: 0.44, md: 5, level: 'mid' },
+              ],
+            },
+            {
+              title: 'Familiarity with robots (1–5)',
+              max: 5,
+              items: [
+                { label: 'Total sample (N = 28)', value: 1.69, sd: 0.26, md: 2, level: 'high' },
+                { label: 'Factory subsample (N = 5)', value: 1.28, sd: 0.14, md: 1, level: 'mid' },
+                { label: 'Laboratory subsample (N = 23)', value: 1.78, sd: 0.29, md: 2, level: 'mid' },
+              ],
+            },
+            {
+              title: 'Robot anxiety (TAM Reloaded, 1–7)',
+              max: 7,
+              items: [
+                { label: 'Total sample (N = 28)', value: 2.25, sd: 1, md: 2, level: 'high' },
+                { label: 'Factory subsample (N = 5)', value: 2, sd: 0.71, md: 2, level: 'mid' },
+                { label: 'Laboratory subsample (N = 23)', value: 2.3, sd: 1.06, md: 2, level: 'mid' },
+              ],
+            },
+            {
+              title: 'Ethical implications (TAM Reloaded, 1–7)',
+              max: 7,
+              items: [
+                { label: 'Total sample (N = 28)', value: 2.25, sd: 1.88, md: 1, level: 'high' },
+                { label: 'Factory subsample (N = 5)', value: 2.2, sd: 1.64, md: 2, level: 'mid' },
+                { label: 'Laboratory subsample (N = 23)', value: 2.26, sd: 1.96, md: 1, level: 'mid' },
+              ],
+            },
+          ],
+        },
         wide: true,
         paragraphs: [
           'We combined task performance in the VR simulation with survey self-reports and a thematic analysis of interview transcripts and observation notes to compare the conditions.',
-          'The sample (29% women, 71% men) was varied in age and generally favourable towards technology.',
+          'The gender distribution was not balanced: 71% of participants identified as male and 29% as female (N = 28). The age distribution was heterogeneous, with a mean of 39 years (SD = 13). The sample was generally favourable towards technology. A high ATI score indicates that the respondent will likely be able to figure out how to use technology autonomously (estimation).',
+          '82.6% of the laboratory participants (N = 23) had previous experience with VR. Such experience was generally positive: a shared appreciation for the immersivity and realism of the virtual experience emerged, except for those who only tried the technology in its early release version and with a lower resolution. Many reported that it is tiring to wear the VR headset for a prolonged time.',
           '**Task performance:** participants were significantly quicker and more productive when working only via the monitor (C4), but its poor resolution hindered careful defect detection. C1 was the best compromise across completion time, delivered items and missed defects.',
-          '**Subjective experience:** none of the four configurations stood out significantly; each had pros and cons, with room for improvement.',
+          '**Subjective experience:** no configuration clearly stood out; each had pros and cons, with room for improvement. Overall user experience and pragmatic quality, the single workload dimensions and technology acceptance did not differ significantly. Significant differences emerged only for hedonic quality, higher in C4 than in C2, and for *trust in automation*, higher in C3 than in C2.',
           'Four design guidelines emerged for the next version:\n- Avoid movement and distributed interaction.\n- Stick to a customizable Mixed Reality solution.\n- Use a mobile monitor with zoom and adjustable brightness, for an overview of the area to polish and remote control of the robot.\n- Use the washbasin as the reference to mark defects, and check it later by touch.',
           'Participants got used to VR quickly and understood the state of the system and their next task. On the downside, 11 of 28 disliked the monitor conditions because of the poor resolution, switching between workpiece and monitor was tiring, and the headset felt heavy.',
           'From this feedback we derived four recommendations for VR user studies in HRI:\n- Make the robot’s intentions transparent.\n- Provide a well-controlled test environment.\n- Keep ergonomics and exhaustion in mind.\n- Make elements easy to distinguish and realistic to look at.',
@@ -522,17 +573,13 @@ export const projects = [
 export const masterHci = {
   title: 'Master in HCI',
   intro: 'Projects I contributed to during my master in Human-Computer Interaction, between Trento and Vienna.',
-  diversity: {
-    title: 'Different countries, diverse teams',
-    text: 'I have worked in different countries, in diverse teams in terms of age, expertise, nationality and personal stories.',
-    places: ['Trento, Italy', 'Vienna, Austria'],
-    dimensions: ['Age', 'Expertise', 'Nationality', 'Personal stories'],
-  },
 };
 
 export const uniProjects = [
   {
     title: 'Unfolding Spaces',
+    image: 'images/unfolding-spaces.png',
+    imageAlt: 'Concept sketch: a phone screen shows virtual trees and a bench in front of a metro station entrance, growing as a sensor counts passers-by',
     subtitle: 'Ideating an AR installation in Vienna',
     university: 'TU Wien — MSc Media and Human-Centered Computing (Erasmus)',
     course: 'Design Thinking — Ideation',
@@ -541,7 +588,7 @@ export const uniProjects = [
     output: 'Research findings, design concept',
     tags: ['Generative research', 'Qualitative UXR', 'Mock-ups'],
     brief:
-      'Group project: AR application for promotion of environmentally friendly actions and of public space use in the Seestadt Aspern suburb in Vienna.',
+      'Group project: AR application for promotion of environmentally friendly actions and of public space use in the [Seestadt Aspern](https://www.seestadt.at/de/aktuelles) suburb in Vienna.',
     steps: [
       { title: 'Explore Seestadt', text: 'On a guided tour we observed a lack of greenery and scarce use of public spaces.' },
       { title: 'Ideate', text: 'An AR system projecting trees and virtual objects to animate the grey area in front of the metro station.' },
@@ -558,31 +605,6 @@ export const uniProjects = [
       'Adoption of design thinking mindset.',
       'Use of multiple research and creative tools.',
       'Problem-solving and team coordination under lockdown limitations.',
-    ],
-  },
-  {
-    title: 'Zoom Fatigue',
-    subtitle: 'Investigating the experience of students attending classes remotely',
-    university: 'University of Trento — MSc Human-Computer Interaction',
-    course: 'Qualitative Research & Participatory Design',
-    role: 'UX researcher in horizontal team',
-    method: 'Qualitative research, participatory design workshop',
-    output: 'Research findings, personas, workshop artefacts',
-    tags: ['Exploratory research', 'Qualitative UXR', 'Participatory design'],
-    brief:
-      'Group project: investigation of college students’ experience with classes on Zoom, and of remedies against Zoom Fatigue.',
-    steps: [
-      { title: 'Define the question', text: 'Zoom Fatigue: discomfort and exhaustion from prolonged use of video-call platforms (Nadler, 2020).' },
-      { title: 'Multimethod research', text: 'Virtual ethnography of 5 venues, 2 interviews per team member, 1 online focus group with 5 students.' },
-      { title: 'Analyse', text: 'Thematic analysis and affinity diagrams: poor wellbeing, decreased productivity, lack of social interactions.' },
-      { title: 'Participatory workshop', text: 'After a pilot, two groups of students turned negative scenarios into better ones.' },
-    ],
-    result:
-      'Design directions from the workshop artefacts, collected in a document for students enrolling in online classes for the first time.',
-    learnings: [
-      'Tried a set of qualitative research techniques.',
-      'Critically reviewed process and output for biases, individually and with my team.',
-      'Facilitated the focus group and co-facilitated the workshop.',
     ],
   },
   {

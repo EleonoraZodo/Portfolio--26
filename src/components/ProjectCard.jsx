@@ -19,6 +19,7 @@ import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import FlagOutlinedIcon from '@mui/icons-material/FlagOutlined';
 import PersonOutlineIcon from '@mui/icons-material/PersonOutline';
 import AutoAwesomeOutlinedIcon from '@mui/icons-material/AutoAwesomeOutlined';
+import RichText from './RichText';
 import { useLang } from '../i18n';
 
 const hoverSx = {
@@ -76,7 +77,7 @@ function OverviewColumn({ icon, label, children }) {
 function Bullets({ items }) {
   return (
     <Box component="ul" sx={{ m: 0, pl: 2.25, '& li': { mb: 0.75, color: 'text.secondary', typography: 'body2', lineHeight: 1.6 } }}>
-      {items.map((t) => <li key={t}>{t}</li>)}
+      {items.map((t) => <li key={t}><RichText text={t} /></li>)}
     </Box>
   );
 }

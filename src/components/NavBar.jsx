@@ -34,7 +34,10 @@ function Logo({ name }) {
       to="/"
       sx={{ display: 'flex', alignItems: 'center', gap: 1.25, color: 'text.primary', textDecoration: 'none' }}
     >
-      <Box sx={{ width: 18, height: 18, borderRadius: '50%', bgcolor: 'primary.main' }} />
+      <Box component="svg" viewBox="0 0 32 32" aria-hidden sx={{ width: 26, height: 26, flexShrink: 0, color: 'primary.main' }}>
+        <circle cx="16" cy="16" r="16" fill="currentColor" />
+        <path d="M20.5 8.8A8.5 8.5 0 1 0 23.2 20.5A6.5 6.5 0 1 1 20.5 8.8Z" fill="#fff" />
+      </Box>
       <Typography sx={{ fontWeight: 600, fontSize: '1.05rem' }}>{name}</Typography>
     </Box>
   );
