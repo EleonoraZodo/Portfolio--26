@@ -651,7 +651,7 @@ export const uniProjects = [
       { title: 'Explore Seestadt', text: 'On a guided tour we observed a lack of greenery and scarce use of public spaces.' },
       { title: 'Ideate', text: 'An AR system projecting trees and virtual objects to animate the grey area in front of the metro station.' },
       { title: 'Literature & experts', text: 'I reviewed literature and interviewed 3 experts of user-centred VR/AR applications on the human factors to consider.' },
-      { title: 'Cultural probes', text: 'Two weekly challenges on sustainable mobility and on the facilities people wished to have around.' },
+      { title: 'Cultural probes', text: 'Two weekly challenges on sustainable mobility and on the facilities residents wished to have around.' },
       { title: 'Personas & scenarios', text: 'User journeys to identify pain points and design directions.' },
       { title: 'Design workshop', text: 'Defined the furniture for the installation and criteria to prevent overcluttering.' },
       { title: 'Design game', text: 'A board game on how it feels to share a virtual space and modify it collectively.' },
@@ -667,7 +667,7 @@ export const uniProjects = [
   },
   {
     title: 'E-learning platform',
-    image: 'images/elearning-platform.jpg',
+    image: 'images/elearning-er-diagram.jpg',
     imageAlt: 'Entity-relationship diagram in Miro: the student, lesson, activity and image entities with their attributes, and the create, read, update and delete actions for each',
     subtitle: 'For pupils with Special Educational Needs',
     university: 'University of Trento — MSc Human-Computer Interaction',

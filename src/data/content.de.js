@@ -471,7 +471,7 @@ export default {
         { title: 'Die Seestadt erkunden', text: 'Bei einer Führung beobachteten wir einen Mangel an Grün und eine geringe Nutzung der öffentlichen Räume.' },
         { title: 'Ideen entwickeln', text: 'Ein AR-System, das Bäume und virtuelle Objekte projiziert, um die graue Fläche vor der U-Bahn-Station zu beleben.' },
         { title: 'Literatur und Fachleute', text: 'Ich habe Literatur ausgewertet und 3 Fachleute für nutzerzentrierte VR/AR-Anwendungen zu den relevanten Human Factors befragt.' },
-        { title: 'Cultural Probes', text: 'Zwei wöchentliche Challenges zu nachhaltiger Mobilität und zu den Einrichtungen, die sich die Menschen in ihrer Nähe wünschen.' },
+        { title: 'Cultural Probes', text: 'Zwei wöchentliche Challenges zu nachhaltiger Mobilität und zu den Einrichtungen, die sich die Anwohnenden in ihrer Nähe wünschen.' },
         { title: 'Personas und Szenarien', text: 'User Journeys, um Schwachstellen und Gestaltungsrichtungen zu finden.' },
         { title: 'Design-Workshop', text: 'Das Mobiliar der Installation festgelegt und Kriterien gegen visuelle Überladung bestimmt.' },
         { title: 'Design-Spiel', text: 'Ein Brettspiel darüber, wie es sich anfühlt, einen virtuellen Raum zu teilen und gemeinsam zu verändern.' },

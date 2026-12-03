@@ -471,7 +471,7 @@ export default {
         { title: 'Esplorare Seestadt', text: 'Durante una visita guidata abbiamo notato la scarsità di verde e un uso ridotto degli spazi pubblici.' },
         { title: 'Ideare', text: 'Un sistema in RA che proietta alberi e oggetti virtuali per animare l’area grigia davanti alla stazione della metro.' },
         { title: 'Letteratura ed esperti', text: 'Ho analizzato la letteratura e intervistato 3 esperti di applicazioni VR/AR centrate sull’utente sui fattori umani da considerare.' },
-        { title: 'Cultural probe', text: 'Due sfide settimanali sulla mobilità sostenibile e sui servizi che le persone vorrebbero avere vicino.' },
+        { title: 'Cultural probe', text: 'Due sfide settimanali sulla mobilità sostenibile e sui servizi che i residenti vorrebbero avere vicino.' },
         { title: 'Personas e scenari', text: 'User journey per individuare criticità e direzioni di design.' },
         { title: 'Workshop di design', text: 'Definiti l’arredo dell’installazione e i criteri per evitare il sovraffollamento visivo.' },
         { title: 'Gioco di design', text: 'Un gioco da tavolo su cosa si prova a condividere uno spazio virtuale e a modificarlo insieme.' },

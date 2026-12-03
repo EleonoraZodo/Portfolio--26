@@ -471,7 +471,7 @@ export default {
         { title: 'Explorar Seestadt', text: 'En una visita guiada observamos falta de zonas verdes y un escaso uso de los espacios públicos.' },
         { title: 'Idear', text: 'Un sistema de RA que proyecta árboles y objetos virtuales para animar la zona gris frente a la estación de metro.' },
         { title: 'Literatura y expertos', text: 'Revisé la literatura y entrevisté a 3 expertos en aplicaciones de RV/RA centradas en el usuario sobre los factores humanos a tener en cuenta.' },
-        { title: 'Sondas culturales', text: 'Dos retos semanales sobre movilidad sostenible y sobre los servicios que la gente querría tener cerca.' },
+        { title: 'Sondas culturales', text: 'Dos retos semanales sobre movilidad sostenible y sobre los servicios que el vecindario querría tener cerca.' },
         { title: 'Personas y escenarios', text: 'Recorridos de usuario para identificar puntos de dolor y líneas de diseño.' },
         { title: 'Taller de diseño', text: 'Definimos el mobiliario de la instalación y criterios para evitar la saturación visual.' },
         { title: 'Juego de diseño', text: 'Un juego de mesa sobre qué se siente al compartir un espacio virtual y modificarlo de forma colectiva.' },
