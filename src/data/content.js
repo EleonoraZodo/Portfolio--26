@@ -221,11 +221,11 @@ export const projects = [
       },
       {
         title: 'Contextual inquiry',
-        short: 'Visited the [LORTEK R&D center](https://www.lortek.es/en), toured the arc welding cells and the destructive testing laboratory, and interviewed a former manual welder.',
+        short: 'Visited the [LORTEK R&D center](https://www.lortek.es/en), shadowed personnel in the arc welding cells and the destructive testing laboratory, and interviewed a former manual welder.',
         image: 'images/corob-cell.jpg',
         imageMaxWidth: 380,
         paragraphs: [
-          'At the [LORTEK R&D centre](https://www.lortek.es/en) (main project partner), I toured the arc welding cells and the laboratory for destructive testing, observing the personnel at work and how the environment influences production. I conducted a semi-structured interview with a former manual welder now working as a robotic welding technician, with the mediation of a junior research engineer who helped with translation from English to Spanish/Euskera (and back) when needed.',
+          'At the [LORTEK R&D centre](https://www.lortek.es/en) (main project partner), I shadowed the personnel in the arc welding cells and in the laboratory for destructive testing, observing how the physical environment shapes production and their interaction with digital tools. The goal was to ground the design of a data-rich interface for the multi-robot cells in field research. I conducted a semi-structured interview with a former manual welder now working as a robotic welding technician, with the mediation of a junior research engineer who helped with translation from English to Spanish/Euskera (and back) when needed.',
           'Open coding surfaced themes such as the shift from tacit craft to data-driven inquiry, gains in safety versus loss of craft challenge, long setups with rigid execution, and upskilling through expert mentorship.',
         ],
       },
@@ -300,7 +300,7 @@ export const projects = [
         short: 'Mapped findings onto autonomy, competence and relatedness; published at NordiCHI ’26.',
         paragraphs: [
           'Findings were triangulated across the three sources and mapped onto autonomy, competence and relatedness through the **METUX framework** (Motivation, Engagement and Thriving in UX; [Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)). METUX describes if and how a technology – and its design – satisfies or frustrates three basic psychological needs: **autonomy**, i.e., experiencing agency and self-endorsement, and feeling in control of one’s actions; **competence**, i.e., feeling capable, effective and able to grow; and **relatedness**, i.e., feeling socially connected and that one belongs. Of its six spheres of technology experience, I focused on three: **adoption**, **interface** and **task**. Three themes stood out:\n- Onboarding and setup are major adoption barriers.\n- Tacit welding expertise and robotics skills are complementary, not interchangeable.\n- Operators want transparency and final authority over AI-based decisions (predictions).',
-          'These became 5 design implications:\n1. Provide onboarding for new operators (tutorial and LLM-powered chatbot).\n2. Enable and guide operators to configure the assembly, in particular in case of new custom batches.\n3. Display essential process parameters and explicit error messages with likely causes & resolution steps (via wizard) based on activity log of expert operators.\n4. Clearly display affordances to override robots’ activity & checkpoints that require operator input over critical decisions.\n5. Involve operators in the training of the ML algorithms via low-code solutions for defect detection and classification.',
+          'These field-grounded findings became 5 design implications:\n1. Provide onboarding for new operators (tutorial and LLM-powered chatbot).\n2. Enable and guide operators to configure the assembly, in particular in case of new custom batches.\n3. Display essential process parameters and explicit error messages with likely causes & resolution steps (via wizard) based on activity log of expert operators.\n4. Clearly display affordances to override robots’ activity & checkpoints that require operator input over critical decisions.\n5. Involve operators in the training of the ML algorithms via low-code solutions for defect detection and classification.',
         ],
       },
       {
@@ -374,13 +374,13 @@ export const projects = [
     process: [
       {
         title: 'Contextual inquiry',
-        short: 'Observed and interviewed craftsmen at work at [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer).',
+        short: 'Shadowed and interviewed craftsmen at work at [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer).',
         stack: true,
         imagesUnderText: 1,
         images: ['images/inquiry.gif', 'images/ait-factory-visit.jpg'],
         imageAlts: ['A worker polishing a washbasin by hand', 'A worker showing the sanding tool next to a washbasin, face pixelated'],
         paragraphs: [
-          'To understand the concrete and situated manual practices of workers responsible for the quality control and refinement of ceramic washbasins, we visited the [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) factory. We observed and interviewed the workers to identify best practices and inherent difficulties involved in the manual task.',
+          'To understand the concrete and situated manual practices of workers responsible for the quality control and refinement of ceramic washbasins, we visited the [Lottmann Sanitär GmbH](https://www.helopal.info/unternehmen/team-lottmann-sanitaer) factory. We shadowed and interviewed the workers to identify best practices and inherent difficulties involved in the manual task, and observed how the physical environment shapes their work. The shop floor is noisy and dirty, so we chose visual feedback over auditory feedback for the interface.',
         ],
       },
       {
@@ -402,7 +402,7 @@ export const projects = [
         imageCaption: 'Preview of C1 (illustrative).',
         paragraphs: [
           'Starting from the task allocation model, I ideated a projection-based interface to mediate the task execution. The human agent (HA) (i.e., the worker) and the robot agent (RA) (i.e., the cobot) collaborate seamlessly still sequentially: 1. The worker marks surface defects with a pen, drawing the perimeter of the area to polish and the trajectory to follow. 2. The robotic system scans the basin and displays the markings it detected via blue rectangles that users can delete. 3. The worker sets/adjusts parameters such as pressure and trajectory and initiates the automated polishing.',
-          'We proposed two mediums differing in terms of resolution and portability: directly on the workpiece vs. on a touchscreen (portable Graphical User Interface), across four configurations:\n- **C1:** mark and edit on the workpiece.\n- **C2:** mark on the workpiece, edit on the touchscreen.\n- **C3:** mark on the touchscreen, edit on the workpiece.\n- **C4:** mark and edit on the touchscreen.',
+          'To design across the digital-physical spectrum, we proposed two mediums differing in terms of resolution and portability: directly on the workpiece vs. on a touchscreen (portable Graphical User Interface), across four configurations:\n- **C1:** mark and edit on the workpiece.\n- **C2:** mark on the workpiece, edit on the touchscreen.\n- **C3:** mark on the touchscreen, edit on the workpiece.\n- **C4:** mark and edit on the touchscreen.',
           'I sketched the configurations digitally with Procreate. Through regular design critiques, I iteratively reviewed and improved the sketched configurations until expert engineers in human-centered computing validated them.',
         ],
       },
@@ -530,7 +530,7 @@ export const projects = [
           ],
         },
         paragraphs: [
-          'We combined task performance in the VR simulation with survey self-reports and a thematic analysis of interview transcripts and observation notes to compare the conditions.',
+          'To compare the conditions and advocate for the end users’ wellbeing, we combined quantitative data (task performance in the VR simulation and post-task survey scores) with qualitative insights (thematic analysis of interview transcripts and observation notes).',
           '**Sample characteristics:** 71% of participants identified as male and 29% as female (N = 28), with a mean age of 39 years (SD = 13). The sample was generally favourable towards technology. Of the laboratory participants (N = 23), 82.6% had used VR before and mostly appreciated its immersion and realism, though many found it tiring to wear the headset for a long time.',
           '**Task performance:** participants were significantly quicker and more productive when working only via the monitor (C4), but its poor resolution hindered careful defect detection. C1 was the best compromise across completion time, delivered items and missed defects.',
           '**Subjective experience:** no configuration clearly stood out; each had pros and cons, with room for improvement. Overall user experience (UX) and pragmatic quality, the single workload dimensions and technology acceptance did not differ significantly. Significant differences emerged only for hedonic quality (UEQ-S, −3 to +3), higher in C4 (M = 1.07) than in C2 (M = 0.63), and for *trust in automation* (1–7), higher in C3 (M = 5.82) than in C2 (M = 5.32).',
