@@ -218,7 +218,7 @@ export default {
       location: 'Viena, Austria',
       summary:
         'Una solución Human-in-the-Loop para semiautomatizar la inspección de calidad y el pulido de lavabos de cerámica, diseñada con y para los trabajadores de planta y evaluada en una simulación de realidad virtual.',
-      role: 'Investigadora júnior en un equipo interdisciplinar',
+      role: 'Investigadora júnior en colaboración humano-robot',
       problem:
         'Inspeccionar la calidad y pulir la superficie de lavabos de cerámica para corregir defectos es una tarea manual físicamente exigente que requiere un conocimiento tácito desarrollado a lo largo de años de práctica. Unas pymes austriacas querían semiautomatizarla con un robot sin dejar de implicar a los operarios expertos.\n¿De qué manera pueden trabajadores y robots ejecutar el proceso de forma colaborativa, segura y eficiente, y que resulte natural?',
       roleDetail: [

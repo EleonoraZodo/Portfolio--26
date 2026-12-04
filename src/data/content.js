@@ -338,7 +338,7 @@ export const projects = [
     cover: 'images/vr-simulation.jpg',
     summary:
       'A Human-in-the-Loop solution to semi-automate the quality inspection and polishing of ceramic washbasins, designed with and for shop-floor workers and evaluated in a VR simulation.',
-    role: 'Junior researcher in an interdisciplinary team',
+    role: 'Junior Researcher in Human-Robot Collaboration',
     methods: 'Mixed methods, worker-centred design, iterative prototyping, VR-based testing',
     output: 'Research findings and design guidelines',
     implementation: {

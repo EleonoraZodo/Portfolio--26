@@ -218,7 +218,7 @@ export default {
       location: 'Vienna, Austria',
       summary:
         'Una soluzione Human-in-the-Loop per semi-automatizzare l’ispezione di qualità e la lucidatura di lavabi in ceramica, progettata con e per gli operai e valutata in una simulazione in realtà virtuale.',
-      role: 'Ricercatrice junior in un team interdisciplinare',
+      role: 'Ricercatrice junior in collaborazione uomo-robot',
       problem:
         'Ispezionare la qualità e lucidare la superficie dei lavabi in ceramica per correggere i difetti è un compito manuale fisicamente faticoso che richiede una conoscenza tacita sviluppata in anni di pratica. Alcune PMI austriache volevano semi-automatizzarlo con un robot mantenendo gli operatori esperti nel processo.\nIn che modo lavoratori e robot possono eseguire il processo in modo collaborativo, sicuro ed efficiente, e che risulti naturale?',
       roleDetail: [

@@ -219,7 +219,7 @@ export default {
       location: 'Vienne, Autriche',
       summary:
         'Une solution Human-in-the-Loop pour semi-automatiser l’inspection qualité et le polissage de lavabos en céramique, conçue avec et pour les ouvriers d’atelier et évaluée dans une simulation en réalité virtuelle.',
-      role: 'Jeune chercheuse au sein d’une équipe interdisciplinaire',
+      role: 'Jeune chercheuse en collaboration humain-robot',
       problem:
         'Inspecter la qualité et polir la surface de lavabos en céramique pour corriger les défauts est une tâche manuelle physiquement éprouvante qui exige un savoir tacite développé au fil d’années de pratique. Des PME autrichiennes voulaient la semi-automatiser avec un robot tout en gardant les opérateurs experts dans la boucle.\nDe quelle manière ouvriers et robots peuvent-ils exécuter le processus ensemble de façon sûre et efficace, et qui paraisse naturelle ?',
       roleDetail: [

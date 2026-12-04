@@ -218,7 +218,7 @@ export default {
       location: 'Wenen, Oostenrijk',
       summary:
         'Een Human-in-the-Loop-oplossing om de kwaliteitsinspectie en het polijsten van keramische wastafels semi-automatisch te maken, ontworpen met en voor werknemers op de werkvloer en geëvalueerd in een VR-simulatie.',
-      role: 'Junior onderzoeker in een interdisciplinair team',
+      role: 'Junior onderzoeker in mens-robotsamenwerking',
       problem:
         'De kwaliteit inspecteren en het oppervlak van keramische wastafels polijsten om defecten te corrigeren is een fysiek belastende handmatige taak die impliciete kennis vereist, ontwikkeld door jarenlange praktijk. Oostenrijkse mkb-bedrijven wilden deze met een robot semi-automatiseren en ervaren operators daarbij betrokken houden.\nOp welke manier kunnen werknemers en robots het proces samen uitvoeren, veilig en efficiënt en op een manier die natuurlijk aanvoelt?',
       roleDetail: [

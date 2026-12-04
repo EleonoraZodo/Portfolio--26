@@ -218,7 +218,7 @@ export default {
       location: 'Wien, Österreich',
       summary:
         'Eine Human-in-the-Loop-Lösung zur Teilautomatisierung von Qualitätsprüfung und Polieren keramischer Waschbecken, mit und für Beschäftigte in der Fertigung gestaltet und in einer VR-Simulation evaluiert.',
-      role: 'Nachwuchsforscherin in einem interdisziplinären Team',
+      role: 'Nachwuchsforscherin im Bereich Mensch-Roboter-Kollaboration',
       problem:
         'Die Qualitätsprüfung und das Polieren der Oberfläche keramischer Waschbecken zur Korrektur von Fehlern sind eine körperlich belastende manuelle Aufgabe, die implizites, über Jahre der Praxis entwickeltes Wissen erfordert. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei erfahrene Bedienpersonen einbinden.\nAuf welche Weise können Beschäftigte und Roboter den Prozess gemeinsam so ausführen, dass er sicher und effizient ist und sich natürlich anfühlt?',
       roleDetail: [
