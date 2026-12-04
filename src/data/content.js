@@ -160,7 +160,7 @@ export const projects = [
     ongoing: true,
     title: "Enhancing Welders' Autonomy and Competence in the Face of Automation",
     subtitle: 'Designing human-machine interfaces to control multi-robot cells for custom arc metal welding',
-    organisation: 'Eindhoven University of Technology (TU/e) — EngD Designing Human-System Interaction',
+    organisation: 'Eindhoven University of Technology (TU/e) — Engineering Doctorate in Designing Human-System Interaction',
     organisationUrl: 'https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/',
     location: 'Eindhoven, Netherlands',
     cover: 'images/corob-cell.jpg',

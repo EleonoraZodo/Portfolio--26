@@ -51,7 +51,7 @@ export default {
       {
         place: 'Eindhoven, Países Bajos',
         when: 'Pasando a una investigación más aplicada…',
-        text: 'Ahora estoy en la recta final de un [doctorado en ingeniería (EngD) Designing Human-System Interaction](https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/) en la TU/e de Eindhoven, y me doy cuenta de que **nunca se deja de aprender**.',
+        text: 'Ahora estoy en la recta final de un [Engineering Doctorate in Designing Human-System Interaction](https://www.tue.nl/en/education/graduate-school/engd-designing-human-system-interaction/) en la TU/e de Eindhoven, y me doy cuenta de que **nunca se deja de aprender**.',
         image: { alt: 'El Evoluon de Eindhoven, con forma de platillo volante, iluminado de azul por la noche' },
       },
     ],
@@ -85,7 +85,7 @@ export default {
       location: 'Eindhoven, Países Bajos',
       summary:
         'Un caso de estudio de diseño con métodos mixtos sobre cómo las células de soldadura multirrobot impulsadas por IA cambiarán el trabajo de los operarios, y cómo las interfaces pueden apoyar su autonomía y competencia en lugar de erosionarlas.',
-      role: 'Doctoranda en ingeniería (EngD)',
+      role: 'Engineering Doctorate (EngD) Trainee',
       funding: {
         before: 'El proyecto COROB (Cooperative robotics powered by AI and data for flexible production cells) está financiado por el programa ',
         linkText: 'Horizon Europe',
