@@ -285,7 +285,7 @@ export const projects = [
         title: 'Focus groups',
         image: 'images/corob-focus-group.jpg',
         nda: 'privacy',
-        short: 'Two online focus groups with 8 experts, using personas and workflow probes.',
+        short: 'Two online focus groups with 8 experts, using user personas and use scenarios.',
         paragraphs: [
           'Attempts to physically visit local welding companies and schools were not successful, so we organized **two online, scenario-based focus groups**:\n- **COROB stakeholders** (30 min): a senior automation engineer, two researchers in digitalisation and robotic control, an IIoT data architect and a software engineer with expertise in anthropology.\n- **External experts** (75 min), recruited via my professional network: a digital transformation consultant in metalworking and former welder, a UX/UI consultant with a PhD in HRI, and a senior HRI scientist.',
           'Participants walked through workflow probes of each cell and four fictional personas, from a senior welder with 30 years of experience to a junior robotics engineer, and discussed where operators would feel in or out of control.',

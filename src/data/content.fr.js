@@ -180,7 +180,7 @@ export default {
         },
         {
           title: 'Focus groups',
-          short: 'Deux focus groups en ligne avec 8 experts, avec personas et sondes de flux de travail.',
+          short: 'Deux focus groups en ligne avec 8 experts, avec des personas utilisateurs et des scénarios d’usage.',
           paragraphs: [
             'Les tentatives de visiter sur place des entreprises de soudage et des écoles locales n’ont pas abouti ; nous avons donc organisé **deux focus groups en ligne fondés sur des scénarios** :\n- **Parties prenantes de COROB** (30 min) : un ingénieur senior en automatisation, deux chercheurs en digitalisation et commande robotique, un architecte de données IIoT et un ingénieur logiciel spécialisé en anthropologie.\n- **Experts externes** (75 min), recrutés via mon réseau professionnel : un consultant en transformation numérique dans la métallurgie et ancien soudeur, un consultant UX/UI titulaire d’un doctorat en HRI et un chercheur senior en HRI.',
             'Les participants ont parcouru des sondes de flux de travail de chaque cellule et quatre personas fictifs, d’un soudeur senior avec 30 ans d’expérience à un jeune ingénieur en robotique, et ont discuté des moments où les opérateurs se sentiraient maîtres ou dépossédés du contrôle.',

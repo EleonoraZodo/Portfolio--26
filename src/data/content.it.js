@@ -179,7 +179,7 @@ export default {
         },
         {
           title: 'Focus group',
-          short: 'Due focus group online con 8 esperti, con personas e workflow probe.',
+          short: 'Due focus group online con 8 esperti, con user personas e scenari d’uso.',
           paragraphs: [
             'I tentativi di visitare di persona aziende di saldatura e scuole locali non hanno avuto successo, quindi abbiamo organizzato **due focus group online basati su scenari**:\n- **Stakeholder di COROB** (30 min): un ingegnere senior dell’automazione, due ricercatori in digitalizzazione e controllo robotico, un architetto dei dati IIoT e un ingegnere del software con competenze in antropologia.\n- **Esperti esterni** (75 min), reclutati tramite la mia rete professionale: un consulente per la trasformazione digitale nel settore metalmeccanico ed ex saldatore, un consulente UX/UI con dottorato in HRI e un ricercatore senior in HRI.',
             'I partecipanti hanno ripercorso i workflow probe di ciascuna cella e quattro personas immaginarie, da un saldatore senior con 30 anni di esperienza a un giovane ingegnere robotico, discutendo di quando gli operatori si sentirebbero o meno al comando.',
