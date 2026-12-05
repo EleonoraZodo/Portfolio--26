@@ -50,7 +50,7 @@ export const story = {
     {
       place: 'Düsseldorf, Germany',
       when: 'At 21, time to leave the nest…',
-      text: 'Thanks to an **Erasmus scholarship**, I completed the last two semesters of my **BSc in Psychological Sciences and Techniques** at Heinrich Heine University and learnt **Deutsch**.',
+      text: 'Thanks to an **Erasmus scholarship**, I completed the 3rd semester of my **BSc in Psychological Sciences and Techniques** at Heinrich Heine University and learnt **Deutsch**.',
       image: {
         src: 'images/story-duesseldorf.jpg',
         alt: 'Glass ball reflecting the Düsseldorf skyline and Rheinturm at sunset',
@@ -197,15 +197,15 @@ export const projects = [
     background: [
       {
         label: 'Context',
-        text: '[COROB](https://corob-project.eu/), an EU Horizon Europe project developing two AI-powered multi-robot cells: jigless arc welding (GMAW) and tool repair via wire arc additive manufacturing (WAAM). Within the consortium, [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) leads the human-centred UX design and evaluation.',
+        text: '[COROB](https://corob-project.eu/), an EU Horizon Europe project developing two AI-powered multi-robot cells: jigless arc welding (GMAW) and tool repair via wire arc additive manufacturing (WAAM). Within the consortium, [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) led the human-centred UX design and evaluation of the COROB digital platform.',
       },
       {
         label: 'Project scope',
-        text: 'Explore how the adoption of the robots will reshape operators’ work practices, and how intentionally designed interfaces can support their basic psychological needs.',
+        text: 'Explore how the adoption of the robots will reshape operators’ manual work practices, and how intentionally designed interfaces can support their basic psychological needs.',
       },
       {
         label: 'Method',
-        text: 'Design Case Study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) with mixed methods, analysed inductively and through the METUX framework.',
+        text: 'Design Case Study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) with mixed methods, analysed inductively and deductively through the [METUX framework](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1).',
       },
     ],
     process: [
@@ -602,7 +602,7 @@ export const projects = [
         short: 'Wireframes in Miro, reviewed with the internal team and external stakeholders.',
         image: 'images/corelab-wireframes.jpg',
         paragraphs: [
-          'Together with the junior visual designer, I created wireframes of webpages in Miro. We progressively reviewed and adjusted the prototypes according to the stakeholders’ feedback.',
+          'Together with the junior visual designer, I created wireframes of webpages in a [Miro board](https://miro.com/). We progressively reviewed and adjusted the prototypes according to the stakeholders’ feedback.',
         ],
       },
       {

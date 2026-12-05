@@ -27,7 +27,7 @@ export default {
       {
         place: 'Düsseldorf, Alemania',
         when: 'A los 21, hora de dejar el nido…',
-        text: 'Gracias a una **beca Erasmus**, cursé los dos últimos semestres de mi **grado en Ciencias y Técnicas Psicológicas** en la Universidad Heinrich Heine y aprendí **alemán**.',
+        text: 'Gracias a una **beca Erasmus**, cursé el 3.º semestre de mi **grado en Ciencias y Técnicas Psicológicas** en la Universidad Heinrich Heine y aprendí **alemán**.',
         image: { alt: 'Una bola de cristal que refleja el perfil de Düsseldorf y la Rheinturm al atardecer' },
       },
       {
@@ -105,9 +105,9 @@ export default {
         'Módulo de interfaz low-code para entrenar modelos de ML para la detección de defectos (concepto).',
       ],
       background: [
-        { label: 'Contexto', text: '[COROB](https://corob-project.eu/), un proyecto europeo Horizon Europe que desarrolla dos células multirrobot impulsadas por IA: soldadura por arco sin utillaje (GMAW) y reparación de herramientas mediante fabricación aditiva por arco e hilo (WAAM). Dentro del consorcio, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) lidera el diseño y la evaluación de la UX centrados en las personas.' },
-        { label: 'Alcance del proyecto', text: 'Explorar cómo la adopción de los robots transformará las prácticas de trabajo de los operarios y cómo unas interfaces diseñadas con intención pueden apoyar sus necesidades psicológicas básicas.' },
-        { label: 'Método', text: 'Caso de estudio de diseño ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) con métodos mixtos, analizado de forma inductiva y a través del marco METUX.' },
+        { label: 'Contexto', text: '[COROB](https://corob-project.eu/), un proyecto europeo Horizon Europe que desarrolla dos células multirrobot impulsadas por IA: soldadura por arco sin utillaje (GMAW) y reparación de herramientas mediante fabricación aditiva por arco e hilo (WAAM). Dentro del consorcio, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) lideró el diseño y la evaluación de la UX centrados en las personas de la plataforma digital COROB.' },
+        { label: 'Alcance del proyecto', text: 'Explorar cómo la adopción de los robots transformará las prácticas de trabajo manual de los operarios y cómo unas interfaces diseñadas con intención pueden apoyar sus necesidades psicológicas básicas.' },
+        { label: 'Método', text: 'Caso de estudio de diseño ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) con métodos mixtos, analizado de forma inductiva y deductiva a través del [marco METUX](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1).' },
       ],
       process: [
         {
@@ -427,7 +427,7 @@ export default {
           title: 'Diseño iterativo',
           short: 'Wireframes en Miro, revisados con el equipo interno y los stakeholders externos.',
           paragraphs: [
-            'Junto con el diseñador visual júnior, creé wireframes de páginas web en Miro. Fuimos revisando y ajustando los prototipos según el feedback de los stakeholders.',
+            'Junto con el diseñador visual júnior, creé wireframes de páginas web en un [tablero de Miro](https://miro.com/). Fuimos revisando y ajustando los prototipos según el feedback de los stakeholders.',
           ],
         },
         {

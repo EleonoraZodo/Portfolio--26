@@ -27,7 +27,7 @@ export default {
       {
         place: 'Düsseldorf, Duitsland',
         when: 'Op mijn 21e, tijd om uit te vliegen…',
-        text: 'Dankzij een **Erasmusbeurs** volgde ik de laatste twee semesters van mijn **bachelor Psychologische Wetenschappen en Technieken** aan de Heinrich-Heine-Universiteit en leerde ik **Duits**.',
+        text: 'Dankzij een **Erasmusbeurs** volgde ik het 3e semester van mijn **bachelor Psychologische Wetenschappen en Technieken** aan de Heinrich-Heine-Universiteit en leerde ik **Duits**.',
         image: { alt: 'Een glazen bol die de skyline van Düsseldorf en de Rheinturm bij zonsondergang weerspiegelt' },
       },
       {
@@ -105,9 +105,9 @@ export default {
         'Low-code-interfacemodule om ML-modellen voor defectdetectie te trainen (concept).',
       ],
       background: [
-        { label: 'Context', text: '[COROB](https://corob-project.eu/), een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM). Binnen het consortium leidt de [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) het mensgerichte UX-ontwerp en de evaluatie ervan.' },
-        { label: 'Projectscope', text: 'Onderzoeken hoe de invoering van de robots de werkpraktijk van operators zullen veranderen, en hoe bewust ontworpen interfaces hun psychologische basisbehoeften kunnen ondersteunen.' },
-        { label: 'Methode', text: 'Ontwerpgerichte casestudy ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) met gemengde methoden, inductief geanalyseerd en via het METUX-raamwerk.' },
+        { label: 'Context', text: '[COROB](https://corob-project.eu/), een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM). Binnen het consortium leidde de [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) het mensgerichte UX-ontwerp en de evaluatie van het digitale COROB-platform.' },
+        { label: 'Projectscope', text: 'Onderzoeken hoe de invoering van de robots de handmatige werkpraktijk van operators zal veranderen, en hoe bewust ontworpen interfaces hun psychologische basisbehoeften kunnen ondersteunen.' },
+        { label: 'Methode', text: 'Ontwerpgerichte casestudy ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) met gemengde methoden, inductief en deductief geanalyseerd via het [METUX-raamwerk](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1).' },
       ],
       process: [
         {
@@ -427,7 +427,7 @@ export default {
           title: 'Iteratief ontwerp',
           short: 'Wireframes in Miro, besproken met het interne team en externe stakeholders.',
           paragraphs: [
-            'Samen met de junior visual designer maakte ik wireframes van webpagina’s in Miro. We bespraken de prototypes stap voor stap en pasten ze aan op basis van de feedback van de stakeholders.',
+            'Samen met de junior visual designer maakte ik wireframes van webpagina’s in een [Miro-board](https://miro.com/). We bespraken de prototypes stap voor stap en pasten ze aan op basis van de feedback van de stakeholders.',
           ],
         },
         {

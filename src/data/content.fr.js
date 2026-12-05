@@ -28,7 +28,7 @@ export default {
       {
         place: 'Düsseldorf, Allemagne',
         when: 'À 21 ans, l’heure de quitter le nid…',
-        text: 'Grâce à une **bourse Erasmus**, j’ai suivi les deux derniers semestres de ma **licence en sciences et techniques psychologiques** à l’Université Heinrich Heine et j’ai appris l’**allemand**.',
+        text: 'Grâce à une **bourse Erasmus**, j’ai suivi le 3e semestre de ma **licence en sciences et techniques psychologiques** à l’Université Heinrich Heine et j’ai appris l’**allemand**.',
         image: { alt: 'Une boule de verre reflétant les toits de Düsseldorf et la Rheinturm au coucher du soleil' },
       },
       {
@@ -106,9 +106,9 @@ export default {
         'Module d’interface low-code pour entraîner des modèles de ML à la détection de défauts (concept).',
       ],
       background: [
-        { label: 'Contexte', text: '[COROB](https://corob-project.eu/), un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM). Au sein du consortium, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) pilote la conception et l’évaluation UX centrées sur l’humain.' },
-        { label: 'Périmètre du projet', text: 'Explorer comment l’adoption des robots va transformer les pratiques de travail des opérateurs, et comment des interfaces conçues avec intention peuvent soutenir leurs besoins psychologiques fondamentaux.' },
-        { label: 'Méthode', text: 'Étude de cas de conception ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) à méthodes mixtes, analysée de manière inductive et à travers le cadre METUX.' },
+        { label: 'Contexte', text: '[COROB](https://corob-project.eu/), un projet européen Horizon Europe qui développe deux cellules multi-robots pilotées par l’IA : le soudage à l’arc sans gabarit (GMAW) et la réparation d’outils par fabrication additive arc-fil (WAAM). Au sein du consortium, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) a piloté la conception et l’évaluation UX centrées sur l’humain de la plateforme numérique COROB.' },
+        { label: 'Périmètre du projet', text: 'Explorer comment l’adoption des robots va transformer les pratiques de travail manuel des opérateurs, et comment des interfaces conçues avec intention peuvent soutenir leurs besoins psychologiques fondamentaux.' },
+        { label: 'Méthode', text: 'Étude de cas de conception ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) à méthodes mixtes, analysée de manière inductive et déductive à travers le [cadre METUX](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1).' },
       ],
       process: [
         {
@@ -428,7 +428,7 @@ export default {
           title: 'Conception itérative',
           short: 'Wireframes dans Miro, revus avec l’équipe interne et les parties prenantes externes.',
           paragraphs: [
-            'Avec le jeune designer graphique, j’ai créé des wireframes de pages web dans Miro. Nous avons progressivement revu et ajusté les prototypes selon les retours des parties prenantes.',
+            'Avec le jeune designer graphique, j’ai créé des wireframes de pages web dans un [tableau Miro](https://miro.com/). Nous avons progressivement revu et ajusté les prototypes selon les retours des parties prenantes.',
           ],
         },
         {

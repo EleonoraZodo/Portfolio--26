@@ -27,7 +27,7 @@ export default {
       {
         place: 'Düsseldorf, Deutschland',
         when: 'Mit 21 Zeit, das Nest zu verlassen…',
-        text: 'Dank eines **Erasmus-Stipendiums** habe ich die letzten zwei Semester meines **Bachelors in Psychologischen Wissenschaften und Techniken** an der Heinrich-Heine-Universität absolviert und **Deutsch** gelernt.',
+        text: 'Dank eines **Erasmus-Stipendiums** habe ich das 3. Semester meines **Bachelors in Psychologischen Wissenschaften und Techniken** an der Heinrich-Heine-Universität absolviert und **Deutsch** gelernt.',
         image: { alt: 'Eine Glaskugel, in der sich die Düsseldorfer Skyline und der Rheinturm bei Sonnenuntergang spiegeln' },
       },
       {
@@ -105,9 +105,9 @@ export default {
         'Low-Code-Interface-Modul zum Trainieren von ML-Modellen für die Fehlererkennung (Konzept).',
       ],
       background: [
-        { label: 'Kontext', text: '[COROB](https://corob-project.eu/), ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM). Im Konsortium leitet die [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) das menschzentrierte UX-Design und dessen Evaluation.' },
-        { label: 'Projektumfang', text: 'Untersuchen, wie die Einführung der Roboter die Arbeitspraxis von Bedienern verändern werden und wie bewusst gestaltete Schnittstellen ihre psychologischen Grundbedürfnisse unterstützen können.' },
-        { label: 'Methode', text: 'Design-Fallstudie ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) mit gemischten Methoden, induktiv und mithilfe des METUX-Modells ausgewertet.' },
+        { label: 'Kontext', text: '[COROB](https://corob-project.eu/), ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM). Im Konsortium leitete die [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) das menschzentrierte UX-Design und die Evaluation der digitalen COROB-Plattform.' },
+        { label: 'Projektumfang', text: 'Untersuchen, wie die Einführung der Roboter die manuelle Arbeitspraxis von Bedienern verändern wird und wie bewusst gestaltete Schnittstellen ihre psychologischen Grundbedürfnisse unterstützen können.' },
+        { label: 'Methode', text: 'Design-Fallstudie ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) mit gemischten Methoden, induktiv und deduktiv mithilfe des [METUX-Modells](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1) ausgewertet.' },
       ],
       process: [
         {
@@ -427,7 +427,7 @@ export default {
           title: 'Iterative Gestaltung',
           short: 'Wireframes in Miro, mit dem internen Team und externen Stakeholdern abgestimmt.',
           paragraphs: [
-            'Gemeinsam mit dem Junior Visual Designer habe ich Wireframes für Webseiten in Miro erstellt. Wir überprüften die Prototypen schrittweise und passten sie nach dem Feedback der Stakeholder an.',
+            'Gemeinsam mit dem Junior Visual Designer habe ich Wireframes für Webseiten in einem [Miro-Board](https://miro.com/) erstellt. Wir überprüften die Prototypen schrittweise und passten sie nach dem Feedback der Stakeholder an.',
           ],
         },
         {

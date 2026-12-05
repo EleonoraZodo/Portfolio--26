@@ -27,7 +27,7 @@ export default {
       {
         place: 'Düsseldorf, Germania',
         when: 'A 21 anni, è ora di lasciare il nido…',
-        text: 'Grazie a una **borsa Erasmus**, ho frequentato gli ultimi due semestri della mia **laurea triennale in Scienze e Tecniche Psicologiche** all’Università Heinrich Heine e ho imparato il **tedesco**.',
+        text: 'Grazie a una **borsa Erasmus**, ho frequentato il 3° semestre della mia **laurea triennale in Scienze e Tecniche Psicologiche** all’Università Heinrich Heine e ho imparato il **tedesco**.',
         image: { alt: 'Una sfera di vetro che riflette lo skyline di Düsseldorf e la Rheinturm al tramonto' },
       },
       {
@@ -105,9 +105,9 @@ export default {
         'Modulo di interfaccia low-code per addestrare modelli di ML per il rilevamento dei difetti (concept).',
       ],
       background: [
-        { label: 'Contesto', text: '[COROB](https://corob-project.eu/), un progetto europeo Horizon Europe che sviluppa due celle multi-robot basate sull’IA: saldatura ad arco senza attrezzature di fissaggio (GMAW) e riparazione di utensili tramite produzione additiva ad arco e filo (WAAM). All’interno del consorzio, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) guida il design e la valutazione della UX centrati sulla persona.' },
-        { label: 'Ambito del progetto', text: 'Esplorare come l’adozione dei robot trasformerà le pratiche di lavoro degli operatori, e come interfacce progettate con intenzione possano sostenerne i bisogni psicologici di base.' },
-        { label: 'Metodo', text: 'Caso studio di design ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) a metodi misti, analizzato in modo induttivo e attraverso il framework METUX.' },
+        { label: 'Contesto', text: '[COROB](https://corob-project.eu/), un progetto europeo Horizon Europe che sviluppa due celle multi-robot basate sull’IA: saldatura ad arco senza attrezzature di fissaggio (GMAW) e riparazione di utensili tramite produzione additiva ad arco e filo (WAAM). All’interno del consorzio, la [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) ha guidato il design e la valutazione della UX centrati sulla persona della piattaforma digitale COROB.' },
+        { label: 'Ambito del progetto', text: 'Esplorare come l’adozione dei robot trasformerà le pratiche di lavoro manuale degli operatori, e come interfacce progettate con intenzione possano sostenerne i bisogni psicologici di base.' },
+        { label: 'Metodo', text: 'Caso studio di design ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) a metodi misti, analizzato in modo induttivo e deduttivo attraverso il [framework METUX](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1).' },
       ],
       process: [
         {
@@ -427,7 +427,7 @@ export default {
           title: 'Design iterativo',
           short: 'Wireframe in Miro, rivisti con il team interno e gli stakeholder esterni.',
           paragraphs: [
-            'Insieme al visual designer junior ho realizzato i wireframe delle pagine web in Miro. Abbiamo rivisto e adattato progressivamente i prototipi in base al feedback degli stakeholder.',
+            'Insieme al visual designer junior ho realizzato i wireframe delle pagine web su una [board Miro](https://miro.com/). Abbiamo rivisto e adattato progressivamente i prototipi in base al feedback degli stakeholder.',
           ],
         },
         {
