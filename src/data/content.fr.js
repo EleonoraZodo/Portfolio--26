@@ -113,6 +113,7 @@ export default {
       process: [
         {
           title: 'Revue de la littérature scientifique et de la documentation des procédés',
+          imageCaption: 'Cartographie des dispositifs edge pour en déduire la répartition des tâches et le workflow utilisateur.',
           short: 'Cartographie de la répartition des tâches entre l’opérateur et le système robotique, en tenant compte de leurs compétences et limites respectives au regard des procédés à automatiser (GMAW et WAAM).',
           paragraphs: [
             'J’ai étudié la documentation du projet COROB pour cartographier les fonctionnalités et les contraintes des deux cellules à leur niveau de maturité technologique (TRL) visé. L’objectif était de cerner le rôle des soudeurs en tant que futurs early adopters de la technologie et d’identifier les compétences nécessaires pour configurer, surveiller et contrôler la qualité finale des procédés automatisés, ainsi que les fonctionnalités que l’interface devrait intégrer pour faciliter le contrôle des procédés.',

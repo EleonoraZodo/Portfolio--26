@@ -390,6 +390,9 @@ export default function ProjectDetail() {
                   <Grid size={{ xs: 12, md: 6 }}>
                     <Box sx={{ maxWidth: step.imageMaxWidth || 'none', mx: 'auto' }}>
                       <Figure src={images[0]} alt={step.imageAlt || step.title} />
+                      {step.imageCaption && (
+                        <Typography component="figcaption" variant="body2" color="text.secondary" sx={{ mt: 1 }}>{step.imageCaption}</Typography>
+                      )}
                       {step.nda && (
                         <Stack direction="row" spacing={0.75} alignItems="flex-start" sx={{ mt: 1, color: "text.secondary" }}>
                           <LockOutlinedIcon sx={{ fontSize: 16, mt: "2px" }} />

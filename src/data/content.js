@@ -212,6 +212,7 @@ export const projects = [
       {
         title: 'Review of academic literature and of process documentation',
         image: 'images/corob-workflow.jpg',
+        imageCaption: 'Mapping of edge devices to derive task allocation and user workflow.',
         nda: true,
         short: 'Mapped the task allocation between the human operator and the robotic system, taking into account their respective skills and limitations relative to the processes to automate (GMAW and WAAM).',
         paragraphs: [
