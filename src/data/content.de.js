@@ -107,7 +107,7 @@ export default {
       background: [
         { label: 'Kontext', text: '[COROB](https://corob-project.eu/), ein EU-Projekt im Rahmen von Horizon Europe, das zwei KI-gestützte Mehrroboterzellen entwickelt: vorrichtungsfreies Lichtbogenschweißen (GMAW) und Werkzeugreparatur durch drahtbasierte additive Fertigung (WAAM). Im Konsortium leitete die [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) das menschzentrierte UX-Design und die Evaluation der digitalen COROB-Plattform.' },
         { label: 'Projektumfang', text: 'Untersuchen, wie die Einführung der Roboter die manuelle Arbeitspraxis von Bedienern verändern wird und wie bewusst gestaltete Schnittstellen ihre psychologischen Grundbedürfnisse unterstützen können.' },
-        { label: 'Methode', text: 'Design-Fallstudie ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) mit gemischten Methoden, induktiv und deduktiv mithilfe des [METUX-Modells](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1) ausgewertet.' },
+        { label: 'Methode', text: 'Design-Fallstudie ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) mit gemischten Methoden, induktiv und deduktiv mithilfe des METUX-Modells ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)) ausgewertet.' },
       ],
       process: [
         {
@@ -123,8 +123,8 @@ export default {
           title: 'Contextual Inquiry',
           short: 'Besuch des [F&E-Zentrums von LORTEK](https://www.lortek.es/en): Shadowing des Personals in den Lichtbogenschweißzellen und im Labor für zerstörende Prüfung sowie Interview mit einem ehemaligen Handschweißer.',
           paragraphs: [
-            'Im [F&E-Zentrum von LORTEK](https://www.lortek.es/en), dem Hauptprojektpartner, habe ich das Personal in den Lichtbogenschweißzellen und im Labor für zerstörende Prüfung bei der Arbeit begleitet (Shadowing) und beobachtet, wie die physische Umgebung die Produktion und den Umgang mit digitalen Werkzeugen prägt. Ziel war es, die Gestaltung einer datenreichen Benutzeroberfläche für die Multi-Roboter-Zellen in der Feldforschung zu verankern. Ich habe ein halbstrukturiertes Interview mit einem ehemaligen Handschweißer geführt, der heute als Techniker für Roboterschweißen arbeitet; ein Junior-Forschungsingenieur half bei Bedarf beim Übersetzen zwischen Englisch und Spanisch/Euskera.',
-            'Offenes Kodieren brachte Themen hervor wie den Wandel von implizitem Handwerkswissen zu datengestütztem Vorgehen, mehr Sicherheit gegenüber dem Verlust handwerklicher Herausforderung, lange Einrichtzeiten bei starrer Ausführung und Weiterqualifizierung durch Mentoring von Fachleuten.',
+            'Im [F&E-Zentrum von LORTEK](https://www.lortek.es/en), dem Hauptprojektpartner, habe ich das Personal in den Lichtbogenschweißzellen und im Labor für zerstörende Prüfung bei der Arbeit begleitet (Shadowing) und beobachtet, wie die physische Umgebung die Produktion und den Umgang mit digitalen Werkzeugen prägt. Ziel war es zu verstehen, was der Übergang von manuellen zu automatisierten Fertigungsprozessen mit sich bringt, und die Gestaltung einer datenreichen Benutzeroberfläche für die Multi-Roboter-Zellen in der Feldforschung zu verankern. Ich habe ein halbstrukturiertes Interview mit einem ehemaligen Handschweißer geführt, der heute als Techniker für Roboterschweißen arbeitet; ein Junior-Forschungsingenieur half bei Bedarf beim Übersetzen zwischen Englisch und Spanisch/Euskera.',
+            'Offenes Kodieren brachte Themen hervor wie den Wandel von implizitem Handwerkswissen zu datengestütztem Vorgehen, mehr Sicherheit und Produktivität gegenüber dem Verlust von Handwerkskunst, die Hürde zeitaufwendiger Einrichtung und starrer Montageausführung sowie Weiterqualifizierung durch Mentoring von Automatisierungsfachleuten.',
           ],
         },
         {

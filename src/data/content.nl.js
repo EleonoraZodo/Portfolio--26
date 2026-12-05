@@ -107,7 +107,7 @@ export default {
       background: [
         { label: 'Context', text: '[COROB](https://corob-project.eu/), een EU Horizon Europe-project dat twee AI-gestuurde cellen met meerdere robots ontwikkelt: mallenvrij booglassen (GMAW) en gereedschapsreparatie via wire arc additive manufacturing (WAAM). Binnen het consortium leidde de [TU/e](https://corob-project.eu/2024/08/19/meet-the-consortium-eindhoven-university-of-technology-tu-e/) het mensgerichte UX-ontwerp en de evaluatie van het digitale COROB-platform.' },
         { label: 'Projectscope', text: 'Onderzoeken hoe de invoering van de robots de handmatige werkpraktijk van operators zal veranderen, en hoe bewust ontworpen interfaces hun psychologische basisbehoeften kunnen ondersteunen.' },
-        { label: 'Methode', text: 'Ontwerpgerichte casestudy ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) met gemengde methoden, inductief en deductief geanalyseerd via het [METUX-raamwerk](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1).' },
+        { label: 'Methode', text: 'Ontwerpgerichte casestudy ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) met gemengde methoden, inductief en deductief geanalyseerd via het METUX-raamwerk ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).' },
       ],
       process: [
         {
@@ -123,8 +123,8 @@ export default {
           title: 'Contextueel onderzoek',
           short: 'Bezoek aan het [R&D-centrum van LORTEK](https://www.lortek.es/en): personeel geschaduwd in de booglascellen en het laboratorium voor destructief onderzoek, en interview met een voormalig handmatig lasser.',
           paragraphs: [
-            'In het [R&D-centrum van LORTEK](https://www.lortek.es/en), de belangrijkste projectpartner, schaduwde ik het personeel in de booglascellen en het laboratorium voor destructief onderzoek en observeerde ik hoe de fysieke omgeving de productie en hun interactie met digitale tools vormgeeft. Het doel was om het ontwerp van een datarijke interface voor de multirobotcellen te verankeren in veldonderzoek. Ik hield een semigestructureerd interview met een voormalig handmatig lasser die nu als technicus robotlassen werkt, bemiddeld door een junior research engineer die waar nodig hielp vertalen tussen Engels en Spaans/Baskisch.',
-            'Open codering bracht thema’s aan het licht zoals de verschuiving van impliciet vakmanschap naar datagedreven onderzoek, meer veiligheid tegenover minder vakmatige uitdaging, lange voorbereiding met een starre uitvoering, en bijscholing via mentorschap door experts.',
+            'In het [R&D-centrum van LORTEK](https://www.lortek.es/en), de belangrijkste projectpartner, schaduwde ik het personeel in de booglascellen en het laboratorium voor destructief onderzoek en observeerde ik hoe de fysieke omgeving de productie en hun interactie met digitale tools vormgeeft. Het doel was om te begrijpen wat de overgang van handmatige naar geautomatiseerde productieprocessen met zich meebracht en om het ontwerp van een datarijke interface voor de multirobotcellen te verankeren in veldonderzoek. Ik hield een semigestructureerd interview met een voormalig handmatig lasser die nu als technicus robotlassen werkt, bemiddeld door een junior research engineer die waar nodig hielp vertalen tussen Engels en Spaans/Baskisch.',
+            'Open codering bracht thema’s aan het licht zoals de verschuiving van impliciet vakmanschap naar datagedreven onderzoek, meer veiligheid en productiviteit tegenover verlies van vakmanschap, de drempel van een tijdrovende voorbereiding en een starre uitvoering van de assemblage, en bijscholing via mentorschap door automatiseringsexperts.',
           ],
         },
         {

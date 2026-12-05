@@ -205,7 +205,7 @@ export const projects = [
       },
       {
         label: 'Method',
-        text: 'Design Case Study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) with mixed methods, analysed inductively and deductively through the [METUX framework](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1).',
+        text: 'Design Case Study ([Wulf et al., 2011](https://doi.org/10.1145/1958824.1958902)) with mixed methods, analysed inductively and deductively through the METUX framework ([Peters & Hollanek, 2025](https://dl.acm.org/doi/10.14236/ewic/BCSHCI2025.1)).',
       },
     ],
     process: [
@@ -226,8 +226,8 @@ export const projects = [
         image: 'images/corob-cell.jpg',
         imageMaxWidth: 380,
         paragraphs: [
-          'At the [LORTEK R&D centre](https://www.lortek.es/en) (main project partner), I shadowed the personnel in the arc welding cells and in the laboratory for destructive testing, observing how the physical environment shapes production and their interaction with digital tools. The goal was to ground the design of a data-rich interface for the multi-robot cells in field research. I conducted a semi-structured interview with a former manual welder now working as a robotic welding technician, with the mediation of a junior research engineer who helped with translation from English to Spanish/Euskera (and back) when needed.',
-          'Open coding surfaced themes such as the shift from tacit craft to data-driven inquiry, gains in safety versus loss of craft challenge, long setups with rigid execution, and upskilling through expert mentorship.',
+          'At the [LORTEK R&D centre](https://www.lortek.es/en) (main project partner), I shadowed the personnel in the arc welding cells and in the laboratory for destructive testing, observing how the physical environment shapes production and their interaction with digital tools. The goal was to understand what the transition from manual to automated manufacturing processes entailed and to ground the design of a data-rich interface for the multi-robot cells in field research. I conducted a semi-structured interview with a former manual welder now working as a robotic welding technician, with the mediation of a junior research engineer who helped with translation from English to Spanish/Euskera (and back) when needed.',
+          'Open coding surfaced themes such as the shift from tacit craft to data-driven inquiry, gains in safety and productivity versus loss of craftsmanship, the barrier of time-consuming set-up and rigid assembly execution, and upskilling via mentorship of automation experts.',
         ],
       },
       {
