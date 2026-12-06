@@ -309,7 +309,6 @@ export const projects = [
         short: 'Mock-up of the COROB digital platform (HMI).',
         stack: true,
         imagesRight: true,
-        nda: true,
         images: ['images/corob-qa-main.png', 'images/corob-qa-dataset.png', 'images/corob-qa-performance.png'],
         paragraphs: [
           'In parallel with the user research that framed the anticipated user experience (UX), we worked on the **mock-up of the web-based interface**. Credits to [Yuanyuan Wu](https://www.linkedin.com/in/yuanyuan-wu-974a79301/), who developed the design system as part of her Final Master Project at TU/e Industrial Design.',
