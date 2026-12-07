@@ -221,7 +221,7 @@ export default {
         'Una soluzione Human-in-the-Loop per semi-automatizzare l’ispezione di qualità e la lucidatura di lavabi in ceramica, progettata con e per gli operai e valutata in una simulazione in realtà virtuale.',
       role: 'Ricercatrice junior in collaborazione uomo-robot',
       problem:
-        'Ispezionare la qualità e lucidare la superficie dei lavabi in ceramica per correggere i difetti è un compito manuale fisicamente faticoso che richiede una conoscenza tacita sviluppata in anni di pratica. Alcune PMI austriache volevano semi-automatizzarlo con un robot mantenendo gli operatori esperti nel processo.\nIn che modo lavoratori e robot possono eseguire il processo in modo collaborativo, sicuro ed efficiente, e che risulti naturale?',
+        'Ispezionare la qualità e lucidare la superficie dei lavabi in ceramica per correggere i difetti è un compito manuale fisicamente faticoso che richiede una conoscenza tacita sviluppata in anni di pratica. Alcune PMI austriache volevano semi-automatizzarlo con un robot mantenendo gli operatori esperti nel processo.\nIn che modo lavoratori e robot possono eseguire il compito manuale in modo collaborativo, sicuro ed efficiente, e che risulti naturale?',
       roleDetail: [
         'Ho partecipato alla contextual inquiry con gli utenti finali.',
         'Ho contribuito a modellare il nuovo scenario di attività umano-robot.',
@@ -229,9 +229,9 @@ export default {
         'Ho contribuito allo studio con utenti in VR e all’analisi dei dati.',
       ],
       outcomes: [
-        'Un modello di allocazione dei compiti basato sulla pratica originale e sull’ambiente operativo degli operai in reparto.',
+        'Un modello di allocazione dei compiti basato sulla pratica originale e compatibile con l’ambiente operativo degli operai in reparto.',
         'Quattro configurazioni d’interfaccia per mediare la collaborazione uomo-robot, confrontate come quattro condizioni in un esperimento within-subject in VR (N = 28).',
-        'Linee guida di design triangolate per la fase di sviluppo successiva.',
+        'Analisi dei risultati per individuare la configurazione d’interfaccia ottimale e orientarne lo sviluppo futuro.',
       ],
       background: [
         { label: 'Contesto', text: 'Progetto faro sull’automazione di processi di produzione su misura, in collaborazione con PMI austriache.' },
@@ -316,7 +316,7 @@ export default {
               },
             ],
           },
-          bottomImage: { caption: 'Codifica aperta delle trascrizioni verbatim dell’intervista semi-strutturata finale.' },
+          bottomImage: { caption: 'Codifica aperta delle trascrizioni verbatim delle interviste post-compito.' },
           postChart: {
             title: 'Risultati del questionario dopo ogni condizione, medie',
             subtitle: 'N = 28. I partecipanti hanno compilato il questionario dopo ognuna delle quattro condizioni.',

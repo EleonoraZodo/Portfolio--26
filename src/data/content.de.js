@@ -221,7 +221,7 @@ export default {
         'Eine Human-in-the-Loop-Lösung zur Teilautomatisierung von Qualitätsprüfung und Polieren keramischer Waschbecken, mit und für Beschäftigte in der Fertigung gestaltet und in einer VR-Simulation evaluiert.',
       role: 'Nachwuchsforscherin im Bereich Mensch-Roboter-Kollaboration',
       problem:
-        'Die Qualitätsprüfung und das Polieren der Oberfläche keramischer Waschbecken zur Korrektur von Fehlern sind eine körperlich belastende manuelle Aufgabe, die implizites, über Jahre der Praxis entwickeltes Wissen erfordert. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei erfahrene Bedienpersonen einbinden.\nAuf welche Weise können Beschäftigte und Roboter den Prozess gemeinsam so ausführen, dass er sicher und effizient ist und sich natürlich anfühlt?',
+        'Die Qualitätsprüfung und das Polieren der Oberfläche keramischer Waschbecken zur Korrektur von Fehlern sind eine körperlich belastende manuelle Aufgabe, die implizites, über Jahre der Praxis entwickeltes Wissen erfordert. Österreichische KMU wollten sie mit einem Roboter teilautomatisieren und dabei erfahrene Bedienpersonen einbinden.\nAuf welche Weise können Beschäftigte und Roboter die manuelle Aufgabe gemeinsam so ausführen, dass sie sicher und effizient ist und sich natürlich anfühlt?',
       roleDetail: [
         'An der Contextual Inquiry mit Endnutzern mitgewirkt.',
         'Beim Modellieren des neuen Mensch-Roboter-Aufgabenszenarios mitgearbeitet.',
@@ -229,9 +229,9 @@ export default {
         'An der VR-Nutzerstudie und der Datenauswertung mitgearbeitet.',
       ],
       outcomes: [
-        'Ein Modell der Aufgabenverteilung, das auf der ursprünglichen Arbeitspraxis und der Arbeitsumgebung der Beschäftigten in der Fertigung basiert.',
+        'Ein Modell der Aufgabenverteilung, das auf der ursprünglichen Arbeitspraxis basiert und mit der Arbeitsumgebung der Beschäftigten in der Fertigung vereinbar ist.',
         'Vier Interface-Konfigurationen zur Vermittlung der Mensch-Roboter-Kollaboration, als vier Bedingungen in einem Within-Subject-Experiment in VR verglichen (N = 28).',
-        'Triangulierte Gestaltungsrichtlinien für die nächste Entwicklungsphase.',
+        'Analyse der Ergebnisse, um die optimale Interface-Konfiguration zu ermitteln und ihre weitere Entwicklung zu leiten.',
       ],
       background: [
         { label: 'Kontext', text: 'Leuchtturmprojekt zur Automatisierung kundenspezifischer Fertigungsprozesse, in Kooperation mit österreichischen KMU.' },
@@ -316,7 +316,7 @@ export default {
               },
             ],
           },
-          bottomImage: { caption: 'Offenes Kodieren der wörtlichen Transkripte des abschließenden halbstrukturierten Interviews.' },
+          bottomImage: { caption: 'Offenes Kodieren der wörtlichen Transkripte der Interviews nach der Aufgabe.' },
           postChart: {
             title: 'Ergebnisse der Befragung nach jeder Bedingung, Mittelwerte',
             subtitle: 'N = 28. Die Teilnehmenden füllten die Befragung nach jeder der vier Bedingungen aus.',

@@ -222,7 +222,7 @@ export default {
         'Une solution Human-in-the-Loop pour semi-automatiser l’inspection qualité et le polissage de lavabos en céramique, conçue avec et pour les ouvriers d’atelier et évaluée dans une simulation en réalité virtuelle.',
       role: 'Jeune chercheuse en collaboration humain-robot',
       problem:
-        'Inspecter la qualité et polir la surface de lavabos en céramique pour corriger les défauts est une tâche manuelle physiquement éprouvante qui exige un savoir tacite développé au fil d’années de pratique. Des PME autrichiennes voulaient la semi-automatiser avec un robot tout en gardant les opérateurs experts dans la boucle.\nDe quelle manière ouvriers et robots peuvent-ils exécuter le processus ensemble de façon sûre et efficace, et qui paraisse naturelle ?',
+        'Inspecter la qualité et polir la surface de lavabos en céramique pour corriger les défauts est une tâche manuelle physiquement éprouvante qui exige un savoir tacite développé au fil d’années de pratique. Des PME autrichiennes voulaient la semi-automatiser avec un robot tout en gardant les opérateurs experts dans la boucle.\nDe quelle manière ouvriers et robots peuvent-ils exécuter la tâche manuelle ensemble de façon sûre et efficace, et qui paraisse naturelle ?',
       roleDetail: [
         'J’ai participé à l’enquête contextuelle avec les utilisateurs finaux.',
         'J’ai contribué à modéliser le nouveau scénario de tâche humain-robot.',
@@ -230,9 +230,9 @@ export default {
         'J’ai contribué à l’étude utilisateur en RV et à l’analyse des données.',
       ],
       outcomes: [
-        'Un modèle de répartition des tâches fondé sur la pratique d’origine et l’environnement de travail des ouvriers en atelier.',
+        'Un modèle de répartition des tâches fondé sur la pratique d’origine et compatible avec l’environnement de travail des ouvriers en atelier.',
         'Quatre configurations d’interface pour médier la collaboration humain-robot, comparées comme quatre conditions dans une expérience intra-sujets en RV (N = 28).',
-        'Recommandations de conception triangulées pour la phase de développement suivante.',
+        'Analyse des résultats pour identifier la configuration d’interface optimale et orienter son développement futur.',
       ],
       background: [
         { label: 'Contexte', text: 'Projet phare sur l’automatisation de processus de fabrication sur mesure, en coopération avec des PME autrichiennes.' },
@@ -317,7 +317,7 @@ export default {
               },
             ],
           },
-          bottomImage: { caption: 'Codage ouvert des transcriptions verbatim de l’entretien semi-directif final.' },
+          bottomImage: { caption: 'Codage ouvert des transcriptions verbatim des entretiens post-tâche.' },
           postChart: {
             title: 'Résultats du questionnaire après chaque condition, moyennes',
             subtitle: 'N = 28. Les participants ont rempli le questionnaire après chacune des quatre conditions.',

@@ -221,7 +221,7 @@ export default {
         'Een Human-in-the-Loop-oplossing om de kwaliteitsinspectie en het polijsten van keramische wastafels semi-automatisch te maken, ontworpen met en voor werknemers op de werkvloer en geëvalueerd in een VR-simulatie.',
       role: 'Junior onderzoeker in mens-robotsamenwerking',
       problem:
-        'De kwaliteit inspecteren en het oppervlak van keramische wastafels polijsten om defecten te corrigeren is een fysiek belastende handmatige taak die impliciete kennis vereist, ontwikkeld door jarenlange praktijk. Oostenrijkse mkb-bedrijven wilden deze met een robot semi-automatiseren en ervaren operators daarbij betrokken houden.\nOp welke manier kunnen werknemers en robots het proces samen uitvoeren, veilig en efficiënt en op een manier die natuurlijk aanvoelt?',
+        'De kwaliteit inspecteren en het oppervlak van keramische wastafels polijsten om defecten te corrigeren is een fysiek belastende handmatige taak die impliciete kennis vereist, ontwikkeld door jarenlange praktijk. Oostenrijkse mkb-bedrijven wilden deze met een robot semi-automatiseren en ervaren operators daarbij betrokken houden.\nOp welke manier kunnen werknemers en robots de handmatige taak samen uitvoeren, veilig en efficiënt en op een manier die natuurlijk aanvoelt?',
       roleDetail: [
         'Nam deel aan het contextueel onderzoek met eindgebruikers.',
         'Hielp het nieuwe mens-robottaakscenario te modelleren.',
@@ -229,9 +229,9 @@ export default {
         'Droeg bij aan de VR-gebruikersstudie en de data-analyse.',
       ],
       outcomes: [
-        'Een taakverdelingsmodel gebaseerd op de oorspronkelijke werkwijze en werkomgeving van werknemers op de werkvloer.',
+        'Een taakverdelingsmodel gebaseerd op de oorspronkelijke werkwijze en afgestemd op de werkomgeving van werknemers op de werkvloer.',
         'Vier interfaceconfiguraties om mens-robotsamenwerking te mediëren, vergeleken als vier condities in een within-subjects experiment in VR (N = 28).',
-        'Getrianguleerde ontwerprichtlijnen voor de volgende ontwikkelfase.',
+        'Analyse van de bevindingen om de optimale interfaceconfiguratie te bepalen en de verdere ontwikkeling ervan te sturen.',
       ],
       background: [
         { label: 'Context', text: 'Vlaggenschipproject over de automatisering van maatwerkproductieprocessen, in samenwerking met Oostenrijkse mkb-bedrijven.' },
@@ -316,7 +316,7 @@ export default {
               },
             ],
           },
-          bottomImage: { caption: 'Open coderen van de letterlijke transcripten van het afsluitende semigestructureerde interview.' },
+          bottomImage: { caption: 'Open coderen van de letterlijke transcripten van de interviews na de taak.' },
           postChart: {
             title: 'Resultaten van de vragenlijst na elke conditie, gemiddelden',
             subtitle: 'N = 28. Deelnemers vulden de vragenlijst in na elk van de vier condities.',

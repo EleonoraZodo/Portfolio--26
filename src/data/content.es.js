@@ -221,7 +221,7 @@ export default {
         'Una solución Human-in-the-Loop para semiautomatizar la inspección de calidad y el pulido de lavabos de cerámica, diseñada con y para los trabajadores de planta y evaluada en una simulación de realidad virtual.',
       role: 'Investigadora júnior en colaboración humano-robot',
       problem:
-        'Inspeccionar la calidad y pulir la superficie de lavabos de cerámica para corregir defectos es una tarea manual físicamente exigente que requiere un conocimiento tácito desarrollado a lo largo de años de práctica. Unas pymes austriacas querían semiautomatizarla con un robot sin dejar de implicar a los operarios expertos.\n¿De qué manera pueden trabajadores y robots ejecutar el proceso de forma colaborativa, segura y eficiente, y que resulte natural?',
+        'Inspeccionar la calidad y pulir la superficie de lavabos de cerámica para corregir defectos es una tarea manual físicamente exigente que requiere un conocimiento tácito desarrollado a lo largo de años de práctica. Unas pymes austriacas querían semiautomatizarla con un robot sin dejar de implicar a los operarios expertos.\n¿De qué manera pueden trabajadores y robots ejecutar la tarea manual de forma colaborativa, segura y eficiente, y que resulte natural?',
       roleDetail: [
         'Participé en la investigación contextual con usuarios finales.',
         'Ayudé a modelar el nuevo escenario de tarea humano-robot.',
@@ -229,9 +229,9 @@ export default {
         'Contribuí al estudio con usuarios en RV y al análisis de datos.',
       ],
       outcomes: [
-        'Un modelo de asignación de tareas basado en la práctica original y el entorno de trabajo de los trabajadores en planta.',
+        'Un modelo de asignación de tareas basado en la práctica original y compatible con el entorno de trabajo de los trabajadores en planta.',
         'Cuatro configuraciones de interfaz para mediar la colaboración humano-robot, comparadas como cuatro condiciones en un experimento intrasujeto en RV (N = 28).',
-        'Directrices de diseño trianguladas para la siguiente fase de desarrollo.',
+        'Análisis de los hallazgos para identificar la configuración de interfaz óptima y orientar su desarrollo futuro.',
       ],
       background: [
         { label: 'Contexto', text: 'Proyecto insignia sobre la automatización de procesos de fabricación a medida, en cooperación con pymes austriacas.' },
@@ -316,7 +316,7 @@ export default {
               },
             ],
           },
-          bottomImage: { caption: 'Codificación abierta de las transcripciones literales de la entrevista semiestructurada final.' },
+          bottomImage: { caption: 'Codificación abierta de las transcripciones literales de las entrevistas posteriores a la tarea.' },
           postChart: {
             title: 'Resultados de la encuesta tras cada condición, medias',
             subtitle: 'N = 28. Los participantes respondieron la encuesta después de cada una de las cuatro condiciones.',

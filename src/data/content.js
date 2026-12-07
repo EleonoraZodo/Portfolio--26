@@ -348,7 +348,7 @@ export const projects = [
     },
     // Overview shown on the Work Projects page — DRAFT: check and adjust wording.
     problem:
-      'Inspecting the quality and polishing the surface of ceramic washbasins to correct defects is a physically straining manual task that requires tacit knowledge developed over years of practice. Austrian SMEs wanted to semi-automate it with a robot while keeping expert operators in the loop.\nIn which way can workers and robots collaboratively execute the process in a safe and efficient way that feels natural?',
+      'Inspecting the quality and polishing the surface of ceramic washbasins to correct defects is a physically straining manual task that requires tacit knowledge developed over years of practice. Austrian SMEs wanted to semi-automate it with a robot while keeping expert operators in the loop.\nIn which way can workers and robots collaboratively execute the manual task in a safe and efficient way that feels natural?',
     roleDetail: [
       'Took part in the contextual inquiry with end users.',
       'Helped model the new human–robot task scenario.',
@@ -356,9 +356,9 @@ export const projects = [
       'Contributed to the VR user study and data analysis.',
     ],
     outcomes: [
-      'A task allocation model based on the original practice and operating environment of workers on the shop floor.',
+      'A task allocation model based on the original practice and compatible with the operating environment of workers on the shop floor.',
       'Four interface configurations to mediate human-robot collaboration, compared as four conditions in a within-subject experiment in VR (N = 28).',
-      'Triangulated design guidelines for the next development phase.',
+      'Analysis of findings to identify the most optimal interface configuration and guide its future development.',
     ],
     tags: ['Human-robot collaboration', 'VR user testing', 'Human-centric manufacturing', 'Mixed methods user research'],
     background: [
@@ -471,7 +471,7 @@ export const projects = [
           ],
         },
         wide: true,
-        bottomImage: { src: 'images/polishing-coding.jpg', caption: 'Open coding of verbatim transcripts of the final semi-structured interview.' },
+        bottomImage: { src: 'images/polishing-coding.jpg', caption: 'Open coding of verbatim transcripts of the post-task interviews.' },
         postChart: {
           title: 'Post-task survey results, mean scores per condition',
           collapsible: true,
