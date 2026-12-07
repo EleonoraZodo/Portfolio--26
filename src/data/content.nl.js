@@ -509,6 +509,35 @@ export default {
         'Afstemming met stakeholders.',
       ],
     },
+    {
+      title: 'MyTē',
+      images: [
+        { alt: 'MyTē-verpakking tussen het gras en een malvebloem: een crèmekleurige kartonnen drager met het ronde MyTē-logo en de slogan “your essence infused”, die een pot thee vasthoudt' },
+        { alt: 'De MyTē-drager van bovenaf: binnenin een theei van gaas, groen touw met madeliefjes en op de voorgrond een glazen pot met losse kruidenthee' },
+      ],
+      subtitle: 'Branding en verpakking voor gepersonaliseerde theemelanges',
+      university: 'Universiteit van Trento — MSc Human-Computer Interaction',
+      course: 'Visueel ontwerp',
+      role: 'Visueel ontwerper (individueel project)',
+      method: 'Merkidentiteit, verpakkingsontwerp, prototyping',
+      output: 'Logo, etiket en verpakkingsprototype',
+      tags: ['Visueel ontwerp', 'Branding', 'Verpakkingsontwerp'],
+      brief:
+        'Individueel project: een merk en een product voor gepersonaliseerde kruidentheemelanges, gemaakt terwijl ik de Adobe Creative Suite onder de knie kreeg.',
+      steps: [
+        { title: 'Merkconcept', text: 'MyTē, een theemerk met melanges op maat van elke klant, samengevat in de slogan “your essence infused”.' },
+        { title: 'Logo-ontwerp', text: 'In Adobe Illustrator tekende ik een lijnlogo: een kopje waaruit een takje met blaadjes oprijst, in een rond etiket.' },
+        { title: 'Merkmaterialen', text: 'Ik stelde het etiket en de merkmaterialen samen in Illustrator en InDesign, met een zacht palet van crème en groen dat aan kruiden doet denken.' },
+        { title: 'Productcreatie', text: 'Een crèmekleurige kartonnen drager met uitgesneden handvatten die een glazen pot losse thee en een theei vasthoudt, dichtgeknoopt met groen touw.' },
+      ],
+      result:
+        'Een cadeauklare theeset met een samenhangende merkidentiteit, van naam en logo tot verpakking.',
+      learnings: [
+        'Praktisch gebruik van Adobe Illustrator en InDesign.',
+        'Opbouw van een samenhangende merkidentiteit, van naam tot verpakking.',
+        'Een concept omzetten in een fysiek productprototype.',
+      ],
+    },
   ],
 
   references: [

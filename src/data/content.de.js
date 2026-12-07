@@ -509,6 +509,35 @@ export default {
         'Abstimmung mit Stakeholdern.',
       ],
     },
+    {
+      title: 'MyTē',
+      images: [
+        { alt: 'MyTē-Verpackung zwischen Gräsern und einer Malvenblüte: ein cremefarbener Kartonträger mit dem runden MyTē-Logo und dem Slogan „your essence infused“, der ein Teeglas hält' },
+        { alt: 'Der MyTē-Träger von oben: innen ein Tee-Ei aus Metallgeflecht, grüne Schnur mit Gänseblümchen und im Vordergrund ein Glas mit losem Kräutertee' },
+      ],
+      subtitle: 'Branding und Verpackung für personalisierte Teemischungen',
+      university: 'Universität Trient — MSc Human-Computer Interaction',
+      course: 'Visual Design',
+      role: 'Visual Designerin (Einzelprojekt)',
+      method: 'Markenidentität, Verpackungsdesign, Prototyping',
+      output: 'Logo, Etikett und Verpackungsprototyp',
+      tags: ['Visual Design', 'Branding', 'Verpackungsdesign'],
+      brief:
+        'Einzelprojekt: eine Marke und ein Produkt für personalisierte Kräuterteemischungen, entstanden, während ich mich in die Adobe Creative Suite eingearbeitet habe.',
+      steps: [
+        { title: 'Markenkonzept', text: 'MyTē, eine Teemarke, deren Mischungen auf jede Kundin und jeden Kunden zugeschnitten sind, zusammengefasst im Slogan „your essence infused“.' },
+        { title: 'Logodesign', text: 'In Adobe Illustrator habe ich ein Strichzeichnungs-Logo entworfen: eine Tasse, aus der ein Blätterzweig aufsteigt, in einem runden Etikett.' },
+        { title: 'Markenmaterialien', text: 'Etikett und Markenmaterialien habe ich in Illustrator und InDesign gestaltet, mit einer sanften Creme- und Grünpalette, die an Kräuter erinnert.' },
+        { title: 'Produktgestaltung', text: 'Ein cremefarbener Kartonträger mit Griffaussparungen, der ein Glas mit losem Tee und ein Tee-Ei hält, mit grüner Schnur gebunden.' },
+      ],
+      result:
+        'Ein geschenkfertiges Tee-Set mit stimmiger Markenidentität, vom Namen und Logo bis zur Verpackung.',
+      learnings: [
+        'Praktische Arbeit mit Adobe Illustrator und InDesign.',
+        'Aufbau einer stimmigen Markenidentität, vom Namen bis zur Verpackung.',
+        'Umsetzung eines Konzepts in einen physischen Produktprototyp.',
+      ],
+    },
   ],
 
   references: [

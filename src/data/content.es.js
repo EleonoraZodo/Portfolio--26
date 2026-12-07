@@ -509,6 +509,35 @@ export default {
         'Coordinación con las partes interesadas.',
       ],
     },
+    {
+      title: 'MyTē',
+      images: [
+        { alt: 'Envase de MyTē entre hierba y una flor de malva: un portador de cartón color crema con el logotipo redondo de MyTē y el eslogan «your essence infused», que sostiene un tarro de té' },
+        { alt: 'El portador de MyTē visto desde arriba: dentro, un infusor de malla; un cordel verde con margaritas y, en primer plano, un tarro de cristal con infusión de hierbas a granel' },
+      ],
+      subtitle: 'Branding y envase para mezclas de té personalizadas',
+      university: 'Universidad de Trento — MSc Human-Computer Interaction',
+      course: 'Diseño visual',
+      role: 'Diseñadora visual (proyecto individual)',
+      method: 'Diseño de identidad de marca, diseño de envases, prototipado',
+      output: 'Logotipo, etiqueta y prototipo de envase',
+      tags: ['Diseño visual', 'Branding', 'Diseño de envases'],
+      brief:
+        'Proyecto individual: una marca y un producto para mezclas de infusiones personalizadas, creados mientras aprendía a manejar la Adobe Creative Suite.',
+      steps: [
+        { title: 'Concepto de marca', text: 'MyTē, una marca de té cuyas mezclas se adaptan a cada cliente, resumida en el eslogan «your essence infused».' },
+        { title: 'Diseño del logotipo', text: 'En Adobe Illustrator dibujé un logotipo de línea: una taza de la que sale una ramita de hojas, enmarcada en una etiqueta redonda.' },
+        { title: 'Materiales de marca', text: 'Compuse la etiqueta y los materiales de marca en Illustrator e InDesign, con una paleta suave de crema y verde que evoca las hierbas.' },
+        { title: 'Creación del producto', text: 'Un portador de cartón color crema con asas troqueladas que sostiene un tarro de cristal de té a granel y un infusor de malla, atado con un cordel verde.' },
+      ],
+      result:
+        'Un kit de té listo para regalar con una identidad de marca coherente, desde el nombre y el logotipo hasta el envase.',
+      learnings: [
+        'Uso práctico de Adobe Illustrator e InDesign.',
+        'Construcción de una identidad de marca coherente, del nombre al envase.',
+        'Transformación de un concepto en un prototipo físico de producto.',
+      ],
+    },
   ],
 
   references: [

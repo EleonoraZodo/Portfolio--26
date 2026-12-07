@@ -691,6 +691,35 @@ export const uniProjects = [
       'Coordination with stakeholders.',
     ],
   },
+  {
+    title: 'MyTē',
+    images: [
+      { src: 'images/myte-pack.jpg', alt: 'MyTē packaging among grass and a mallow flower: a cream cardboard carrier with the round MyTē logo and the tagline “your essence infused”, holding a jar of tea' },
+      { src: 'images/myte-open.jpg', alt: 'The MyTē carrier seen from above: a mesh tea infuser inside, green string with daisies, and a glass jar of loose herbal tea in the foreground' },
+    ],
+    subtitle: 'Branding and packaging for personalised tea blends',
+    university: 'University of Trento — MSc Human-Computer Interaction',
+    course: 'Visual Design',
+    role: 'Visual designer (individual project)',
+    method: 'Brand identity design, packaging design, prototyping',
+    output: 'Logo, label and packaging prototype',
+    tags: ['Visual design', 'Branding', 'Packaging design'],
+    brief:
+      'Individual project: a brand and a product for personalised herbal tea blends, created while I learnt the ropes of the Adobe Creative Suite.',
+    steps: [
+      { title: 'Brand concept', text: 'MyTē, a tea brand whose blends are tailored to each customer, summed up in the tagline “your essence infused”.' },
+      { title: 'Logo design', text: 'In Adobe Illustrator I drew a line-art logo: a cup with a sprig of leaves rising from it, framed in a round label.' },
+      { title: 'Brand materials', text: 'I composed the label and the brand materials in Illustrator and InDesign, with a soft cream and green palette that evokes herbs.' },
+      { title: 'Product creation', text: 'A cream cardboard carrier with handle cut-outs that holds a glass jar of loose tea and a mesh infuser, tied with green string.' },
+    ],
+    result:
+      'A ready-to-gift tea kit with a coherent brand identity, from the name and logo to the packaging.',
+    learnings: [
+      'Hands-on use of Adobe Illustrator and InDesign.',
+      'Building a coherent brand identity, from name to packaging.',
+      'Turning a concept into a physical product prototype.',
+    ],
+  },
 ];
 
 // Reference letters. PDFs in public/references have role-specific lines blurred.

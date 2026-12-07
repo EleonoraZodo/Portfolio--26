@@ -510,6 +510,35 @@ export default {
         'Coordination avec les parties prenantes.',
       ],
     },
+    {
+      title: 'MyTē',
+      images: [
+        { alt: 'Emballage MyTē dans l’herbe, près d’une fleur de mauve : un porte-bocal en carton crème avec le logo rond MyTē et le slogan « your essence infused », qui tient un bocal de thé' },
+        { alt: 'Le porte-bocal MyTē vu du dessus : à l’intérieur, une boule à thé en maille, une ficelle verte avec des pâquerettes et, au premier plan, un bocal en verre de tisane en vrac' },
+      ],
+      subtitle: 'Identité de marque et emballage pour des mélanges de thé personnalisés',
+      university: 'Université de Trente — MSc Human-Computer Interaction',
+      course: 'Design visuel',
+      role: 'Designer visuelle (projet individuel)',
+      method: 'Conception d’identité de marque, design d’emballage, prototypage',
+      output: 'Logo, étiquette et prototype d’emballage',
+      tags: ['Design visuel', 'Branding', 'Design d’emballage'],
+      brief:
+        'Projet individuel : une marque et un produit pour des mélanges de tisanes personnalisés, créés pendant que j’apprenais les bases de l’Adobe Creative Suite.',
+      steps: [
+        { title: 'Concept de marque', text: 'MyTē, une marque de thé dont les mélanges sont adaptés à chaque client, résumée par le slogan « your essence infused ».' },
+        { title: 'Création du logo', text: 'Dans Adobe Illustrator, j’ai dessiné un logo au trait : une tasse d’où s’élève un brin de feuilles, dans une étiquette ronde.' },
+        { title: 'Supports de marque', text: 'J’ai composé l’étiquette et les supports de marque dans Illustrator et InDesign, avec une palette douce crème et verte qui évoque les plantes.' },
+        { title: 'Création du produit', text: 'Un porte-bocal en carton crème avec des poignées découpées, qui tient un bocal de thé en vrac et une boule à thé, noué d’une ficelle verte.' },
+      ],
+      result:
+        'Un coffret de thé prêt à offrir, avec une identité de marque cohérente, du nom et du logo jusqu’à l’emballage.',
+      learnings: [
+        'Pratique d’Adobe Illustrator et d’InDesign.',
+        'Construction d’une identité de marque cohérente, du nom à l’emballage.',
+        'Passage d’un concept à un prototype de produit physique.',
+      ],
+    },
   ],
 
   references: [

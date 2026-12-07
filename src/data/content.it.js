@@ -509,6 +509,35 @@ export default {
         'Coordinamento con gli stakeholder.',
       ],
     },
+    {
+      title: 'MyTē',
+      images: [
+        { alt: 'Confezione MyTē tra l’erba e un fiore di malva: un portabarattolo in cartoncino color crema con il logo rotondo MyTē e lo slogan “your essence infused”, che regge un barattolo di tè' },
+        { alt: 'Il portabarattolo MyTē visto dall’alto: all’interno un infusore a rete, uno spago verde con margherite e, in primo piano, un barattolo di vetro con tisana sfusa' },
+      ],
+      subtitle: 'Branding e packaging per miscele di tè personalizzate',
+      university: 'Università di Trento — MSc Human-Computer Interaction',
+      course: 'Visual Design',
+      role: 'Visual designer (progetto individuale)',
+      method: 'Design dell’identità di marca, packaging design, prototipazione',
+      output: 'Logo, etichetta e prototipo del packaging',
+      tags: ['Visual design', 'Branding', 'Packaging design'],
+      brief:
+        'Progetto individuale: un marchio e un prodotto per miscele di tisane personalizzate, creati mentre imparavo a usare la Adobe Creative Suite.',
+      steps: [
+        { title: 'Concept del marchio', text: 'MyTē, un marchio di tè le cui miscele sono pensate su misura per ogni cliente, riassunto nello slogan “your essence infused”.' },
+        { title: 'Design del logo', text: 'In Adobe Illustrator ho disegnato un logo al tratto: una tazza da cui sale un rametto di foglie, racchiusa in un’etichetta rotonda.' },
+        { title: 'Materiali del marchio', text: 'Ho composto l’etichetta e i materiali del marchio in Illustrator e InDesign, con una palette tenue di crema e verde che richiama le erbe.' },
+        { title: 'Creazione del prodotto', text: 'Un portabarattolo in cartoncino color crema con maniglie fustellate che regge un barattolo di tè sfuso e un infusore a rete, legato con uno spago verde.' },
+      ],
+      result:
+        'Un kit di tè pronto da regalare, con un’identità di marca coerente dal nome e dal logo fino al packaging.',
+      learnings: [
+        'Uso pratico di Adobe Illustrator e InDesign.',
+        'Costruzione di un’identità di marca coerente, dal nome al packaging.',
+        'Trasformazione di un concept in un prototipo fisico di prodotto.',
+      ],
+    },
   ],
 
   references: [

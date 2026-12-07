@@ -23,7 +23,7 @@ function UniProject({ p }) {
     <Paper component="article" sx={{ p: { xs: 3, md: 5 }, border: '1px solid rgba(0,0,0,0.08)' }}>
       {/* Text on the left, picture on the right (stacked on phones) */}
       <Grid container spacing={{ xs: 0, md: 5 }} alignItems="center">
-        <Grid size={{ xs: 12, md: p.image ? 7 : 12 }}>
+        <Grid size={{ xs: 12, md: p.image || p.images ? 7 : 12 }}>
           <Stack direction="row" spacing={1} alignItems="center" sx={{ color: 'text.secondary', mb: 1.5 }}>
             <SchoolOutlinedIcon fontSize="small" />
             <Typography variant="body2">{p.university} · {p.course}</Typography>
@@ -35,9 +35,19 @@ function UniProject({ p }) {
           </Stack>
           <Typography sx={{ mb: 3, maxWidth: 760, lineHeight: 1.7 }}><RichText text={p.brief} /></Typography>
         </Grid>
-        {p.image && (
+        {p.image && !p.images && (
           <Grid size={{ xs: 12, md: 5 }}>
             <Box component="img" src={p.image} alt={p.imageAlt} loading="lazy" sx={{ display: 'block', width: '100%', maxWidth: 491, height: 'auto', mb: 3 }} />
+          </Grid>
+        )}
+        {/* Two or more pictures sit side by side */}
+        {p.images && (
+          <Grid size={{ xs: 12, md: 5 }}>
+            <Stack direction="row" spacing={1.5} sx={{ mb: 3, maxWidth: 491 }}>
+              {p.images.map((img) => (
+                <Box key={img.src} component="img" src={img.src} alt={img.alt} loading="lazy" sx={{ display: 'block', width: `${100 / p.images.length}%`, minWidth: 0, height: 'auto' }} />
+              ))}
+            </Stack>
           </Grid>
         )}
       </Grid>
